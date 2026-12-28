@@ -15,8 +15,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | Who (pronouns) | Why | Strength | What they know, and how | Heat | Last seen |
 |---|---|---|---|---|---|
 | Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Two lots before the opening |
-| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit | 2 | The night of the killing |
-| Sprague (he/him) | The bounty, and the loss of the Duchess | About thirty before the burst, fewer now; two dogs | The bill; that Toby bled, and left by the shell line with somebody. Not where it comes out | 2 | 3 November, at the top of the shell line |
+| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit | 1 | The night of the killing |
 
 **The bounty, as anyone in the strip may have heard it**: far more alive than dead, and the suit undamaged. The money is real, paid exactly, on the day, at a river landing. Nobody who has taken the job can say who the client is.
 
@@ -26,10 +25,12 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 | Date | Who got away | What they saw | Whom they could tell | Status |
 |---|---|---|---|---|
-| 3 November | Marn, the stoker | The suit close up; that he took the governor | Sprague | Lived; Toby does not know it |
+| 3 and 4 November | Marn, the stoker, with a few others | The suit; that he goes for the engine first; that he is at Low Halt and good with shells | Anyone who comes to Sprague's camp | Alive, known to Toby |
 | 3 November | Hob, the driver | All of it, from the head | Has told Pim about the handcar; more is not known | With Toby at Low Halt |
 | 3 November | What is left of the bridge company | A man in a suit came out of the walker, hid, then shouted | Anyone | See `dm/world.md` |
-| 3 November | Pim, Osk and whoever else is at Low Halt | His name, face and suit | The bounty's payers | Holding him |
+| 3 November | Pim, Osk and whoever else is at Low Halt | His name, face and suit | The bounty's payers | He works there to 10 November |
+| 4 November | Three prisoners | All of the last fight | Depends what he does with them | At Low Halt |
+| 4 November | Both trench lines, and the whole valley | A great flash and a red glow at the shell line | Everyone | Not who, or why |
 
 ## Names he goes by
 

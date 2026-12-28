@@ -1,33 +1,33 @@
 # Where the story stands
 
-Session zero and the first session were played on 28 December 2026.
+Session zero and the first session were played on 28 December 2026 (the session is still running).
 
 ## Now
 
-3 November, year nine of the war, **half past ten in the morning**. The tunnel at **Low Halt**, a dead railway station held by the trader Pim Adair. Toby has just woken, lying on a door in rising brown water, in his shirt, stitched in two places, an ankle chained by a plain padlock to the frame of a failing pump. Both sides of the tunnel are stacked to the roof with Pim's crates, their feet wet.
+4 November, year nine of the war, **about ten at night**. The end of the platform at **Low Halt**, fog, something still burning up the cutting. The fight with Sprague is over and he is dead. Toby stands by the captured swivel gun on its trolley. Pim is beside him with a lantern and the shotgun. Hob sits on the ballast next to **the powder man**, who is twenty and holding the teacup. Osk stands over two more prisoners, broken and burnt black, by the sleeper wall. Tamsin is about.
 
-- **Pim** sits on a crate, boots out of the water, shotgun across her knees, the bounty bill in her hand. She has just said: "I've got this paper that says what you're worth. And I've got a pump."
-- **Osk**, who shot him, is apologizing and holding a mug of soup.
-- **Hob** sits by the trestle in a blanket, the governor in his lap. He told Pim that Toby mended the handcar.
-- **The suit** is on the trestle, 15 feet off.
-
-It is Toby's turn to act. He has not answered her.
+Pim has just asked Toby what becomes of the three prisoners: work on the roof, let them walk, or shoot them. "You caught them. You're the one who says." He offered the powder man soup. **He has not answered her.**
 
 ## In hand
 
-**HP 1/24.** Hit Dice 3/3. Spell slots 0/3. Tinker's Magic 2/3. Heroic Inspiration: none. AC 12 (no suit). Suit: Guardian, scorched, one greave coil dead, taken off him; no rules effect yet. Purse 15 gp, not checked since he woke. The governor is with Hob; the multi-tool, rope and grey coat are not in sight. No long rest since the night before.
+**Level 4. HP 24/31.** Hit Dice 4/4. Spell slots 1/3. Tinker's Magic 4/4. Heroic Inspiration: none. AC 17, suit on, Guardian. Purse 18 gp. Carbine, 8 cartridges.
+
+On the trolley, not yet shared out: the swivel gun (loaded, powder and shot for six more), a rifle and 11 cartridges, a good sabre, a pistol and 5 rounds, Sprague's copy of the bill.
+
+Low Halt's wall: the shock-gun (`canon/character.md`, Inventions). The cutting trap is spent.
 
 ## Next, in Toby's mind
 
-- Get off the chain and get the suit back.
-- Fit the governor to the suit.
+- Decide about the prisoners.
+- Keep his week with Pim: a new pump seat, the roof, the rest of the mole dug out.
+- A governor for the suit: the one he took is in the shock-gun.
 - (Kris adds to this.)
 
 ## Due
 
-- **The pump**: its cracked valve seat lasts until about noon today; then the tunnel floods. Pim has not said that she needs him for it; he saw it for himself.
-- **Sprague**: looking for where the shell line comes out. For the moment he has lost ground.
+- **10 November**: the week at Low Halt ends; Pim burns her copy of the bill (6 days left).
+- **About 8 November**: the penny patch in the pump gives out (five or six days from the 3rd).
 
 ## Read first
 
-`canon/subjects/low-halt.md`, `canon/subjects/broken-bridge.md`, `dm/agents/pim-adair.md`, `dm/world.md`, `canon/heat.md`, `state/workshop.md`.
+`canon/subjects/low-halt.md`, `dm/agents/pim-adair.md`, `dm/agents/hob.md`, `canon/heat.md`, `dm/world.md`, `state/workshop.md`, and the "Due in play" lines at the end of `dm/secret.md`.

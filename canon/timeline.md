@@ -3,3 +3,5 @@
 One line per day played, in order: the story date, then the main beats, with the file that holds each.
 
 - **3 November, year nine**: before dawn, the Duchess and the broken bridge (`canon/subjects/broken-bridge.md`); the shell line by handcar with Hob; after dawn, shot and taken at Low Halt; woke at half past ten (`canon/subjects/low-halt.md`).
+- **3 November, later**: the pump, the mole, and the week's bargain with Pim; the mole's engine dug out (`canon/subjects/low-halt.md`).
+- **4 November**: the cutting rigged; Fenn; the shock-gun; Sprague's last raid, nine at night (`canon/subjects/low-halt.md`).

@@ -12,10 +12,14 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 (A single act still owed, with its due date.)
 
+- *3 November; to Pim Adair, on a handshake.* A week's work at Low Halt, to **10 November**: a new seat in the pump, the roof propped, the mole dug out. If he leaves before then, she still has her copy of the bill.
+
 - *Early September, before the story; to Sergeant Bea Marrable.* She opened the gate the night he ran, and it cost her her rank. He owes her for it. No due date; he does not know where she is.
 
 ## Owed to him
 
 (What others have promised or owe him.)
+
+- *3 November; from Pim Adair, for the week.* Food, a door that bolts on his side, no chain then or after, half the scrap of the mole, and her copy of the bill burned in front of him on the last day.
 
 ## Done or released (this month)

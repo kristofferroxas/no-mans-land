@@ -7,7 +7,6 @@ One line per named person (and named animal), so that the DM can check a name, p
 ## Hunting him
 
 - **Halvard Oke**: he/him; 45; huge, fights with a trench maul, no machine; the envoy's bodyguard, away from his post for ten minutes that night; wants the death he feels he owes; alive → `canon/heat.md`, `dm/agents/halvard-oke.md`
-- **Sprague**: he/him; leads about thirty raiders and two dogs; wants the bounty, and has lost the Duchess → `canon/subjects/broken-bridge.md`
 
 ## Beside him
 
@@ -18,8 +17,12 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Bea Marrable**: she/her; 52; sergeant, his corner-woman in the regimental ring; opened the gate the night he ran, at the cost of her rank; whereabouts unknown to him → `canon/promises.md`
 - **Pim Adair**: she/her; human, 44; wrecker and trader, holds Low Halt; talks for a living, lies for pleasure; has the bounty bill, and Toby on a chain; they had not met before → `canon/subjects/low-halt.md`, `dm/agents/pim-adair.md`
 - **Osk**: he/him; 23; Veshkan deserter in a green coat, kind face, good with a rifle; works for Pim; shot Toby and is very sorry → `canon/subjects/low-halt.md`
-- **Hob**: he/him; young, skinny, goggles, eyebrows burnt off, one boot; the Duchess's driver, unarmed but for a spanner; fled with Toby because Sprague hangs drivers who lose machines; grieves for the walker → `canon/subjects/broken-bridge.md`
-- **Marn**: she/her; the Duchess's stoker and engineer, leather apron; broke and fled down the hatch; Toby does not know whether she lived → `canon/heat.md`
+- **Hob**: he/him; young, skinny, goggles, eyebrows burnt off, one boot; the Duchess's driver, unarmed but for a spanner; fled with Toby because Sprague hangs drivers who lose machines; grieves for the walker → `dm/agents/hob.md`
+- **Marn**: she/her; the Duchess's stoker and engineer, leather apron; taught Hob to drive; burned, alive; told Sprague not to come, and turned back → `canon/heat.md`
+- **Tamsin**: she/her; about eighty, nearly blind; at Low Halt; bakes → `canon/subjects/low-halt.md`
+- **The powder man**: he/him; twenty; unnamed; Sprague's, now a prisoner at Low Halt with two others → `state/current.md`
+- **Sprague**: he/him; led the raiders; quiet, neat, grey; dead, 4 November → `canon/fights.md`
+- **Fenn**: he/him; Sprague's scout, long and thin, a split heel; dead, 4 November → `canon/fights.md`
 - **Wick**: he/him; raider with a hatchet; dead → `canon/fights.md`
 - **Pell**: pronouns not stated; nervous rifle in the bridge company; fate unknown to Toby → `canon/subjects/broken-bridge.md`
 - **The bridge captain**: they/them; unnamed; fate unknown to Toby → `canon/subjects/broken-bridge.md`

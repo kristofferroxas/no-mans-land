@@ -70,3 +70,61 @@ A short turn, about four hours after turn 0. **Quillon has learned nothing new.*
 
 - At the broken bridge, a one-eared woman, three helpers and a grey canvas-covered handcart turned up about ten and have been lifting wreckage off the company's wall with a chain hoist. They asked no pay.
 - By late morning the hoist has stopped, and she and the cart are gone from the bridge.
+
+## Turn 2: 4 November, ten at night, to the morning of 5 November
+
+About a day and a half after turn 1. **Quillon still has learned nothing new**: the Weir is days off. Pym neither. Only Cutlow, who is on the spot, and one paid eye move.
+
+**Rolls**
+
+- Cutlow finds the right station (10 or more): 1d20+3 = 15+3 = **18**, yes. At Low Halt from dusk on 3 November.
+- Her watch gives itself away before tonight (5 or less): 1d20 = **11**, no. No sign left that anyone there would have seen.
+- She catches one of Sprague's runaways tonight (11 or more): 1d20 = **8**, no.
+- Her hands' nerve after the flash (10 or more holds): 1d20 = **11**, they hold, barely.
+- Marn finds a buyer (15 or more): 1d20 = **8**, no. She has gone back to the raiders' camp and told only them.
+- A paid eye sees the glow and starts a report (11 or more): 1d20 = **16**, yes. Days to reach Pym, 1d6: **4**, so 8 November.
+- The Tin Chapel (11 or more): 1d20 = **10**, no. The watchers are still asking in the wrong district.
+- Hours for Cutlow to shift the cart round to the open side of the station, 1d6: **3**, so in place by one in the morning.
+
+**What Cutlow has learned, and how**
+
+- All of it by eye, from a wrecked wagon on the rise, about half a mile off. She heard no talk.
+- He is there, loose, working beside the holder and not guarded. So there is nobody to buy him from, and her offer of a cut is off.
+- He gets in and out of the suit, and works on a wrecked digging machine that needs lifting.
+- The raiders went down the cutting and the cutting blew up. There is a swivel gun on the wall, and something else there that throws lightning.
+- He won, on foot, at close quarters. He is probably hurt. How badly, she cannot tell.
+- **She does not know** his bargain with Pim or its end date, that Pim burned her bill, who Sprague was, that there are prisoners, or anyone's name but Toby's.
+
+**The move: she knocks, as a hoist crew**
+
+- Four people do not storm a wall with two guns on it, and she will not set foot in that cutting. What worked at the bridge can work here.
+- At first light, about seven, she comes up the open side with everyone in plain view, hands empty, the carbine slung. Heavy lifting for hire: wreckage, the dead, that digging machine. Her price is boots and brass off the raiders. She gives the name **Mrs. Dunnock**. She does not mention Toby, the suit or any bounty.
+- **What she is after**: him out of the suit, or bent under a load in it, on the far side of the machine from the wall guns. Then the chain is let run, the net comes out from under the canvas (DC 11 Dex or restrained), and all four rush. Suit on the cart, him on top, and away by the river side. She wants him alive, and shoots nobody who stays out of it.
+- She is patient: she will do an honest day's lifting first if the moment is not there.
+- **If refused**, she thanks them, goes out of gun range and waits for him to come outside the wall. There is a field of salvage out there, and he is an engineer.
+- **If found out**, she drops the lamp, covers the cart with the carbine and backs off. She breaks if two of hers are down.
+
+**What gives her away, fairly** (true answers if anyone looks or asks; her lie is 1d20+3 against Insight)
+
+- She came from no direction that has work in it, and the ruts of the cart run back to the rise, where there are two nights of cold camp.
+- The cart is rigged with straps cut for one large upright load. The net is under the canvas.
+- Good new boots on all three hands, though she asks for boots as pay.
+- Hob and the rest left the bridge before she reached it. Anyone from the bridge company would know her at once.
+- On her: contract no. 3 and the counters, as at turn 0.
+
+**The paid eye**
+
+- A coal-seller camped a few miles off, who takes Pym's coin for news. He saw the flash and the red glow, and knows the place it came from. He does **not** know that Toby was there. He left for the river before dawn.
+- When it lands (8 November), Pym learns only this: a big explosion of shells at a station called Low Halt, set off on purpose or not. She will send someone to ask. Quillon has it a few days later still.
+
+**Unchanged**
+
+- **Crole**, the masts and the coal buying stand. Cutlow has not failed yet, so no tier moves up. Halvard moves by his own roll.
+- The raiders' camp is not Quillon's. If Marn or another of them reaches a landing, roll again.
+
+**Next turn**: when Cutlow's offer has been answered, or she is dead, taken or driven off. If she fails, who got away decides what the next lot can counter. Tin Chapel again (11 or more) once another day has passed. Pym's answer to the report no sooner than 8 November.
+
+**Surface, usable now**
+
+- At first light on 5 November, a one-eared woman with a heavy lamp, three helpers (one with a slung carbine) and a grey canvas-covered handcart come up to Low Halt in the open, on the side away from the shell line. She calls herself Mrs. Dunnock and offers heavy lifting with a chain hoist, for boots and brass off the dead raiders.
+- A coal-seller who had been camped a few miles off packed up before dawn and went toward the river, his load unsold.

@@ -9,6 +9,7 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | Date | What | In | Out | Total |
 |---|---|---|---|---|
 | 3 November, year nine | Opening purse | 15 gp | | 15 gp |
+| 4 November | Fenn's flour money, out of his coat (Pim was never paid for the flour) | 3 gp | | 18 gp |
 
 ## Debts in coin
 

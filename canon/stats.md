@@ -4,5 +4,6 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 
 | Name | Class and level | HP | AC | Attack | Notes |
 |---|---|---|---|---|---|
-| Hob | Driver | 11 (2 when last counted) | 12 | none | Knows walkers from the driving seat |
+| Hob | Driver | 11 | 12 | none | Knows walkers from the driving seat |
 | Osk | Rifleman | 11 | 13 | Rifle +4, 1d10+2 | Pim's man for now |
+| Pim Adair | Trader | 22 | 12 | Shotgun +4, 2d6+2 | Close range; gives orders well when pushed |
