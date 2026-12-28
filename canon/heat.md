@@ -15,7 +15,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | Who (pronouns) | Why | Strength | What they know, and how | Heat | Last seen |
 |---|---|---|---|---|---|
 | Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Two lots before the opening |
-| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit | 1 | The night of the killing |
+| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit | 2 | The night of the killing |
+| Sprague (he/him) | The bounty, and the loss of the Duchess | About thirty before the burst, fewer now; two dogs | The bill; that Toby bled, and left by the shell line with somebody. Not where it comes out | 2 | 3 November, at the top of the shell line |
 
 **The bounty, as anyone in the strip may have heard it**: far more alive than dead, and the suit undamaged. The money is real, paid exactly, on the day, at a river landing. Nobody who has taken the job can say who the client is.
 
@@ -25,6 +26,10 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 | Date | Who got away | What they saw | Whom they could tell | Status |
 |---|---|---|---|---|
+| 3 November | Marn, the stoker | The suit close up; that he took the governor | Sprague | Lived; Toby does not know it |
+| 3 November | Hob, the driver | All of it, from the head | Has told Pim about the handcar; more is not known | With Toby at Low Halt |
+| 3 November | What is left of the bridge company | A man in a suit came out of the walker, hid, then shouted | Anyone | See `dm/world.md` |
+| 3 November | Pim, Osk and whoever else is at Low Halt | His name, face and suit | The bounty's payers | Holding him |
 
 ## Names he goes by
 
@@ -32,3 +37,4 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 
 | Name or story | Told to | The truth | What would expose it | Status |
 |---|---|---|---|---|
+| "Toby", his own name | Pim, at Low Halt | It is true | Nothing to expose | Known there |

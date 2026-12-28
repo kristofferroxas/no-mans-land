@@ -6,6 +6,8 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 (Still binding.)
 
+- *3 November; to Hob, half a bargain.* "If you leave me alone, I leave you alone." Hob did not answer in so many words, and came along.
+
 ## Open
 
 (A single act still owed, with its due date.)

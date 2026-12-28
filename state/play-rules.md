@@ -40,3 +40,6 @@ No sexual violence, harm to children, detailed torture or animal cruelty. Intima
 ## Rulings in play
 
 (Newest last.)
+
+- Heroic Inspiration is spent after seeing the roll. (28 Dec 2026, as played.)
+- Mage Hand can snatch a held object: the holder makes a Dexterity save against his spell DC. (28 Dec 2026, as played.)

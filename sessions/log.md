@@ -3,3 +3,4 @@
 A short entry per session: the real date, the story dates covered, the main beats, and the commit.
 
 - **28 December 2026: session zero.** Toby Wrenn made; the ground, the first killing, Halvard, Bea and the table rules settled. No play yet.
+- **28 December 2026: the first session.** 3 November, year nine. The Duchess rises with Toby inside; the governor; the leap; a warning nobody believed; Hob; the shell line; shot by Osk at Low Halt. He wakes at 1 HP, chained to a dying pump.

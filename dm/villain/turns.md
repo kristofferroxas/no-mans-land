@@ -31,3 +31,42 @@ Not for Kris. Newest last. Each turn: date, what she learned and how, rolls, the
 - The money is real. It is paid exactly, on the day, at a river landing.
 - The first lot were ragged and the second had new boots and matching carbines.
 - Coal is dearer at the river landings than it was a month ago.
+
+## Turn 1: 3 November, half past ten in the morning
+
+A short turn, about four hours after turn 0. **Quillon has learned nothing new.** No word can have reached the Weir. Only people already in the field move.
+
+**Rolls**
+
+- Cutlow makes something of the boiler burst: 1d20+3 = 15+3 = **18**, gains. Hours to the broken bridge, 1d6: **3**.
+- Cutlow and Sprague fall in together: 1d20 = **6**, no.
+- A paid eye close enough to start a report south: 1d20 = **6**, no. Nothing is on its way to Pym.
+- Marn meets someone who would buy what she saw: 1d20 = **7**, no. She is alone, on foot, and has told nobody.
+
+**The move: Nan Cutlow's crew**
+
+- They were camped within three hours of the bridge. A boiler going up before dawn means fresh wreckage and people running from it, and she wants to know who. She broke camp at once and reached the bridge about ten.
+- She did not show the bounty paper or say a name. She offered the stranded company the use of her chain hoist to shift wreckage off their wall, and let them talk while the hands worked. That bought her three facts, all things the company saw: a man in a homemade suit was inside the walker, he carried off a man, and he jumped to the bridge and ran into the fog. She is sure it is Toby.
+- She has since found the trail: boots, a heavy tread, and two dogs over the top of it. So she knows somebody else is hunting him, with a lead of some hours. She does not know Sprague's name or that he holds a copy of the paper.
+- **She does not know** about the railway line yet, the handcar, Hob, Low Halt, Pim Adair, or that Toby is shot and out of the suit.
+
+**What she does next, unless stopped**
+
+- Leaves the bridge before eleven with all three hands and the handcart, following the dogs. She keeps the crew together. The cart slows them.
+- Reaches the railway line early in the afternoon. She was railway police: she will not walk a line full of live shells, and she knows that a line has stations. She goes round overland to the next one down. **Low Halt at dusk today at the earliest**; if canon makes the distance longer, tomorrow morning.
+- She watches before she knocks. If she sees the suit on a trestle and him chained, she does not storm a rifle and a flooding tunnel. She offers the holder a cut in coin, a third on the spot and the rest at the landing, for man and suit together. If refused, she waits for dark, puts out the lamps, has the carbine keep Osk's head down, and takes the suit first: he will come after it.
+- If she meets Sprague first, she offers his dogs a day's wage. If he wants the whole price, she lets him go in ahead and takes what is left.
+- If Toby is loose and in the suit: the net from above or behind, then the rush. No fair fight.
+
+**Unchanged**
+
+- **Lot three's arrival** is now today or tomorrow, not 7 November.
+- **The Tin Chapel** watchers: four hours is too soon. The roll (11 or more) stays owing for the next turn that crosses a day.
+- **Crole**, the masts, the coal and Halvard's note stand as at turn 0. No tier moves up: Cutlow has not failed yet.
+
+**Next turn**: at dusk on 3 November, or as soon as Toby leaves Low Halt or Pim sends out word of him. Roll for Cutlow finding the right station (1d20+3, 10 or more; a lamp, a shot or the pump running makes it certain), for Sprague getting there first, and for Marn again. If Pim sends a runner to a landing, Pym's people hear of it no sooner than the runner could walk there.
+
+**Surface, usable now**
+
+- At the broken bridge, a one-eared woman, three helpers and a grey canvas-covered handcart turned up about ten and have been lifting wreckage off the company's wall with a chain hoist. They asked no pay.
+- By late morning the hoist has stopped, and she and the cart are gone from the bridge.
