@@ -1,0 +1,25 @@
+# Halvard Oke: decision card
+
+**Who**: he/him, 45; the dead envoy's bodyguard. Huge. No machine, only a trench maul. Hunts Toby in person.
+
+**What he wants**: now, Toby in front of him. In the long run, to stop owing a death.
+
+**What he fears**: that the ten minutes he was away from his post were the whole of it.
+
+**His rules**: he does it himself, from the front. He does not hurt bystanders to get there, and he does not take the bounty crews' money.
+
+**How he decides**: slowly, once. Then he does not revisit it.
+
+**Voice**: few words, courteous, tired. Calls him "Wrenn".
+
+**Knows**: that Toby killed the envoy, and that he wears a suit he built. Nothing of where he is beyond the common talk of the strip.
+
+**Believes about him**: that he knew whom he was hitting.
+
+## Agency
+
+- **He does not go along with anyone**, the hired crews least of all.
+- **Aims in the background**: find Toby's trail; learn how the suit moves; keep the envoy's grave tended.
+- **Limits**: he sleeps badly and will not talk about the ten minutes.
+- **He is not charmed by Toby.** An explanation sounds to him like an excuse.
+- **In a fight**: walks through punches to land one. Hard to put down, slow to turn, easily kicked off balance once. He learns. He leaves only when he can no longer stand, or when staying would kill someone who has no part in it.

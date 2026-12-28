@@ -13,11 +13,29 @@ The rulings Kris makes, from session zero on, each dated and in his words where 
 
 ## Lines and veils
 
-(From session zero.)
+No sexual violence, harm to children, detailed torture or animal cruelty. Intimacy fades to black. (28 Dec 2026)
 
 ## Rules chosen at session zero
 
-(Tone and voice; rules edition; luck; rests; open or hidden enemy stats; whether he can die; travel and building time; levels.)
+(All 28 Dec 2026.)
+
+- **Voice**: "The overall tone should be trench plain, but scenes with certain people could be lighter and some darker or heavier." Different characters bring different tones.
+- **Feel**: "I want to feel like Iron Man. An inventor who's a frontline fighter." Fast, creative, several hits, hard to hit, "more of a welterweight or middleweight".
+- **Jab and stop-kick** (house rule): each turn's bonus action may be a second gauntlet jab, or a stop-kick to the knee or chest. Figures in `canon/character.md`. More moves can be learned in play.
+- **People**: "Normal, civil conversations he's pretty much fine." In serious talk he goes silent or is plain spoken and "doesn't know what they want to hear".
+- **Intimidation**: "His machine does the real talking." Flat Charisma alone; Intelligence with advantage when the suit has just shown what it does.
+- **Companions**: he starts alone, "in a lonely part of the journey", needing parts. "He'd have to get recruited or ask awkwardly." An early encounter should offer a partner.
+- **Enemies**: a powerful leader (an armoured sovereign, "the Doom type") who sends recruited fighters, and a personal rival, Halvard. No mirror matchup.
+- **Secret**: yes, there is one. The DM tells him nothing of it.
+- **Death**: "Death is always a possibility." By the dice: death saves in the open, no plot rescue, no softened roll.
+- **Blood**: gritty, not lingering.
+- **Enemy numbers**: AC and HP shown, one line per type.
+- **Luck**: Heroic Inspiration by the book, one held at a time; never on talk.
+- **Time**: day by day when anything is happening; quiet travel and building in a few lines, with notice first.
+- **Romance**: possible, never pushed, slow.
+- **Levels**: start at 3, by milestones, so that he can "learn the character along the way".
+- **Edition**: 2024.
+- **Modules**: the workshop is on. The calendar is off: Kris is "considering" it, to "remember what I wanted to do next". Until he says so, that list is kept under "Next, in Toby's mind" in `state/current.md`.
 
 ## Rulings in play
 

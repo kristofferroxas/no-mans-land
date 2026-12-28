@@ -1,3 +1,64 @@
 # Secret notes
 
 The DM's own notes for consistency. Not for Kris.
+
+**Two blanks are his**: the envoy's name, and what happened in the minute after the helmet came off. Read both in `canon/heat.md`. Nothing below depends on them. If his account has Toby taking a paper from the envoy, that paper is the decoy in the envoy's case (a sealed letter of introduction), not the truce.
+
+## The truth of that night
+
+1. **The truce was real and signed**, on the Veshkan side, in a railway carriage on a dead siding. Aldmark's envoy signed for Aldmark, General Ilse Maranth (she/her) for Veshka.
+2. **Article Eleven** said that within ninety days of the ceasefire both armies would turn their siege guns on Tessaly Weir, break its dam, and divide its works. The city had fed both sides for nine years and both had noticed.
+3. **Ingrith Quillon learned of it** on 1 September. The envoy's own ward was Weir-made, and the man who came to service it read the draft. She set out to save her city by keeping the war.
+4. **She bought Colonel Ambrose Threll** (he/him, human, 49, Aldmark intelligence staff), already in her debt. She supplied a report of an enemy officer crossing in disguise, with the place and the hour. Threll **knew who was really coming**. He passed it down as fact, and Toby was sent in good faith by everyone below Threll.
+5. **Toby was picked to fail.** The plan needed a loud, clumsy scuffle at the crossing: a brawler in a clanking tin suit against somebody in a perfect ward. Aldmark flares would go up, and two hidden Weir mortars would drop forty shells on the spot. Envoy, truce, engineer and evidence all gone, one more bad night on the Line.
+6. **Halvard was drawn off by a machine.** A speaking cylinder in a shell hole, playing a wounded man calling for his mother in an Aldmark accent. He went to help. He searched for ten minutes and found nobody.
+7. **Toby was quiet, and he was good.** The ward was genuine and worked as built. He went through it and killed the envoy. No alarm, no flares, no shells. The mortar crew waited for a signal that never came, and withdrew before light.
+8. So there was a body to be found, a truce unaccounted for, and a man alive who should not have been.
+
+**What this does and does not change.** Toby killed the envoy, with his own hand, through the best ward money could buy. Nobody else's blow, no poison, no double. He was lied to about who it was, and aimed. What that is worth is for Kris to decide. **No NPC sums it up for him.**
+
+## Where the truce is now
+
+**In the haft of Halvard Oke's trench maul.** The envoy did not trust a dispatch case. In Veshka they had the haft bored and re-capped, and told Halvard only that a crack had been mended. He has carried it ever since, two months, hunting Toby with it. It is oilskin-wrapped, legible, with both signatures. Veshka's own copy was burned when General Maranth was arrested for treason; Aldmark denies there ever was one.
+
+It is still in force if shown to both armies. Showing it means both trench lines, and Quillon will spend everything she has to prevent it.
+
+- Signs: the end cap is new brass on an old iron weapon, fixed with Veshkan left-hand screws. The maul sounds slightly hollow on stone. An engineer who handles it, is hit by it and looks, or repairs it, may roll Investigation or Smith's tools, DC 14.
+- The haft breaks on 30 damage aimed at it (AC 17). It never breaks by accident just to help the plot.
+
+## Who knows what
+
+- **Halvard Oke** knows that he left his post, that a man was calling, and that he found nobody. He has told no one about the voice; he says only "ten minutes". He does not know it was a machine, does not know what is in his maul, and has never heard of Threll. Sightings of Toby reach him as unsigned notes on blue squared paper. He dislikes them and uses them. He has refused the bounty twice. **He is honest: shown the cylinder working, he will know the voice at once.** He still means to have it out with Toby, and what he does next is his card's business.
+- **Bea Marrable** knows that the gate was wrong before she touched it: the patrol on that stretch had been stood down in writing that afternoon, by Threll's office. She tore the page out of the gate book and has it. She does not know who the envoy was meeting, nor about the Weir. **Where she is** (unless play says otherwise): the Tin Chapel, a wreckers' prizefight barn in a grounded airship hangar in the north of the strip, stitching fighters as "Mrs. Gough". The Weir is looking for her too.
+- **Threll** knows nearly everything except where the truce is. He was made a brigadier, guessed he would be tidied away, and ran on 12 October with his dispatch case. He holds a Weir-built blockhouse at Garrick's Cut with eleven deserters he pays badly.
+- **Captain Brandreth** shot the Weir's observer to close a gap, and has hidden it from Quillon.
+- **Dessa Pym** knows every date and sum, and has never asked what they were for.
+- **Emeric Dray** built the cylinder, was told it was for a theatre, and knows better now.
+
+## Clues
+
+Each is reached by hands, not charm. Never require a talking roll. Any three point at the Weir; 4, 5 and 6 together give Threll; 1 and 8 turn Halvard's story over. If he misses one, let another come by in wreckage.
+
+1. **The speaking cylinder.** In a flooded shell hole forty paces off the crossing, under a dead man's groundsheet. Brass, clockwork, wax drum. Wound up, it still calls. Three strokes over a bar inside the lid. Wreckers and worse work that ground.
+2. **Half the broken ward.** In the mud at the crossing: a curved plate, burst **inward**, with a maker's number and the words "Guaranteed Proof". The number matches Pym's ledger. It also teaches a builder something real about wards: credit toward an invention.
+3. **The mortar pit.** A mile and a half south, roofed with turf. One mortar still in it and usable, thirty-one shells, and a firing card giving the crossing's bearing, the night, and "ON ALDMARK FLARE". A crew of squatters has found it too.
+4. **The gate-book page.** With Bea: the patrol stood down four hours before anyone had reported an enemy officer.
+5. **Threll's dispatch case.** In the blockhouse at Garrick's Cut, in the stove, unlit. The original report, dated a day **before** the sighting it describes, on blue squared paper; and Toby's file with "adequate, loud, no family of consequence" in the margin.
+6. **Pym's ledger.** In the strongbox on her barge, the *Punctual*. "2 Sept, A.T., for the loan of one engineer." The first contract on Toby is dated before the army had given out his name.
+7. **The observer's log.** In a wrecked observation balloon hung in the dead wood at Sallow End, beside a man shot from behind with a three-strokes cartridge. Last lines: "Subject met. No alarm. No alarm. Guns not called. God help us, he is quick."
+8. **Halvard's maul.** As above.
+9. **The signing carriage.** On its siding six miles inside the Veshkan side of the strip, looted. The clerk's blotter was not worth stealing: held to a mirror or lamp it gives most of Article Eleven, with the Weir named. A stranded Veshkan section lives in the next wagon and shoots at noises.
+10. **A tier 3 walker's cab.** A sealed route slate marking four "weather stations", and a boiler with a second valve that no walker needs. An engineer sees that it is meant to open from outside, at a signal.
+11. **A mast.** Once one stands: test it, and the nearest dead machine twitches.
+
+## Handling
+
+- He knows only that somebody very rich keeps paying. Do not hurry the rest. First real clue by about level 4, the Weir named by about level 6, the whole of that night by about level 9.
+- Do not hint in narration. If he looks, he finds; if he asks about a thing in front of him, answer truly.
+- Do not tell him what he felt, saw or ought to have noticed that night. If a clue raises it, ask him.
+- Before naming the Weir's stamp to him, let him see it twice.
+- Do not copy anything from this file into Halvard's or Bea's cards beyond what each of them knows.
+
+## Names reserved (check before naming anyone new)
+
+Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Gough, Ilse Maranth, the *Punctual*, Dessa Pym, Ingrith Quillon, Sallow End, Tessaly Weir, Ambrose Threll, the Tin Chapel.

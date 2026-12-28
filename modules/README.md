@@ -4,7 +4,7 @@ Systems ready but **switched off**. Kris switches one on ("switch on the worksho
 
 | Module | What it does | State |
 |---|---|---|
-| `workshop.md` | Building weapons and machines: parts, time, one roll, and quirks when it half works. **New for this campaign.** | off |
+| `workshop.md` | Building weapons and machines: parts, time, one roll, and quirks when it half works. **New for this campaign.** | **on** (28 Dec 2026) |
 | `bastions.md` | A stronghold with keepers, weekly orders and attacks on the wall. Rebuilt from *Scoundrel*'s. | off |
 | `contract-desk.md` | A board of jobs by rank and a clerk who assigns them to his people. For a mercenary company. | off |
 | `drill.md` | Rolled training: tallies, a floor, perks at ten mornings, rust. For shooting, sparring, or a squad. | off |

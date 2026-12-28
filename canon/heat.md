@@ -4,7 +4,9 @@
 
 ## The first killing
 
-(Settled at session zero: who died, how, why it was the wrong person, who saw, and what the world believes. **Told as the character knows it**; anything he does not know goes in `dm/secret.md`.)
+About two months before the opening, in early September, Toby was sent into the dark in his own suit to stop an enemy officer crossing the line. The person he hit was Aldmark's own envoy, coming back with a signed truce. He was where he had been told to be and did what he had been told to do. The envoy died, the truce failed, the war went on. Both sides want a word.
+
+Bea Marrable opened a gate and he ran. The envoy's name, and the minute after the helmet came off, are Kris's to tell.
 
 ## Hunters
 
@@ -12,6 +14,12 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 | Who (pronouns) | Why | Strength | What they know, and how | Heat | Last seen |
 |---|---|---|---|---|---|
+| Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Two lots before the opening |
+| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit | 1 | The night of the killing |
+
+**The bounty, as anyone in the strip may have heard it**: far more alive than dead, and the suit undamaged. The money is real, paid exactly, on the day, at a river landing. Nobody who has taken the job can say who the client is.
+
+**Before the story opened, two lots came for him**: about 19 September, three ragged wreckers with clubs and a fishing net; about 14 October, four deserters in new boots with matching new carbines, who asked for him by name. Whether any lived is not settled (ask Kris if it matters).
 
 ## Witnesses and survivors
 

@@ -10,6 +10,8 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 (A single act still owed, with its due date.)
 
+- *Early September, before the story; to Sergeant Bea Marrable.* She opened the gate the night he ran, and it cost her her rank. He owes her for it. No due date; he does not know where she is.
+
 ## Owed to him
 
 (What others have promised or owe him.)

@@ -6,6 +6,9 @@ Out of play, for Kris and the DM.
 
 (Each: the question, the date asked, and his answer with the date once given.)
 
+- The envoy's name and pronouns, and the minute after the helmet came off. (28 Dec 2026; whenever he is ready.)
+- The calendar: on or not? (28 Dec 2026)
+
 ## Waiting on him
 
 (Decisions or acts the story is holding for.)

@@ -30,6 +30,7 @@ Built on 28 December 2026 on the structure of *Scoundrel*, with none of its stor
 | `canon/missions/` | One file per job or raid. |
 | `canon/meetings/` | Important meetings, as held. (Expect few.) |
 | `state/books.md` | **The only money sheet.** |
+| `state/workshop.md` | Parts in hand and builds under way (the workshop module). |
 | `state/open-threads.md` | Questions for Kris, and trouble for slow days. |
 | `sessions/log.md` | A short entry per session. |
 
