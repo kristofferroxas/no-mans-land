@@ -1,0 +1,14 @@
+# The books
+
+**The only money sheet.** Every coin in or out is entered here, dated, with a running total. No money figure is spoken in play unless it is here or worked from it in the open. Every agent that touches money reads this first and writes to it last.
+
+Coin: (set at session zero, e.g. 10 cp = 1 sp, 10 sp = 1 gp).
+
+## His purse
+
+| Date | What | In | Out | Total |
+|---|---|---|---|---|
+
+## Debts in coin
+
+(Who he owes and who owes him, in money. Debts of other kinds are in `canon/promises.md`.)
