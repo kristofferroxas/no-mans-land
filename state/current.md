@@ -4,11 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-20 November, year nine of the war, a Wednesday, **near midnight**, freezing hard. **Low Halt, on the platform outside the ticket office.** The prints were **Eddin Crabbe's**, an old charcoal burner, two miles east. He saw the Duchess's legs at the bridge and counted the loads, and was going to sell it to the little lady at Cray Landing for a gold piece. He has told nobody. Toby bought his eleven sacks and brought him home for soup, with his dog Tansy; he has given his word to say nothing. His tally, on a shingle, is in Toby's pocket. He is asleep by the stove.
+21 November, year nine of the war, a Thursday, **about two in the morning**, clear and freezing hard. **Low Halt, on the platform outside the ticket office.** Toby and Maud are under one blanket. She has told him about growing up in the yard, and he has told her about his mam, about learning to fix things, and about brawls when he was a boy. **She has just asked whether his mam is living, and he has not answered.** (Kris decides; nothing in the files says.) He has not slept yet.
 
-Maud has come to find Toby, since he said to talk to him later. **She has just asked him what he wants her to talk about.** He has not slept, and everything else can wait for the morning.
+Eddin Crabbe, an old charcoal burner who had counted the Duchess's legs at the bridge, is asleep by the stove with his dog Tansy. He had told nobody, and has given his word; his tally is in Toby's pocket.
 
-Home tonight with every piece of the Duchess, four tons of coal, seven goats and two kids, and seven more people. They eat when they have worked, by Pim's rule. Sandy and Nan are on the wall. Marn is getting the pieces into the shed. 
+Home on the evening of the 20th with every piece of the Duchess, four tons of coal, seven goats and two kids, and seven more people. They eat when they have worked, by Pim's rule. Sandy and Nan are on the wall. Marn is getting the pieces into the shed. 
 
 At Low Halt: everybody, with Pim, Walt, Sandy, Nan, Teague, Dr. Varga, and Sabeth Crole. The barge is chained at Tolley's, with Strake's eleven gold on the bow, which Toby has not said he wants.
 

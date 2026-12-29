@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | In pieces with Toby; hull in the river | 18 |
 | Sprague's camp | Four taken alive by Toby; three hurt and the coal at the camp | 18 |
-| Halvard Oke | Closer: he has the region again | 18 |
+| Halvard Oke | Closer: he has the region again | 19 |
 
 ## Turns
 
@@ -122,3 +122,8 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 - Other surface news waits in the DM's sealed notes until it reaches him.
 - 20 November, six in the morning: the four were taken alive. No new turn run.
 - 20 November, night: no turn run. **Tell the villain agent at turn 19** that the charcoal burner, Eddin Crabbe, was caught, bought and brought to Low Halt before he told anyone, and that he saw the parts at the bridge and not at Low Halt.
+
+### Turn 19: 21 November, morning
+
+- **Halvard**: 1d20 = 7, holds (heat 1). *Not learned.*
+- Other surface news waits in the DM's sealed notes until it reaches him.

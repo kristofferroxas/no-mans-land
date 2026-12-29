@@ -92,3 +92,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - Toby made a joke about shooting the new people, in the suit, and one of them went over the wall. Pim took all seven in: they eat when they have worked. **Corrie** was head gardener at a big house, and says that a bed against the south wall of the boiler house, with waste steam piped under it and glass on top, would grow lettuce at Christmas.
 - He told Pim about the prints. He told Maud that he liked her very much, and her voice.
 - He and Osk followed the prints two miles east to Eddin Crabbe's kiln. Eddin had seen the Duchess's legs at the bridge, and meant to sell the news at Cray Landing. He had sold to the lady there twice: who was burning coal, and which camps had moved. Nobody buys charcoal since "the coal men" began to pay silly prices for coal. Toby bought all of his, brought him in, and got his word. Toby reckons that somebody is buying up everything in the strip that makes steam.
+
+### 9-11-21 (21 November, year nine)
+
+- Late, on the platform, Toby and Maud told each other about growing up.

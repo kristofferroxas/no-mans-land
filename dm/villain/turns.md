@@ -992,6 +992,7 @@ A day and a half after turn 17. Nothing of Quillon's is near the broken bridge t
 - He gets to Cray Landing on the 24th and finds the *Punctual* gone. He waits, because he is owed. **On the 25th he sells it to the three hunters.** Then they know that the walker has legs, and which road he uses.
 - If he is stopped or bought, they know only what Quillon's list tells them.
 - **Note, 20 November, half past nine at night**: he is **Eddin Crabbe**, he/him, human, 60s, and he is at home, at his kiln in the dead wood two miles east of the rise. Toby and Osk are on his prints. **Nothing of what he saw has left the hut.** He means to start for the river at first light on the 21st. If he is stopped, bought or frightened off tonight, the news of the walker's legs and of the road does not reach the hunters on the 25th. If he gets away from them in the dark, he goes straight for the river, and the 24th and 25th stand.
+- **Correction, 21 November.** The parts reached Low Halt only at nine in the evening of the 20th, so he did not see anything carried into a shed. **He saw the legs and the guns at the bridge** that day, counted the loads there, and followed older ruts to the rise. Where the lines above differ, this one stands. He was caught before he told anyone, and has given his word (turn 19).
 
 **The coal**
 
@@ -1017,3 +1018,56 @@ A day and a half after turn 17. Nothing of Quillon's is near the broken bridge t
 - **21 November** (the pay-boat packing up) stands as it was.
 - The young woman on the mule crossed going south at noon on the 19th, as expected. (Tolley's word of it is at Low Halt by the 20th.)
 - **22 November**: Tolley sends word that a coal barge is stuck fast in the ice a mile and a half above the Reach, off the far bank, with smoke from her cabin and two men with carbines walking up and down on her. Her master has been across to ask Tolley for bread, and could not pay for it.
+
+## Turn 19: 21 November, morning, to 27 November
+
+A day after turn 18. **Nothing new has reached Quillon since yesterday.** Pym has had Farrow since the evening of the 20th and is set out as turn 17 says, until noon tomorrow.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- The three hunters start from the Weir on time (6 or more): 1d20 = **13**, yes, on the 22nd.
+- Keel sends what is left by road, now that the river is shut: 1d20 = **18**, yes.
+- The two carbines on the *Patience* give it up unpaid: 1d20 = **12**, yes, on the night of the 23rd.
+- (Rolled and set aside: Pym hears that there is coal at Low Halt, **18**. The wagon came in after dark last night and nobody who was near it has left, so there is no one to tell her.)
+
+**Eddin Crabbe**
+
+- Caught, paid and fed, and on his word. He keeps it. **The news of the walker's legs and of the bridge road does not reach the hunters on the 25th.** They will know only what Quillon worked out: that he goes out for parts, and that he needs coal, plate and oil.
+- Pym does not miss him. She expected him no more than any other day, and she sails on the 22nd.
+
+**What Toby has worked out**
+
+- That one office buys the boilers and the coal, and pays for news of who burns it. It is true. Pym does not know that he knows it. Nobody has told him that the office and the Weir are the same, and nothing this turn does.
+
+**Keel**
+
+- He has nine tons of coal and two old boilers left in a shed at Coldwater, and an order to be done by the end of the month. The river is shut. He hires **four horse sledges** and comes down the towpath himself, because he does not trust anybody else's receipts any more.
+- They leave Coldwater on the 24th, sleep at **Tolley's Reach on the night of the 25th**, and go on down the river road on the 26th. The horses cannot do it faster in the snow.
+- *With him*: four sledge drivers, unarmed, and four hired guards (AC 12, HP 11, +3, 1d6+1; two carbines, two cudgels). He has 110 gp of the office's money left, and his list of everything he has bought since September, signed for: eleven boilers and some two hundred tons of coal, all sent south.
+- Keel does not want to meet Toby, and expects to. If he does, he puts his hands up, and gives up the list sooner than the money. The guards check nerve at the first man down. The drivers sit still, or go off with the horses if they are let.
+- He does not know who the coal is for. He says so, and it is still true.
+
+**The *Patience***
+
+- As in turn 18 until the night of the 23rd. Then the two carbines walk off upriver with whatever they can carry. From the 24th there are only Hallam Voss and his two hands, with no food. He would hand over the coal for bread and a warm place to sleep, and says so to anyone who comes.
+- Keel sees her on his way past on the 25th, promises to send somebody, and cannot.
+
+**The hunters**
+
+- At Cray Landing on the 25th. The *Punctual* has gone, and she has left them a note at the ferryman's: Farrow's count of the wall, the Coldwater road, the ferry, the coal barge in the ice, and "he takes prisoners and lets them go".
+- They come up the river road, meet Keel's sledges on the 26th, and hear from him everything that he knows. They are at the Reach by that evening. They scout on the 26th and 27th.
+- **No shot before 27 November, after dark.** If there is still coal in the *Patience*, they wait there, as in turn 18. If there is none, they lie up on the hill road between the Reach and Low Halt, which he uses.
+- Three hunters, AC 14, HP 22, +4, 1d10+2 rifle, 150 ft. No nets, no hook-line. They keep off, more than thirty feet, and do not bunch. They shoot the horse, or the machine, or whoever is hauling, to hold him where he is. They aim at the man himself last and low: they are paid for him alive. Two are down before they check nerve.
+
+**Unchanged**
+
+- The *Punctual* until noon on the 22nd, as in turn 17. The report of the 20th reaches the Weir about the 23rd, and her answer to it is next turn's.
+- Crole is out of it. The masts and the Reveille stand. **Halvard Oke** moves by his own roll.
+
+**Next turn**: 23 or 24 November, or when he goes to the *Punctual*, the *Patience* or the sledges.
+
+**Surface, usable now**
+
+- **21 November**, evening (the pay-boat packing up) stands as it was.
+- **22 November** (the coal barge in the ice) stands, with this added: on the **24th** Tolley sends to say that the two men with carbines have gone off in the night, and that the master is asking whether anybody wants to buy thirty tons of coal for a hot dinner.
+- **25 November**, dusk, Tolley's Reach: four horse sledges come down the towpath from Coldwater with coal under sheets, two old boilers, four guards, and a stout man with a cold. They stop for the night and go on south at first light on the 26th.
