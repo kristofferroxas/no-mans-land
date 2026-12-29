@@ -13,3 +13,4 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Maud | Boilermaker, boxer | 48 | 13 | Two punches +6, 1d8+3 | Does not do favours |
 | Jem | Lifter | 11 | 12 | Club +3, 1d6+2 | Will not go home with nothing |
 | Sandy | Gunner | 11 | 12 | Carbine +3, 1d8+2 | Good behind anything big |
+| Trench hound | War dog, gone wild | 11 | 13 | Bite +4, 1d6+2 | Speed 40; pulls a man down (Strength, DC 11); never barks |

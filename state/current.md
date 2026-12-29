@@ -4,9 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-23 November, year nine of the war, a Saturday, **about nine at night**, black dark, no wind. **Low Halt, on the step of the engine shed.** **Stage three of the Duchess is done, and she is standing.** Only stage four is left: guns, governor, and lighting her. Sabeth's tripod is made. Toby is sitting with his arm round Maud. The suit is on its stand, just inside the door (an action to put on).
+23 November, year nine of the war, a Saturday, **about a quarter past nine at night**, black dark, no wind. **Low Halt, the yard.** **Stage three of the Duchess is done, and she is standing.** Only stage four is left: guns, governor, and lighting her. Sabeth's tripod is made. Toby is in the suit. 
 
-Perce, on the wall, has just rung the bell: **nine trench hounds**, war dogs gone wild, are coming in off the road, after the goats. AC 13, HP 11, speed 40, +4, 1d6+2, and a bitten man is pulled down unless he makes Strength DC 11. They are about 80 feet outside the gap in the east wall, which was left open as a trap (two tins of sleeping smoke, Constitution DC 15, 10 feet, once). The goats are in the yard: the billy is loose, and the rest are in a pen by the smokehouse. **No initiative yet; it is Toby's move.**
+Nine trench hounds, war dogs gone wild, came for the goats. **Six are dead, and three are asleep in the gap**, out of the smoke, for about an hour (AC 13, HP 11, +4, 1d6+2, pull a man down). They are starving, with old army collars grown into their necks. Two goats are dead, one of them in milk; the billy is hurt (7/13). Nobody of Toby's was badly hurt. **Teague is standing over the sleeping three with a rifle, and has asked Toby whether to shoot. He has not answered.** The two tins in the gap are spent.
 
 The plan: go next for the coal barge **Patience**, frozen in a mile and a half above Tolley's, off the far bank, with thirty tons; two men with carbines aboard, and a master who had no money for bread and was told not to say whose she is. The ice there bears a man, not Mabel. He let the *Punctual* go: when the Duchess walks he will go and see the lady with her.
 
@@ -20,9 +20,9 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 6. HP 45/45, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 6. HP 39/45.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 3/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 0/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
 
-**Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
+**Mabel**: HP 60/60. **Maud**: HP 40/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
 In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
 

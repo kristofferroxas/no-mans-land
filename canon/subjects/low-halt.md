@@ -7,7 +7,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - A small station at the end of a single-track line, its platform walled with railway sleepers with firing slots. One "barrel" is a length of pipe. The shock-gun is mounted on the wall; one sleeper is splintered. (History: 9-11-04)
 - Holding it: Pim, Osk, old Tamsin (nearly blind), Toby and Hob. Also there: Ilka and Addy, unchained, by the stove; Teague, loose and undecided; Marn; Nan Cutlow, Perce and one more (hers); Wen and two bricklayers (Sprague's). (History: 9-11-09)
 - On the long chain in the tunnel: three bounty men, one with a bad knee. (History: 9-11-12)
-- Defences: the shock-gun; the swivel gun over the road gate, Wen on it; the wire pistol at the gate; the gap in the east side left open as a trap (two tins of sleeping smoke, Constitution DC 15, 10 feet, once); a self-cocking carbine on a wire over the yard (2d8, DC 15 Dexterity for half, six rounds); brass speaking pipes from all four corners to the signal box, so that the watch cannot be surprised. (History: 9-11-12)
+- Defences: the shock-gun; the swivel gun over the road gate, Wen on it; the wire pistol at the gate; the gap in the east side left open as a trap (its two tins of sleeping smoke went off on 23 November, and want replacing); a self-cocking carbine on a wire over the yard (2d8, DC 15 Dexterity for half, six rounds); brass speaking pipes from all four corners to the signal box, so that the watch cannot be surprised. (History: 9-11-12)
 - In the engine shed, now cleared by Marn and given over to the rebuilding: the Duchess's two hip rams, one sound and one not. (History: 9-11-09)
 - The swivel gun is on the wall with the shock-gun, which can be swung to face the railway or the road. A pistol and a bell are on a wire at the gate. (History: 9-11-07)
 - Nan's two-ton chain hoist and handcart are there. A wrecked wagon on the rise, half a mile off, looks straight down on the station. (History: 9-11-05)
@@ -20,7 +20,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **The boiler** is in the engine shed, on Marn's chalk square. It is Maud's until it is paid for. (History: 9-11-15)
 - **Dr. Varga** came on the 17th. Sabeth Crole is there for her things. (History: 9-11-17)
 - **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty, or two with Gedge's people fed as well. (History: 9-11-18)
-- **The Duchess's parts, four tons of coal, seven goats (a one-horned billy, two in milk) and two kids** came on 20 November, with Gedge, Dunny, Miller, the boy, Corrie and two more. (History: 9-11-20)
+- **The Duchess's parts, four tons of coal, seven goats and two kids** came on 20 November; hounds killed two goats on the 23rd, and that leaves the one-horned billy, one nanny in milk, three others and the kids, with Gedge, Dunny, Miller, the boy, Corrie and two more. (History: 9-11-20)
 
 ## History
 
@@ -103,4 +103,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - Toby let the *Punctual* sail, and said that he would finish the Duchess and go to see the lady with her. The boiler went in on the 22nd with a coat of paint to spare, and a row about a pipe. On the 23rd the left hip pin sheared, and she leaned. Maud threw Toby a new pin that she had made in case, Gedge let the brake go when he told her to, and the Duchess stood up. Marn shared her flask with Gedge.
 - Word came from Tolley of the coal barge *Patience*, stuck in the ice.
-- Toby made the tripod that evening, next to Maud, and put his arm round her by way of a yawn. At nine Perce rang the bell for a pack of trench hounds.
+- Toby made the tripod that evening, next to Maud, and put his arm round her by way of a yawn. At nine Perce rang the bell for a pack of trench hounds. Six were killed and three fell asleep in the gap.
