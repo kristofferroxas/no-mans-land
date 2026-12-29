@@ -1148,3 +1148,62 @@ Two days after turn 19. The *Punctual* sailed on time. The three hunters left th
 - **25 November** (Keel's sledges) stands as it was.
 - **27 November**, about midday, at Low Halt: Tolley's lad brings word that three strangers have had the upstairs room since last night. They have long cases, white coats and lovely manners. They paid for a week in new coin. This morning they asked her who uses the hill road, and went out to look at it.
 - **1 December**: Sabeth Crole comes home.
+
+## Turn 21: 26 November, noon, to 30 November
+
+Three days after turn 20. Nothing reaches Quillon or Pym about the sledges: nobody got away. The three hunters are the only ones who move.
+
+**Corrections to turns 19 and 20**
+
+- **Keel does not meet the hunters.** He has been held at the ferry house since the night of the 25th. All that they carry is Pym's note: the count of the wall on the 10th, the Coldwater road, the ferry, the coal barge in the ice, "he takes prisoners and lets them go", and the clap of air.
+- They do not get the upstairs room at Tolley's, and they sleep somewhere else.
+- They do not know that the Duchess walks. Pym did not know either.
+
+**Rolls**
+
+- When they reach the Reach, 1d4 (1 is two o'clock, 4 is five): **3**, so four in the afternoon.
+- Quade hears the work upriver from the bend below the ferry (11 or more): 1d20+4 = 16+4 = **20**, yes.
+- Quade reads the ferry house for what it is before she knocks (13 or more): 1d20+4 = 1+4 = **5**, no.
+- Somebody shut up inside calls out while they are in the yard (11 or more): 1d20 = **16**, yes.
+- They keep out of sight when they go to look at the river: 1d20+5 = 13+5 = **18**. That is the Perception needed to see them.
+
+**What they do on the 26th**
+
+- *Until three*: on the river road, south of the bend, three walkers with a hand sledge. Nobody at the coal can see or hear them.
+- *Half past three, the bend*: Quade stops them. She can hear an engine working and coal going into a sledge, two miles off up the ice. She takes it for the barge in Pym's note, and for him.
+- *Four, Tolley's yard*: she knocks, courteously, for a room. The light is going. Tolley says that she is full. Then one of Keel's guards shouts through the kitchen wall that they have been robbed, that Wrenn did it, and that he is up at the coal with the iron horse.
+- **She does not take the house.** She could: there are three of them, and Perce and Tolley. Her contract is for one man. Keel is not in it, and she has never heard of him. A shot here would be heard at the coal. She says that she is sorry to have troubled anybody, touches her hat to Tolley, and takes the other two away, up the hill side and not along the towpath.
+- *Half past four to half past five*: they lie on the hill, six hundred yards back from the coal, with a glass, and watch until it is too dark. She counts heads, and sees the suit, Mabel, Maud, Osk's rifle and the sledges. **She does not shoot.** It is the wrong day, too far, and she has not walked the ground. She has never in her life gone early, and says so to the younger brother, who wants to.
+- *After dark*: they go off over the hill to the middle one of the three empty farms on the road to Mr. Brock's, two miles from the cutting, and sleep in the wash house there with a small fire.
+- **If they are followed or attacked** on the 26th, they are free to shoot. They fall back from wall to wall, two shooting while one runs, and break off into the dark sooner than be closed with. Numbers as in turn 20.
+
+**What they know by nightfall**
+
+- By eye: his numbers at the river, how he uses the engine, that he works beside his people and does not stand back from them, and which way the loaded sledges go home.
+- By ear: that he took four sledges and nine tons off somebody, and let them all live.
+- **Not**: the Duchess, the web, the flares, the hounds, the hand that moves things, or that they have been talked about. Quade supposes that Tolley will send word, because she would herself.
+
+**27 November and after**
+
+- They walk the hill road by day, as in turn 20. From its top they can see Low Halt two miles off, and **a thing forty feet high standing in the yard, if she is out of doors**. Quade looks at it for some time. She changes nothing about the place. She adds that nobody fires at that, ever, and that they are gone over the hill if it takes one step towards them.
+- **In place in the cutting from dusk on the 27th**, as written, and every dusk to the **30th**. On the 1st they go down to Cray Landing for new orders, because a thing like that was not in the note.
+- She thinks that he knows about her. So she puts out one false place: a heap of snow and a white coat on the left lip, where anybody would look first. **She herself is forty feet behind it.** Perception 13 sees the coat. Perception 17 sees that there is nobody in it.
+- If he moves his coal by daylight and is home before dusk, he does not meet them.
+
+**The farm**
+
+- Toby's people fetch turnips from one of those farms with a mule. The hunters are out from first light to well after dark on the 27th, but the ashes are warm, there are three beds of straw, and a pipe has been knocked out on the sill. (No roll for anyone who looks in at the wash house. Perception 12 from the road for the smoke, before seven in the morning or after eight at night.)
+- If they are at home when somebody comes, they do that person no harm. Quade helps to load the mule, and sends a note by him: "Mr. Wrenn. I should like to do this without anybody else being hurt. If you will come to the cutting by yourself, nobody else will be. H. Quade." She would keep to it.
+
+**Unchanged**
+
+- Keel misses nobody and nobody misses him before about 5 December, when the *Punctual* is back and there is no coal.
+- Sabeth Crole home on 1 December. Quillon's six weeks. The masts and the Reveille stand. **Halvard Oke** moves by his own roll.
+
+**Next turn**: 28 or 30 November, or after he meets them.
+
+**Surface, usable now**
+
+- **26 November, four in the afternoon, Tolley's yard**: three people in white coats, with long cases, ask for a room. One of the guards shouts. They apologize and go away up the hill side. Tolley's lad can be at the coal with it by a quarter to five.
+- **26 November, half past four to half past five, the hill above the coal**: Perception 18, a wink of light off glass, six hundred yards back.
+- **27 November**: the midday message of turn 20 falls away. In its place, fresh tracks of three people from the ferry house up over the hill, and smoke from an empty farm.

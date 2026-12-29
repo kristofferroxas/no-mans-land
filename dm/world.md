@@ -139,3 +139,8 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20 = 9, holds (heat 2). *Not learned.*
 - **Tell the villain agent at turn 21**: the Duchess has been walking since the night of the 24th, crew Hob, Marn and Sandy, five shells; the shock-gun is off the wall; a fence is going up.
+
+### Turn 21: 26 November
+
+- **Halvard**: 1d20+3 = 10, holds (heat 2). *Not learned.*
+- Other surface news waits in the DM's sealed notes until it reaches him.

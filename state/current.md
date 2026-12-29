@@ -4,13 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-25 November, year nine of the war, a Monday, **about a quarter to ten at night**, freezing. **Tolley's Reach, the kitchen of the ferry house.** Toby came with Mabel and Osk and took **Josper Keel's** four sledges in one short fight. Two guards are out cold on the towpath, breathing; the third, a square, stubborn little man (HP 1), has been bopped and made to sit down; the fourth is under the table. The four drivers have their hands up. Keel is sitting with his feet in a bowl of hot water and a very bad cold, and **he keeps putting his hand to his breast pocket.** Tolley is there with her hatchet.
+26 November, year nine of the war, a Tuesday, **about a quarter to five in the afternoon**, the light going, clear and very cold. **The river bank, a mile and a half above Tolley's Reach.** With Toby: Mabel, Maud, Osk, Teague, Nan, Jem, Voss and his two hands, and Keel's four drivers, who have come over to him. Hob, Marn and Sandy are at Low Halt with the Duchess.
 
-Outside: **four sledges, loaded, unharnessed, four sound horses, about nine tons of coal under sheets, and two old boilers.** The horses can draw the lot to Low Halt, six miles, in about three hours, or a little less with Mabel in front. **Toby has asked Keel nothing yet.** Maud wants to know where her dad's chair went. He has not said what becomes of Keel, the guards, the drivers, or the horses.
+The *Patience* is empty. Keel's nine tons went home this morning. **Thirteen tons are loaded here (nine on the four sledges, four on the wagon behind Mabel), and thirteen more are in a heap on the bank.** It is seven and a half miles home, by the hill road, and it will be dark all the way.
+
+**Three strangers** with white coats, long cases and a hand sledge knocked at Tolley's at four, and asked very politely for a room. One of Keel's guards shouted to them through the wall that Wrenn was up at the coal with the iron horse. The grey woman who speaks for them said that she was sorry to have troubled anybody, and they went away up the hill side, not along the towpath. Tolley's lad has just run up to say so. **Toby has seen a wink of glass on the hill, about six hundred yards back, and the helm is humming.** Nobody has fired. He has not said what he does.
+
+Keel and his four guards are tied up at the ferry house, with Perce and Tolley. Toby has Keel's list: eleven big boilers and about two hundred tons of coal since September, all sent south, none sold on. Maud's dad's chair is home, by the stove in Toby's room.
 
 **The work** (Toby's plan, mended by Pim): *fence*, Voss, his two, Miller and the bricklayers, three days from the 25th; *glasshouse*, Corrie, Tamsin, Walt, Addy; *fish*, Dunny, the boy, Wen and Sandy (forty perch today; they want a net); *farms*, Gedge and Jem with the mule (a clamp of turnips, four more loads to fetch, and half a sack of seed potatoes: ten days' food); *walls*, three watches of two, day and night, under Osk; *patrol*, Teague and Nan, dawn and dusk, and Teague is to bring on the dogs. Thirty mouths.
-
-Hidden (20 against 13): six tons in a heap on the near bank, a mile and a half above Tolley's, under reeds and snow; and about twenty tons still aboard the *Patience*, her fire out and snow over her hatches. Ice: Mabel can perhaps stand in mid-channel from today, a loaded wagon in two days.
 
 Her papers (now in the chest plate): loaded above Coldwater, signed J. Keel; due at Cray Landing on the 21st; "last of the season"; blue squared paper, the same hand as contract no. 3. The *Punctual* sailed a day after she was due, and did not wait.
 
@@ -35,7 +37,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 ## Next, in Toby's mind
 
 - The Duchess walks. **Now: a regular food supply.** (His two priorities, 20 November.)
-- Coal for the Duchess, about a ton for a day's walking: eight tons at home, six on the river bank, twenty aboard the *Patience*. She has five shells.
+- Coal for the Duchess, about a ton for a day's walking: seventeen tons at home, thirteen loaded, thirteen in the heap. She has five shells. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
 - The wall has no shock-gun until he makes another governor.
 - The coil rifle for Sabeth Crole (her tripod is made); the rifle is the price of news of his mam.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)

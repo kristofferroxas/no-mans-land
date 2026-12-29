@@ -50,3 +50,9 @@ The ferry on the way to Coldwater.
 ### 9-11-25 (25 November, year nine)
 
 - Josper Keel stopped at the ferry house with four sledges of coal and boilers, going south by road. Toby, Mabel and Osk came down at half past nine and took the lot, with nobody killed. Tolley hit the third guard herself. ("Not in my kitchen!")
+- He had bought Maud's dad's chair for two silver left on the step, and had been riding in it, for his back. Toby took it home to her that night. Keel gave up his list, and truly does not know what the coal is for.
+- The four drivers came to work for Toby. Keel and his guards were kept at the ferry house.
+
+### 9-11-26 (26 November, year nine)
+
+- The *Patience* was emptied. At four, three polite strangers in white coats, with long cases, asked Tolley for a room, heard from a guard where Toby was, and went off up the hill.
