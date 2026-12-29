@@ -24,7 +24,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 (What others have promised or owe him.)
 
 - *12 November; from Tolley.* Free passage on the ferry for him, Maud and Mabel, for her lifetime.
-- *11 November; from Sabeth Crole, her word.* Until **18 November, 11:59 at night**: not to run, not to hurt anybody inside the wall, not to send word out. In return: somewhere warm and her hands free.
+- *15 November; from Sabeth Crole, written and signed.* Never to take the job on Toby Wrenn, from anyone, for any money, for her lifetime. In return: her case (given) and the road whenever she wants it.
 - *9 November; from Pim.* The engine shed, the hoist, Marn's keep and time to rebuild the Duchess, who will guard Low Halt and is Pim's on Sundays.
 - *5 November; from Pim.* If Halvard comes, nobody at Low Halt touches him unless Toby is on the floor. Then they will.
 

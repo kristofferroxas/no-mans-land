@@ -86,5 +86,5 @@ It is a maker's mark, not a secret one: a firm that sells openly to both armies.
 - **Her person** has not been searched (asked directly whether she carries anything else, she answers truthfully and hands it over): Investigation, 20 finds everything.
 - **She answers** truthfully: name and trade; how she found him (a boxer short of money goes back to a ring); that she followed the cart; his left foot; the letter, which she wrote and has not sent, and says so before she is accused. **She refuses** who asked, where she came from, and the other nineteen; pain does not change it.
 - **For the coat and a warm place**: her word not to run before a day he names. If nobody asks for it, she does not mention that she has not given it. **For her freedom, coat and case**: a written promise never to take this job from anyone. She keeps her word. She will not work or fight for him, and says that somebody else will take the job.
-- Asked, she says that on the 18th at a minute to midnight she will leave, whether or not he is back, and that she would like her case.
+- (Over: she signed on 15 November and has her case.) Asked, she says that on the 18th at a minute to midnight she will leave, whether or not he is back, and that she would like her case.
 - More: `dm/villain/turns.md`, turns 6 to 14, for the villain's agent.

@@ -4,9 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-15 November, year nine of the war, a Friday, **six in the evening**, dark and freezing. **The engine shed, Low Halt.** The boiler is down inside its chalk square. Toby is wiping his hands; Maud and Marn are with him. Marn's list is on the shed door in Hob's writing: spine plate, both legs, head, guns, "all at bridge", and under a line, "Governor?" She has said that the Duchess is lying in a freezing river, and that if it freezes hard she will be there till spring. Across the yard, Nan is outside the lamp room, and Sabeth Crole is in it. **Toby has not said what he does next.**
+15 November, year nine of the war, a Friday, **about half past seven in the evening**, dark and freezing. **The lamp room, Low Halt.** Toby is on his bucket, drawing on bacon paper; Sabeth Crole is on her crate, darning finished, and they have ended up on the same side of the lamp. Nan is outside the door. **The agreement is made**: she has signed that she will never take the job on him, and has her case. She means to leave in the morning. He has drawn her a tripod and a silent rifle, and she has said that she cannot work for him, but that she *buys* things, would pay fair, and would have to come back "twice, I should think, for the fitting". **He has not answered, and no price has been named.**
 
-Jem is being fed. Walt (guest, poorly) and the cat are indoors. Sandy is in Pim's book under "watch". The barge is at Tolley's landing.
+In the shed, Marn's list is on the door: spine plate, both legs, the head, the guns, all at the bridge, and the river freezing. **To be chosen**: Mabel with her plates off for Maud's last day tomorrow, or Mabel to the river first. Maud will not hold him to the seventeenth for the sake of a day. Jem and Walt are indoors, Sandy is in Pim's book under "watch", and the barge is at Tolley's landing.
 
 ## In hand
 
@@ -14,7 +14,7 @@ Jem is being fed. Walt (guest, poorly) and the cat are indoors. Sandy is in Pim'
 
 **Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
-Left in his room at Low Halt, and Sabeth Crole's: her case (**not opened**), her purse (26 gp), her notebook and her letter. Also there: one smoke tin, a handcart, rope, a sack.
+Left in his room, and Sabeth Crole's: her purse (26 gp), her notebook and her letter. Also there: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
 
 ## Next, in Toby's mind
 
@@ -22,7 +22,7 @@ Left in his room at Low Halt, and Sabeth Crole's: her case (**not opened**), her
 - The last day of measuring Mabel.
 - Ram boots: they can be made without the Duchess's rams now.
 - The *Punctual*, at Cray Landing: the people who buy the boilers are the people who want him.
-- What to do with Sabeth Crole. He would like her for an ally.
+- Sabeth Crole: she is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
 - Maud, and the roundabout.
 - Who A.T. is, and how he knew the place and the minute.
 - Halvard, personally, when he comes.
@@ -30,7 +30,6 @@ Left in his room at Low Halt, and Sabeth Crole's: her case (**not opened**), her
 
 ## Due
 
-- **18 November, a minute to midnight**: Sabeth Crole's word runs out. Her offer is still not answered.
 - **16 November, a Saturday**: pay day. Jem 2 sp and Sandy 4 sp a day, from the 15th.
 - **16 November, about noon**: the forged letter reaches Cray Landing.
 

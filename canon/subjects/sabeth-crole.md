@@ -8,8 +8,9 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 - She was asked to find Toby and had not said yes or no. She will not say who asked: "That's manners." (History: 9-11-11)
 - She says the paper on him is wrong, since thieves do not pay debts a day early, and that three lots went before anybody came to her. How she knew of the debt is not known. (History: 9-11-11)
 - She says that if she took the job there would be no warning, only a shot from a long way off while he sat by a window. (History: 9-11-11)
-- In the lamp room at Low Halt, untied, 14 of 52 hit points when last counted. **Her word**: until 18 November, a minute to midnight (by Pim's watch), she will not run, hurt anybody inside the wall, or send word out. (History: 9-11-11)
-- Her offer: a written promise never to take this job from anyone, for her case and the road. Not answered. She will not work or fight for him. (History: 9-11-11)
+- In the lamp room at Low Halt, a free woman since the evening of 15 November, with her case. She means to go in the morning. Her purse, notebook and letter are still in Toby's room. (History: 9-11-15)
+- **Her signed promise** (15 November), on the back of a drawn kettle: "I will not take the job on Toby Wrenn. Not from them that asked, nor anyone, nor for any money. S. Crole." For her lifetime. She says that they will send somebody else, and not somebody who leaves apples. (History: 9-11-15)
+- She will not work for him: "The whole of what I've got is that I'm on nobody's side." But she buys things, and she takes no presents. Her reach is thirty-three inches; she shoots lying down, one shot, and is never in a hurry. She had a brother who got things out of people by not talking. (History: 9-11-15)
 - She has brought in nineteen people, every one alive; Toby is number twenty in her notebook, with a question mark. Her unsent letter asks for double and three hunters of her own choosing. Nan says she never lies, but lets you walk past things. (History: 9-11-11)
 - Fights at AC 15, two attacks +5, 1d8+3, a hook-line (DC 13 Strength or dragged 15 feet and prone; the line is cut). (History: 9-11-11)
 
@@ -31,3 +32,7 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 ### 9-11-13 (13 November, year nine)
 
 - Before he left she gave him a warning, for the soup: she had heard "boiler" and "Coldwater" at the Pig Market, and had meant to go up there and wait for him; she would be surprised to be the only one who was listening. And if he is late on the 18th, she will say good night and go. He gave her his porridge, said "That's another you owe me", and went.
+
+### 9-11-15 (15 November, year nine)
+
+- Toby sat across the room from her and drew, and said almost nothing. He pushed the case over before she had signed. She signed. She asked what the tripod would cost, and he showed her a rifle; she found two faults in it, and between them they mended both.

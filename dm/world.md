@@ -87,3 +87,4 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20+3 = 9, holds (heat 1). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
+- 15 November, half past seven: no turn run at this update, since only an hour and a half had passed. **Tell the villain agent at turn 15** that Sabeth Crole has signed and is free to leave on the 16th.

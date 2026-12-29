@@ -39,7 +39,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 12 November | Maud | The envoy, and his written orders with the initials A.T. | Nobody she would tell | With him |
 | 5 November | Pim, Hob, Osk, Nan | That he killed the envoy, on orders | Anyone | Told by him |
 | 4 November | Both trench lines, and the whole valley | A great flash and a red glow at the shell line | Everyone | Not who, or why |
-| 10 and 11 November | Sabeth Crole | How he fights, his name, Low Halt; that he hurt the wrong person | Whoever asked her | His prisoner |
+| 10 and 11 November | Sabeth Crole | How he fights, his name, Low Halt; that he hurt the wrong person | Nobody, by her own rules; she has signed never to take the job | Free to go since 15 November |
 | 10 November | Three hundred people at the Pig Market | A boxer called the Gravedigger, who drew with the Anvil | Everyone | At large |
 | 10 November | About forty in the lane behind it, and those of the six who ran or came round, and two cart thieves | That the Gravedigger is Toby Wrenn; the suit; the road he went home by | Everyone, and anyone holding a bill | At large; the story is spreading |
 | 12 November | The tinker on the Brock road | Toby and Maud on a mule cart, before the horse | A man at the river, who has asked for a fellow in a suit | Paid and frightened; ran the other way |
