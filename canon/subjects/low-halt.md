@@ -98,3 +98,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - Late, on the platform, Toby and Maud told each other about growing up.
 - The spine of the Duchess was cut, sprung and pinned in a day by Toby, Marn, Maud, Gedge, Jem and Hob. Hob's hat was cut in half.
 - That evening Tolley sent word that the pay-boat at Cray Landing sails at noon on the 22nd.
+
+### 9-11-22 (22 and 23 November, year nine)
+
+- Toby let the *Punctual* sail, and said that he would finish the Duchess and go to see the lady with her. The boiler went in on the 22nd with a coat of paint to spare, and a row about a pipe. On the 23rd the left hip pin sheared.
+- Word came from Tolley of the coal barge *Patience*, stuck in the ice.

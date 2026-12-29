@@ -1071,3 +1071,80 @@ A day after turn 18. **Nothing new has reached Quillon since yesterday.** Pym ha
 - **21 November**, evening (the pay-boat packing up) stands as it was.
 - **22 November** (the coal barge in the ice) stands, with this added: on the **24th** Tolley sends to say that the two men with carbines have gone off in the night, and that the master is asking whether anybody wants to buy thirty tons of coal for a hot dinner.
 - **25 November**, dusk, Tolley's Reach: four horse sledges come down the towpath from Coldwater with coal under sheets, two old boilers, four guards, and a stout man with a cold. They stop for the night and go on south at first light on the 26th.
+
+## Turn 20: 23 November, evening, to 1 December
+
+Two days after turn 19. The *Punctual* sailed on time. The three hunters left the Weir yesterday. **Quillon reads Pym's report of the 20th today.**
+
+**Rolls** (11 or more is yes, unless stated)
+
+- The Weir has an eye on his mother (16 or more): 1d20 = **5**, no.
+- Nell Wrenn is well (6 or more): 1d20 = **16**, yes.
+- The army is watching her: 1d20 = **10**, no.
+- Sabeth goes in and out of Carrow unseen (12 or more): 1d20+6 = 15+6 = **21**, yes.
+- Days early, from 5 December, 1d4: **4**, so 1 December.
+- Quillon guesses how near the walker is to standing: 1d20 = **3**, no.
+- Tolley takes note of the hunters and sends word (8 or more): 1d20 = **11**, yes.
+
+**Quillon**
+
+- She learns that lot four is lost, that he forges, and that he takes prisoners and lets them go. She gives an order that no letter counts without a second sign on it. Pym picks the sign.
+- She has a boiler, plate and an engineer down on her list, and reckons **six weeks** to a walker, because it would take her own shop four. She is wrong by five weeks. No orders go out about it.
+- She does not know that Crole has refused. "No. S.C." was never posted: Crole went the other way.
+
+**Carrow**
+
+- **Nobody of Quillon's has anything to do with it.** Threll's file says "no family of consequence", and she took that as read. She would not use the woman if she knew. That is not among her ways.
+- Nell is well, a little deafer, and working three days a week at the mill, in the mending room. The clock goes.
+- **She never stopped writing.** She has written every second Sunday. The letters have come back, stamped "No such man on the strength of this regiment", seven of them, tied in string on her shelf. The postmistress grumbles about it to anyone who buys a stamp. **The first was stamped on 3 September**, before the night at the crossing: Threll's office struck his name off the roll as soon as he was chosen. That is a fair clue, and it stands beside the gate-book page.
+- She has had one visit, in September, from two army men who asked whether he had been home. They were civil and did not come back. She told them to wipe their feet. She has made up her mind that he is alive, because nobody has brought her his things.
+- Nobody watches the door now. Anything that he sends by the ordinary post would be opened.
+
+**The *Patience***
+
+- The two carbines go tonight, by about ten, upriver on the ice. On the 24th there are **three aboard**: Hallam Voss and his two hands. They have burned the hatch boards to keep warm and would not burn the cargo, because it is not theirs.
+- The ice bears a man and a hand sledge anywhere on the 24th. It does not bear Mabel in mid-channel until the 25th, or a loaded wagon at all before the 27th.
+
+**THE HILL ROAD: the three hunters** (contract no. 5, two-notch counters)
+
+*Who.* **Hester Quade**, she/her, human, 50s, grey, dry and courteous, speaks for them. The other two are brothers and say little. All three: AC 14, HP 22, +4, 1d10+2 rifle (150 ft without penalty, 300 with), knives +4, 1d4+2. White coats made out of sheets.
+
+*When.*
+
+- 25 November, Cray Landing: Pym's note. 26th, midday: they meet Keel's sledges and hear everything that he knows. 26th, evening: they take the upstairs room at Tolley's, pay for a week, and are no trouble.
+- 27th: they walk the hill road by daylight, all day, and choose. **They are in place from dusk on the 27th**, and on every dusk after it until they are paid or beaten. If there is still coal in the *Patience*, two go there, and one stays on the hill.
+
+*Where.* Two miles from Low Halt, where the road goes through a cutting forty yards long with a stone culvert under it. Quade is on the left lip, one brother on the right lip a hundred feet farther on, both lying down behind snow that they have heaped up (half cover, +2 AC). The other brother is in the culvert mouth behind, to close the road.
+
+*What they do.*
+
+1. They let the first of the party go through and wait for whatever is hauling. If it is Mabel, all three fire at **her legs** (AC 16). If it is a horse, at the horse.
+2. Quade calls out, once: "Mr. Wrenn. Sit down in the road, please, and everybody else goes home." She means it.
+3. If he does not, they shoot at whoever is hauling or shooting back, and at him low. **They never come nearer than thirty feet, and never stand together**, because they know about the clap. When he closes on one, that one runs along the lip and the other two shoot.
+4. When he is down they want him tied, and the suit on the cart. They leave everybody else alone, and leave lint and spirit for the wounded.
+5. They check nerve when two are down. Quade does not check while either brother is still up.
+
+*If he does not come along the road.* They have orders to leave the station alone, and they do. On the 29th they stop the next cart that does come and send it on to him with a polite note.
+
+*If the Duchess is walking.* Rifles are no use, and they know it. They lie still, let her go by, and wait for him to climb down.
+
+*What gives them away, fairly.*
+
+- Tolley's word, below. Three people who pay for a week and go out walking in the snow all day.
+- Perception 13 by day: three sets of tracks along the lips of the cutting, where nobody has any reason to go. Perception 16 after dark for the heaped snow; 14 with a lamp thrown up on to the bank. No birds, and a fox's track that turns back.
+- Quade's pipe, from downwind, no roll within sixty feet.
+- *On them*: contract no. 5, six white counters with two notches, 34 gp, cartridges with the mark, and Farrow's count of the wall.
+
+**Unchanged**
+
+- Keel's sledges at the Reach on the 25th, going on south on the 26th. The masts and the Reveille stand. **Halvard Oke** moves by his own roll.
+
+**Next turn**: 27 or 28 November, or after the *Patience*, the sledges or the hill road.
+
+**Surface, usable now**
+
+- **24 November**, the *Patience* by day: smoke, no men walking on her, and three hungry men aboard who come out with their hands up at the first hail.
+- **24 November**, by a bargeman at Tolley's: the pay-boat sailed at noon on the 22nd, as she had said. The two men who had been let go were on her deck, waving.
+- **25 November** (Keel's sledges) stands as it was.
+- **27 November**, about midday, at Low Halt: Tolley's lad brings word that three strangers have had the upstairs room since last night. They have long cases, white coats and lovely manners. They paid for a week in new coin. This morning they asked her who uses the hill road, and went out to look at it.
+- **1 December**: Sabeth Crole comes home.

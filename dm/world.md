@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | In pieces with Toby; hull in the river | 18 |
 | Sprague's camp | Four taken alive by Toby; three hurt and the coal at the camp | 18 |
-| Halvard Oke | Closer: he has the region again | 19 |
+| Halvard Oke | Close: the region, and which river | 20 |
 
 ## Turns
 
@@ -128,3 +128,9 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 - **Halvard**: 1d20 = 7, holds (heat 1). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
 - **Tell the villain agent at turn 20**: Sabeth Crole has left for Carrow, on the Aldmark side, to see whether Nell Wrenn, his mam, is safe, and whether she is watched; nobody knows but Toby, Varga and Maud. Ask it what is there.
+
+### Turn 20: 23 November
+
+- **Halvard**: 1d20 = 16, gains (heat 1 to 2). *Not learned.*
+- The night of the 23rd was rolled ahead: **2, trouble** (not used yet).
+- Other surface news waits in the DM's sealed notes until it reaches him.
