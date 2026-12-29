@@ -18,7 +18,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **All out of the river, 19 November: the spine plate, both legs, the head and the guns.** On a cart and a sledge, seven miles from home.
 - Her governor (in the shock-gun).
 - Somewhere to work with a wall round it. **Done, 11 November: the engine shed.**
-- And tons of coal, to run.
+- And tons of coal, to run. **Four tons, on a sledge-wagon, 20 November.**
 
 ## Wanted
 

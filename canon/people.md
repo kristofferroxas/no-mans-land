@@ -40,7 +40,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Tamsin**: she/her; about eighty, nearly blind; at Low Halt; bakes → `canon/subjects/low-halt.md`
 - **Wen**: he/him; twenty; handled powder for Sprague; works at Low Halt with two unnamed bricklayers, one of whom really can → `canon/subjects/low-halt.md`
 - **Sprague**: he/him; led the raiders; quiet, neat, grey; dead, 4 November → `canon/fights.md`
-- **Gedge**, **Dunny**, **Miller** and a boy: she, he, he, he; Sprague's old camp; taken alive at the bridge, 20 November → `canon/subjects/broken-bridge.md`
+- **Gedge**, **Dunny**, **Miller**, a boy and **Corrie**: she, he, he, he, she; Sprague's old camp; taken alive at the bridge, 20 November → `canon/subjects/broken-bridge.md`
 - **Fenn**: he/him; Sprague's scout, long and thin, a split heel; dead, 4 November → `canon/fights.md`
 - **Wick**: he/him; raider with a hatchet; dead → `canon/fights.md`
 - **Pell Gladys Anstey**: he/him; nineteen; nervous rifle in the bridge company; dead, 3 November; buried at the bridge → `canon/subjects/broken-bridge.md`
