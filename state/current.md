@@ -4,23 +4,24 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-12 November, year nine of the war, **about five in the evening, getting dark**. The gateway of **Low Halt**. Toby and Maud have ridden home on **Mabel**, the charger. Marn and Maud are looking her over; Hob has hugged her leg. Toby has told Pim that he is going to Coldwater for the boiler: three days there, and the road.
+13 November, year nine of the war, **about half past nine in the morning**, bright and bitterly cold. The yard at **Low Halt**. Toby and Maud are setting off for Coldwater, just the two of them on **Mabel**, who has her steam up, a ribbon round her neck, a sack of coal, two blankets and a pie. They were together last night, and the whole station knows and is being unbearable about it.
 
-Pim was moved that he came back to say so, and has asked **what he is taking with him, what he is leaving her, and when he goes**, with Sabeth Crole in the lamp room till the 18th and Crole's advice in mind: somebody clever would sit next to what he is short of. **He has not answered.**
+Pim has just told him two things: that the Pig Market knows who the Gravedigger is, and nobody there is rushing to be next; and that **Sabeth Crole would like a word before he goes**. It will not take long, and it is not about last night. **He has not said whether he will see her.** Away by ten, they reach Coldwater tonight.
 
 ## In hand
 
-**Level 5. HP 22/38.** AC 17, suit on. Hit Dice 5/5. Spell slots: 1st 3/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 1/2. Shoulder guns: 13 cartridges. Purse 21 gp.
+**Level 5. HP 38/38, everything back.** AC 17 in the suit. Hit Dice 5/5. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 13 cartridges. Purse 21 gp.
 
-**Mabel**: HP 47/60. **Maud**: HP 18/48, a cut arm. **Sabeth Crole**: 14/52 when last counted.
+**Mabel**: HP 60/60. **Maud**: HP 48/48, ribs still tender on the left. The Bag of Holding is empty.
 
-Held, and Sabeth Crole's: her case (**not opened**), her purse (26 gp), her notebook and her letter. Held, the bounty men's: a carbine with 6 rounds, three smoke tins, a handcart, rope, a sack.
+Held, and Sabeth Crole's: her case (**not opened**), her purse (26 gp), her notebook and her letter. Held, the bounty men's: one smoke tin, a handcart, rope, a sack.
 
 ## Next, in Toby's mind
 
 - Coldwater, with Mabel and Maud, by the towpath and Tolley's ferry: about eleven hours' ride.
 - What to do with Sabeth Crole. He would like her for an ally.
-- Maud. He told her that she was all one piece. She put his arm round her.
+- Maud, and the roundabout.
+- Who A.T. is, and how he knew the place and the minute.
 - The Duchess: boiler, spine plate, governor for Marn.
 - Halvard, personally, when he comes.
 - (Kris adds to this.)
@@ -33,4 +34,4 @@ Held, and Sabeth Crole's: her case (**not opened**), her purse (26 gp), her note
 
 ## Read first
 
-`canon/subjects/low-halt.md`, `canon/subjects/pig-market.md` (Maud), `canon/subjects/tolleys-reach.md`, `canon/subjects/brocks-barn.md` (Mabel), `canon/subjects/sabeth-crole.md`, `canon/promises.md`, `canon/heat.md`, `state/workshop.md`, `dm/agents/pim-adair.md`, and "Due in play" at the end of `dm/secret.md`.
+`canon/subjects/low-halt.md`, `canon/subjects/pig-market.md` (Maud), `canon/subjects/tolleys-reach.md`, `canon/subjects/brocks-barn.md` (Mabel), `canon/subjects/sabeth-crole.md`, `canon/promises.md`, `canon/heat.md`, `state/workshop.md`, `dm/agents/pim-adair.md`, `dm/agents/maud.md`, and "Due in play" at the end of `dm/secret.md`.

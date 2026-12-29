@@ -34,6 +34,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 3 November | Pim, Osk and whoever else is at Low Halt | His name, face and suit | The bounty's payers | He works there to 10 November |
 | 4 November | Wen and two bricklayers | All of Sprague's last fight, and since | Anyone, if they leave | Working at Low Halt |
 | 5 November | Nan Cutlow, Perce and one more | How he was taken off guard, and how he fights | The paymaster, if they went back | Working at Low Halt; not missed until the third week |
+| 12 November | Maud | The envoy, and his written orders with the initials A.T. | Nobody she would tell | With him |
 | 5 November | Pim, Hob, Osk, Nan | That he killed the envoy, on orders | Anyone | Told by him |
 | 4 November | Both trench lines, and the whole valley | A great flash and a red glow at the shell line | Everyone | Not who, or why |
 | 10 and 11 November | Sabeth Crole | How he fights, his name, Low Halt; that he hurt the wrong person | Whoever asked her | His prisoner |

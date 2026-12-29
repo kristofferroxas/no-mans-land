@@ -18,3 +18,5 @@ One line per day played, in order: the story date, then the main beats, with the
 - **11 November, night**: Sabeth Crole's word, to the 18th.
 - **12 November**: smoke at four; the drum finished; Maud to breakfast (`canon/subjects/low-halt.md`).
 - **12 November, day**: Mabel (`canon/subjects/brocks-barn.md`); the ferry (`canon/subjects/tolleys-reach.md`).
+- **12 November, night**: traps, the truth told to Maud, and the roundabout (`canon/subjects/pig-market.md`).
+- **13 November**: setting out for Coldwater.

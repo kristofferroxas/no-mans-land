@@ -63,14 +63,16 @@ Each is reached by hands, not charm. Never require a talking roll. Any three poi
 
 Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Gough, Ilse Maranth, the *Punctual*, Dessa Pym, Ingrith Quillon, Sallow End, Tessaly Weir, Ambrose Threll, the Tin Chapel; Mrs. Dunnock (she/her, the name Nan Cutlow gives at Low Halt); Linnet Farrow; Corley Stubb; Abel Strake (he/him); Josper Keel (he/him, a scrap agent at Coldwater).
 
-**His orders** (settled by Kris, 5 November in play): an army form with the initials A.T., which are Ambrose Threll's. The same initials are in Pym's ledger (clue 6). He also carries the drawings of the suit. He took nothing from the envoy that has been told.
+**His orders** (settled by Kris, 5 November in play): an army form with the initials A.T., which are Ambrose Threll's. The same initials are in Pym's ledger (clue 6). He also carries the drawings of the suit. He took nothing from the envoy that has been told. Maud has pointed out (12 November) that the order gives an exact place and time, ten past two, so that its writer knew somebody was crossing: a first real clue, freely found.
 
 ## Due in play (surface events waiting to reach him)
 
 - **12 November**: at Cray Landing the paymaster's barge, usually gone by now, is still tied up; after dark she has steam up, and two hired carbines on the landing stage. (Only by way of somebody from there.)
-- **13 November**: it is all over the Pig Market that the Gravedigger is Toby Wrenn, the man on the bill. A carter has taken the story down to the river. Also that four men went after him in the night and none came home, and nobody is keen to be next. (From anyone who comes from the market.)
 - **14 November**: at Coldwater, two civil men with carbines (AC 12, HP 11, +3, 1d6+1) sit in Maud's yard by the boiler. They were told 50 gp in coin before the 17th, and nothing about a machine. If Mabel is offered as the deposit, they send for the buyer, Josper Keel, stout, civil, with a cold, who argues and offers Maud a fifth more. The boiler is Maud's: if she says it is sold, it is sold. Coin settles it at once. The two stand in the way of anyone lifting it, with little stomach for a fight. (If he is not there, a boat brings the news two days later.)
 - **15 November**: a tinker in a great hurry has been asking the way round to the river, and tried to change a gold piece for his supper. (From anyone on the farm roads, at Tolley's, or at Low Halt.)
+
+- **16 November, evening, Tolley's Reach**: a good river boat tied up below the ferry with four men in it, "fishing". Tolley has not seen them catch anything. Perception 12 from the bank to think it wrong, or hear it from Tolley. Before that evening there is no boat.
+- **13 November, if he goes to hear Sabeth Crole** (if he does not, she says nothing): "Two things. You're losing the light. You carried me in and you fed me, and I don't like to owe, so this is for the soup. You said *boiler* out loud among three hundred people. She said *Coldwater*. I heard both, and I was going up there to sit and wait for you. I don't know that anybody else is; I'd be surprised if I was the only one listening. And the eighteenth is the eighteenth: if you're late, I'll say good night to whoever's on the door, and go." Offered the case for the written promise, she writes it at once and holds to it for good. She will not come or guard. Asked if she has counted the guns: "Of course I have."
 
 ## Sabeth Crole's things, and how she behaves (tell him only what he looks for or asks)
 
@@ -80,4 +82,4 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 - **She answers** truthfully: name and trade; how she found him (a boxer short of money goes back to a ring); that she followed the cart; his left foot; the letter, which she wrote and has not sent, and says so before she is accused. **She refuses** who asked, where she came from, and the other nineteen; pain does not change it.
 - **For the coat and a warm place**: her word not to run before a day he names. If nobody asks for it, she does not mention that she has not given it. **For her freedom, coat and case**: a written promise never to take this job from anyone. She keeps her word. She will not work or fight for him, and says that somebody else will take the job.
 - Asked, she says that on the 18th at a minute to midnight she will leave, whether or not he is back, and that she would like her case.
-- More: `dm/villain/turns.md`, turns 6 to 8, for the villain's agent.
+- More: `dm/villain/turns.md`, turns 6 to 9, for the villain's agent.

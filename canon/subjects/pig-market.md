@@ -10,7 +10,9 @@ A wreckers' market and boxing ring, and the people met there.
 - Toby fought there as **the Gravedigger**. (History: 9-11-10)
 - The woman in the brown coat was Sabeth Crole: `canon/subjects/sabeth-crole.md`. (History: 9-11-11)
 - **Maud's boiler**: a double drum that would suit a forty-foot walker, 200 gold, with 50 down at Coldwater before 17 November. The other buyer is taking every boiler and all the coal, and will not say who for. (History: 9-11-10)
-- **Maud and Toby**: she said she was not answering that tonight, and has not since. She is right about cams, will not do favours, and has had her yard nineteen years. He has called her gorgeous, and all one piece. On 12 November she put his arm round her: "You were going to *fall off*." (History: 9-11-12)
+- **Maud and Toby** are together, since the night of 12 November. She will not say yet what it is. She calls him Toby now. (History: 9-11-13)
+- Her father's yard; she was fourteen and the smallest of eleven men; nine left when he died. She has boxed the tenth of the month for sixteen years to keep the roof on. A husband of one year went to buy a mule. A brother, back from the line with a cough. (History: 9-11-13)
+- **The roundabout**: what she would build if she had no yard. Twenty-four horses, three abreast, a double crank offset by a third, a brass boiler in the middle. Her drawings are in a biscuit tin. The two of them drew it out on the back of the suit's drawings; Mabel is in it, and a small girl by the boiler. He said "We'll build it." (History: 9-11-13)
 - **The deposit, changed**: Mabel three days on Maud's floor at Coldwater before the 17th, measured in pieces and given back whole, instead of the 50 gold. There is a stove in the loft, and pigeons. (History: 9-11-12)
 
 ## Boxing, if it comes up again
@@ -27,3 +29,8 @@ Bare: AC 13, two punches +5, 1d6+2, jab +5, 1d4. A feint gives up one punch for 
 ### 9-11-12 (12 November, year nine)
 
 - Maud came to Low Halt for breakfast, in the tunnel, away from the window. For the rest of the day see `canon/subjects/brocks-barn.md` and `canon/subjects/tolleys-reach.md`.
+
+### 9-11-13 (the night of 12 to 13 November, year nine)
+
+- After the traps were set, he told her about Bea and then about the envoy, with his hands on her shoulders, and showed her his orders. She had a brother up there in September. She told him that somebody had used him like a hammer, and that she would want to know whose hand it was. She noticed the time on the order: ten past two, exact, and the place to the yard.
+- He told her that he had named Mabel after her. She said that the hens knew.

@@ -7,7 +7,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - A small station at the end of a single-track line, its platform walled with railway sleepers with firing slots. One "barrel" is a length of pipe. The shock-gun is mounted on the wall; one sleeper is splintered. (History: 9-11-04)
 - Holding it: Pim, Osk, old Tamsin (nearly blind), Toby and Hob. Also there: Ilka and Addy, unchained, by the stove; Teague, loose and undecided; Marn; Nan Cutlow, Perce and one more (hers); Wen and two bricklayers (Sprague's). (History: 9-11-09)
 - On the long chain in the tunnel: three bounty men, one with a bad knee. (History: 9-11-12)
-- Defences: the shock-gun on the wall, the swivel gun over the road gate with Wen on it, the wire pistol reset at the gate. (History: 9-11-11)
+- Defences: the shock-gun; the swivel gun over the road gate, Wen on it; the wire pistol at the gate; the gap in the east side left open as a trap (two tins of sleeping smoke, Constitution DC 15, 10 feet, once); a self-cocking carbine on a wire over the yard (2d8, DC 15 Dexterity for half, six rounds); brass speaking pipes from all four corners to the signal box, so that the watch cannot be surprised. (History: 9-11-12)
 - In the engine shed, now cleared by Marn and given over to the rebuilding: the Duchess's two hip rams, one sound and one not. (History: 9-11-09)
 - The swivel gun is on the wall with the shock-gun, which can be swung to face the railway or the road. A pistol and a bell are on a wire at the gate. (History: 9-11-07)
 - Nan's two-ton chain hoist and handcart are there. A wrecked wagon on the rise, half a mile off, looks straight down on the station. (History: 9-11-05)
@@ -63,3 +63,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - At four in the morning four men from the Pig Market dropped a tin of sleeping smoke where his bed had been at ten. He had moved the bed under the window. He threw the tin back, went after them in his nightshirt, and Osk shot the one who would not stop. Three are on the long chain in the tunnel; one had been in the lane.
 - At dusk he came home on Mabel to tell Pim that he was going to Coldwater. "Nobody *does* that," she said. "They just go."
+- That evening Toby, Maud and Marn set the new traps, and laid the speaking pipes with twenty-odd yards of the Duchess's copper, which Marn has counted. Teague moved a tripwire eight inches and said nothing more.
+
+### 9-11-13 (13 November, year nine)
+
+- A quiet night. The Pig Market talk came with a carter at seven. Hob tied a ribbon on Mabel.

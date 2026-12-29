@@ -12,7 +12,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 
 ## Everyone else
 
-- **Maud, "the Anvil"**: she/her; about forty; champion of the Pig Market, boilermaker at Coldwater → `canon/subjects/pig-market.md`
+- **Maud, "the Anvil"**: she/her; forty; champion of the Pig Market, boilermaker at Coldwater; she and Toby are together → `canon/subjects/pig-market.md`, card `dm/agents/maud.md`
 - **Sabeth Crole**: she/her; tall, tusked, grey plaits, apples; finds people for money; his prisoner since 11 November → `canon/subjects/sabeth-crole.md`
 - **Mr. Brock** (he/him) and his wife (she/her): farmers; the barn → `canon/subjects/brocks-barn.md`
 - **Tolley**: she/her; old, small, a hatchet; keeps the ferry → `canon/subjects/tolleys-reach.md`

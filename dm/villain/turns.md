@@ -488,3 +488,49 @@ Nine hours after turn 7. **Nobody new is sent.** Quillon has learned nothing. At
 - **14 November**, Coldwater (replaces the earlier wording): two hired men with carbines are sitting in Maud's yard beside the boiler. They are civil. They were told 50 gp in coin before the 17th, and nobody has told them anything about a machine.
 - **15 November**: a tinker in a great hurry has been asking the way round to the river, and tried to change a gold piece for his supper. (Reaches him from anyone travelling the farm roads, at Tolley's ferry or at Low Halt.)
 - The tinker is gone from the barn road. Cray Landing (12 November) and the Pig Market (13 November) stand as they were.
+
+## Turn 9: 13 November, half past nine in the morning, to 18 November
+
+The morning after turn 8. **Quillon has learned nothing new.** Pym has had Stubb and Farrow, signed contract no. 4 last night, and gets the name from the Pig Market during today.
+
+**Canon first.** Crole has said in play that she is fifty-one and that three lots went before anybody came to her. Both stand, over the card and over turn 5: the Weir told her about the three contracts, and that nobody had come back from the first two.
+
+**Rolls** (11 or more is yes)
+
+- Bea goes to ground before the watchers find her: 1d20 = **20**, a great stroke.
+- A paid eye sees Toby on the Coldwater road today: 1d20 = **19**, yes. Days for that to reach Pym, 1d4: **1**, so 14 November.
+
+**The Tin Chapel**
+
+- Bea was gone before midnight on the 12th, with her bag and the gate-book page, and nobody can say which way. The watchers find a warm stove and the wrong woman. **The Weir has lost her**, and has to start again from nothing. Where she went is the DM's to settle. Nobody of Quillon's knows.
+
+**Crole asks for a word**
+
+- She does not know about Keel, lot four, or anything else that is waiting. She is **paying a debt**. He carried her in, healed her and fed her, and she does not like to owe a man whom she may be asked to take.
+- What she pays with is her own plan of the 11th, which she can give away because it is hers: she heard about the boiler and Coldwater at the ringside, and was going there to wait for him.
+- She also gives fair notice of the 18th, so that nobody can call it running.
+- She does not say who asked for him. She does not mention the blade in her boot unless she is asked. She does not tell him that she has counted the guns, unless asked.
+- She still wants the case and the road. She would sign the promise this morning if he offered, and it would hold for good.
+
+**The move: lot four goes to the ferry**
+
+- On the 14th Pym learns that Toby has left the wall, with one companion and a cavalry engine, on the road to Coldwater. She knows from Keel's earlier orders that there is a boiler at Coldwater, and guesses what he wants with it.
+- Coldwater itself is a yard full of boilermakers who like the Anvil. She does not send four men there. A man with an engine that weighs as much as Mabel has one way home: **the ferry at Tolley's Reach**.
+- Farrow carries the order on the 14th. Strake is a river man and is glad of it. He and his three hands take a boat, and are tied up below the Reach by the **evening of 16 November**. This replaces the wait on the Pig Market road.
+- **How they do it**: they let him get out on the water. The hook-line goes over whatever stands tallest on the ferry (DC 11 Str or prone, and on a wet deck that is close to the edge), two pull, and one cuts the ferry adrift, so that he and the engine are parted. They want him alive, and the suit out of the river. They do not harm Tolley. They tell her they are fishing.
+- Leader AC 14, HP 22, +4, 1d8+2. Three hands AC 12, HP 11, +3, 1d6+1. They break when Strake is down or two hands are.
+- **What gives them away, fairly**: Perception 12 from the bank. The boat is too good, four men are fishing with no bait, and there is a harpoon line coiled in the bow. Tolley distrusts them and says so to anyone she likes. On Strake: contract no. 4 and one-notch counters.
+- **If he crosses home before the evening of the 16th, he misses them.** They wait until the 19th and then go down to be paid nothing.
+
+**Unchanged**
+
+- Keel's two men are in the yard from the 14th. If he gets there tonight, they are not there yet.
+- The beer-seller on the 15th, the tinker on the 17th, and Quillon's reading of the report on the 15th.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: 15 or 16 November, or when he starts for home. Then Quillon's answer, and tier 2 without Crole.
+
+**Surface, usable now**
+
+- **16 November**, evening, Tolley's Reach: a good river boat is tied up below the ferry with four men in it. They say that they are fishing. Tolley has not seen them catch anything.
+- **14 November** (Coldwater) and **15 November** (the tinker) stand as they were. The Pig Market talk is used.

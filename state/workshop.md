@@ -6,9 +6,9 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 - From the mole, his half: the drill head, one whole digging arm, two light armour plates, the lens. (The engine is in the shock-gun.)
 - Weapons from Teague's people: five rifles or so and a trench knife, not counted yet.
-- Three tins of sleeping smoke (Constitution, DC 13, or out cold for an hour).
+- One tin of sleeping smoke (Constitution, DC 13, or out cold for an hour).
 - A tin of screws and some wire.
-- Of the Duchess, at Low Halt: both hip rams, forty yards of copper pipe, a crank, linkage, a valve stem, head levers, two hatch wheels, nuts. The rest is at the bridge.
+- Of the Duchess, at Low Halt: both hip rams, copper pipe (some of the forty yards is lent to the speaking pipes), a crank, linkage, a valve stem, head levers, two hatch wheels, nuts. The rest is at the bridge.
 
 ## Under way
 
@@ -22,7 +22,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 ## Wanted
 
-- A shim for Mabel's off hind. (Trivial.)
+- Maud's roundabout: twenty-four horses, three abreast. (Great. Drawn, 13 November.)
 - Ram boots: kick much harder, leap without a spell. Medium, but they need both hip rams, and the Duchess has them.
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
 - Mend the left shoulder gun.

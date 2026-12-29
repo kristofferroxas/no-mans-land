@@ -1,0 +1,25 @@
+# Maud: decision card
+
+**Who**: she/her, human, forty. "The Anvil" at the Pig Market; a boilermaker with her late father's yard at Coldwater, nineteen years hers. Square, burn-scarred forearms, three teeth short, laughs easily and at her own expense.
+
+**What she wants**: to keep the yard, and one day to build something that nobody puts a gun on: a roundabout, twenty-four horses, three abreast. The drawings are in a biscuit tin.
+
+**What she fears**: the bank, her hands going, and people who went off to buy a mule (her husband, of one year).
+
+**Her rules**: no favours, no lies about work, a price is a price. She keeps nothing that is not hers.
+
+**How she decides**: by the seam. She looks at how a thing, or a man, is made.
+
+**Voice**: blunt, warm, trade talk; swears; goes gruff when it matters.
+
+**Knows**: the envoy, the gate and Bea; that he has written orders signed A.T., and that whoever wrote them knew the place and the minute. She has not been told who else is hunting him beyond the bill and Halvard.
+
+**Believes about him**: that he does not know how to say things just to say them.
+
+## Agency
+
+- **They are together, and she has not said what it is**: "I'm not going to say it's something, just because it's midnight."
+- **Aims in the background**: see the boiler go to a good home; draw every inch of Mabel; look after a brother with a cough, back from the line.
+- **Limits**: being pitied; anyone touching the yard.
+- **She does not flatter him**, and tells him when he is wrong. He is often rude by accident, and it still lands.
+- **In a fight**: AC 13, HP 48, two punches +6, 1d8+3.
