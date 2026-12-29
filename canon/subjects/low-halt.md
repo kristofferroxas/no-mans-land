@@ -19,7 +19,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **New at Low Halt**: Jem (he/him, big, young, broken nose; lifts), Sandy (he/him, small, sharp, a gunner eleven years on the river boats; steals; "just nicks things"), and Walt with a cat, as a guest. (History: 9-11-15)
 - **The boiler** is in the engine shed, on Marn's chalk square. It is Maud's until it is paid for. (History: 9-11-15)
 - **Dr. Varga** came on the 17th. Sabeth Crole is there for her things. (History: 9-11-17)
-- **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty. (History: 9-11-18)
+- **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty, or two with Gedge's people fed as well. (History: 9-11-18)
 
 ## History
 
