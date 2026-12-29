@@ -69,12 +69,10 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 
 - **12 November**: at Cray Landing the paymaster's barge, usually gone by now, is still tied up; after dark she has steam up, and two hired carbines on the landing stage. (Only by way of somebody from there.)
 - **14 November, nine in the morning, Coldwater** (only from somebody who comes down from there): Keel found the yard empty, let the two thieves go, wedged up what was left of the gate against looters, touched nothing, and did not follow.
-- **15 November**: a tinker in a great hurry has been asking the way round to the river, and tried to change a gold piece for his supper. (From anyone on the farm roads, at Tolley's, or at Low Halt.)
 
-- **16 November, evening, Tolley's Reach**: a good river boat tied up below the ferry with four men in it, "fishing". Tolley has not seen them catch anything. Perception 12 from the bank to think it wrong, or hear it from Tolley. Before that evening there is no boat, by road or by water. If the barge is still at the landing, they tie up next to it; if not, where they can see the ferry. Tolley could send word to Low Halt.
+- **16 November, dusk, Tolley's Reach**: a good river boat with four men goes by below the ferry and does not stop. Tolley notes a harpoon line in it, and says so if asked or when she next sends word.
+- **17 November, first light**: the thieves' barge is gone from the landing and is lying half a mile downriver, at a bend with alders on both banks, tied up in plain sight with nobody aboard. Tolley's word reaches Low Halt by mid-morning. (A barge that drifted would not have tied itself up.) If he goes, read `dm/villain/turns.md`, turn 14, "The move", first. If the barge is moved before the small hours of the 17th, this does not happen; tell the villain agent.
 
-- **At Tolley's on the 16th**: if the barge is at the landing, one of the four goes aboard to look round. Tolley sees it.
-- **The three held at Tolley's** know only that a stout man with a cold pays for boilers. If any is let go before the evening of the 16th, tell the villain agent at the next turn: a roll is attached.
 - **The forged letter**: Dobbs left at ten on the 14th, paid 2 gp, told to stick to the truth, so he rolls straight. It arrives **about noon on 16 November**. Then roll, hidden: (1) her Investigation 1d20+5 against 16, the seal passes; (2) her Insight 1d20+5 against Dobbs's 1d20+0, tie to Dobbs. He has disadvantage for an outright lie, rolls straight with true words to say or if well paid and told only to deliver it; another carrier gives her +2. The letter does not mention an earlier one. Count what she wins and use that branch of `dm/villain/turns.md`, turn 12, "The test". He learns of it only by what follows.
 
 ## The mark, if he asks about it
@@ -89,4 +87,4 @@ It is a maker's mark, not a secret one: a firm that sells openly to both armies.
 - **She answers** truthfully: name and trade; how she found him (a boxer short of money goes back to a ring); that she followed the cart; his left foot; the letter, which she wrote and has not sent, and says so before she is accused. **She refuses** who asked, where she came from, and the other nineteen; pain does not change it.
 - **For the coat and a warm place**: her word not to run before a day he names. If nobody asks for it, she does not mention that she has not given it. **For her freedom, coat and case**: a written promise never to take this job from anyone. She keeps her word. She will not work or fight for him, and says that somebody else will take the job.
 - Asked, she says that on the 18th at a minute to midnight she will leave, whether or not he is back, and that she would like her case.
-- More: `dm/villain/turns.md`, turns 6 to 13, for the villain's agent.
+- More: `dm/villain/turns.md`, turns 6 to 14, for the villain's agent.

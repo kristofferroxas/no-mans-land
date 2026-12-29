@@ -17,9 +17,10 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 12 November | A tinker, for seeing nobody | | 1 gp | 6 gp |
 | 12 November | Tolley, for the winding engine | 15 gp | | 21 gp |
 | 14 November | Dobbs, to carry a letter | | 2 gp | 19 gp |
+| 15 November | Colin, for his trouble | | 2 sp | 18 gp 8 sp |
 
 ## Debts in coin
 
 (Who he owes and who owes him, in money. Debts of other kinds are in `canon/promises.md`.)
 
-(None.)
+- Wages, paid on Saturdays, from 15 November: Jem 2 sp a day, Sandy 4 sp a day.

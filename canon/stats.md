@@ -11,3 +11,5 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Teague | Captain | 22 | 14 | Rifle +5, 1d8+3 | Undecided about him |
 | Mabel | Cavalry engine | 60 | 16 | Two kicks +7, 2d6+4 | His word is a bonus action |
 | Maud | Boilermaker, boxer | 48 | 13 | Two punches +6, 1d8+3 | Does not do favours |
+| Jem | Lifter | 11 | 12 | Club +3, 1d6+2 | Will not go home with nothing |
+| Sandy | Gunner | 11 | 12 | Carbine +3, 1d8+2 | Good behind anything big |

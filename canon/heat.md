@@ -46,7 +46,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 12 November | Two of the ferry house four (the gunner is at Tolley's again since the 15th), and Tolley | The suit, Mabel, Maud | Anyone | At large |
 | 13 November | Three river thieves (one over the wall, two left tied), a young oarsman, and J. Keel | The suit, Mabel and Maud at Coldwater; Keel does not know that his letter was stopped or that they left | Keel, and through him the *Punctual* | At Coldwater |
 | 14 November | Dobbs, the postman | Toby, the forged letter, and where they all are | The *Punctual* | Gone south with it, 14 November, paid 2 gp |
-| 15 November | One river man, wet through, up the towpath; three more at Tolley's | Toby, Mabel, Maud and the barge at Tolley's Reach | Anyone upriver | One at large |
+| 15 November | One river man, wet through, up the towpath; and Colin, sent home with two silver | Toby, Mabel, Maud and the barge at Tolley's Reach | Anyone upriver; Colin's wife | At large |
 | 12 November | Three bounty men from the Pig Market | Low Halt inside the wall, his room | Nobody yet | On the chain |
 
 ## Names he goes by

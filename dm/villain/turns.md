@@ -723,3 +723,51 @@ Five and a half hours after turn 12. **Nothing moves.** The five at Tolley's lan
 
 - **15 November** (the tinker) stands as it was.
 - **16 November**, evening, Tolley's Reach, stands: a good river boat with four men, fishing and catching nothing. If the barge is at the landing they tie up beside it and one goes aboard. If it is not, they tie up where they can see the ferry.
+
+## Turn 14: 15 November, six in the evening, to 18 November
+
+A day after turn 13. **Quillon reads Pym's report of the 12th today**, as turn 4 set down. Pym has had the beer-seller, who told her what she mostly knew. The forged letter arrives tomorrow at noon.
+
+**Rolls** (11 or more is yes)
+
+- Colin, let go, comes to Strake's ear on the river: 1d20 = **18**, yes.
+- Quillon sees something in the report that Pym did not: 1d20 = **6**, no.
+
+**Quillon**
+
+- She learns that lot three is lost, that Cutlow is alive and working for him, that he fights behind a wall with two great guns, that the suit jumps and throws men back with a clap of air, and that he is building a walker. She writes "exceeds estimate" in the margin a second time, and underlines it.
+- **She does not see** that he keeps leaving the wall. The report says that he sat behind it on the 10th, and she builds on that.
+- She closes lot three and **opens tier 2**. There is no answer from Crole, so the clerk's limit of 22 November stands, as in turn 6. The three hunters are paid a retainer and told to be ready. Contract no. 5, two-notch counters.
+- Her one counter for tier 2 is for what survivors truly reported: **the clap of air**. The hunters are told to stay more than thirty feet off and not to bunch up. If Crole is with them, her counter about the foot is used instead, not as well.
+- **Nobody of tier 2 is near Low Halt before 27 November**, or 28 November with Crole.
+- Her answer to Pym goes north tonight and gets there on the 18th: carry on, pay in full, and find out what boiler he is using.
+
+**Colin, and lot four**
+
+- Colin went downriver to his wife's people. On the evening of the 16th he is in the bargemen's drinking shed a mile below the Reach when Strake's crew stop for a hot meal. He tells the story against himself, for a laugh: knocked flat, given soup, sent off with two silver, a decent sort of fellow. He does not know who is listening, and means no harm. He was asked not to come after them, and he has not.
+- **What Strake gets from it**: the suit, the engine, the Anvil and her brother, the boiler on a timber wagon, gone home to Low Halt by road on the 15th. Two of the river men taken on. The barge left behind, with nobody on it but Tolley's hens.
+- He is under orders not to go near the wall, and he does not. He has been told to take a man on the water. So he asks himself what would bring the man back to it.
+
+**The move: the barge is the bait**
+
+- In the small hours of **17 November**, he takes the barge off Tolley's landing without waking her, and lets it down about **half a mile** to a bend with alders on both sides. He ties it up there in plain sight, tidily, by a good knot. Tolley finds it gone at first light, sees where it is, and sends word to Low Halt.
+- His own boat lies under the alders on the far bank. One hand sits in a tree with the carbine. Strake and the other two are in the reeds by the bow line.
+- **How it goes**: they wait until he is aboard, or has a hand on the rope. The bow line is cut, the barge swings out with him on it, and the hook-line goes over him (DC 11 Str or prone, at the edge). They want him alive, and the suit out of the river. If Mabel is on the bank she is on the wrong side of forty feet of water, which is the whole idea.
+- They leave Maud, Walt, Tolley and anybody else alone unless attacked. Numbers as in turn 9. They break when Strake is down or two hands are.
+- **What gives them away, fairly**: a barge that drifted would not have tied itself up. The knot is a harpooner's, not a bargeman's. Perception 13 from the bank for the boat under the alders, 15 for the hand in the tree. No birds in the reeds.
+- If nobody comes, they wait there until the 19th, and then go down to be paid nothing.
+- **If Pym believes the forged letter** (turn 12), Farrow comes on the 18th with the order to go north. Strake knows better by then. He sends her back with what Colin said, and stays. Pym then takes the "knows" branch on the 20th.
+
+**Unchanged**
+
+- The test for the letter, tomorrow at noon. The tinker and the towpath eye reach Pym on the 17th.
+- Crole's word ends on the 18th at a minute to midnight. If she walks out with nothing written, she makes for the river, and it is a day before she learns that tier 2 is open.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: 16 November at noon for the letter, or when he answers Tolley's message or Crole.
+
+**Surface, usable now**
+
+- **16 November**, evening, Tolley's Reach (replaces the earlier wording): a good river boat with four men goes by below the ferry about dusk, and does not stop. Tolley notes that it carries a harpoon line.
+- **17 November**, first light: the barge is gone from Tolley's landing. It is lying half a mile down, at the bend with the alders, tied up in plain sight with nobody aboard. Tolley sends word, and it is at Low Halt by mid-morning.
+- **15 November** (the tinker) is used.

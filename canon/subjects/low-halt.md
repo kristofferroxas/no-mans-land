@@ -16,6 +16,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - A full water tower stands over the signal box steps on three good legs and one bad; its release chain hangs by the platform. (History: 9-11-03)
 - **The shell line**: runs up to the road by the broken bridge. Old humming shells line the cutting; a sharp knock sets them off, and unscrewing the brass collar puts one to sleep. Twelve of them went off about halfway up on 4 November. (History: 9-11-04)
 - Pim also has a mule, a cart and three and a half sacks of flour that were not paid for. (History: 9-11-04)
+- **New at Low Halt**: Jem (he/him, big, young, broken nose; lifts), Sandy (he/him, small, sharp, a gunner eleven years on the river boats; steals; "just nicks things"), and Walt with a cat, as a guest. (History: 9-11-15)
+- **The boiler** is in the engine shed, on Marn's chalk square. It is Maud's until it is paid for. (History: 9-11-15)
 
 ## History
 
@@ -68,3 +70,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-13 (13 November, year nine)
 
 - A quiet night. The Pig Market talk came with a carter at seven. Hob tied a ribbon on Mabel.
+
+### 9-11-15 (15 November, year nine)
+
+- Home by a little after noon with the boiler on Tolley's wagon. Pim counted heads and wrote them down. Marn went along the rivets with one finger. Toby, Marn, Maud and Jem set the boiler down in the shed; Marn and Maud both like a thick back plate. While he was gone, Sabeth Crole was teaching Osk to breathe, and the three on the chain asked if they could peel something.
