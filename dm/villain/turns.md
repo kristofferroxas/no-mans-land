@@ -317,6 +317,9 @@ This **corrects turns 0 and 4**, as follows.
 - **The runaway engine of the 9th**, at the farmer's barn, was none of Quillon's doing. She has not heard of it.
 - **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
 
+**Decision, 11 November, 4:50 pm**: Crole stayed within sight of the mile post to see who came for the core. Perception 21 and 22 miss her (24 needed), but Investigation 23 finds her tracks, and when he follows them she stands up in plain view and talks.
+She has now seen the suit walking, by eye only. Still unsigned, so she starts nothing; if attacked she breaks away. The boat on the 12th and all later dates stand unless play changes them.
+
 **Next turn**: 14 or 15 November, or at once if he goes upriver, goes to Cray Landing, or fights or follows Crole. Then Bea, Quillon's answer, and lot four.
 
 **Surface, usable now**
