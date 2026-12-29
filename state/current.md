@@ -4,15 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-14 November, year nine of the war, **noon**. **The towpath south of Coldwater**, Mabel standing for water, the barge tied to her with the boiler lashed aboard, Walt at the helm and a cat. Toby and Maud are nose to nose inside Mabel's firebox. They have just found a mark punched inside the door, **three short strokes side by side and a bar underneath**, no name and no number. Maud has seen it on Aldmark scrap and on a Veshkan crawler too, and has asked: "Who makes boilers for *both*?" **He has not answered.**
+14 November, year nine of the war, **about ten at night**. **Tolley's ferry house, Tolley's Reach.** Toby, Maud, Walt, Tolley and **Dobbs**, an old river postman in a blanket. Toby has stopped Keel's second letter as well as the first, so that the Office at the *Punctual* has heard nothing. Walt has forged a third in Keel's hand, with the real seal: Wrenn has gone **north** with the boiler. Dobbs would carry it, but he goes red when he lies, and has asked whether it is to be worth his while or whether he *has* to. **Toby has not answered.**
 
-They will be at Tolley's Reach by dusk. From there it is six miles by road to Low Halt, with two tons of boiler.
+They sleep here for Walt's chest, and leave at first light: six miles by farm track, four hours, the boiler on Tolley's timber wagon with Mabel in the shafts. The barge is at the landing.
 
 ## In hand
 
 **Level 5. HP 38/38, everything back.** AC 17 in the suit. Hit Dice 5/5. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 9 cartridges. Purse 21 gp.
 
-**Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty. In the chest plate, with contract no. 3 and the counters: **Keel's letter** (`canon/subjects/coldwater.md`).
+**Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
 Left in his room at Low Halt, and Sabeth Crole's: her case (**not opened**), her purse (26 gp), her notebook and her letter. Also there: one smoke tin, a handcart, rope, a sack.
 

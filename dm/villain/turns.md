@@ -625,3 +625,60 @@ Fourteen hours after turn 10. **Quillon has learned nothing new.** Pym hears tod
 - **14 November**, about nine at night, Tolley's Reach: a skiff goes down past the ferry with one man rowing and a lamp in the bow. He calls out to ask how far ahead the forty-foot barge is. (Heard by Tolley, and by anyone still at the landing.)
 - **15 November** (the tinker) and **16 November** (Tolley's Reach) stand as they were. If the barge is left at the landing, the four men tie up next to it.
 - Keel's visit to the yard this morning is over. (He learns of it only from somebody who comes down from Coldwater.)
+
+## Turn 12: 14 November, ten at night, to 18 November
+
+Ten hours after turn 11. **Nothing moves tonight.** Quillon and Pym have learned nothing since this morning. The second letter was stopped too, so **the Office has heard nothing from Keel at all**. What turn 11 says that Pym does on the 16th and 17th because of that letter is struck out, and the test below takes its place. No rolls were made this turn: the test is written before anybody rolls it.
+
+**When the forged letter can arrive**
+
+- Rowing from the Reach to Cray Landing is about a day and a half with the river. If Dobbs leaves tonight, about noon on **16 November**. If he leaves at first light, late that evening. It cannot be there on the 15th.
+- He passes Strake's boat coming up, on the 15th or 16th. They wave. Strake does not know him or stop him.
+
+**The test: what Pym does with it**
+
+She is cheerful, gives the man a hot drink, and checks everything, because she always does. She has eleven of Keel's receipts in the ledger. The seal is real and she does not doubt it.
+
+1. **The hand.** Pym's Investigation, 1d20+5, against **16**. If she beats or meets it, something in it is not Keel.
+2. **The man.** She asks Dobbs two things, kindly: "Did he give it to you himself?" and "Did anybody stop you?" Her Insight, 1d20+5, against his Deception, 1d20+0. He rolls with **disadvantage** if he has to tell a lie outright. He rolls straight if he has been given true words to say, or was paid well and knows only that he must deliver it. A tie goes to him. If somebody else brings it, she also asks why it is not the usual man, and has +2.
+3. **The first letter.** If the forgery mentions an earlier letter, she knows that one is missing, and has advantage on the second roll. If it does not, nothing.
+
+**Both rolls fail: she believes it**
+
+- She writes to Strake to leave the Reach and go up past Coldwater. Farrow takes it, and it finds him on **18 November**. Until then he sits where he was told to.
+- She pays off the two hired carbines, leaves the *Punctual* at the landing stage and lets the fires down. The third week is paid out as usual, with three guards aboard while Farrow is away.
+- Her report to Quillon says north. It leaves on the 17th and arrives about the 20th. Whoever is sent after that starts by looking at the lakes, and **loses a week**.
+- **It does not last for ever.** On the 17th the paid eye from the towpath arrives and says that the barge went **south**. Then 1d20: on 11 or more she sees it and takes the "knows" branch from that hour, with the report already gone. On 10 or less she thinks that he saw some other barge, and believes the letter until somebody meets Toby.
+
+**One roll succeeds: she doubts it**
+
+- She acts on neither story. The carbines stay, the steam stays up, and Strake stays at the Reach. She sends a rider to Keel, who gets there on the 18th and is back on the 20th with the truth.
+- The report says that he left Coldwater, direction not known.
+- When the eye comes in on the 17th, she believes the eye.
+
+**Both rolls succeed: she knows**
+
+- She works out all of it: he has both letters, so he has the name of her office and her boat, and he wants her to look away. The likeliest reason is that he means to come to Cray Landing.
+- She thanks Dobbs, pays him to the penny, and lets him go home. She does him no harm, and does not tell him.
+- **She pretends to believe it.** The two carbines are paid off where everybody can see, and come back aboard after dark. The boat lies at the stage as if at ease, with steam up and a damper on the smoke. The ledger and the bulk of the coin go across the river to the ferryman's loft on the far bank. The strongbox on the boat holds 40 gp and a great many washers.
+- **What gives that away, fairly**: Perception 15 for the heat over a funnel that shows no smoke; one line ashore instead of two; six plates washed on a boat with four aboard; ruts and a wet keel mark on the far bank.
+- The report to Quillon says that he forges, that he has an ally who writes a clerk's hand, and that he is coming for the money.
+
+**If the letter is never sent**
+
+- Pym hears nothing until the eye comes on the 17th: gone south on a barge with a boiler. She then keeps the carbines and the steam, and sends to Keel.
+
+**Unchanged**
+
+- **Lot four** ties up at the Reach on the evening of the 16th. If the barge has been left there, Strake waits beside it. He is told nothing by Tolley.
+- Crole's word ends on the 18th at a minute to midnight.
+- The beer-seller reaches Pym on the 15th, the tinker on the 17th. Quillon reads the report of the 12th on the 15th. Her answer is next turn's.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: 16 November, or when the letter arrives. Record which branch was rolled. Then Quillon's answer, and tier 2 without Crole.
+
+**Surface, usable now**
+
+- **15 November** (the tinker) stands as it was.
+- **16 November**, evening, Tolley's Reach: as before. If the thieves' barge is still at the landing, the river boat ties up close beside it, and one of the four goes aboard to look round. Tolley sees him do it.
+- The skiff of the 14th is used.
