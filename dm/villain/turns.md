@@ -534,3 +534,46 @@ The morning after turn 8. **Quillon has learned nothing new.** Pym has had Stubb
 
 - **16 November**, evening, Tolley's Reach: a good river boat is tied up below the ferry with four men in it. They say that they are fishing. Tolley has not seen them catch anything.
 - **14 November** (Coldwater) and **15 November** (the tinker) stand as they were. The Pig Market talk is used.
+
+## Turn 10: 13 November, ten at night, to 18 November
+
+Half a day after turn 9. **Quillon has learned nothing new.** Pym knows his name from the Pig Market as of today, and hears tomorrow that he took the Coldwater road. The five thieves were not hers or Keel's. Only Keel, who lodges in Coldwater and heard the shooting, can move tonight.
+
+**Rolls** (11 or more is yes)
+
+- The thief who went over the wall goes to Keel: 1d20 = **20**, a great stroke.
+- Keel keeps his nerve and comes himself in the morning: 1d20 = **13**, yes.
+- Word goes downriver by boat tonight: 1d20 = **18**, yes. Two days, so 15 November, late.
+
+**What Keel has learned, and how**
+
+- The thief beat on his door before half past ten, wanting money for a boiler that he had not got. Keel gave him a drink and had the whole of it, clearly and in order: a man in armour, bolts of light that do not miss, guns at the shoulder, an iron horse that comes when it is called and goes through a gate, and the Anvil beside him.
+- He knows who it is. He is frightened, and also ashamed: he never asked anybody to steal, but he did let it be known that he pays and does not ask questions. He sends the thief away with a little silver.
+- He does not know about the drawings, how the voice works in the engine, or that Maud and Toby are more than partners.
+
+**The move: Keel writes, and then comes to the front gate**
+
+- **Tonight, about eleven**, a skiff goes down with his letter to the office: Wrenn is at Coldwater, with the suit, the engine and a forty-foot barge. If it is stopped, Pym learns none of this until the end of the month's third week. The oarsman is a hired local, unarmed (AC 11, HP 6), who gives up the letter at once. It is addressed to "The Office, at the *Punctual*, Cray Landing", signed J. Keel.
+- **14 November, about nine in the morning**, he comes to the yard himself, hat in hand, with his two men and their carbines slung. He says that the thieves were none of his, which is true. The offer stands as made: 50 gp in coin before the 17th and he goes away, otherwise his money is on the bench.
+- He sees Mabel and hears about the deposit. He argues, as in turn 8, but with less heart. If Maud says that it is sold, he goes home and writes a second letter. **If the boiler has already gone on the barge, he is too late**, says so, and does not chase it.
+- **If pressed**, he gives way quickly. He buys for "the office" on a barge at Cray Landing. He is paid by a cheerful halfling lady. He has bought eleven boilers since September, and they go south. He does not know why. His sealed purse holds 180 gp of the office's money, and he will be ruined if he loses it.
+
+**Lot four**
+
+- As in turn 9: Strake is tied up below the Reach by the evening of the 16th. Pym has Keel's letter late on the 15th and it does not reach Strake before he is in place, so he is **not expecting a barge**.
+- A barge suits him, all the same. If one comes down after he is there, he lets it draw level, puts the hook-line on the tallest thing aboard and comes over the side in the dark or at dusk. The numbers and the signs are as in turn 9.
+- **If Toby takes the barge down and is off the water at the Reach before the evening of the 16th, he misses lot four altogether.**
+
+**Unchanged**
+
+- Crole keeps her word. She was thanked, given porridge and not answered. By her own count she is square with him for the soup, and owes him for the porridge, which annoys her.
+- The beer-seller on the 15th, the tinker on the 17th, and Quillon's reading of the report on the 15th.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: 15 or 16 November, or when he leaves Coldwater. Then Quillon's answer, and tier 2 without Crole.
+
+**Surface, usable now**
+
+- **13 November**, about eleven at night, Coldwater: a skiff puts out from a landing upstream of the yard and goes down past the water doors with one man rowing hard, and no lamp.
+- **14 November**, about nine in the morning, Coldwater (replaces the earlier wording): Josper Keel, stout, civil, with a cold, comes to the gate himself with two men, their carbines slung.
+- **15 November** (the tinker) and **16 November** (Tolley's Reach) stand as they were.

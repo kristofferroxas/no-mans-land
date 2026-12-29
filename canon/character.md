@@ -36,7 +36,7 @@ Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7,
 | Jab (bonus action, Guardian) | +7 | 1d8 thunder | 5 ft | House rule: the second gauntlet |
 | Stop-kick (bonus action) | +7 | 1d2 bludgeoning | 5 ft | House rule. Knee: speed halved until his next turn. Chest: pushed 5 ft. Up to Large |
 | Lightning launcher (Infiltrator) | +7 | 1d6+4 lightning, and 1d6 more once a turn | 90/300 ft | Replaces the gauntlets in that model |
-| Shoulder guns | +7 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or in the action: one shot in place of each of his two attacks, or four shots with the whole action. Belt-fed, no reloading; 13 cartridges |
+| Shoulder guns | +7 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or in the action: one shot in place of each of his two attacks, or four shots with the whole action. Belt-fed, no reloading; 9 cartridges |
 
 ## Features and resources
 

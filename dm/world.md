@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | Under canvas at the bridge, marked MINED | 4 |
 | Sprague's camp | Leaderless; three who ran and five hurt; Marn has left them | 4 |
-| Halvard Oke | Knows the region; asking about the Gravedigger | 9 |
+| Halvard Oke | Sent the wrong way by market gossip | 10 |
 
 ## Turns
 
@@ -61,4 +61,9 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 ### Turn 9: 13 November, half past nine in the morning
 
 - **Halvard**: 1d20 = 14, holds (heat 2). *Not learned.*
+- Other surface news waits in the DM's sealed notes until it reaches him.
+
+### Turn 10: 13 November, ten at night
+
+- **Halvard**: 1d20+3 = 5, loses ground (heat 2 to 1). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.

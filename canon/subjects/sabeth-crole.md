@@ -27,3 +27,7 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 ### 9-11-12 (12 November, year nine)
 
 - Hearing how the night's visitors had missed him, she said through the door that under the window was good.
+
+### 9-11-13 (13 November, year nine)
+
+- Before he left she gave him a warning, for the soup: she had heard "boiler" and "Coldwater" at the Pig Market, and had meant to go up there and wait for him; she would be surprised to be the only one who was listening. And if he is late on the 18th, she will say good night and go. He gave her his porridge, said "That's another you owe me", and went.
