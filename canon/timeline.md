@@ -26,3 +26,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **15 November, three in the morning**: the barge nearly lost, and Jem (`canon/subjects/tolleys-reach.md`).
 - **15 November**: Jem and Sandy hired; the boiler home (`canon/subjects/low-halt.md`).
 - **15 November, evening**: Sabeth Crole signs (`canon/subjects/sabeth-crole.md`).
+- **16 November**: Harrow Pit, and Dr. Varga (`canon/subjects/harrow-pit.md`).

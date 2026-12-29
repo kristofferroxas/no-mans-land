@@ -19,6 +19,9 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **J. Keel**: he/him; stout, civil, a cold; buys boilers for "the Office, at the *Punctual*" → `canon/subjects/coldwater.md`
 - **Dobbs**: he/him; old river postman; carries Keel's letters → `canon/subjects/tolleys-reach.md`
 - **Tolley**: she/her; old, small, a hatchet; keeps the ferry → `canon/subjects/tolleys-reach.md`
+- **Dr. Varga**: he/him; about sixty, Veshkan field surgeon, freed from the pit → `canon/subjects/harrow-pit.md`
+- **Mr. Stannard**: he/him; owns the pit → `canon/subjects/harrow-pit.md`
+- **Big Norris**: he/him; huge; guard at the pit → `canon/subjects/harrow-pit.md`
 - **Jem**: he/him; big, young, broken nose; lifts for Toby → `canon/subjects/low-halt.md`
 - **Sandy**: he/him; Rudge's old gunner, small and sharp, steals; works for Toby → `canon/subjects/low-halt.md`
 - **Colin**: he/him; the third man from the barge, sent home → `canon/subjects/tolleys-reach.md`

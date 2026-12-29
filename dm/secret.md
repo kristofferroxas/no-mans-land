@@ -73,7 +73,10 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 - **16 November, dusk, Tolley's Reach**: a good river boat with four men goes by below the ferry and does not stop. Tolley notes a harpoon line in it, and says so if asked or when she next sends word.
 - **17 November, first light**: the thieves' barge is gone from the landing and is lying half a mile downriver, at a bend with alders on both banks, tied up in plain sight with nobody aboard. Tolley's word reaches Low Halt by mid-morning. (A barge that drifted would not have tied itself up.) If he goes, read `dm/villain/turns.md`, turn 14, "The move", first. If the barge is moved before the small hours of the 17th, this does not happen; tell the villain agent.
 
-- **The forged letter**: Dobbs left at ten on the 14th, paid 2 gp, told to stick to the truth, so he rolls straight. It arrives **about noon on 16 November**. Then roll, hidden: (1) her Investigation 1d20+5 against 16, the seal passes; (2) her Insight 1d20+5 against Dobbs's 1d20+0, tie to Dobbs. He has disadvantage for an outright lie, rolls straight with true words to say or if well paid and told only to deliver it; another carrier gives her +2. The letter does not mention an earlier one. Count what she wins and use that branch of `dm/villain/turns.md`, turn 12, "The test". He learns of it only by what follows.
+- **17 November, late afternoon, Tolley's Reach** (Tolley's word reaches Low Halt that evening or early on the 18th): a pleasant young woman on a mule, with a pistol, paying in new exact coin, crosses going north and asks whether the old postman stopped there on the 14th and who spoke to him. Tolley tells her nothing. She crosses back south on the 19th. Her mule's small shod prints match any found outside Low Halt on the 10th. Nan would know her from a fair description: Linnet Farrow, and whose guard she is. AC 13, HP 16, +4, 1d8+2; rides off sooner than fight, mule 40 ft.
+- Asked whether it is over, Sabeth Crole says, "No. It only isn't me."
+- If somebody else fetches the barge from the bend, nothing happens to them.
+- **The forged letter**: rolled by the villain agent in turn 15. He learns of it only by what follows.
 
 ## The mark, if he asks about it
 
@@ -87,4 +90,4 @@ It is a maker's mark, not a secret one: a firm that sells openly to both armies.
 - **She answers** truthfully: name and trade; how she found him (a boxer short of money goes back to a ring); that she followed the cart; his left foot; the letter, which she wrote and has not sent, and says so before she is accused. **She refuses** who asked, where she came from, and the other nineteen; pain does not change it.
 - **For the coat and a warm place**: her word not to run before a day he names. If nobody asks for it, she does not mention that she has not given it. **For her freedom, coat and case**: a written promise never to take this job from anyone. She keeps her word. She will not work or fight for him, and says that somebody else will take the job.
 - (Over: she signed on 15 November and has her case.) Asked, she says that on the 18th at a minute to midnight she will leave, whether or not he is back, and that she would like her case.
-- More: `dm/villain/turns.md`, turns 6 to 14, for the villain's agent.
+- More: `dm/villain/turns.md`, turns 6 to 15, for the villain's agent.

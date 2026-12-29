@@ -771,3 +771,58 @@ A day after turn 13. **Quillon reads Pym's report of the 12th today**, as turn 4
 - **16 November**, evening, Tolley's Reach (replaces the earlier wording): a good river boat with four men goes by below the ferry about dusk, and does not stop. Tolley notes that it carries a harpoon line.
 - **17 November**, first light: the barge is gone from Tolley's landing. It is lying half a mile down, at the bend with the alders, tied up in plain sight with nobody aboard. Tolley sends word, and it is at Low Halt by mid-morning.
 - **15 November** (the tinker) is used.
+
+## Turn 15: 16 November, six in the evening, to 20 November
+
+A day after turn 14. **Quillon has learned nothing new** since the report of the 12th. The forged letter came to Cray Landing at noon today.
+
+**Rolls**
+
+- The hand (Pym's Investigation against 16): 1d20+5 = 2+5 = **7**, fails. She takes it for Keel's writing.
+- The man (Pym's Insight against Dobbs's Deception, both straight): 1d20+5 = 8+5 = **13**, against 1d20+0 = **2**. She wins.
+- **One of the two: she doubts it.** The branch in turn 12 is followed as written. The eye's roll on the 17th belongs to the other branch and is not needed.
+- Stannard sells coal to the Office (11 or more): 1d20 = **7**, no. He sells to the Veshkan depots. (Days for his news to reach Pym, 1d4+1 = 2, set aside: there is no road for it.)
+
+**What Pym thinks**
+
+- Asked if anybody had stopped him, Dobbs told her again that the river was cold, and went red to the ears. She gave him soup and paid him. She has no doubt that somebody spoke to him on the way.
+- The hand and the seal are Keel's, so she does not think of forgery. She thinks that **Keel is frightened, or has been bought**, and is telling her what somebody wants her to hear.
+- So she acts on neither story. The two carbines stay, the steam stays up, the *Punctual* stays at the stage, and the third week is paid on time. Strake keeps his orders.
+- **Linnet Farrow leaves for Coldwater this afternoon**, to look Keel in the face. She crosses at Tolley's Reach late on the 17th, is with Keel on the 18th, and is back at Cray Landing on the 20th with the truth: two honest letters were sent, neither was this one.
+- On the 17th the towpath eye and the tinker come in. Pym believes them: he went south, by barge, with a boiler, and has the Anvil with him. The report that leaves that night says so, with a note that one letter from Coldwater cannot be relied on. Quillon has it about the 20th.
+- **From the 20th she knows** that he forged it, and that he has had Keel's two letters since the 14th. She then does what the third branch of turn 12 says.
+
+**Crole**
+
+- She has signed, for life. **She is out of it**, and is struck off as leader of tier 2. She keeps it whoever asks and whatever they offer, and she tells nobody what she knows of his wall, his people or his foot.
+- She will send the Weir one line, "No. S.C.", from the first landing she comes to after the 18th. She has not yet. It gets there about the 23rd, after Quillon's limit has run out.
+- What she did at the pit was on her own account, to put number eleven right. It is not a change of side. The Weir does not know of it.
+- She would warn him of nothing that she learned at the Weir. She might say, if he asked whether it was over, "No. It only isn't me."
+
+**Tier 2, without her**
+
+- On 22 November the contract goes to the three hunters by themselves (AC 14, HP 22, +4, 1d10+2 rifle). They choose the eldest to speak for them. They scout a full day, choose the ground and shoot from two sides. They have no hook-line and do not know about the foot. Their one counter is the clap of air, as in turn 14.
+- Not near Low Halt before **27 November**.
+
+**Lot four and the barge**
+
+- Strake goes by the Reach at dusk tonight, hears Colin in the drinking shed, and moves the barge in the small hours, as in turn 14. **He does not know that Toby is a day away to the north-east.**
+- Tolley's message therefore reaches Low Halt while Toby is out. If **others** come for the barge without him, Strake keeps his men in the reeds, lets them take it, and follows at a distance to see where it is put. His contract is for one man. He is annoyed about the barge.
+- If Toby comes, on any day up to the 19th, it goes as in turn 14.
+
+**The pit**
+
+- Not hers. Stannard and his men can say: a man in a blue humming suit, and the name Toby. It goes to the green side first. It gets to the river, and to anybody who takes Pym's coin, no sooner than 21 November.
+
+**Unchanged**
+
+- The three chained at Low Halt know nothing that matters to her. The masts, the coal and the Reveille stand.
+- **Halvard Oke** moves by his own roll.
+
+**Next turn**: 18 to 20 November, or when he goes to the Reach, stops Farrow, or sets out for Cray Landing.
+
+**Surface, usable now**
+
+- **16 November**, dusk, Tolley's Reach, and **17 November**, first light (the barge at the bend) stand as they were.
+- **17 November**, late afternoon, Tolley's Reach: a young woman on a mule crosses going north, and pays in new coin, exactly right. She asks Tolley, pleasantly, whether the old postman stopped here on the night of the 14th, and who spoke to him. Tolley tells her nothing and sends word. She crosses back going south on the 19th.
+  - What he could notice: the mule's small shod hoofprints, which match those left outside Low Halt on the 10th. Nan would know her from a fair description, and would know whose guard she is.

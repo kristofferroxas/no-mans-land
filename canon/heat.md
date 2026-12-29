@@ -15,7 +15,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | Who (pronouns) | Why | Strength | What they know, and how | Heat | Last seen |
 |---|---|---|---|---|---|
 | Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Nan Cutlow, 5 November, the third lot |
-| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog | 1 | 3 November, going up the river from the bridge, the wrong way |
+| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog | 0 | 3 November, going up the river from the bridge, the wrong way |
 
 **The bounty, as anyone in the strip may have heard it**: far more alive than dead, and the suit undamaged. The money is real, paid exactly, on the day, at a river landing. Nobody who has taken the job can say who the client is.
 
@@ -46,6 +46,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 12 November | Two of the ferry house four (the gunner is at Tolley's again since the 15th), and Tolley | The suit, Mabel, Maud | Anyone | At large |
 | 13 November | Three river thieves (one over the wall, two left tied), a young oarsman, and J. Keel | The suit, Mabel and Maud at Coldwater; Keel does not know that his letter was stopped or that they left | Keel, and through him the *Punctual* | At Coldwater |
 | 14 November | Dobbs, the postman | Toby, the forged letter, and where they all are | The *Punctual* | Gone south with it, 14 November, paid 2 gp |
+| 16 November | Stannard, Big Norris and about seven guards at Harrow Pit | A man in a blue humming suit; the name Toby, shouted by Sandy; Sandy himself | The green side, and anyone who buys coal | At large |
 | 15 November | One river man, wet through, up the towpath; and Colin, sent home with two silver | Toby, Mabel, Maud and the barge at Tolley's Reach | Anyone upriver; Colin's wife | At large |
 | 12 November | Three bounty men from the Pig Market | Low Halt inside the wall, his room | Nobody yet | On the chain |
 

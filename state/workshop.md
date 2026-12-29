@@ -26,5 +26,6 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Ram boots**: kick much harder, leap without a spell. Medium, two days, DC 14. Since 14 November they need only spring steel and copper pipe, on the pattern of Mabel's hip.
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
 - Mend the left shoulder gun.
-- **The tripod**, drawn for Sabeth Crole, 15 November (rolled 27): a slow screw, a spirit level, a sheepskin cradle, a long back leg for shooting off a slope. Small. No price named.
+- **The tripod**, drawn for Sabeth Crole, 15 November (rolled 27): a slow screw, a spirit level, a sheepskin cradle, a long back leg for shooting off a slope. Small. Ten gold, paid. To be made.
 - **The coil rifle**, drawn for her, 15 November: coils down the barrel and the big one in the butt, no powder, no flash, no smoke. It winds for an hour, below hearing, for one shot. Great: a week or more, with parts not in hand. It would suit one person in the world.
+- **The stopping slug**, for that rifle: a hollow bullet that carries a charge and locks every muscle. Rolled 12 against 17: right idea, kills about one in four. Ask Varga how much a heart will stand.

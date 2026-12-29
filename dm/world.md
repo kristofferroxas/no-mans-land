@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | Under canvas at the bridge, marked MINED | 4 |
 | Sprague's camp | Leaderless; three who ran and five hurt; Marn has left them | 4 |
-| Halvard Oke | Has picked up talk of a trail again | 14 |
+| Halvard Oke | No trail; the talk has gone cold | 15 |
 
 ## Turns
 
@@ -88,3 +88,8 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 - **Halvard**: 1d20+3 = 9, holds (heat 1). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
 - 15 November, half past seven: no turn run at this update, since only an hour and a half had passed. **Tell the villain agent at turn 15** that Sabeth Crole has signed and is free to leave on the 16th.
+
+### Turn 15: 16 November, six in the evening
+
+- **Halvard**: 1d20+3 = 4, loses ground (heat 1 to 0). *Not learned.*
+- Other surface news waits in the DM's sealed notes until it reaches him.

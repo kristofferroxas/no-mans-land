@@ -18,6 +18,8 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 12 November | Tolley, for the winding engine | 15 gp | | 21 gp |
 | 14 November | Dobbs, to carry a letter | | 2 gp | 19 gp |
 | 15 November | Colin, for his trouble | | 2 sp | 18 gp 8 sp |
+| 15 November | Sabeth Crole, for the tripod | 10 gp | | 28 gp 8 sp |
+| 16 November | Jem and Sandy, Friday's wages | | 6 sp | 28 gp 2 sp |
 
 ## Debts in coin
 
