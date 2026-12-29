@@ -17,3 +17,4 @@ One row per fight, oldest first, added at each update. The DM checks the last ro
 | 10 November, late | The lane behind the Pig Market | Three cart thieves | Magic Missile dropped the driver; Osk shot one; the third was caught wearing the left gauntlet | The driver | one in the ditch, one knocked out | The suit back; a cracked wheel |
 | 10 November, late | The same lane | Six with the bill | Down to 1 HP; Osk, Hob, Perce and Maud beside him; four laid out, two ran | none | six | His name is out |
 | 11 November, dusk | The rise and the gully by the last mile post | Sabeth Crole | He struck first; the hook, the line, the case; she gave up on 3 HP | none | none | Prisoner, coat, case, knife |
+| 12 November, four in the morning | Low Halt, his window and the platform | Four bounty men with sleeping smoke | He had moved his bed; the tin went back out; bare fists and a kicked ladder; Osk | One, by Osk | three, chained | Carbine, 6 rounds, three tins, a handcart |

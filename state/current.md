@@ -4,19 +4,22 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-11 November, year nine of the war, **about twenty past five, dark**. **A gully a mile up the road from Low Halt**, below the rise by the last mile post. Toby has just run down **Sabeth Crole**, a finder who had been asked to take him and had not said yes or no. She has given up, sitting against the rock on 3 hit points, unarmed, and has asked for her coat. Osk is there, unhurt, with her knife in his belt.
+12 November, year nine of the war, **eight in the morning**, frost and sun. **Low Halt**, in the tunnel between the pump and the coal, where Toby has laid breakfast on two crates because the table is by a window. **Maud** has walked over to see the charger. Her last words were about the sunrise and the tablecloth; his were "It's by a window." **He has not said who is coming to the barn**, nine miles off.
 
-Toby holds **her coat (pockets not searched)** and **her case (shut, two brass catches, long, flat, heavy)**. A cut hook-line lies about. **He has not answered her or decided what to do with her.**
+Three men who tried to smoke him out at four this morning are on the long chain a few feet away. **Sabeth Crole** is in the lamp room, on her word, and waiting for an answer to her offer. Pim, Osk, Hob, Nan, Marn, Ilka, Addy and Teague are about.
 
 ## In hand
 
-**Level 5. HP 21/38.** AC 17, suit on, Guardian. Hit Dice 5/5. Spell slots: 1st 3/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: none. Overrun 1/2. Shoulder guns: 13 cartridges. Purse 7 gp.
+**Level 5. HP 38/38, everything back.** Hit Dice 5/5. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. AC 17 in the suit (on its stand in his room). Shoulder guns: 13 cartridges. Purse 7 gp.
 
-On the bench: the charger's order drum, pin fitted, **ready for its roll tomorrow morning** (DC 14). In the engine shed: the hip rams and the bag's Duchess parts.
+**The order drum is finished**, wrapped in a cloth: come, stand, follow, charge, by his voice, as a bonus action in a fight.
+
+Held, and Sabeth Crole's: her case (**not opened**), her purse (26 gp), her notebook and her letter. Held, from last night: a carbine with 6 rounds, three smoke tins, a handcart, rope, a sack.
 
 ## Next, in Toby's mind
 
-- Maud comes to Low Halt for breakfast on the 12th, then to Mr. Brock's barn to see the charger.
+- To Mr. Brock's barn today with Maud, for the charger.
+- What to do with Sabeth Crole. He would like her for an ally.
 - Fifty gold for the boiler, at Coldwater, before the 17th.
 - The Duchess: boiler, spine plate, governor for Marn.
 - The ferry at Tolley's Reach: 15 gold, and four men in the ferry house.
@@ -25,8 +28,9 @@ On the bench: the charger's order drum, pin fitted, **ready for its roll tomorro
 
 ## Due
 
-- **12 November (tomorrow)**: Maud, in the morning; the charger, for Mr. Brock.
+- **12 November (today)**: the charger, for Mr. Brock.
 - **17 November**: 50 gold down at Coldwater, before this day, or Maud's boiler goes to the other buyer (two days upriver).
+- **18 November, a minute to midnight**: Sabeth Crole's word runs out.
 - **15 November**: the paymaster is next due at Cray Landing, by Nan's reckoning. He would rather do honest jobs.
 
 ## Read first

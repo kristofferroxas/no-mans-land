@@ -22,6 +22,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 (What others have promised or owe him.)
 
+- *11 November; from Sabeth Crole, her word.* Until **18 November, 11:59 at night**: not to run, not to hurt anybody inside the wall, not to send word out. In return: somewhere warm and her hands free.
 - *9 November; from Pim.* The engine shed, the hoist, Marn's keep and time to rebuild the Duchess, who will guard Low Halt and is Pim's on Sundays.
 - *5 November; from Pim.* If Halvard comes, nobody at Low Halt touches him unless Toby is on the floor. Then they will.
 

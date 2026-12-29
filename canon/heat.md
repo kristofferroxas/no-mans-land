@@ -39,6 +39,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 10 and 11 November | Sabeth Crole | How he fights, his name, Low Halt; that he hurt the wrong person | Whoever asked her | His prisoner |
 | 10 November | Three hundred people at the Pig Market | A boxer called the Gravedigger, who drew with the Anvil | Everyone | At large |
 | 10 November | About forty in the lane behind it, and those of the six who ran or came round, and two cart thieves | That the Gravedigger is Toby Wrenn; the suit; the road he went home by | Everyone, and anyone holding a bill | At large; the story is spreading |
+| 12 November | Three bounty men from the Pig Market | Low Halt inside the wall, his room | Nobody yet | On the chain |
 
 ## Names he goes by
 

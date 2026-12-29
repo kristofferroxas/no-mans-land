@@ -6,6 +6,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - A small station at the end of a single-track line, its platform walled with railway sleepers with firing slots. One "barrel" is a length of pipe. The shock-gun is mounted on the wall; one sleeper is splintered. (History: 9-11-04)
 - Holding it: Pim, Osk, old Tamsin (nearly blind), Toby and Hob. Also there: Ilka and Addy, unchained, by the stove; Teague, loose and undecided; Marn; Nan Cutlow, Perce and one more (hers); Wen and two bricklayers (Sprague's). (History: 9-11-09)
+- On the long chain in the tunnel: three bounty men, one with a bad knee. (History: 9-11-12)
 - Defences: the shock-gun on the wall, the swivel gun over the road gate with Wen on it, the wire pistol reset at the gate. (History: 9-11-11)
 - In the engine shed, now cleared by Marn and given over to the rebuilding: the Duchess's two hip rams, one sound and one not. (History: 9-11-09)
 - The swivel gun is on the wall with the shock-gun, which can be swung to face the railway or the road. A pistol and a bell are on a wire at the gate. (History: 9-11-07)
@@ -57,3 +58,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-11 (11 November, year nine)
 
 - He paid Pim her forty, a day early, in four neat piles. She moved the guns about, expecting company. Ilka found the apple core on the mile post.
+
+### 9-11-12 (12 November, year nine)
+
+- At four in the morning four men from the Pig Market dropped a tin of sleeping smoke where his bed had been at ten. He had moved the bed under the window. He threw the tin back, went after them in his nightshirt, and Osk shot the one who would not stop. Three are on the long chain in the tunnel; one had been in the lane.

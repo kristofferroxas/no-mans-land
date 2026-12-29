@@ -397,3 +397,47 @@ Half an hour after the decision above. **Quillon still has learned nothing new**
 
 - **13 November**: it is all over the Pig Market that the Gravedigger is Toby Wrenn, the man on the bill. A carter has taken the story down to the river with his load. (Reaches him from anyone who comes to Low Halt from the market.)
 - **14 November**: at Coldwater, two hired men with carbines are sitting in Maud's yard beside the boiler. They are civil, and say that it is only until the 17th. (He sees it if he is there. Otherwise a boat brings it down two days later.)
+
+## Turn 7: 12 November, eight in the morning, to 16 November
+
+Fifteen hours after turn 6. **Almost nothing moves.** Quillon has learned nothing new. Pym has learned nothing new either: Stubb is due at noon and Farrow after dark. The four with the smoke tins were chancers off the Pig Market, not hers, and none of them got home to tell it.
+
+**Rolls** (11 or more is yes)
+
+- A paid eye is on the road to the barn today: 1d20 = **14**, yes. Days for his news to reach Cray Landing, 1d4+1: 3+1 = **4**, so 16 November.
+- The Pig Market notices that the four have not come back: 1d20 = **18**, yes, by the 13th.
+
+**Crole, on her word**
+
+- She has given it until a minute to midnight on 18 November: she will not run, hurt anyone inside the wall, or send word out. **She keeps it to the letter**, and so the slip rolled in turn 6 is off until then.
+- The blade is still in her left boot. She has not been searched and has not been asked. If asked, she hands it over.
+- What she told him about sitting next to what he is short of was her own plan. She named no other hunter because she knows of none. It happens to fit Keel's men at Coldwater, and **she does not know that**.
+- She listens. By the 18th she will know the wall, the guns and the watches by eye. If she is let go with nothing written, that goes with her. If she writes the promise, it stays with her.
+- Quillon's limit of 22 November for her answer stands. If she walks free at midnight on the 18th and wants the job, she can be back with the three hunters no sooner than **28 November**. This replaces the 25th in turn 6.
+
+**The paid eye on the barn road**
+
+- A tinker with a pack, resting at one of the empty farms. He takes Pym's coin for news. No fighter (AC 10, HP 5).
+- He sees Toby and a broad woman go by, whether he is in the suit or not, and what they bring back with them. He knows the bill. He hears nothing unless they talk within reach of him.
+- **What gives him away, fairly**: Perception 13. His kettle is cold, he has no mending to do at an empty farm, and he looks at them too carefully. If spoken to he is frightened and admits that a man at the river pays for news. He does not know for whom.
+- If he is not stopped, Pym knows on the 16th that Toby has a cavalry engine and a boilermaker for a friend. That is too late to help lot four.
+
+**The Pig Market**
+
+- Four went and none came back, after six went and lost. The small fry lose their taste for it. **No more chancers from there before 16 November**, unless he goes back and is seen hurt.
+- The beer-seller still goes to the river for the 15th, with this added.
+
+**Unchanged**
+
+- Cray Landing tonight, contract no. 4, the carter on the 13th, and Strake beside the Pig Market road from the 16th, as in turn 6.
+- Keel's two men in Maud's yard from the 14th. Maud's being away makes no difference: Keel keeps to the bargain and touches nothing of hers.
+- The Tin Chapel tonight. The roll for Bea stays owing for the next turn.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: 15 November, or at once if he goes to Coldwater, Cray Landing or the Pig Market, or settles with Crole.
+
+**Surface, usable now**
+
+- **12 November**, on the road to the barn: a tinker with a pack is sitting at one of the empty farms beside a cold kettle, and watches them go by (Perception 13 to think it odd).
+- **13 November**: the talk at the Pig Market now has a second half. Four men went after him in the night and none has come home. Nobody there is keen to be next.
+- The events of 12 November (Cray Landing) and 14 November (Coldwater) stand as they were.
