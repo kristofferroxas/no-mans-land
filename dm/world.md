@@ -121,3 +121,4 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 - **Sprague's camp**: the night roll was a 3; four of them, drawn by a day of noise and a fire. *He learns of it at once.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
 - 20 November, six in the morning: the four were taken alive. No new turn run.
+- 20 November, night: no turn run. **Tell the villain agent at turn 19** how the charcoal burner came out, and that he saw the parts at the bridge and not at Low Halt.

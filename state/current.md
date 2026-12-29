@@ -4,9 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-20 November, year nine of the war, a Wednesday, **about nine in the evening**, clear, no moon yet. **Low Halt, at the gate.** Toby is home with **every piece of the Duchess, four tons of coal, seven goats and two kids, and seven more people**: Gedge, Dunny, Miller, the boy, Corrie (asleep on the coal; 8 HP) and two who can walk. Nobody is chasing them. Everything went on two sledges and the cart.
+20 November, year nine of the war, a Wednesday, **about half past ten at night**, clear stars, freezing hard. **Two miles east of the rise, at a turf hut beside a smoking charcoal kiln, in a stand of dead trees.** Toby (in the suit) and Osk have followed one man's snowshoe prints here from the rise; he is not tall, limps, and rested twice, and no prints lead away. A terrier has heard them and is barking. The light in the hut has just gone out, and somebody has gone out by the back, in his socks, toward the river. The snowshoes are at the front, wet, beside a hand sledge half packed for a journey. **It is Toby's move.** (What he finds out: `dm/secret.md`, "Due in play".)
 
-On the rise, half a mile out, Toby and Osk saw **snowshoe prints**, one person's, on top of yesterday's ruts, up to where a man can look down on the station, and back again. They have told nobody yet. Pim has word from Tolley: the young woman on the mule crossed south at noon yesterday, tired and polite, asked nothing, and looked at the ice. Pim is at the gate with the book and is waiting for Toby to account for the goats.
+Home tonight with every piece of the Duchess, four tons of coal, seven goats and two kids, and seven more people. They eat when they have worked, by Pim's rule. **Pim knows about the prints**, has shut the gate, and put Sandy and Nan on the wall. Marn is getting the pieces into the shed. Maud has been told that he likes her very much, and is to talk to him later.
 
 At Low Halt: everybody, with Pim, Walt, Sandy, Nan, Teague, Dr. Varga, and Sabeth Crole. The barge is chained at Tolley's, with Strake's eleven gold on the bow, which Toby has not said he wants.
 
@@ -25,11 +25,10 @@ Left in his room, and Sabeth Crole's: her purse (16 gp), her notebook and her le
 - **First: the Duchess walking, at the base. Second: a regular food supply.** (Said to everybody, 20 November.)
 - The Duchess: every piece is in hand; she wants work, and tons of coal to run (four tons are on the wagon).
 - The tripod (paid for) and the coil rifle for Sabeth Crole, and what favour to ask her.
-- Whose snowshoes those were, on the rise.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - Tessaly Weir, the city at the head of the river that makes boilers and cartridges for both sides.
 - Twenty gold more, and the boiler is paid for (200).
-- For food: the goats give milk; also three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
+- For food: a garden against the south wall of the boiler house, under glass, warmed by waste steam (Corrie was a head gardener); goats' milk; three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
 - Ram boots: they can be made without the Duchess's rams now.
 - The *Punctual*, at Cray Landing: the people who buy the boilers are the people who want him.
 - Sabeth Crole: she is to be a friend, by his not hurrying it. (His plan; he has told nobody.)

@@ -89,3 +89,5 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-20 (20 November, year nine)
 
 - Home at nine in the evening with the Duchess in pieces. One person's snowshoe prints went up the rise that looks down on the station, and back. Tolley's word: the young woman on the mule crossed south at noon on the 19th.
+- Toby made a joke about shooting the new people, in the suit, and one of them went over the wall. Pim took all seven in: they eat when they have worked. **Corrie** was head gardener at a big house, and says that a bed against the south wall of the boiler house, with waste steam piped under it and glass on top, would grow lettuce at Christmas.
+- He told Pim about the prints. He told Maud that he liked her very much, and her voice.

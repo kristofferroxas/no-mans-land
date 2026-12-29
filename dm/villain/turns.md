@@ -991,6 +991,7 @@ A day and a half after turn 17. Nothing of Quillon's is near the broken bridge t
 - **What gives him away, fairly**: a lookout at Low Halt on the afternoon of the 20th sees him on Perception 14, a man on his own on the rise, on snowshoes. Afterwards there are snowshoe prints on top of the cart ruts, up to the rise and back.
 - He gets to Cray Landing on the 24th and finds the *Punctual* gone. He waits, because he is owed. **On the 25th he sells it to the three hunters.** Then they know that the walker has legs, and which road he uses.
 - If he is stopped or bought, they know only what Quillon's list tells them.
+- **Note, 20 November, half past nine at night**: he is **Eddin Crabbe**, he/him, human, 60s, and he is at home, at his kiln in the dead wood two miles east of the rise. Toby and Osk are on his prints. **Nothing of what he saw has left the hut.** He means to start for the river at first light on the 21st. If he is stopped, bought or frightened off tonight, the news of the walker's legs and of the road does not reach the hunters on the 25th. If he gets away from them in the dark, he goes straight for the river, and the 24th and 25th stand.
 
 **The coal**
 

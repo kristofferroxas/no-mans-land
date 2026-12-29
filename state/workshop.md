@@ -22,6 +22,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 ## Wanted
 
+- **The steam bed**, a garden (Corrie's idea, 20 November): a pipe of waste steam under a bed at the south wall of the boiler house, and glass. Not rolled for yet.
 - Maud's roundabout: twenty-four horses, three abreast. (Great. Drawn, 13 November.)
 - **Ram boots**: kick much harder, leap without a spell. Medium, two days, DC 14. Since 14 November they need only spring steel and copper pipe, on the pattern of Mabel's hip.
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
