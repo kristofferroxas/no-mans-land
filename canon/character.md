@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 5. Last milestone: the mudlongs at the broken bridge, 8 November (took effect after the night's sleep). Before that: 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 5, and **6 from his next night's sleep** (earned 18 November: Harrow Pit, the trap at the bend, and the river cat). At 6: HP 45, Hit Dice 6d8, a third replicated item at once and one more plan (Kris picks it), Magic Item Tinker. Before that: 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 
@@ -36,7 +36,7 @@ Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7,
 | Jab (bonus action, Guardian) | +7 | 1d8 thunder | 5 ft | House rule: the second gauntlet |
 | Stop-kick (bonus action) | +7 | 1d2 bludgeoning | 5 ft | House rule. Knee: speed halved until his next turn. Chest: pushed 5 ft. Up to Large |
 | Lightning launcher (Infiltrator) | +7 | 1d6+4 lightning, and 1d6 more once a turn | 90/300 ft | Replaces the gauntlets in that model |
-| Shoulder guns | +7 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or in the action: one shot in place of each of his two attacks, or four shots with the whole action. Belt-fed, no reloading; 9 cartridges |
+| Shoulder guns | +7 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or in the action: one shot in place of each of his two attacks, or four shots with the whole action. Belt-fed, no reloading; 8 cartridges |
 
 ## Features and resources
 
@@ -81,3 +81,4 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 - 11 November: a knife in the left elbow joint, and under the arm, in the same place as the sabre.
 - 12 November: a carbine ball through the hip, and through the nightshirt.
 - 13 November: the roundabout, drawn on the back of the suit's drawings, which he carries in the back plate with his orders.
+- 18 November: a hatchet nick at the hip, and teeth marks from hip to armpit, from the river cat. That is the third thing to have had him in its mouth.

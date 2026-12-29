@@ -906,3 +906,64 @@ Their river boat is under the alders on the far bank. A light line runs to it un
 - **The barge at the bend** stays as Tolley's lad described it until dusk on the 19th. After that it is still there, still tied, with nobody near it.
 - **The young woman on the mule** (the evening of the 17th or early on the 18th, and the 19th) stands as it was.
 - **18 November**, morning, if anybody asks along the river: the woman who keeps the bargemen's drinking shed below the bend has sold hot food for four on the 16th to four men, and on the 17th to one man by himself, and he carried it back **up** the towpath. Nobody lives up there.
+
+## Turn 17: 18 November, eleven in the morning, to 23 November
+
+Sixteen hours after turn 16. **Lot four has failed.** Neither Quillon nor Pym knows it. The shooting was heard for miles, but nobody of theirs was near enough to say what it was. That is the end of tier 1.
+
+**Rolls** (11 or more is yes)
+
+- Farrow makes something of the bend when she passes on the 19th: 1d20 = **4**, no. It has snowed, and a boat is gone, and she is in a hurry.
+- Farrow and Strake meet on the towpath, she coming south and he going north: 1d20 = **13**, yes, on the evening of the 18th or early on the 19th.
+- Stubb is at the broken bridge after brass: 1d20 = **8**, no. (His day, 1d3 = 3, not needed.) If Toby goes for the Duchess, **nobody of Pym's is there**.
+- The woman at the drinking shed tells a paid ear: 1d20 = **10**, no.
+
+**Strake, after his bargain**
+
+- He keeps it. He goes up to his sister and does not go down to Cray Landing.
+- When Farrow meets him he tells her what the trade owes her, and stops there: lot four is finished, his three are dead, the contract and the counters are in Wrenn's hands, and he has given his word and is out. **He does not say** what Toby can do, who was with him, that they fetched him out for food, or that Toby knew the mark on the cartridges. She asks. He says, "He played fair by me."
+- She is too good at her work not to see the rest: Toby let him go, and knew enough to have the paper off him first.
+
+**What Strake knows, if asked today** (all of it true, and he does not mind telling it)
+
+- Hired after dark on the 12th at Cray Landing, on a barge with steam up called the *Punctual*, by a small cheerful halfling lady. Her people call her Madam. She wrote the contract herself and read it over to him twice. She writes everything in one book.
+- She does not know why he is wanted, or says so. She told Strake, "I only do the sums."
+- Four guards of her own, and two hired carbines. One of the four is the young woman on the mule, Linnet. She brought him the order to go to the ferry on the 14th, and he saw her ride north past the bend last night.
+- He was told about the jump, and that it came from an old man with a barrow who had watched the station.
+- She pays out until the 21st, and then goes down the river. With ice coming she may not wait so long.
+- The kit and the cartridges came out of a crate on the boat, all new. He never saw where the crate was from.
+- What comes after him: "Somebody better. She was sorry for me about it."
+- He does not know the name of the city, the client, Keel, or Crole.
+
+**What follows at Cray Landing**
+
+- Farrow is with Keel today. He swears to two letters, and to neither saying north. She starts back this evening, and is at Cray Landing on the **20th**, as before.
+- That day Pym has it all at once: the forgery, Keel's two letters lost, lot four lost, contract no. 4 in his hands. **She is sure now that he will come for the boat**, and takes the third branch of turn 12, with what she has.
+- She does not cancel the payday. It ends on the 21st, to the letter. The river is making ice at the edges, and she will not be frozen in: **the *Punctual* leaves at noon on 22 November**, whatever has or has not happened, and is off the strip until the first week of December.
+
+**THE *PUNCTUAL*, 20 November after dark to noon on the 22nd** (if he comes)
+
+- *Before that*, until the 20th: four guards less Farrow, two carbines on the stage, steam up, one line ashore, the ledger in Pym's cabin and the coin in the strongbox under her desk, about 600 gp.
+- *From the night of the 20th*: the carbines are paid off on the stage in front of everybody, buy drinks, say that the Office is packing up, and come back aboard over the far side after dark. The boat looks asleep. The ledger and all but 40 gp are in the ferryman's loft on the far bank, with one guard.
+- *Aboard*: Pym, three guards (Farrow and two others: AC 13, HP 16, +4, 1d8+2, pistols), two carbines (AC 12, HP 11, +3, 1d6+1, 80 ft). Two are on the cabin roof under a tarpaulin with snow on it, two are below, and the last watches the plank.
+- *What they do*: let him come aboard, cut the one line, and take the boat out into mid-river with him on it. Then they hold him off with pistols from behind the wheelhouse until he is tired, and offer terms. Pym does the talking. They keep off from him, more than thirty feet if they can.
+- *What gives it away, fairly*: Perception 15 for the heat over a funnel with no smoke; Perception 13 for snow on the tarpaulin and none on the roof round it; six plates washed; one line ashore; a keel mark in the ice of the far bank and one lamp in a loft where there ought to be none.
+- *If it goes badly*: Pym (AC 13, HP 27, +5, 1d8+3) runs early, by the skiff, to the loft. The ledger goes in the stove there if anybody is on the ladder. That takes one full round, and can be stopped.
+
+**Quillon**
+
+- Pym's report leaves on the 20th and is at the Weir about the **23rd**, on the same boat as nothing from Crole. Quillon learns that lot four has failed, and that he forges, has let one man go and keeps what he takes off the rest.
+- The contract went to the three hunters on the 22nd. The report does not catch them before they start, so they come with the one counter that they have. **Not near Low Halt before 27 November.**
+
+**Unchanged**
+
+- Crole is out of it. The masts, the coal and the Reveille stand.
+- **Halvard Oke** moves by his own roll.
+
+**Next turn**: 20 or 21 November, or when he sets out for Cray Landing or stops Farrow.
+
+**Surface, usable now**
+
+- **19 November**, about noon, Tolley's Reach: the young woman on the mule crosses back, going south. She is tired and polite, asks nothing this time, and looks at the ice.
+- **21 November**: a bargeman stopping at Tolley's says that the pay-boat at Cray Landing is packing up. She has let her two extra men go, and they stood drinks for the whole landing and told everybody so. She sails at noon on the 22nd, before the ice. (At Low Halt by that evening.)
+  - What he could notice from the telling alone: two men who were let go are being very loud about it. The bargeman, if asked, did not see either of them leave.

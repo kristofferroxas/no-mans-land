@@ -29,3 +29,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **16 November**: Harrow Pit, and Dr. Varga (`canon/subjects/harrow-pit.md`).
 - **17 November**: the slug that listens; home; the barge has moved (`canon/subjects/tolleys-reach.md`).
 - **18 November, morning**: the trap at the bend (`canon/subjects/tolleys-reach.md`).
+- **18 November, eleven**: the river cat, and the mark on the cartridges (`canon/subjects/tolleys-reach.md`).

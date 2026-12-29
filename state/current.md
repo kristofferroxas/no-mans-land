@@ -4,13 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-18 November, year nine of the war, a Monday, **about ten in the morning**, clear and bitterly cold. **The bend with the alders, half a mile below Tolley's.** The barge was bait. Toby, Osk, Sandy and Mabel came down the hill instead of the towpath. Three of the four who lay in wait are dead. The fourth, **Abel Strake**, is sitting in the snow with his hands up, 7 of 22 hit points, unarmed, with Mabel's hoof a foot from his nose. He has given his name and is not angry. He has not been searched or questioned. The barge is untouched, tied at both ends. Their boat is under the alders on the far bank, on a light line that runs across under the water. **Toby has not said what he does with him.**
+18 November, year nine of the war, a Monday, **about eleven in the morning**, clear and bitterly cold. **The bend with the alders, half a mile below Tolley's.** The trap is sprung, and three of the four are dead. Abel Strake bargained: a river cat for his freedom, and he means to go upriver to his sister, who keeps a net. The cat is on the bank, sixteen foot, 450 pounds dressed, three weeks' food for twenty; it wants smoking by tonight. Mabel went into the river to her neck and came out with one coal lit; she is running.
+
+Strake has laid out on the bow of the barge contract no. 4, four white counters with one notch, 11 gold, and new cartridges. **On the cartridges is the mark from Mabel's firebox: three short strokes and a bar.** "That's what they give us." He has asked Toby "What?" **Toby has not answered**, nor asked him who hired him, nor said goodbye.
 
 At Low Halt: Maud, Marn, Pim, Walt, Hob, Jem, Teague, Ilka, Dr. Varga, and Sabeth Crole, who is fetching her things.
 
 ## In hand
 
-**Level 5. HP 29/38.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 5/5. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 2/2. Shoulder guns: 8 cartridges. Purse 181 gp 2 sp. An elephant gun (with Sandy, fired and empty, no more shot found yet) and a little silver pistol (empty).
+**Level 6, from his next night's sleep** (45 HP, a third magic item at once, one more plan). Until then level 5, **HP 16/38.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 5/5. Spell slots: 1st 3/4, 2nd 1/2. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 0/2. Shoulder guns: 8 cartridges. Purse 181 gp 2 sp. An elephant gun (with Sandy, fired and empty, no more shot found yet) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -18,7 +20,7 @@ Left in his room, and Sabeth Crole's: her purse (16 gp), her notebook and her le
 
 ## Next, in Toby's mind
 
-- The Duchess's bones from the bridge, before the river freezes hard. One more big thing like the boiler, and he is level 6 (Kris has been told).
+- The Duchess's bones from the bridge, before the river freezes hard. The barge can carry them.
 - The tripod (paid for) and the coil rifle for Sabeth Crole, and what favour to ask her.
 - Who the young woman on the mule is, asking Tolley about the postman (Nan put down her cup).
 - Nineteen gold more, and the boiler is paid for (200).

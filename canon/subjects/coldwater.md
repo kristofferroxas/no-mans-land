@@ -8,7 +8,7 @@
 - **Walt**: he/him, Maud's brother, long, mild, a bad chest from the line. (History: 9-11-13)
 - **J. Keel**: he/him, stout, with a cold; the man who has been buying every boiler. His letter, taken from a frightened young oarsman, is addressed to "the Office, at the *Punctual*, Cray Landing", and begins "Madam". It says that Wrenn is at Coldwater with the suit, a cavalry engine and a barge, that Keel will be civil and keep them talking, and that he would like his commission as before. The people buying boilers are the people paying for Toby. A second letter, also stopped, says that they have gone south by barge. (History: 9-11-14)
 - **What Toby and Maud make of it** (guesses): one office wants him and the boilers; buying up the old boilers would leave everyone needing new ones; "papers to be delivered unopened" means that somebody thinks he is carrying something he does not have. (History: 9-11-14)
-- **The mark**: three short strokes and a bar under them, inside Mabel's firebox door. Maud has seen it on scrap from both armies. (History: 9-11-14)
+- **The mark**: three short strokes and a bar under them, inside Mabel's firebox door. Maud has seen it on scrap from both armies. On 18 November it was on the new cartridges given to Strake's lot as well. (History: 9-11-14)
 - **The biscuit tin** holds the roundabout drawings, twenty-four named horses, her father's rivet gauge, three of her teeth, and the penny she did not spend when she was six. Nobody else knows about the penny. (History: 9-11-14)
 
 ## History

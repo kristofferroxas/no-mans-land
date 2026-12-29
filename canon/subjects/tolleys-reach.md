@@ -13,7 +13,7 @@ The ferry on the way to Coldwater.
 - **Jem and Sandy** went to Low Halt with Toby. (History: 9-11-15) See `canon/subjects/low-halt.md`.
 - **Colin**: he/him, the third of them, has a wife; let go at first light on the 15th with soup and two silver. (History: 9-11-15)
 - **The barge** is at a bend with alders, half a mile downriver, tied at both ends: bait, and Toby has it back. (History: 9-11-18)
-- **Abel Strake**: he/him, lean, grey stubble, an oilskin, square and sensible, throws a hook and line like a harpooner. Laid the trap; taken alive. AC 14, HP 22. (History: 9-11-18)
+- **Abel Strake**: he/him, lean, grey stubble, an oilskin, square and sensible, throws a hook and line like a harpooner. Laid the trap; taken alive, and promised his freedom for his help with the river cat. "There's no whales now." A sister upriver keeps a net. AC 14, HP 22. (History: 9-11-18)
 - **A young woman on a mule**, pleasant, with a pistol and brand new coin, crossed going north on the evening of the 17th. She asked whether the old postman had stopped on Thursday, and who had talked to him. Tolley said that she did not know any postman. (History: 9-11-18)
 
 ## History
@@ -39,3 +39,4 @@ The ferry on the way to Coldwater.
 ### 9-11-18 (18 November, year nine)
 
 - They looked at the bend from the hill and saw all four: broken ice, a sack on the rope, bare patches in the reeds, a man being a branch. Osk took the tree, and Mabel took the reeds. Strake hooked Toby clean off her back all the same.
+- For food, and for his freedom, Strake put an iron in a sixteen-foot river cat. Toby was in her mouth for a bit, and let off a Thunderwave. Mabel was pulled into seven feet of water, being nine feet tall, and killed the cat there with a kick. On Strake's cartridges was the mark from the firebox.

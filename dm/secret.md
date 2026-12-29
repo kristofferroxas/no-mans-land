@@ -56,7 +56,7 @@ Each is reached by hands, not charm. Never require a talking roll. Any three poi
 - He knows only that somebody very rich keeps paying. Do not hurry the rest. First real clue by about level 4, the Weir named by about level 6, the whole of that night by about level 9.
 - Do not hint in narration. If he looks, he finds; if he asks about a thing in front of him, answer truly.
 - Do not tell him what he felt, saw or ought to have noticed that night. If a clue raises it, ask him.
-- Before naming the Weir's stamp to him, let him see it twice. (Seen once: 14 November, inside Mabel's firebox door. Maud has seen it on both sides' scrap.)
+- Before naming the Weir's stamp to him, let him see it twice. (Seen twice: 14 November, inside Mabel's firebox door, and 18 November, on Strake's cartridges. The name may be told now, by anyone who would know it. Maud has seen it on both sides' scrap.)
 - Do not copy anything from this file into Halvard's or Bea's cards beyond what each of them knows.
 
 ## Names reserved (check before naming anyone new)
@@ -70,9 +70,11 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 - **12 November**: at Cray Landing the paymaster's barge, usually gone by now, is still tied up; after dark she has steam up, and two hired carbines on the landing stage. (Only by way of somebody from there.)
 - **14 November, nine in the morning, Coldwater** (only from somebody who comes down from there): Keel found the yard empty, let the two thieves go, wedged up what was left of the gate against looters, touched nothing, and did not follow.
 
-- **Strake, prisoner**: honest about the trade. On him: contract no. 4 on blue squared paper, four white counters with one notch, 11 gp, and cartridges with the same mark as the boiler (**the second time Toby sees it**). Hired at Cray Landing by a cheerful halfling on the 12th; due there on the 21st at the latest; does not know whom she works for; heard about the barge from a man telling a funny story.
+- **Strake**, if asked before he goes (honest): hired on the night of the 12th at Cray Landing, on the *Punctual*, by a little cheerful halfling they call Madam, who writes everything in one book. Four guards of her own and two hired carbines; one guard is the girl on the mule, Linnet, who brought him his orders for the ferry and rode north past him on the 17th. "They'd told me that you jump. Some old man with a barrow watched you do it." She pays out till the 21st, then goes down the river; with this ice, maybe sooner. The kit and cartridges came out of a crate on the boat, all new; he never saw where from; "she said that she only does the sums." After him: "Somebody better. She was sorry for me about it." He does not know who is behind her.
+- **21 November**: a bargeman at Tolley's says that the pay-boat is packing up. She has let her two extra men go, and they stood drinks for the whole landing and told everybody. She sails at noon on the 22nd, before the ice. At Low Halt by that evening. (If asked, he did not see either of them leave.)
+- **If he sets out for Cray Landing on any day, first read `dm/villain/turns.md`, turn 17, "THE *PUNCTUAL*".** What is there depends on the date. Nobody from there is at the broken bridge.
 
-- **17 November, late afternoon, Tolley's Reach** (Tolley's word reached Toby on the 18th): a pleasant young woman on a mule, with a pistol, paying in new exact coin, crosses going north and asks whether the old postman stopped there on the 14th and who spoke to him. Tolley tells her nothing. She crosses back south on the 19th. Her mule's small shod prints match any found outside Low Halt on the 10th. Nan would know her from a fair description: Linnet Farrow, and whose guard she is. AC 13, HP 16, +4, 1d8+2; rides off sooner than fight, mule 40 ft.
+- **17 November, late afternoon, Tolley's Reach** (Tolley's word reached Toby on the 18th): a pleasant young woman on a mule, with a pistol, paying in new exact coin, crosses going north and asks whether the old postman stopped there on the 14th and who spoke to him. Tolley tells her nothing. She crosses back south on the 19th, about noon, tired and polite, asks nothing, and looks at the ice. Her mule's small shod prints match any found outside Low Halt on the 10th. Nan would know her from a fair description: Linnet Farrow, and whose guard she is. AC 13, HP 16, +4, 1d8+2; rides off sooner than fight, mule 40 ft.
 - Asked whether it is over, Sabeth Crole says, "No. It only isn't me."
 - **The forged letter**: rolled by the villain agent in turn 15. He learns of it only by what follows.
 
@@ -88,4 +90,4 @@ It is a maker's mark, not a secret one: a firm that sells openly to both armies.
 - **She answers** truthfully: name and trade; how she found him (a boxer short of money goes back to a ring); that she followed the cart; his left foot; the letter, which she wrote and has not sent, and says so before she is accused. **She refuses** who asked, where she came from, and the other nineteen; pain does not change it.
 - **For the coat and a warm place**: her word not to run before a day he names. If nobody asks for it, she does not mention that she has not given it. **For her freedom, coat and case**: a written promise never to take this job from anyone. She keeps her word. She will not work or fight for him, and says that somebody else will take the job.
 - (Over: she signed on 15 November and has her case.) Asked, she says that on the 18th at a minute to midnight she will leave, whether or not he is back, and that she would like her case.
-- More: `dm/villain/turns.md`, turns 6 to 16, for the villain's agent.
+- More: `dm/villain/turns.md`, turns 6 to 17, for the villain's agent.

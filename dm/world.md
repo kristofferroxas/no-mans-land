@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | Under canvas at the bridge, marked MINED | 4 |
 | Sprague's camp | Leaderless; three who ran and five hurt; Marn has left them | 4 |
-| Halvard Oke | No trail; the talk has gone cold | 16 |
+| Halvard Oke | No trail; the talk has gone cold | 17 |
 
 ## Turns
 
@@ -100,3 +100,8 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 - **Halvard**: 1d20 = 2, loses ground; stays at heat 0. *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
 - 18 November, ten in the morning: no turn run at this update; Strake's fate is not settled. **Run turn 17 after it is**, and tell the villain agent that lot four failed at the bend, three dead, Strake taken.
+
+### Turn 17: 18 November, eleven in the morning
+
+- **Halvard**: 1d20+3 = 13, holds (heat 0). *Not learned.*
+- Other surface news waits in the DM's sealed notes until it reaches him.
