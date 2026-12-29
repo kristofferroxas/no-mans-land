@@ -9,7 +9,7 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 - **Sprague** (he/him), who led the raiders, is dead, and so are most of his fighters. What is left is a camp, place unknown to Toby: three who ran, and five who could not fight. (History: 9-11-09)
 - The Duchess lies there under canvas with a false sign, MINED: no boiler, spine cracked at the third plate. Her hip rams and governor are at Low Halt. (History: 9-11-09)
 - Seven of the company are buried at the east end, under copper markers with their names. (History: 9-11-08)
-- **Mudlongs** came up from the river at night for the dead: grey, blind, legless, backward teeth. Four are dead, one of them a very big one. Six more were under the ice on the 19th. (History: 9-11-19)
+- **Mudlongs** came up from the river at night for the dead: grey, blind, legless, backward teeth. Four are dead, one of them a very big one. Six more were under the ice on the 19th; one of those is dead so far. (History: 9-11-19)
 - **Halvard Oke** was there on the 3rd, lifted a beam off one of theirs called Addy, asked for Toby, and went up the river, the wrong way. (History: 9-11-07)
 
 ## History
@@ -37,3 +37,4 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 ### 9-11-19 (19 November, year nine)
 
 - Toby came back for the Duchess with Marn, Maud, Hob, Jem, Osk and Mabel, a night or so before the river would shut. Marn wished her good morning. Jem struck the ice, and things under it heard.
+- Toby shouted to Jem to run, tied a rope to himself, and went out. Jem slipped, and was bitten down; Toby went through the ice, brought him round with a Cure Wounds, and killed the one that had his leg. Another took Jem down again in his arm. (The fight was not over at this save.)
