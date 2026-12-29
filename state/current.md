@@ -4,9 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-25 November, year nine of the war, a Monday, **half past eight at night**, dark, freezing. **Low Halt, supper.** The Duchess stands by the gate, her fire banked: she can walk within a minute.
+25 November, year nine of the war, a Monday, **about a quarter to ten at night**, freezing. **Tolley's Reach, the kitchen of the ferry house.** Toby came with Mabel and Osk and took **Josper Keel's** four sledges in one short fight. Two guards are out cold on the towpath, breathing; the third, a square, stubborn little man (HP 1), has been bopped and made to sit down; the fourth is under the table. The four drivers have their hands up. Keel is sitting with his feet in a bowl of hot water and a very bad cold, and **he keeps putting his hand to his breast pocket.** Tolley is there with her hatchet.
 
-Tolley's lad has just run in. **Four horse sledges came down the towpath from Coldwater at dusk and are stopping at Tolley's Reach for the night** (six miles off): coal under sheets, two old boilers, four bored guards with guns and sticks, the drivers, and **Josper Keel**, a fat man with a cold, who set the thieves on Maud's yard. They go south at first light, about seven. They passed the hidden heap and did not notice it. Maud has put down her spoon. **Toby has not said what he does.**
+Outside: **four sledges, loaded, unharnessed, four sound horses, about nine tons of coal under sheets, and two old boilers.** The horses can draw the lot to Low Halt, six miles, in about three hours, or a little less with Mabel in front. **Toby has asked Keel nothing yet.** Maud wants to know where her dad's chair went. He has not said what becomes of Keel, the guards, the drivers, or the horses.
 
 **The work** (Toby's plan, mended by Pim): *fence*, Voss, his two, Miller and the bricklayers, three days from the 25th; *glasshouse*, Corrie, Tamsin, Walt, Addy; *fish*, Dunny, the boy, Wen and Sandy (forty perch today; they want a net); *farms*, Gedge and Jem with the mule (a clamp of turnips, four more loads to fetch, and half a sack of seed potatoes: ten days' food); *walls*, three watches of two, day and night, under Osk; *patrol*, Teague and Nan, dawn and dusk, and Teague is to bring on the dogs. Thirty mouths.
 
