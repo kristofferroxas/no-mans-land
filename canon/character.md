@@ -48,7 +48,7 @@ Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7,
 - **Cantrips**: Mending, Mage Hand, Ray of Frost.
 - **Prepared**: Cure Wounds, False Life, Grease, Jump, Feather Fall, Blur (the last two pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter.
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
-- **Replicated items** (3 at once since 19 November; the third, and one new plan, not chosen yet): Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
+- **Replicated items** (3 at once since 19 November): **Helm of Awareness** (made 19 November: a hair of copper inside the brow; it hums when somebody means him harm; advantage on initiative, and while awake he is not surprised), Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
 - **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 15).
 - **Heroic Inspiration**: one held at most; one back each long rest (human). Not on talk.
 

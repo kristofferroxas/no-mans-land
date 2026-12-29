@@ -4,9 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-19 November, year nine of the war, a Tuesday, **first light**, hard frost, no wind. **Low Halt.** Toby has just woken at level 6, with a new made thing in his head. **He is choosing which plan it is** (offered: a helm of awareness, a mind sharpener, a spell-refuelling ring, a ring of water walking, something of his own, or Weapon +1 on the gauntlets, which he knows already). Mabel has steam up for the bridge, where they go today for the Duchess's bones. Who goes with him is not settled.
+19 November, year nine of the war, a Tuesday, **a little after ten in the morning**, hard frost, no wind. **The broken bridge.** With Toby: Marn, Maud, Hob, Jem and Osk, the cart, and Mabel on the bank. The Duchess lies half out in the river under canvas. **Four lifts**: the head and the guns (on the bank), the spine plate (under her), and both legs, out on the river, frozen in to the knee. The ice is three inches: it bears a man, and not the suit or Mabel. To free a leg is an hour with bars and hammers.
 
-The fish is in the smokehouse, and there is food for three weeks. Sabeth Crole is still there: she waited to see if he came back. The barge is chained at Tolley's, with Strake's eleven gold on the bow, which Toby has not said he wants.
+Jem, thirty feet out, has hit it once with a sledge, and the note went down the river. **Six mudlongs under the ice have turned toward him** (blind; they hunt by sound). He has the sledge up for a second blow, and is smiling at Toby. The helm is humming. **It is Toby's move**, and nobody else has seen them.
+
+At Low Halt: Pim, Walt, Sandy, Nan, Teague, Dr. Varga, and Sabeth Crole. The barge is chained at Tolley's, with Strake's eleven gold on the bow, which Toby has not said he wants.
 
 ## In hand
 
