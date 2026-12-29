@@ -9,3 +9,4 @@ Done or released promises, moved here from `canon/promises.md` at each update, o
 - *11 November; from Sabeth Crole.* Her word until 18 November, 11:59 at night. Kept, and replaced by her signed promise on 15 November.
 - *12 November; to and from Maud.* Mabel's three days of measuring, and Mabel given back whole. Done, 17 November.
 - *15 November; to Sabeth Crole.* To fetch Varga out of Harrow Pit. Done, 16 and 17 November.
+- *18 November; to Abel Strake.* His freedom, upriver, for landing the river cat. Done the same day.

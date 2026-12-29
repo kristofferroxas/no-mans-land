@@ -19,6 +19,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **New at Low Halt**: Jem (he/him, big, young, broken nose; lifts), Sandy (he/him, small, sharp, a gunner eleven years on the river boats; steals; "just nicks things"), and Walt with a cat, as a guest. (History: 9-11-15)
 - **The boiler** is in the engine shed, on Marn's chalk square. It is Maud's until it is paid for. (History: 9-11-15)
 - **Dr. Varga** came on the 17th. Sabeth Crole is there for her things. (History: 9-11-17)
+- **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty. (History: 9-11-18)
 
 ## History
 
@@ -79,3 +80,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-17 (17 November, year nine)
 
 - Home from Harrow Pit, in the snow. Maud had Mabel back in one piece, with her plates polished.
+
+### 9-11-18 (18 November, year nine)
+
+- Toby turned the bag upside down in front of Pim, who had been cutting the bread thinner since Friday and telling nobody. Maud built the smokehouse in an hour. At supper Osk put a cartridge on the table, and Marn named the mark: **Tessaly Weir**, a city at the head of the river, with a dam; the best iron there is; on nobody's side, and sells to who is buying.

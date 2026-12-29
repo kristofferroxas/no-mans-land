@@ -30,3 +30,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **17 November**: the slug that listens; home; the barge has moved (`canon/subjects/tolleys-reach.md`).
 - **18 November, morning**: the trap at the bend (`canon/subjects/tolleys-reach.md`).
 - **18 November, eleven**: the river cat, and the mark on the cartridges (`canon/subjects/tolleys-reach.md`).
+- **18 November, evening**: three weeks' food, and the name of the mark (`canon/subjects/low-halt.md`).

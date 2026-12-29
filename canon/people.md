@@ -26,8 +26,8 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Jem**: he/him; big, young, broken nose; lifts for Toby → `canon/subjects/low-halt.md`
 - **Sandy**: he/him; Rudge's old gunner, small and sharp, steals; works for Toby → `canon/subjects/low-halt.md`
 - **Colin**: he/him; the third man from the barge, sent home → `canon/subjects/tolleys-reach.md`
-- **Abel Strake**: he/him; set the trap at the bend; taken → `canon/subjects/tolleys-reach.md`
-- **The young woman on the mule**: she/her; name not known to Toby; asking about the postman → `canon/subjects/tolleys-reach.md`
+- **Abel Strake**: he/him; set the trap at the bend; let go, upriver → `canon/subjects/tolleys-reach.md`
+- **Linnet**: she/her; young, pleasant, a mule and a pistol; a guard on the *Punctual* → `canon/subjects/tolleys-reach.md`
 - **Rudge**: he/him; led the four in the ferry house; dead, 12 November → `canon/subjects/tolleys-reach.md`
 - **The tinker on the Brock road**: he/him; about fifty, red nose; sold news to a man at the river → `canon/subjects/brocks-barn.md`
 - **Toby Wrenn**: he/him; human, 31; the player's character → `canon/character.md`

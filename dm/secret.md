@@ -70,7 +70,6 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 - **12 November**: at Cray Landing the paymaster's barge, usually gone by now, is still tied up; after dark she has steam up, and two hired carbines on the landing stage. (Only by way of somebody from there.)
 - **14 November, nine in the morning, Coldwater** (only from somebody who comes down from there): Keel found the yard empty, let the two thieves go, wedged up what was left of the gate against looters, touched nothing, and did not follow.
 
-- **Strake**, if asked before he goes (honest): hired on the night of the 12th at Cray Landing, on the *Punctual*, by a little cheerful halfling they call Madam, who writes everything in one book. Four guards of her own and two hired carbines; one guard is the girl on the mule, Linnet, who brought him his orders for the ferry and rode north past him on the 17th. "They'd told me that you jump. Some old man with a barrow watched you do it." She pays out till the 21st, then goes down the river; with this ice, maybe sooner. The kit and cartridges came out of a crate on the boat, all new; he never saw where from; "she said that she only does the sums." After him: "Somebody better. She was sorry for me about it." He does not know who is behind her.
 - **21 November**: a bargeman at Tolley's says that the pay-boat is packing up. She has let her two extra men go, and they stood drinks for the whole landing and told everybody. She sails at noon on the 22nd, before the ice. At Low Halt by that evening. (If asked, he did not see either of them leave.)
 - **If he sets out for Cray Landing on any day, first read `dm/villain/turns.md`, turn 17, "THE *PUNCTUAL*".** What is there depends on the date. Nobody from there is at the broken bridge.
 
@@ -78,7 +77,7 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 - Asked whether it is over, Sabeth Crole says, "No. It only isn't me."
 - **The forged letter**: rolled by the villain agent in turn 15. He learns of it only by what follows.
 
-## The mark, if he asks about it
+## The mark (named to him by Marn, 18 November: Tessaly Weir. He does not know that it is paying for him)
 
 It is a maker's mark, not a secret one: a firm that sells openly to both armies. He can match it inside the Duchess's burst boiler, or on the cartridges Nan's crew carried. Marn, Pim, Nan or most bargemen can name the maker if asked straight out, no roll (the name is under "Names reserved": the city). It says who made the boilers and cartridges, not who is paying for him. Sabeth Crole, shown it: "I won't tell you that."
 

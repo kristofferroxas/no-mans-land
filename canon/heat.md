@@ -46,8 +46,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 12 November | Two of the ferry house four (the gunner is at Tolley's again since the 15th), and Tolley | The suit, Mabel, Maud | Anyone | At large |
 | 13 November | Three river thieves (one over the wall, two left tied), a young oarsman, and J. Keel | The suit, Mabel and Maud at Coldwater; Keel does not know that his letter was stopped or that they left | Keel, and through him the *Punctual* | At Coldwater |
 | 14 November | Dobbs, the postman | Toby, the forged letter, and where they all are | The *Punctual* | Gone south with it, 14 November, paid 2 gp |
-| 18 November | Abel Strake | Toby, Osk, Sandy, Mabel, and how they saw the trap | Nobody, by his bargain; he goes upriver to a sister | About to go |
-| 17 November | A young woman on a mule | Only that Tolley says she knows no postman | Not known | Gone north |
+| 18 November | Abel Strake | Toby, Osk, Sandy, Mabel, and how they saw the trap | Nobody, by his bargain; he goes upriver to a sister | Gone up the river, 18 November |
+| 17 November | Linnet, a guard from the *Punctual*, on a mule | Only that Tolley says she knows no postman | The *Punctual* | Gone north |
 | 16 November | Stannard, his cook, Big Norris and about seven guards at Harrow Pit | A man in a blue humming suit; the name Toby, shouted by Sandy; Sandy himself | The green side, and anyone who buys coal | At large |
 | 15 November | One river man, wet through, up the towpath; and Colin, sent home with two silver | Toby, Mabel, Maud and the barge at Tolley's Reach | Anyone upriver; Colin's wife | At large |
 | 12 November | Three bounty men from the Pig Market | Low Halt inside the wall, his room | Nobody yet | On the chain |

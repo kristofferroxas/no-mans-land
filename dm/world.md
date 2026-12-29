@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | Under canvas at the bridge, marked MINED | 4 |
 | Sprague's camp | Leaderless; three who ran and five hurt; Marn has left them | 4 |
-| Halvard Oke | No trail; the talk has gone cold | 17 |
+| Halvard Oke | No trail; the talk has gone cold | 17, and 19 November |
 
 ## Turns
 
@@ -105,3 +105,8 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20+3 = 13, holds (heat 0). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
+
+### 19 November, first light (no villain turn; nothing of his has reached them since turn 17)
+
+- **Halvard**: 1d20 = 7, holds (heat 0). *Not learned.*
+- **Tell the villain agent at turn 18**: Strake talked and went upriver; Toby knows Linnet's name and post, the *Punctual*'s last pay day, and the name of Tessaly Weir; he means to be at the bridge on the 19th.

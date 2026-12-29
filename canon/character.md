@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 5, and **6 from his next night's sleep** (earned 18 November: Harrow Pit, the trap at the bend, and the river cat). At 6: HP 45, Hit Dice 6d8, a third replicated item at once and one more plan (Kris picks it), Magic Item Tinker. Before that: 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 6. Last milestone: Harrow Pit, the trap at the bend and the river cat, 16 to 18 November (took effect after the night's sleep). Before that: 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 
@@ -24,7 +24,7 @@ Tobias "Toby" Wrenn, he/him, 31, human. Goes by Toby. Artificer (Armorer), 2024 
 |---|---|---|---|---|---|
 | 10 (+0) | 14 (+2) | 14 (+2) | 18 (+4) | 12 (+1) | 8 (-1) |
 
-HP: 38. Hit Dice: 5d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +5 (Alert). Proficiency: +3.
+HP: 45. Hit Dice: 6d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +5 (Alert). Proficiency: +3.
 
 Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7, Acrobatics +5, Perception +4, Survival +4, Athletics +3. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
 
@@ -48,7 +48,7 @@ Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7,
 - **Cantrips**: Mending, Mage Hand, Ray of Frost.
 - **Prepared**: Cure Wounds, False Life, Grease, Jump, Feather Fall, Blur (the last two pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter.
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
-- **Replicated items** (2 at once): Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
+- **Replicated items** (3 at once since 19 November; the third, and one new plan, not chosen yet): Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
 - **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 15).
 - **Heroic Inspiration**: one held at most; one back each long rest (human). Not on talk.
 
