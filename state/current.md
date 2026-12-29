@@ -4,31 +4,31 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-9 November, year nine of the war, **dusk**. The platform at **Low Halt**. Toby, Hob, Nan and Teague are just back from the broken bridge with the mule cart, the hoist, the Duchess's two hip rams, and **Marn**, who rode home on the good one. Osk and Ilka are on the wall.
+10 November, year nine of the war, **about ten at night**. **The Pig Market**, a wreckers' market in a dead tram depot four miles from Low Halt. Toby has just boxed a draw with **Maud, the Anvil**, and is drinking with her at an old tram door. He has asked who does her plate; she does it herself, at a boiler yard at Coldwater, two days upriver, and has asked him why.
 
-Pim wanted scrap. She has spent 40 gold on coal, and a man comes for copper on the 12th. She has agreed to a rebuilt walker guarding her station (and "*my* walker on Sundays") **if Toby brings her forty by then**. He has 18. Nan, at the harness, has just said that she knows where there is a strongbox, that it comes in on the 15th, and that she never handed in her counters. **He has not answered either of them.**
+Osk has left the cart, 200 feet off with the suit in it, to report: a tall woman in a long brown coat, tusked, grey in her plaits, was friendly to him, said "He leads with the left foot when he's tired", and "Good fight, *Mr. Wrenn*". She did not touch the suit. She has gone. An apple core stands on the rail. **Toby has not answered Maud or Osk.** Perce and Hob are about. **Nobody is with the cart.**
 
 ## In hand
 
-**Level 5. HP 38/38.** Hit Dice 5/5. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. AC 17, suit on, Guardian. Shoulder guns: 13 cartridges. Purse 18 gp.
+**Level 5. HP 20/38**, without the suit (AC 12; 17 in it). Hit Dice 5/5. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: none. Overrun 2/2. Suit in Guardian; shoulder guns, 13 cartridges. Purse 47 gp.
 
-In the Bag of Holding: forty yards of the Duchess's copper pipe (Pim would give 10 gp for it; Marn would mind), a crank, a valve stem, linkage, the head levers, two hatch wheels, a box of nuts, and a third of a painted D, for Hob.
+At Low Halt: the charger's order drum, in bits on the bench, a quarter mended; the bag's Duchess parts.
 
 ## Next, in Toby's mind
 
-- Forty gold for Pim.
-- Rebuild the Duchess: a boiler, a spine plate, the governor, and somewhere with a wall (`state/workshop.md`).
-- Give Marn the governor (it is in the shock-gun, which stops without it).
-- Ram boots, if there are ever hip rams to spare.
+- Pay Pim her forty (he has it now).
+- A boiler for the Duchess: Maud?
+- Mend the drum and fetch the charger from Mr. Brock's barn.
+- The governor for Marn; the spine plate; the engine shed.
+- The ferry at Tolley's Reach: 15 gold, and four men in the ferry house.
 - Halvard, personally, when he comes.
 - (Kris adds to this.)
 
 ## Due
 
-- **10 November (tomorrow)**: the week at Low Halt ends; Pim burns her copy of the bill in front of him.
-- **12 November**: 40 gold to Pim (3 days left).
-- **15 November**: the paymaster is next due at Cray Landing, by Nan's reckoning; two days off with a barrow.
+- **12 November**: 40 gold to Pim (2 days left). Also the day he told Mr. Brock he would be back for the charger.
+- **15 November**: the paymaster is next due at Cray Landing, by Nan's reckoning. He would rather do honest jobs.
 
 ## Read first
 
-`canon/subjects/low-halt.md`, `canon/subjects/broken-bridge.md`, `canon/promises.md`, `dm/agents/pim-adair.md`, `dm/agents/hob.md`, `dm/agents/teague.md`, `canon/heat.md`, and "Due in play" at the end of `dm/secret.md`.
+`canon/subjects/pig-market.md`, `canon/subjects/low-halt.md`, `canon/promises.md`, `canon/heat.md`, `state/workshop.md`, `dm/agents/pim-adair.md`, `dm/agents/hob.md`, and "Due in play" at the end of `dm/secret.md`.

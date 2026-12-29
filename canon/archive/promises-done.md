@@ -3,3 +3,4 @@
 Done or released promises, moved here from `canon/promises.md` at each update, oldest first.
 
 - *7 November; to Captain Teague.* To go to the broken bridge, lift the Duchess and bury the seven. **Done, 8 November.**
+- *3 November; to and from Pim Adair.* A week's work at Low Halt, against food, a bolt on his own door, no chain, half the mole and her copy of the bill burned in front of him. **Done, both ways, 10 November.** He stays by choice.

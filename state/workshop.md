@@ -11,9 +11,11 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 ## Under way
 
+**The charger's order drum** (medium: two days at a proper bench, DC 14). A quarter done by dusk on 10 November. Mended, the charger can be ridden and will fight.
+
 **The Duchess, rebuilt** (great: several rolls, each earned). Marn's idea: cut her down to forty feet, lighter in the chest. Two guns. Hob drives. Wanted, in any order, with a roll at the end of each:
 
-- A boiler.
+- A boiler. (Maud of Coldwater makes them. The charger's own is small and perfect, and might drive half of her.)
 - A new spine plate (hers is cracked at the third).
 - Her governor (in the shock-gun).
 - Somewhere to work with a wall round it: Low Halt's engine shed, once Pim has her forty gold.

@@ -12,6 +12,10 @@ One line per named person (and named animal), so that the DM can check a name, p
 
 ## Everyone else
 
+- **Maud, "the Anvil"**: she/her; about forty; champion of the Pig Market, boilermaker at Coldwater → `canon/subjects/pig-market.md`
+- **The woman in the brown coat**: she/her; tall, tusked, grey plaits, apples; name unknown to Toby; knows his → `canon/subjects/pig-market.md`
+- **Mr. Brock** (he/him) and his wife (she/her): farmers; the barn → `canon/subjects/brocks-barn.md`
+- **Tolley**: pronouns not stated; keeps the ferry at Tolley's Reach; not met → `state/open-threads.md`
 - **Toby Wrenn**: he/him; human, 31; the player's character → `canon/character.md`
 - **The envoy**: name and pronouns not stated (Kris will say when ready); Aldmark's own peace envoy; dead, killed by Toby → `canon/heat.md`
 - **Bea Marrable**: she/her; 52; sergeant, his corner-woman in the regimental ring; opened the gate the night he ran, at the cost of her rank; whereabouts unknown to him → `canon/promises.md`

@@ -67,5 +67,8 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 
 ## Due in play (surface events waiting to reach him)
 
-- **10 November, late morning to dusk**: a mule tethered in a fold of ground outside Low Halt, and somebody lying watching the station from beyond rifle shot. Perception 16 for anyone keeping a lookout. Nobody comes in. Afterwards, small shod hoofprints lead away toward the river.
-- **12 November**: at Cray Landing the paymaster's barge, usually gone by now, is still tied up. After dark she has steam up, and two hired carbines stand on the landing stage. (Reaches him only if somebody goes there, or comes from there.)
+- **From 10 November, dusk**: small shod hoofprints lead from a fold of ground outside Low Halt away toward the river. Somebody lay there all day. (Only if somebody goes and looks.)
+- **11 November, toward evening**: an apple core, standing neatly on its end, still white, on the last mile post on the road to Low Halt. It was not there in the morning.
+- **12 November**: at Cray Landing the paymaster's barge, usually gone by now, is still tied up; after dark she has steam up, and two hired carbines on the landing stage. (Only by way of somebody from there.)
+- **13 November**: a boatman from upriver says that he passed a boat going up to Coldwater, with a tall tusked woman with grey plaits in the bow, eating by herself. She paid in old mixed coin and asked no questions.
+- Who she is: `dm/villain/turns.md`, turn 5, for the villain's agent. Ask it, do not guess.

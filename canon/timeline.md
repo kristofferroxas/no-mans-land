@@ -11,3 +11,5 @@ One line per day played, in order: the story date, then the main beats, with the
 - **7 November, later**: Teague's question, and the promise (`canon/subjects/low-halt.md`).
 - **8 November**: ashes on the rise; the mudlongs; seven graves (`canon/subjects/broken-bridge.md`).
 - **9 November**: Marn; home at dusk with the hip rams; Pim's forty gold (`canon/subjects/low-halt.md`).
+- **9 November, night**: Mr. Brock's barn (`canon/subjects/brocks-barn.md`).
+- **10 November**: Pim burns the bill (`canon/subjects/low-halt.md`); the ring at night (`canon/subjects/pig-market.md`).

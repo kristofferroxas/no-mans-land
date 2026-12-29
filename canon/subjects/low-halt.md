@@ -47,3 +47,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-09 (9 November, year nine)
 
 - Home at dusk with Marn and the hip rams. Pim's price for the rebuilding: forty gold by the 12th. Coal has gone up three times since September; somebody buys it at every landing. Nan spoke of the strongbox.
+- Offered the strongbox, he said that he would rather mend things for money.
+
+### 9-11-10 (10 November, year nine)
+
+- His week ended. Pim burned her copy of the bill on the platform in front of everybody. He stayed.

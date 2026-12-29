@@ -240,3 +240,86 @@ Two days after turn 3. **Quillon still has learned nothing new.** Pym knows only
 
 - **10 November**, late morning to dusk: a lone rider's mule is tethered in a fold of ground outside Low Halt, and somebody lies watching the station from beyond rifle shot (Perception 16 for anyone keeping a lookout). Nobody comes in. Afterwards, small shod hoofprints lead away toward the river.
 - **12 November**: at Cray Landing the paymaster's barge, which is usually gone by now, is still tied up. After dark she has steam up, and two hired carbines stand on the landing stage.
+
+## Turn 5: 10 November, ten at night, to 14 November
+
+A day after turn 4. **Quillon still has learned nothing new**, and neither has Pym: Stubb and Farrow are both still on the way to her. This turn belongs to the woman at the ringside.
+
+**Who she is: Sabeth Crole, on her own time**
+
+This **corrects turns 0 and 4**, as follows.
+
+- Turn 0 put her at the Weir, bargaining. That was true on 3 November. She left on 5 November and told the clerk that she would send her answer in writing. She did not say where she was going. Quillon thinks she is haggling, and does not know that she is in the strip.
+- Turn 0 also said that she would not start before 1 December, or before Cutlow had failed. **That still holds for the contract.** She has signed nothing, has no hunters with her, and has taken no money.
+- Turn 4 said that she could not be near Low Halt before the last week of the month. That was reckoned from the Weir. **It is struck out.** The new dates are below.
+
+**Why she came.** She has brought in nineteen alive because she never works from another person's description. Toby's file calls him adequate and loud. An adequate, loud man did not do what he is wanted for, so the file is wrong, and she will not put a price on a job from a wrong file. She pays her own fare.
+
+**How she found him.** The Weir gave her his rough district (the same that went into Halvard's note) and his boxing record. She did not look for the suit, as everybody else has. She reasoned that a ring fighter short of money goes back to a ring, came up by barge in three days, landed on the 8th below Cray Landing without calling on Pym, and asked where wreckers fight. The Pig Market is the nearest. She was there on the 9th for nothing and again tonight. A stranger called the Gravedigger, about the right age and build, with an army boxer's guard, was enough. (Her being there was set in play, so it was not rolled.)
+
+**Rolls**
+
+- She makes something useful of the suit under Osk's eye, without touching it (12 or more): 1d20+4 = 4+4 = **8**, no.
+- She hears what he needs from the talk round the ring (12 or more): 1d20+3 = 15+3 = **18**, yes.
+- She follows the cart home unseen: 1d20+6 = 18+6 = **24**. A lookout behind the cart needs Perception 24.
+- Farrow saw the cart leave Low Halt this evening (11 or more): 1d20 = **1**, no. She will tell Pym that he sat behind his wall all day and all night.
+- A paid eye at the Pig Market makes something of him (11 or more): 1d20 = **18**, yes. Days to reach Cray Landing, 1d6: **5**, so 15 November.
+- Days for Crole's letter to reach the Weir from the landing, 1d6: **3**, so 15 November.
+- A boat going up to Coldwater when she wants one (11 or more): 1d20 = **18**, yes, on the 12th.
+
+**What she wants tonight**
+
+- To see him tired and hurt, which no file shows.
+- To see what he does when he knows that he has been seen. That is why she used his name and left the core on the rail. Some men bolt, some dig in, some shoot. Each of them shows her a door.
+- **She does not attack.** She has no contract, no hunters and no way to carry him. There is a crowd that has just cheered him, and Osk has a rifle. If he comes at her she fights only to get clear (AC 15, HP 52, two attacks, +5, 1d8+3; hook-line DC 13 Str or pulled 15 ft and prone), and thinks better of him.
+
+**If he speaks to her**, she tells no lies, and leaves things out. Voice: low, slow, friendly, as one tradesman to another.
+
+- She finds people for money. She has been asked to find him. She has not said yes.
+- She will not name who asked: that is manners, not fear. She says so.
+- She gives her own name if he asks for it.
+- She is not charmed, sorry for him or on his side. She will not be talked out of the job, and does not pretend that she might be.
+
+**What she has learned, and how**
+
+- By eye: his face, his reach, how he takes a punch, and that **his left foot goes first when he is tired**. He fights without the suit, which travels on a cart under one guard. So the man and the suit can be had apart.
+- By ear: he wants a boiler, and the champion has a yard at Coldwater, two days upriver. She takes it as likely, not certain, that he will go there.
+- By following: Low Halt, by the small hours of the 11th. (If the cart goes elsewhere tonight, she follows it there instead.)
+- **She does not know** about Cutlow, Farrow, Stubb or lot four, about Pim's burned bill, what the suit can do or where it is weak, who built what on the wall, or anything of the envoy beyond the Weir's account. She does not know where Bea is.
+
+**The move: she goes where he has to go**
+
+- **11 November.** She watches Low Halt from cover, counts heads and guns, and decides that she would not take him there at any price. In the afternoon she walks off, and stands an apple core on the last mile post on the road. It is the same test again: she wants to know whether he runs, hides or carries on.
+- **12 November.** From a small landing above Cray Landing she sends her letter south. She will take the job at **double**, with three hunters of her own choosing, and nobody else's crew on the same ground. She says that the file is wrong and that he is better than it says. She takes the boat to Coldwater the same day.
+- **14 November.** At Coldwater. She takes a room, pays for it, and walks the landing, the yard and the road in between. She asks nothing about him. She tells Maud nothing and does not threaten her.
+- **15 November.** Quillon has the letter and Pym's report on the same day, with Cutlow's failure in it. Tier 2 opens then, and not before. She pays the double.
+- **19 November at the earliest**: three hunters and the signed contract (no. 5, two-notch counters) reach Crole by boat.
+- **21 November at the earliest**: she acts, after a full day's scouting with the hunters. If he is at Coldwater or on the river, there. If not, on any road where he is out from behind the wall. She wants him **out of the suit** and tired: two rifles pin the guard on the cart, wire goes round the suit's joints, and she takes the man herself. Alive.
+- **Her one counter** is the foot. In that fight only, once he is at half his hit points or less, he has disadvantage on the save against her hook-line. **It does not apply** if he has said in play that he has worked on the foot, or taken a day to train it out. She told Osk about it to his face, so he has had fair warning. That is her pride, and it may cost her.
+- **Before the contract reaches her she harms nobody**, unless attacked. If she comes across lot four at work she stands off and watches. It costs her nothing and shows her the suit. If lot four takes him, she goes home.
+
+**What gives her away, fairly**
+
+- She does not hide who she is by daylight. A tall orc with grey plaits and a long brown coat, who eats alone, is remembered everywhere. Anyone at the Pig Market or a landing can say that she was there, that she paid in old mixed coin, and which way she went.
+- Nan knows the trade. Asked about such a woman, she knows the name and the number nineteen, and that Crole has never been known to break a contract or to start before one is signed.
+- On her: the hook-line, a rifle in a case, his boxing record copied in her own hand, and no contract and no counters until the 19th.
+- Near Low Halt on the 11th: long boot prints, one person, no mule. Perception 24 to see her there.
+
+**The paid eye at the Pig Market**
+
+- A man who sells bottled beer at the ringside and takes Pym's coin. He saw a stranger draw with the Anvil, and a covered cart with a guard who would not leave it. He has guessed the rest, and is not sure. He did not hear the name used and does not know where the cart came from.
+- He tells it at Cray Landing on the 15th, the payday. Pym then knows that Toby goes out at night without the suit, which goes against what Farrow told her.
+
+**Unchanged**
+
+- **Farrow** rides tonight. She, Stubb, Pym's care at the landing, and lot four (Abel Strake, on the bridge road from 15 November) stand as at turn 4. Strake has no orders about Coldwater. If Toby goes upriver before the 15th, lot four waits on an empty road.
+- **The Tin Chapel**: the watchers get there on the 12th. The roll for Bea (11 or more, she goes to ground) stays owing for the next turn. News of a new fighter called the Gravedigger goes round the rings by itself, and may reach her as it would anyone.
+- **The runaway engine of the 9th**, at the farmer's barn, was none of Quillon's doing. She has not heard of it.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: 14 or 15 November, or at once if he goes upriver, goes to Cray Landing, or fights or follows Crole. Then Bea, Quillon's answer, and lot four.
+
+**Surface, usable now**
+
+- **11 November**, toward evening: on the last mile post on the road to Low Halt there is an apple core, standing neatly on its end, still white. It was not there in the morning.
+- **13 November**: a boatman down from upriver says that he passed a boat going up to Coldwater. A tall woman with tusks and grey plaits sat in the bow, eating by herself. She had paid her fare in old mixed coin and asked no questions.
