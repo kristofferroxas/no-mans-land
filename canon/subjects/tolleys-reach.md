@@ -56,3 +56,4 @@ The ferry on the way to Coldwater.
 ### 9-11-26 (26 November, year nine)
 
 - The *Patience* was emptied. At four, three polite strangers in white coats, with long cases, asked Tolley for a room, heard from a guard where Toby was, and went off up the hill.
+- Toby walked up the hill alone to talk to them. The grey woman offered to take him quietly and leave everybody else be. He offered soup, and said that he would win.
