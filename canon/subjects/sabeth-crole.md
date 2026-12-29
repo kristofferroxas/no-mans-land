@@ -43,3 +43,4 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 ### 9-11-16 (16 November, year nine)
 
 - She put out one lamp at Harrow Pit, from the rim, at the right moment.
+- Toby has her receipt to Stannard for the doctor: forty gold, "one doctor, living".

@@ -93,3 +93,4 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20+3 = 4, loses ground (heat 1 to 0). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
+- 16 November, half past six: no turn run at this update, since only half an hour had passed. **Tell the villain agent at turn 16** that Stannard was robbed of his cash box and left alive.

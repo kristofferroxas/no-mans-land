@@ -4,13 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-16 November, year nine of the war, a Saturday, **a little after six in the evening**, snow on the ground, stars. **Harrow Pit, in the open gateway.** Toby has Dr. Varga under one arm, with his bag and slippers. Sandy is beside him. Osk is on the rim with his rifle, and Sabeth Crole is up there "having a lie-down". The cart, the mule and the firs are outside. The guards' nerve is gone: four are dead, the rest are behind a bench in the long shed. Mr. Stannard is at the lit window of the brick house, 80 feet off across the yard, shouting twenty gold for his doctor. Varga has mentioned, with a small cough, his wages: 250 gold in the study, behind a picture of Stannard's mother. **Toby has not answered.** Who else is in the house is not known.
+16 November, year nine of the war, a Saturday, **about half past six in the evening**, snow on the ground, stars, very cold. **Harrow Pit, by the gatehouse.** Toby, Sandy (HP 7/11) and Dr. Varga (on a bucket, in a blanket) have just shared out Stannard's cash box. Nobody died in the house. Osk and Sabeth Crole are on the rim, unhurt, waiting. The cart and the mule are in the firs outside the wall, two minutes off, and home is a day away. Nobody is chasing. **Toby has the receipt that Sabeth Crole gave Stannard for the doctor, and means it for her.** He has not given it to her yet.
 
 At Low Halt: Mabel has her plates off for Maud's last day and will be whole again by the night of the 17th. The barge is at Tolley's landing.
 
 ## In hand
 
-**Level 5. HP 38/38.** AC 17 in the suit, **as Infiltrator until his next rest**: lightning launcher, no gauntlets. Hit Dice 5/5. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 8 cartridges. Purse 28 gp 2 sp.
+**Level 5. HP 38/38.** AC 17 in the suit, **as Infiltrator until his next rest**: lightning launcher, no gauntlets. Hit Dice 5/5. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 8 cartridges. Purse 181 gp 2 sp. An elephant gun (one shot loaded, 4d10, very heavy) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 

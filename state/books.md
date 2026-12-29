@@ -20,6 +20,9 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 15 November | Colin, for his trouble | | 2 sp | 18 gp 8 sp |
 | 15 November | Sabeth Crole, for the tripod | 10 gp | | 28 gp 8 sp |
 | 16 November | Jem and Sandy, Friday's wages | | 6 sp | 28 gp 2 sp |
+| 16 November | Dr. Varga, half his wages, freely given | 125 gp | | 153 gp 2 sp |
+| 16 November | The rest of Stannard's box (38 gp) | 38 gp | | 191 gp 2 sp |
+| 16 November | Sandy, his share | | 10 gp | 181 gp 2 sp |
 
 ## Debts in coin
 
