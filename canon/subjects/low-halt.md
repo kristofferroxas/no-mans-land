@@ -101,5 +101,6 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 ### 9-11-22 (22 and 23 November, year nine)
 
-- Toby let the *Punctual* sail, and said that he would finish the Duchess and go to see the lady with her. The boiler went in on the 22nd with a coat of paint to spare, and a row about a pipe. On the 23rd the left hip pin sheared.
+- Toby let the *Punctual* sail, and said that he would finish the Duchess and go to see the lady with her. The boiler went in on the 22nd with a coat of paint to spare, and a row about a pipe. On the 23rd the left hip pin sheared, and she leaned. Maud threw Toby a new pin that she had made in case, Gedge let the brake go when he told her to, and the Duchess stood up. Marn shared her flask with Gedge.
 - Word came from Tolley of the coal barge *Patience*, stuck in the ice.
+- Toby made the tripod that evening, next to Maud, and put his arm round her by way of a yawn. At nine Perce rang the bell for a pack of trench hounds.

@@ -132,5 +132,5 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 ### Turn 20: 23 November
 
 - **Halvard**: 1d20 = 16, gains (heat 1 to 2). *Not learned.*
-- The night of the 23rd was rolled ahead: **2, trouble** (not used yet).
+- The night of the 23rd was rolled ahead: **2, trouble**: nine trench hounds, after the goats.
 - Other surface news waits in the DM's sealed notes until it reaches him.

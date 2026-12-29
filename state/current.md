@@ -4,9 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-23 November, year nine of the war, a Saturday, **about two in the afternoon**, grey and still. **Low Halt, the engine shed, in the middle of stage three of the Duchess (the legs).** Stages one and two are done. The roll for the legs failed (10 against 15): the right leg is on, and the left hip pin has sheared with the leg half seated, and forty feet of her is leaning toward the west wall, with Hob in the head and Jem at her foot. Gedge has the brake. **Toby has this moment to do something; Inspiration could reroll (he needs an 8).**
+23 November, year nine of the war, a Saturday, **about nine at night**, black dark, no wind. **Low Halt, on the step of the engine shed.** **Stage three of the Duchess is done, and she is standing.** Only stage four is left: guns, governor, and lighting her. Sabeth's tripod is made. Toby is sitting with his arm round Maud. The suit is on its stand, just inside the door (an action to put on).
 
-The plan: finish the legs, and then go for the coal barge **Patience**, frozen in a mile and a half above Tolley's, off the far bank, with thirty tons; two men with carbines aboard, and a master who had no money for bread and was told not to say whose she is. The ice there bears a man, not Mabel. He let the *Punctual* go: when the Duchess walks he will go and see the lady with her.
+Perce, on the wall, has just rung the bell: **nine trench hounds**, war dogs gone wild, are coming in off the road, after the goats. AC 13, HP 11, speed 40, +4, 1d6+2, and a bitten man is pulled down unless he makes Strength DC 11. They are about 80 feet outside the gap in the east wall, which was left open as a trap (two tins of sleeping smoke, Constitution DC 15, 10 feet, once). The goats are in the yard: the billy is loose, and the rest are in a pen by the smokehouse. **No initiative yet; it is Toby's move.**
+
+The plan: go next for the coal barge **Patience**, frozen in a mile and a half above Tolley's, off the far bank, with thirty tons; two men with carbines aboard, and a master who had no money for bread and was told not to say whose she is. The ice there bears a man, not Mabel. He let the *Punctual* go: when the Duchess walks he will go and see the lady with her.
 
 Sabeth Crole left on the 21st for Carrow, a mill town on the Aldmark side, to find out about **Nell Wrenn**, his mam. She will be back by 5 December, or has found something. Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is in Toby's pocket.
 
@@ -18,7 +20,7 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 6. HP 45/45, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 6. HP 45/45, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -28,7 +30,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 - **First: the Duchess walking, at the base. Second: a regular food supply.** (Said to everybody, 20 November.)
 - The Duchess: every piece is in hand; she wants work, and tons of coal to run (four tons are on the wagon).
-- The tripod (paid for) and the coil rifle for Sabeth Crole; the rifle is the price of news of his mam.
+- The coil rifle for Sabeth Crole (her tripod is made); the rifle is the price of news of his mam.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
 - **His mam, Nell Wrenn, of Carrow**: she stopped writing. Sabeth Crole has gone to look.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).

@@ -14,7 +14,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 **The Duchess, rebuilt** (great: several rolls, each earned). Marn's idea: cut her down to forty feet, lighter in the chest. Two guns. Hob drives. Wanted, in any order, with a roll at the end of each:
 
-**Four stages, a roll each, about a day apiece; the Duchess's crew gives advantage** (Marn's plan, 21 November): 1, the spine, **done 21 November** (26 against 15; extra: sprung on the pattern of Mabel's hip, so she can kneel, and get up by herself). 2, the boiler, **done 22 November** (16 against 15). 3, the legs: **23 November, rolled 10, in trouble**. 4, the guns and governor, and lighting her.
+**Four stages, a roll each, about a day apiece; the Duchess's crew gives advantage** (Marn's plan, 21 November): 1, the spine, **done 21 November** (26 against 15; extra: sprung on the pattern of Mabel's hip, so she can kneel, and get up by herself). 2, the boiler, **done 22 November** (16 against 15). 3, the legs: **done 23 November** (24, on a reroll; she stands). 4, the guns and governor, and lighting her.
 
 - A boiler. **Set down in the shed, 15 November (rolled 20 against 14).** Maud's until paid for: 200 gold; the deposit is three days of measuring Mabel, all done on 17 November.
 - **All out of the river, 19 November: the spine plate, both legs, the head and the guns.** At Low Halt since 20 November.
@@ -29,6 +29,6 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Ram boots**: kick much harder, leap without a spell. Medium, two days, DC 14. Since 14 November they need only spring steel and copper pipe, on the pattern of Mabel's hip.
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
 - Mend the left shoulder gun.
-- **The tripod**, drawn for Sabeth Crole, 15 November (rolled 27): a slow screw, a spirit level, a sheepskin cradle, a long back leg for shooting off a slope. Small. Ten gold, paid. To be made.
+- **The tripod**, drawn for Sabeth Crole, 15 November (rolled 27): a slow screw, a spirit level, a sheepskin cradle, a long back leg for shooting off a slope. Small. Ten gold, paid. **Made, 23 November (12 against 10); waiting for her.**
 - **The coil rifle**, drawn for her, 15 November: coils down the barrel and the big one in the butt, no powder, no flash, no smoke. It winds for an hour, below hearing, for one shot. Great: a week or more, with spring steel, copper and glass. It would suit one person in the world.
 - **The stopping slug**, for that rifle. Solved on paper, 17 November, with Varga (18 against 17): it feels the heartbeat and waits for the safe moment, then locks every muscle for about a minute. About one in four hundred would die of it.

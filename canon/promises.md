@@ -20,7 +20,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *20 November; from Eddin Crabbe.* He will tell nobody what he saw at the bridge or at Low Halt. He keeps his word.
 - *20 November; to Gedge, Dunny, Miller and the boy.* Food, and work with him, beginning with hauling the coal. (And, said to Gedge's face: the Duchess will walk, and not be cut up for plate.)
 - *15 November; to Jem and Sandy.* Pay every **Saturday**, paid up to 15 November: Jem two silver a day and his dinners, Sandy four, with powder found and a small share of anything taken. In return, they do not steal from him and his. It lasts as long as it is useful.
-- *15 November; to Sabeth Crole.* The tripod, ten gold, paid for. To be made.
+- *15 November; to Sabeth Crole.* The tripod, ten gold, paid for. Made on 23 November; to be given to her.
 - *Early September, before the story; to Sergeant Bea Marrable.* She opened the gate the night he ran, and it cost her her rank. He owes her for it. No due date; he does not know where she is.
 
 ## Owed to him
