@@ -13,3 +13,5 @@ One line per day played, in order: the story date, then the main beats, with the
 - **9 November**: Marn; home at dusk with the hip rams; Pim's forty gold (`canon/subjects/low-halt.md`).
 - **9 November, night**: Mr. Brock's barn (`canon/subjects/brocks-barn.md`).
 - **10 November**: Pim burns the bill (`canon/subjects/low-halt.md`); the ring at night (`canon/subjects/pig-market.md`).
+- **10 November, late**: thieves and six men with the bill; Maud steps in; the boiler and the invitation (`canon/subjects/pig-market.md`).
+- **11 November**: Pim paid; the drum nearly done; Sabeth Crole at dusk (`canon/subjects/sabeth-crole.md`).

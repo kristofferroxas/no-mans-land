@@ -326,3 +326,74 @@ She has now seen the suit walking, by eye only. Still unsigned, so she starts no
 
 - **11 November**, toward evening: on the last mile post on the road to Low Halt there is an apple core, standing neatly on its end, still white. It was not there in the morning.
 - **13 November**: a boatman down from upriver says that he passed a boat going up to Coldwater. A tall woman with tusks and grey plaits sat in the bow, eating by herself. She had paid her fare in old mixed coin and asked no questions.
+
+## Turn 6: 11 November, twenty past five in the evening, to 15 November
+
+Half an hour after the decision above. **Quillon still has learned nothing new**, and neither has Pym. Nobody of theirs saw what happened on the rise. Crole has lost, and is Toby's prisoner with 3 of her 52 hit points.
+
+**Corrections to turn 5**
+
+- Her letter was **not sent**. It is written, and is in her coat. She is not on the boat to Coldwater on the 12th.
+- **The surface event of 13 November (the boatman who saw her) is struck out**, here and in the sealed notes. The 19 and 21 November dates fall with it.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- The beer-seller goes to the river sooner, now that he is sure: 1d20 = **2**, no. Still 15 November. (His days, 1d6 = 1, not needed.)
+- Toby's name reaches Pym from the Pig Market some other way: 1d20 = **14**, yes. Days from the 10th, 1d4+1: 2+1 = **3**, so 13 November.
+- Word of it catches lot four before they settle down to wait: 1d20 = **17**, yes.
+- The boiler buyer hears of it at Coldwater: 1d20 = **19**, yes. Not before the 13th, because it is two days upriver.
+- He acts on it early: 1d20 = **11**, yes, only just.
+- Crole keeps something back when she is searched: 1d20+4 = 16+4 = **20**. Investigation 20 finds it.
+- Crole slips away, if she is left unwatched and has not given her word: 1d20+6 = 10+6 = **16**. The guard needs Perception 16.
+- (Rolled and set aside: Farrow hears the fight on the rise, **18**. She left at dusk on the 10th and is a day's ride off, so she could not have.)
+
+**Crole, taken**
+
+- **What she knows now**, by being hit with it: how fast he closes, how the suit strikes, and that he throws force from a distance and moves things without touching them. None of it goes any farther while she is held.
+- **What she thinks.** The file was wrong and so was she. She had him down as a man who would talk while he was frightened. She does not resent it. Nobody has taken her before, and she is curious about what he does with it.
+- **She has no contract**, so there is nothing for her to break. If she gives her word she keeps it, to him as to anyone. This is her record, and is worth more to her than the fee.
+- **What she keeps back**: a flat blade, two inches long, in the lining of her left boot. It is for rope, not for throats. She does not use it on a guard who has treated her decently.
+- **If nobody asks for her word**, she says nothing about it, rests, and goes on the first night that she is left alone (the roll above). She takes the coat and the notebook if she can, leaves the rifle if she must, and hurts nobody on the way out. She then goes south and asks **triple**.
+- **If she gives her word** not to run until a day he names, she sits still until that day.
+- **If he lets her go with the coat and the case**, she writes in her own hand that she will not take this job from anyone, and it is true for good. She does not become his friend or work for him. She goes to look for other work, and answers the Weir with one line: "No. S.C."
+- **If he lets her go with nothing asked**, she is free to sign, and by her own lights she may. She would tell him so if he asked.
+- **If he kills or maims her**, the Weir hears only that she never answered.
+- **Under questions**, she lies about nothing. Where she refuses, she says that she refuses. Pain does not change it. She knows the client's name and city, that a paymaster exists, and that an army file was sold. She does not know why he is wanted beyond the envoy, nor about lot four, Farrow, Stubb, the boiler buyer, the masts or the Reveille.
+
+**On her**, all true and none of it planted
+
+- **The case**: her rifle, twenty cartridges of ordinary trade make without the Weir stamp, a cleaning kit, a small brass spyglass, a second hook-line, a coil of soft wire with pliers, two pairs of padded cuffs, and his boxing record.
+- **The coat**: the unsent letter, the notebook of nineteen, a barge ticket, a purse, a pencil, two apples, and salt.
+- The letter has no name or address on it, because she never writes one down. The ticket gives three days, the direction and the date, and no place. An honest reckoning from it puts her starting point three days down the river. That is a fair clue, and he may have it.
+
+**What follows for tier 2**
+
+- On 15 November Pym's report reaches Quillon and lot three is closed as failed, as in turn 4. Tier 2 opens, and there is no answer from Crole. Quillon dislikes an unanswered question, and gives her until **22 November**.
+- After that, or on "No. S.C.", the contract goes to the three hunters without her. **Nobody of tier 2 can be near Low Halt before 27 November**, and they come without her eye for ground and without her counter about the foot. If she escapes and signs, she is back with them no sooner than 25 November.
+
+**The boiler buyer: Josper Keel**
+
+- He/him, human, 50s, a stout, civil scrap agent with a cold. AC 10, HP 9, no fighter. He buys for Pym on commission and knows her only as "the office".
+- **Why the Weir wants old boilers**: they are fitted with the second valve that opens from outside at a signal, and sold back into the strip or put back into wrecks along the line. It also keeps other people from building walkers before the spring. Keel knows neither reason. He thinks that somebody is cornering the market.
+- The boiler at Maud's is not marked for Toby. The bargain stands to the letter: whoever brings 50 gp to Coldwater before the 17th has it. **Keel does not cheat on the date.**
+- On the 13th he hears that the Anvil drew with a man who is on a bill. He does not want to fight such a man. He wants to be sure that the boiler is still there on the 17th. From the **14th** he has two hired men with carbines sitting in the yard beside it (AC 12, HP 11, +3, 1d6+1). They are told to let nobody lift it unpaid, and they stand aside for the coin.
+- He writes to the office by the next boat down. Pym has it about 16 November, and then knows that Toby wants a boiler.
+
+**Pym and lot four**
+
+- 12 November at Cray Landing goes as in turn 4: Stubb at noon, Farrow after dark, the carbines, the steam, contract no. 4.
+- 13 November: a carter off the Pig Market brings the name. Toby fought there without the suit, and six men tried for him in the lane and lost. It goes against what Farrow saw, and Pym believes both: he can be behind his wall by day and out by night.
+- A note catches Strake on the road. He gives up the bridge road and lies up beside the road **between Low Halt and the Pig Market**, from **16 November**, a day later than before. A man without his suit is easier than the jump. He keeps the hook-line in case he is wrong. He has no orders about Coldwater or the river.
+
+**Unchanged**
+
+- **The Tin Chapel** on the 12th, and the roll for Bea next turn.
+- **Halvard Oke** moves by his own roll. The name is loose at the Pig Market now, so he may hear it there without any note of hers.
+- The masts, the coal and the Reveille stand.
+
+**Next turn**: 15 November, or at once if Crole is freed, killed or gone, or if he sets out for Coldwater or Cray Landing. Then Bea, Quillon's answer to the report, and lot four.
+
+**Surface, usable now**
+
+- **13 November**: it is all over the Pig Market that the Gravedigger is Toby Wrenn, the man on the bill. A carter has taken the story down to the river with his load. (Reaches him from anyone who comes to Low Halt from the market.)
+- **14 November**: at Coldwater, two hired men with carbines are sitting in Maud's yard beside the boiler. They are civil, and say that it is only until the 17th. (He sees it if he is there. Otherwise a boat brings it down two days later.)

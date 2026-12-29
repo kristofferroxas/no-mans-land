@@ -46,3 +46,5 @@ No sexual violence, harm to children, detailed torture or animal cruelty. Intima
 - With Extra Attack, the shoulder guns may fire four shots with the action, or one in place of either punch. (29 Dec 2026, as told to him.)
 - Toby is a soldier by habit: given an officer, he does as he is told. "I'm used to being a soldier." (28 Dec 2026)
 - Mage Hand can snatch a held object: the holder makes a Dexterity save against his spell DC. (28 Dec 2026, as played.)
+- **Sleep is marked with a page break** (29 Dec 2026, Kris: "a page break/very big line instead of a dot to denote sleep"): a rule, a large heading "🌙 *He sleeps.*", another rule, then the new date and what came back. Smaller jumps keep the small dot.
+- The Telekinetic shove may be used to wrench a held object away (Strength save, his DC). Mage Hand itself still costs an action. (29 Dec 2026, as ruled in play.)

@@ -61,14 +61,21 @@ Each is reached by hands, not charm. Never require a talking roll. Any three poi
 
 ## Names reserved (check before naming anyone new)
 
-Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Gough, Ilse Maranth, the *Punctual*, Dessa Pym, Ingrith Quillon, Sallow End, Tessaly Weir, Ambrose Threll, the Tin Chapel; Mrs. Dunnock (she/her, the name Nan Cutlow gives at Low Halt); Linnet Farrow; Corley Stubb; Abel Strake (he/him).
+Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Gough, Ilse Maranth, the *Punctual*, Dessa Pym, Ingrith Quillon, Sallow End, Tessaly Weir, Ambrose Threll, the Tin Chapel; Mrs. Dunnock (she/her, the name Nan Cutlow gives at Low Halt); Linnet Farrow; Corley Stubb; Abel Strake (he/him); Josper Keel (he/him, a scrap agent at Coldwater).
 
 **His orders** (settled by Kris, 5 November in play): an army form with the initials A.T., which are Ambrose Threll's. The same initials are in Pym's ledger (clue 6). He also carries the drawings of the suit. He took nothing from the envoy that has been told.
 
 ## Due in play (surface events waiting to reach him)
 
-- **From 10 November, dusk**: small shod hoofprints lead from a fold of ground outside Low Halt away toward the river. Somebody lay there all day. (Only if somebody goes and looks.)
-- **11 November, toward evening**: an apple core, standing neatly on its end, still white, on the last mile post on the road to Low Halt. It was not there in the morning.
 - **12 November**: at Cray Landing the paymaster's barge, usually gone by now, is still tied up; after dark she has steam up, and two hired carbines on the landing stage. (Only by way of somebody from there.)
-- **13 November**: a boatman from upriver says that he passed a boat going up to Coldwater, with a tall tusked woman with grey plaits in the bow, eating by herself. She paid in old mixed coin and asked no questions.
-- Who she is: `dm/villain/turns.md`, turn 5, for the villain's agent. Ask it, do not guess.
+- **13 November**: it is all over the Pig Market that the Gravedigger is Toby Wrenn, the man on the bill. A carter has taken the story down to the river. (From anyone who comes from the market.)
+- **14 November**: at Coldwater, two civil men with carbines sit in Maud's yard by the boiler, "only until the 17th". The bargain stands: 50 gp before the 17th buys it. (If he is there; otherwise a boat brings the news two days later.)
+
+## Sabeth Crole's things, and how she behaves (tell him only what he looks for or asks)
+
+- **The case**: a good bolt rifle in two halves, old, beautifully kept (1d10+2), and a cleaning kit; twenty trade cartridges, no mark; a small brass spyglass; a spare hook-line; soft iron wire and pliers; two pairs of cuffs lined with sheepskin; two sheets in her square hand, his boxing record bout by bout, and at the bottom, fresher, "Left foot. Gets up."
+- **The coat pockets**: two apples and a twist of salt; a purse, 26 gp in old mixed coin; a pencil stub; a barge ticket, deck passage, three nights, northbound, 5 November, no place printed; a worn notebook, nineteen numbered names, each with a date and "alive", and number twenty, "Wrenn", with a question mark; an unsealed letter dated 11 November, no address: "The file is wrong. He is better than it says. My price is double. Three hunters, of my choosing. Nobody else's crew on the same ground. S.C."
+- **Her person** has not been searched: Investigation, 20 finds everything.
+- **She answers** truthfully: name and trade; how she found him (a boxer short of money goes back to a ring); that she followed the cart; his left foot; the letter, which she wrote and has not sent, and says so before she is accused. **She refuses** who asked, where she came from, and the other nineteen; pain does not change it.
+- **For the coat and a warm place**: her word not to run before a day he names. If nobody asks for it, she does not mention that she has not given it. **For her freedom, coat and case**: a written promise never to take this job from anyone. She keeps her word. She will not work or fight for him, and says that somebody else will take the job.
+- More: `dm/villain/turns.md`, turn 6, for the villain's agent.

@@ -13,7 +13,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 ## Everyone else
 
 - **Maud, "the Anvil"**: she/her; about forty; champion of the Pig Market, boilermaker at Coldwater → `canon/subjects/pig-market.md`
-- **The woman in the brown coat**: she/her; tall, tusked, grey plaits, apples; name unknown to Toby; knows his → `canon/subjects/pig-market.md`
+- **Sabeth Crole**: she/her; tall, tusked, grey plaits, apples; finds people for money; his prisoner since 11 November → `canon/subjects/sabeth-crole.md`
 - **Mr. Brock** (he/him) and his wife (she/her): farmers; the barn → `canon/subjects/brocks-barn.md`
 - **Tolley**: pronouns not stated; keeps the ferry at Tolley's Reach; not met → `state/open-threads.md`
 - **Toby Wrenn**: he/him; human, 31; the player's character → `canon/character.md`

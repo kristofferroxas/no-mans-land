@@ -15,7 +15,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | Who (pronouns) | Why | Strength | What they know, and how | Heat | Last seen |
 |---|---|---|---|---|---|
 | Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Nan Cutlow, 5 November, the third lot |
-| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog | 0 | 3 November, going up the river from the bridge, the wrong way |
+| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog | 1 | 3 November, going up the river from the bridge, the wrong way |
 
 **The bounty, as anyone in the strip may have heard it**: far more alive than dead, and the suit undamaged. The money is real, paid exactly, on the day, at a river landing. Nobody who has taken the job can say who the client is.
 
@@ -36,8 +36,9 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 5 November | Nan Cutlow, Perce and one more | How he was taken off guard, and how he fights | The paymaster, if they went back | Working at Low Halt; not missed until the third week |
 | 5 November | Pim, Hob, Osk, Nan | That he killed the envoy, on orders | Anyone | Told by him |
 | 4 November | Both trench lines, and the whole valley | A great flash and a red glow at the shell line | Everyone | Not who, or why |
-| 10 November | A tall tusked woman in a brown coat | How he boxes, his feet when tired; his name; the suit under canvas, and Osk | Unknown | Gone from the Pig Market |
-| 10 November | Three hundred people at the Pig Market | An ordinary-sized boxer called the Gravedigger | Everyone | Did not hear his real name |
+| 10 and 11 November | Sabeth Crole | How he fights, his name, Low Halt; that he hurt the wrong person | Whoever asked her | His prisoner |
+| 10 November | Three hundred people at the Pig Market | A boxer called the Gravedigger, who drew with the Anvil | Everyone | At large |
+| 10 November | About forty in the lane behind it, and those of the six who ran or came round, and two cart thieves | That the Gravedigger is Toby Wrenn; the suit; the road he went home by | Everyone, and anyone holding a bill | At large; the story is spreading |
 
 ## Names he goes by
 
@@ -46,4 +47,4 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 | Name or story | Told to | The truth | What would expose it | Status |
 |---|---|---|---|---|
 | "Toby", his own name | Pim, at Low Halt | It is true | Nothing to expose | Known there |
-| "The Gravedigger" | The Pig Market | Toby | The woman in the brown coat; his face on the bill | Holding, except with her |
+| "The Gravedigger" | The Pig Market | Toby | About forty people heard his real name in the lane on 10 November | A nickname now, not a cover |
