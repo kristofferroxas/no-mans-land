@@ -12,7 +12,7 @@ The ferry on the way to Coldwater.
 - **Dobbs**: he/him, about sixty, stout, bald, forty-one years a river postman; frightened, honest, goes red when he lies. He takes Keel's letters to the *Punctual*, where a little cheerful lady gives him a biscuit. She ought to have gone by the tenth, but is still there with steam up and two armed men on the landing, waiting for something. (History: 9-11-14)
 - **Jem and Sandy** went to Low Halt with Toby. (History: 9-11-15) See `canon/subjects/low-halt.md`.
 - **Colin**: he/him, the third of them, has a wife; let go at first light on the 15th with soup and two silver. (History: 9-11-15)
-- **The barge** is at the landing on a good knot, and Tolley is minding it. (History: 9-11-15)
+- **The barge** went from the landing in the night of 16 to 17 November. It is half a mile downriver, at a bend with alders, tied up, with nobody aboard. (History: 9-11-17)
 
 ## History
 
@@ -29,3 +29,7 @@ The ferry on the way to Coldwater.
 
 - At three in the morning a hen woke Toby. Five men were cutting the barge loose. He tied the last of the rope to Mabel's harness ring, and she leaned, and held two tons and a river. Then he asked the last man standing his name, and offered him soup.
 - He hired Jem and the gunner, Sandy, who put back two spoons, a candle, a pencil and the wing nut off Toby's helmet. He told them not to steal from him and his; he does not mind if they steal from the people they meet.
+
+### 9-11-17 (17 November, year nine)
+
+- Tolley sent a lad to Low Halt about the barge, and had him say twice that it was tied up.

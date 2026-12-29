@@ -826,3 +826,83 @@ A day after turn 14. **Quillon has learned nothing new** since the report of the
 - **16 November**, dusk, Tolley's Reach, and **17 November**, first light (the barge at the bend) stand as they were.
 - **17 November**, late afternoon, Tolley's Reach: a young woman on a mule crosses going north, and pays in new coin, exactly right. She asks Tolley, pleasantly, whether the old postman stopped here on the night of the 14th, and who spoke to him. Tolley tells her nothing and sends word. She crosses back going south on the 19th.
   - What he could notice: the mule's small shod hoofprints, which match those left outside Low Halt on the 10th. Nan would know her from a fair description, and would know whose guard she is.
+
+## Turn 16: 17 November, seven in the evening, to 21 November
+
+A day after turn 15. **Quillon has learned nothing new.** Pym had the towpath eye and the tinker today, as written, and her report leaves tonight. Farrow crossed at the Reach late this afternoon and is on her way to Keel.
+
+**Rolls**
+
+- Strake's hands stand the cold (8 or more): 1d20 = **8**, yes, only just. They grumble, and will not sit there past the 19th.
+- Farrow, coming up the river road, finds Strake (11 or more): 1d20 = **7**, no. She rode past him in the snow. He saw her go by and let her, since she had no orders for him that he could see.
+- Strake hears that Toby has been away (11 or more): 1d20 = **5**, no. He thinks that Toby is behind his wall and making up his mind.
+
+**What he knows and what he does not**
+
+- From Colin: the suit, the iron engine that comes when it is called, the Anvil and her brother, two river men taken on. From the contract: the jump, and that the man has shoulder guns.
+- He does not know about the hand that moves things, the frost, the lightning at a distance, the shot that never misses, Osk, or Crole. He has never heard of the pit.
+
+**THE BEND WITH THE ALDERS** (everything in one place; it replaces the short version in turn 14)
+
+*The ground.* Half a mile below the ferry, the river turns and is about sixty feet across. The towpath runs along the near bank, with a strip of reeds ten feet wide between path and water, and alders at each end of the bend. The barge, forty feet long, lies along the near bank with its ramp up, a rope at the bow and a rope at the stern. Thin ice reaches a few feet out from both banks. The water is seven feet deep and bitterly cold: anyone who goes in makes a DC 10 Con save at the end of each of his turns there or has disadvantage on attacks and Strength until he is dry. In the suit he sinks, and can walk on the bottom at half speed.
+
+*Who, and where.*
+
+| Who | Where | Stats |
+|---|---|---|
+| Abel Strake, he/him, 40s, ex-harpooner | In the reeds, 15 feet from the bow rope | AC 14, HP 22, +4, 1d8+2 (boat axe); hook-line, one throw a round in place of his attack, 30 ft, DC 11 Str or pulled 10 ft and prone |
+| Hand one | In the reeds beside him, with a hatchet for the bow rope | AC 12, HP 11, +3, 1d6+1 |
+| Hand two | In the reeds, 15 feet from the stern rope, with a knife for it | AC 12, HP 11, +3, 1d6+1 |
+| Hand three | In the biggest alder, downstream end, 12 feet up, with a carbine | AC 12 (14 in the tree), HP 11, +3, 1d6+1, 80 ft |
+
+Their river boat is under the alders on the far bank. A light line runs to it under the water from Strake's place, so that he can haul it across in one round.
+
+*What gives it away, fairly.* Say these plainly to anyone who looks or asks. The numbers are for not being told.
+
+- **No roll**: the barge is tied at both ends, and somebody has thrown a sack over the stern rope to keep the frost off it.
+- **Perception 10**: there is ice along the whole bank except round the barge. Somebody has been breaking it, more than once.
+- **Perception 13**: the boat under the far alders, with snow brushed off its thwarts.
+- **Perception 14**: the reeds. Snow lies on all of them but one patch at the bow and one at the stern.
+- **Perception 15**: the man in the tree. By day a lump of snow falls. By night he coughs.
+- Survival or Investigation 12 on the path: four men's boots, going and coming to the drinking shed half a mile farther down, the last of them today.
+- The bow knot is a harpooner's. Maud, Walt, Jem or Sandy knows it at a glance for no bargeman's.
+- **After dark there is one fewer.** From about six to about eight each evening, hand two walks down to the shed for hot food. During those two hours nobody is at the stern.
+
+*The order of events.*
+
+1. **They wait** until Toby is on the barge, or has a hand on it. They know him by the suit, or by the face on the bill. If he stands off and shouts, they keep still. If somebody else comes without him, they let the barge go and follow at a distance, as in turn 15.
+2. **The spring.** Both ropes are cut. If Toby and his friends have noticed nothing, they are surprised, by the rules. The barge swings out from the bank: ten feet of water at the end of the first round, thirty at the end of the second, in mid-river from the third. If only one rope is cut, it swings on the other and stays within ten feet.
+3. **Round one**: Strake throws the hook-line at Toby. The carbine fires at whoever on the bank looks most dangerous, but **not at Toby**.
+4. **Round two**: Strake and the nearest hand jump for the barge if Toby is down. Two of them pull the line together then (DC 13 instead of 11). They want him in the water beside the boat, tired, with the suit still on, and then over the side of it.
+5. **Round three on**: the boat is hauled over, he is tied, and they go downriver. The carbine covers it from the tree, and that man is left to walk home.
+
+*When it goes wrong for them.*
+
+- **Found before the spring**: Strake stands up with his hands in sight and says, "Well. That's a day's fishing spoilt." He tries to back away to the boat. He fights if rushed.
+- **Mabel on the towpath**: they do not spring it unless Toby is already aboard. If she charges the reeds, both hands there check nerve at once.
+- **More than four people with him**: Strake lets it go by and tries again another day.
+- Nerve, DC 10 Wisdom: when Strake drops, or when two of the four are down. The tree man gives up first. He is up a tree.
+- **Taken alive**, Strake is dry and honest about the trade. On him are contract no. 4 on blue squared paper, four white counters with one notch, 11 gp, and cartridges with the same mark as the boiler. He was hired at Cray Landing by a cheerful halfling on the 12th, is due there on the 21st at the latest, and does not know who she works for. He heard about the barge from a man telling a funny story.
+
+*How long.* **It stays as it is until dusk on 19 November.** Then they coil the line, leave the barge tied where it is, and row down to Cray Landing, where they are paid nothing. If the river freezes across before then, they walk.
+
+**What follows if lot four fails**
+
+- Pym hears nothing until the 21st, and counts it as failed on the 22nd. That is the last of tier 1. The three hunters are not brought forward by it: 27 November, as before.
+
+**Crole**
+
+- She is at Low Halt by her own choice, and leaves when she has paid Varga. She has seen no message about the barge. If Toby tells her about it, she says what any professional would: "Who ties up a thing that floated away?" She does not know who is there, and does not go with him. Her promise does not oblige her to fight for him.
+
+**Unchanged**
+
+- Farrow at Keel's on the 18th, at the Reach again on the 19th, and at Cray Landing on the 20th.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: after the bend, or on the 20th.
+
+**Surface, usable now**
+
+- **The barge at the bend** stays as Tolley's lad described it until dusk on the 19th. After that it is still there, still tied, with nobody near it.
+- **The young woman on the mule** (the evening of the 17th or early on the 18th, and the 19th) stands as it was.
+- **18 November**, morning, if anybody asks along the river: the woman who keeps the bargemen's drinking shed below the bend has sold hot food for four on the 16th to four men, and on the 17th to one man by himself, and he carried it back **up** the towpath. Nobody lives up there.

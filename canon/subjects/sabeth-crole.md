@@ -8,8 +8,8 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 - She was asked to find Toby and had not said yes or no. She will not say who asked: "That's manners." (History: 9-11-11)
 - She says the paper on him is wrong, since thieves do not pay debts a day early, and that three lots went before anybody came to her. How she knew of the debt is not known. (History: 9-11-11)
 - She says that if she took the job there would be no warning, only a shot from a long way off while he sat by a window. (History: 9-11-11)
-- Free, with her case. She came as far as Harrow Pit to show the way, and is on the rim above it. Her notebook, letter and purse (16 gold left) are still in Toby's room. (History: 9-11-16)
-- **Terms**: the tripod for ten gold, paid. The rifle to be priced once Varga has said whether it is "a rifle or a murder". Toby may ask one favour when he knows what it is, and she may say no. (History: 9-11-15)
+- Free, with her case; came back to Low Halt on the 17th for her things. Her notebook, letter and purse (16 gold left) are still in Toby's room, and she has promised Varga forty gold and boots. (History: 9-11-17)
+- **Terms**: the tripod for ten gold, paid. Varga says that it is a rifle, and not a murder; it can be priced now. Toby may ask one favour when he knows what it is, and she may say no. (History: 9-11-15)
 - She shoots the horse, or the lamp, and takes a week to find a way not to kill. Nobody had noticed it before he did. (History: 9-11-15)
 - **Her signed promise** (15 November), on the back of a drawn kettle: "I will not take the job on Toby Wrenn. Not from them that asked, nor anyone, nor for any money. S. Crole." For her lifetime. She says that they will send somebody else, and not somebody who leaves apples. (History: 9-11-15)
 - She will not work for him: "The whole of what I've got is that I'm on nobody's side." But she buys things, and she takes no presents. Her reach is thirty-three inches; she shoots lying down, one shot, and is never in a hurry. She had a brother who got things out of people by not talking. (History: 9-11-15)
@@ -43,4 +43,8 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 ### 9-11-16 (16 November, year nine)
 
 - She put out one lamp at Harrow Pit, from the rim, at the right moment.
-- Toby has her receipt to Stannard for the doctor: forty gold, "one doctor, living".
+- Toby gave her the receipt that she had written for Stannard, and said nothing.
+
+### 9-11-17 (17 November, year nine)
+
+- She walked ahead all the way home and broke the trail in the snow, and did not say so.

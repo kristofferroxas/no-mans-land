@@ -18,6 +18,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - Pim also has a mule, a cart and three and a half sacks of flour that were not paid for. (History: 9-11-04)
 - **New at Low Halt**: Jem (he/him, big, young, broken nose; lifts), Sandy (he/him, small, sharp, a gunner eleven years on the river boats; steals; "just nicks things"), and Walt with a cat, as a guest. (History: 9-11-15)
 - **The boiler** is in the engine shed, on Marn's chalk square. It is Maud's until it is paid for. (History: 9-11-15)
+- **Dr. Varga** came on the 17th. Sabeth Crole is there for her things. (History: 9-11-17)
 
 ## History
 
@@ -74,3 +75,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-15 (15 November, year nine)
 
 - Home by a little after noon with the boiler on Tolley's wagon. Pim counted heads and wrote them down. Marn went along the rivets with one finger. Toby, Marn, Maud and Jem set the boiler down in the shed; Marn and Maud both like a thick back plate. While he was gone, Sabeth Crole was teaching Osk to breathe, and the three on the chain asked if they could peel something.
+
+### 9-11-17 (17 November, year nine)
+
+- Home from Harrow Pit, in the snow. Maud had Mabel back in one piece, with her plates polished.

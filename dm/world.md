@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | Under canvas at the bridge, marked MINED | 4 |
 | Sprague's camp | Leaderless; three who ran and five hurt; Marn has left them | 4 |
-| Halvard Oke | No trail; the talk has gone cold | 15 |
+| Halvard Oke | No trail; the talk has gone cold | 16 |
 
 ## Turns
 
@@ -94,3 +94,8 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 - **Halvard**: 1d20+3 = 4, loses ground (heat 1 to 0). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
 - 16 November, half past six: no turn run at this update, since only half an hour had passed. **Tell the villain agent at turn 16** that Stannard was robbed of his cash box and left alive.
+
+### Turn 16: 17 November, seven in the evening
+
+- **Halvard**: 1d20 = 2, loses ground; stays at heat 0. *Not learned.*
+- Other surface news waits in the DM's sealed notes until it reaches him.

@@ -7,3 +7,5 @@ Done or released promises, moved here from `canon/promises.md` at each update, o
 - *9 November; to Pim Adair.* Forty gold by 12 November, for her coal. **Paid, 11 November, a day early.**
 - *10 November; to Mr. Brock.* To come back for the charger. **Done, 12 November.**
 - *11 November; from Sabeth Crole.* Her word until 18 November, 11:59 at night. Kept, and replaced by her signed promise on 15 November.
+- *12 November; to and from Maud.* Mabel's three days of measuring, and Mabel given back whole. Done, 17 November.
+- *15 November; to Sabeth Crole.* To fetch Varga out of Harrow Pit. Done, 16 and 17 November.

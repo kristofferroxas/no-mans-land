@@ -14,7 +14,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 **The Duchess, rebuilt** (great: several rolls, each earned). Marn's idea: cut her down to forty feet, lighter in the chest. Two guns. Hob drives. Wanted, in any order, with a roll at the end of each:
 
-- A boiler. **Set down in the shed, 15 November (rolled 20 against 14).** Maud's until paid for: 200 gold; the deposit is three days of measuring Mabel, two done.
+- A boiler. **Set down in the shed, 15 November (rolled 20 against 14).** Maud's until paid for: 200 gold; the deposit is three days of measuring Mabel, all done on 17 November.
 - A new spine plate (hers is cracked at the third), both legs, the head and the guns. All at the bridge, in a river that is freezing; if it freezes hard, they are there till spring.
 - Her governor (in the shock-gun).
 - Somewhere to work with a wall round it. **Done, 11 November: the engine shed.**
@@ -27,5 +27,5 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
 - Mend the left shoulder gun.
 - **The tripod**, drawn for Sabeth Crole, 15 November (rolled 27): a slow screw, a spirit level, a sheepskin cradle, a long back leg for shooting off a slope. Small. Ten gold, paid. To be made.
-- **The coil rifle**, drawn for her, 15 November: coils down the barrel and the big one in the butt, no powder, no flash, no smoke. It winds for an hour, below hearing, for one shot. Great: a week or more, with parts not in hand. It would suit one person in the world.
-- **The stopping slug**, for that rifle: a hollow bullet that carries a charge and locks every muscle. Rolled 12 against 17: right idea, kills about one in four. Ask Varga how much a heart will stand.
+- **The coil rifle**, drawn for her, 15 November: coils down the barrel and the big one in the butt, no powder, no flash, no smoke. It winds for an hour, below hearing, for one shot. Great: a week or more, with spring steel, copper and glass. It would suit one person in the world.
+- **The stopping slug**, for that rifle. Solved on paper, 17 November, with Varga (18 against 17): it feels the heartbeat and waits for the safe moment, then locks every muscle for about a minute. About one in four hundred would die of it.
