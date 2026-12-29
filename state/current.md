@@ -4,9 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-25 November, year nine of the war, a Monday, **about eight in the morning**, hard frost, sun coming. **Low Halt, the yard.** **The Duchess is lit, and she walks** (24 against 15, the night of the 24th; Marn struck the match, Hob drove). She is standing by the gate with her fire banked. Pim had her for the last two hours of Sunday. Toby spent the night with Maud.
+25 November, year nine of the war, a Monday, **half past eight at night**, dark, freezing. **Low Halt, supper.** The Duchess stands by the gate, her fire banked: she can walk within a minute.
 
-The morning's work has begun, on Toby's orders: Voss, Miller and Dunny lead a gang putting a fence round the place and closing the east gap; everybody else with hands is under Corrie, at the glasshouse on the south wall. Pim's count is thirty mouths. **Level 7 has just taken hold; Toby is to choose one new prepared spell.** He has not said what he does today.
+Tolley's lad has just run in. **Four horse sledges came down the towpath from Coldwater at dusk and are stopping at Tolley's Reach for the night** (six miles off): coal under sheets, two old boilers, four bored guards with guns and sticks, the drivers, and **Josper Keel**, a fat man with a cold, who set the thieves on Maud's yard. They go south at first light, about seven. They passed the hidden heap and did not notice it. Maud has put down her spoon. **Toby has not said what he does.**
+
+**The work** (Toby's plan, mended by Pim): *fence*, Voss, his two, Miller and the bricklayers, three days from the 25th; *glasshouse*, Corrie, Tamsin, Walt, Addy; *fish*, Dunny, the boy, Wen and Sandy (forty perch today; they want a net); *farms*, Gedge and Jem with the mule (a clamp of turnips, four more loads to fetch, and half a sack of seed potatoes: ten days' food); *walls*, three watches of two, day and night, under Osk; *patrol*, Teague and Nan, dawn and dusk, and Teague is to bring on the dogs. Thirty mouths.
 
 Hidden (20 against 13): six tons in a heap on the near bank, a mile and a half above Tolley's, under reeds and snow; and about twenty tons still aboard the *Patience*, her fire out and snow over her hatches. Ice: Mabel can perhaps stand in mid-channel from today, a loaded wagon in two days.
 
@@ -24,7 +26,7 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Six signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 

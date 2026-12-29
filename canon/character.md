@@ -49,7 +49,7 @@ Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7,
 - **Infiltrator**: +5 ft speed, advantage on Stealth (cancels the half plate's disadvantage).
 - **Spell slots**: four 1st-level and three 2nd-level, back on a long rest. Save DC 15, attack +7.
 - **Cantrips**: Mending, Mage Hand, Ray of Frost.
-- **Prepared**: Cure Wounds, False Life, Grease, Jump, Feather Fall, Blur (the last two pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter.
+- **Prepared**: Cure Wounds, False Life, Grease, Jump, Feather Fall, Blur, **Web** (chosen at level 7) (Feather Fall and Blur pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter.
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
 - **Replicated items** (3 at once since 19 November): **Helm of Awareness** (made 19 November: a hair of copper inside the brow; it hums when somebody means him harm; advantage on initiative, and while awake he is not surprised), Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
 - **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 15).
@@ -68,6 +68,7 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 - **The shoulder guns** (7 November; the rifle and carbine cut down): they turn with the visor and fold behind the neck. Real cartridges. A bullet hole through the left one.
 - **The shock-gun** (4 November; on the wall at Low Halt; **not working since 24 November**, when its governor went back into the Duchess): lightning, 3d6 down a 60-foot line, DC 14 Dexterity for half; one action; fires every round; Hob can work it. Runs on the mole's engine with the Duchess's governor. No flaw found. First fired by Hob on 7 November.
 - **The Duchess, rebuilt** (24 November; with Marn, Maud, Gedge, Hob and Jem): a forty-foot walker, figures in `canon/stats.md`. She kneels and gets up by herself, and with her fire banked she walks within a minute. About a ton of coal for a day's walking. Crew of three. No flaw found.
+- **Signal flares** (25 November, with Maud): six; red, white or green by a twist of the cap, and they burn even in water.
 - **The order drum** (12 November; in Mabel, the charger): come, stand, follow, charge, by his voice from as far off as it can hear; a bonus action in a fight. No flaw found.
 - **The Low Halt traps and pipes** (12 November, with Maud and Marn): see `canon/subjects/low-halt.md`.
 - **Walt's mask** (14 November, with Maud; Walt wears it): warms the air he breathes, and winds itself on his breath. No flaw found.

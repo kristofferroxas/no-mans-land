@@ -41,3 +41,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **22 and 23 November**: the Duchess's boiler, and her legs (`canon/subjects/low-halt.md`).
 - **23 November, night**: the trench hounds (`canon/subjects/low-halt.md`).
 - **24 November**: the *Patience* (`canon/subjects/tolleys-reach.md`); the Duchess walks (`canon/subjects/low-halt.md`).
+- **25 November**: the work shared out; Keel at Tolley's Reach (`canon/subjects/low-halt.md`).

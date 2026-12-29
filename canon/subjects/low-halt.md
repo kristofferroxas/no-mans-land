@@ -21,6 +21,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **Dr. Varga** came on the 17th. Sabeth Crole is there for her things. (History: 9-11-17)
 - **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty, or two with Gedge's people fed as well. (History: 9-11-18)
 - **The Duchess's parts, four tons of coal, seven goats and two kids** came on 20 November; hounds killed two goats on the 23rd, and that leaves the one-horned billy, one nanny in milk, three others and the kids, with Gedge, Dunny, Miller, the boy, Corrie and two more. (History: 9-11-20)
+- **More food**: a clamp of turnips on one of the empty farms, four loads still to fetch, and seed potatoes; about ten days' worth. A fence is going up, and a glasshouse on the south wall. Six coloured flares. (History: 9-11-25)
 - **Three trench hounds**, war dogs, on a chain by the wall: King (he, big, black and grey, tag 14), Paco (he, young, sand coloured with a black face, tag 31) and Ellie (she, thin, grey, half an ear). They were army-trained, and sit, stay and eat when Toby tells them to; not to be trusted near the goats. Teague has handled dogs. (History: 9-11-22)
 
 ## History
@@ -107,3 +108,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - Toby made the tripod that evening, next to Maud, and put his arm round her by way of a yawn. At nine Perce rang the bell for a pack of trench hounds. Six were killed and three fell asleep in the gap. Toby had those chained and fed. They had been waiting for years for somebody to tell them to eat. He cut off their collars, with Maud's cutters.
 - On the 24th Hallam Voss and his two hands came to Low Halt, with four tons of coal, and Marn hung the Duchess's guns.
 - That night Toby gave out the work (a fence, and the glasshouse under Corrie), fitted the governor, and Marn struck the match. The Duchess walked out into the snow. It was still Sunday, and Pim claimed her.
+
+### 9-11-25 (25 November, year nine)
+
+- Toby shared out the work from the back of a flour sack, badly, and Pim put it right. Osk has charge of the watches, and combed his hair.
+- At half past eight Tolley's lad brought word of Josper Keel and four sledges at the Reach.
