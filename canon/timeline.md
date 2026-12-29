@@ -43,3 +43,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **24 November**: the *Patience* (`canon/subjects/tolleys-reach.md`); the Duchess walks (`canon/subjects/low-halt.md`).
 - **25 November**: the work shared out; Keel taken at Tolley's Reach (`canon/subjects/tolleys-reach.md`).
 - **26 November**: the *Patience* emptied; three strangers at the Reach (`canon/subjects/tolleys-reach.md`).
+- **27 November**: three beds of straw at an empty farm (`canon/subjects/low-halt.md`).

@@ -4,13 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-26 November, year nine of the war, a Tuesday, **about half past seven at night**, black, clear, very cold. **The hill road, in the cutting, two miles from Low Halt.** Toby is bringing home thirteen tons on five loads, with Mabel (pulling the wagon, in front), Maud, Osk, Teague, Nan, Jem, Voss and his two hands, and the four drivers. Hob, Marn and Sandy are at Low Halt with the Duchess.
+27 November, year nine of the war, a Wednesday, **about ten in the morning**, bright, hard frost. **Low Halt, the yard.** All five loads came home last night. Toby said that they outgun the hunters if they want him, and has not said how.
 
-**The old stone culvert under the road has given way beneath the second sledge.** It hangs over the hole by its back runner, two tons and more of coal on it. The horse is down in the front of the hole, kicking, and **Amos**, the oldest driver (he/him, HP 4), is pinned by the legs under the front of the sledge, in a foot of water. It is slipping. **Toby has this moment to act.**
+**Gedge and Jem have just come back from the turnips.** Somebody slept last night in the wash house of the middle farm of the three empty ones, on the road to Mr. Brock's: warm ashes, three beds of straw, a pipe knocked out on the sill, and three sets of tracks going off at first light toward the hill road.
 
-The *Patience* is empty. **Thirteen more tons are in a heap on the bank**, a mile and a half above Tolley's Reach, badly hidden (9 against 13): there was no fresh snow to put over it.
+**The cutting**, two miles out on the hill road: forty yards long, narrow, a hollow behind the lip on each side, and a stone drain under it, three feet high, that opens behind anybody coming home. Teague and Toby both think that it is where they will do it. The drain's roof has fallen in at the middle of the road; the hole wants planks. On the evening of the 26th nobody had been there yet.
 
-**Three hunters are after him, and only him, alive.** He walked up the hill and talked to them. The grey woman who leads them (fifties, thin, courteous, called "Hes" by one of them) promised him tonight. She never goes early. From tomorrow she will do her work, but **she will not come to Low Halt**: "I don't frighten people in their houses." With her: Lyle, thirty-one, impatient, sick of biscuit, who asked what kind of soup it was; and one more, not yet heard. Long rifles, white sheets. They have been told that Toby is a brute who killed a man of peace: **somebody has told them about the envoy.**
+**Thirteen more tons are in a heap on the bank**, a mile and a half above Tolley's Reach, badly hidden (9 against 13).
+
+**Three hunters are after him, and only him, alive.** He walked up the hill and talked to them. The grey woman who leads them (fifties, thin, courteous, called "Hes" by one of them) promised him the night of the 26th. She never goes early. From the 27th she will do her work, but **she will not come to Low Halt**: "I don't frighten people in their houses." With her: Lyle, thirty-one, impatient, sick of biscuit, who asked what kind of soup it was; and one more, not yet heard. Long rifles, white sheets. They have been told that Toby is a brute who killed a man of peace: **somebody has told them about the envoy.**
 
 Keel and his four guards are tied up at the ferry house, with Perce and Tolley. Toby has Keel's list: eleven big boilers and about two hundred tons of coal since September, all sent south, none sold on. Maud's dad's chair is home, by the stove in Toby's room.
 
@@ -39,7 +41,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 ## Next, in Toby's mind
 
 - The Duchess walks. **Now: a regular food supply.** (His two priorities, 20 November.)
-- Coal for the Duchess, about a ton for a day's walking: seventeen tons at home, thirteen on the road, thirteen in the heap by the river. She has five shells. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
+- Coal for the Duchess, about a ton for a day's walking: thirty tons at home, thirteen in the heap by the river. She has five shells. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
 - The wall has no shock-gun until he makes another governor.
 - The coil rifle for Sabeth Crole (her tripod is made); the rifle is the price of news of his mam.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)

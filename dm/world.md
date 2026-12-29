@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | In pieces with Toby; hull in the river | 18 |
 | Sprague's camp | Four taken alive by Toby; three hurt and the coal at the camp | 18 |
-| Halvard Oke | Close: the region, and which river | 20 |
+| Halvard Oke | Days behind, on the right river | 27 |
 
 ## Turns
 
@@ -144,3 +144,8 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20+3 = 10, holds (heat 2). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
+
+### 27 November, morning
+
+- **Halvard**: 1d20 = 19, gains (heat 2 to 3: close, days behind). *Not learned.*
+- **Tell the villain agent at turn 22**: he talked to Quade on the 26th; the roof of the culvert in the cutting has fallen in, open to the sky in mid-road; Toby and Teague have marked the cutting as the place; Gedge found the three beds at the farm; the watch on the wall saw three white figures on the hill road by day.

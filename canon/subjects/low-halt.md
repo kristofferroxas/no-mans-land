@@ -113,3 +113,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - Toby shared out the work from the back of a flour sack, badly, and Pim put it right. Osk has charge of the watches, and combed his hair.
 - At half past eight Tolley's lad brought word of Josper Keel and four sledges at the Reach.
+
+### 9-11-26 (26 and 27 November, year nine)
+
+- Coming home with the coal, the second sledge went through the roof of an old drain in the cutting, two miles out. Toby held it with a web, Maud and Jem lifted, he pulled Amos out with the unseen hand, and Mabel drew the sledge back. Nobody was lost.
+- On the morning of the 27th Gedge found that three people had slept in the wash house of an empty farm.
