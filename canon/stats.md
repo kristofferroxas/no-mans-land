@@ -14,3 +14,4 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Jem | Lifter | 11 | 12 | Club +3, 1d6+2 | Will not go home with nothing |
 | Sandy | Gunner | 11 | 12 | Carbine +3, 1d8+2 | Good behind anything big |
 | Trench hound | War dog, gone wild | 11 | 13 | Bite +4, 1d6+2 | Speed 40; pulls a man down (Strength, DC 11); never barks |
+| The Duchess | Walker, 40 ft, crew of three | 120 | 17 | Two fists or boots +7, 3d8+5; or two guns +6, 2d10+4, 300 ft (five shells) | Speed 40; kneels, and gets up by herself |

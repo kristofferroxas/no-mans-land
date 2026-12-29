@@ -4,11 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-24 November, year nine of the war, a Sunday, **about nine at night**, low cloud, still. **Low Halt, the engine shed.** Toby is home from the coal barge **Patience** with four tons on the wagon, and with her master, **Hallam Voss**, and his two hands, who have had their soup. Pim has taken them on, by her usual rule: eat when you have worked.
+25 November, year nine of the war, a Monday, **about eight in the morning**, hard frost, sun coming. **Low Halt, the yard.** **The Duchess is lit, and she walks** (24 against 15, the night of the 24th; Marn struck the match, Hob drove). She is standing by the gate with her fire banked. Pim had her for the last two hours of Sunday. Toby spent the night with Maud.
 
-**Marn, Gedge and the crew have hung the Duchess's guns while he was away.** What is left of stage four is the governor and lighting her: a roll, DC 15, with advantage, by Toby. The governor is in the shock-gun on the wall, so the wall loses the shock-gun when it comes out (or he makes another). **Everybody is waiting to hear whether he lights her tonight or in the morning.**
+The morning's work has begun, on Toby's orders: Voss, Miller and Dunny lead a gang putting a fence round the place and closing the east gap; everybody else with hands is under Corrie, at the glasshouse on the south wall. Pim's count is thirty mouths. **Level 7 has just taken hold; Toby is to choose one new prepared spell.** He has not said what he does today.
 
-Hidden (20 against 13): six tons in a heap on the near bank, a mile and a half above Tolley's, under reeds and snow; and about twenty tons still aboard the *Patience*, her fire out and snow over her hatches. Ice: Mabel can perhaps stand in mid-channel from tomorrow, a loaded wagon in three days.
+Hidden (20 against 13): six tons in a heap on the near bank, a mile and a half above Tolley's, under reeds and snow; and about twenty tons still aboard the *Patience*, her fire out and snow over her hatches. Ice: Mabel can perhaps stand in mid-channel from today, a loaded wagon in two days.
 
 Her papers (now in the chest plate): loaded above Coldwater, signed J. Keel; due at Cray Landing on the 21st; "last of the season"; blue squared paper, the same hand as contract no. 3. The *Punctual* sailed a day after she was due, and did not wait.
 
@@ -24,7 +24,7 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 6. HP 45/45, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -32,8 +32,9 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 ## Next, in Toby's mind
 
-- **First: the Duchess walking, at the base. Second: a regular food supply.** (Said to everybody, 20 November.)
-- The Duchess: every piece is in hand; she wants work, and tons of coal to run (eight at home, six on the river bank, twenty aboard the *Patience*).
+- The Duchess walks. **Now: a regular food supply.** (His two priorities, 20 November.)
+- Coal for the Duchess, about a ton for a day's walking: eight tons at home, six on the river bank, twenty aboard the *Patience*. She has five shells.
+- The wall has no shock-gun until he makes another governor.
 - The coil rifle for Sabeth Crole (her tripod is made); the rifle is the price of news of his mam.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
 - **His mam, Nell Wrenn, of Carrow**: she stopped writing. Sabeth Crole has gone to look.

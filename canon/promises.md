@@ -12,13 +12,12 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 (A single act still owed, with its due date.)
 
-- *9 November; to Marn.* "We can remake her." And the Duchess's governor back. No date.
 - *12 November; to Maud.* Two hundred gold for the boiler. The deposit, three days of measuring Mabel, was met on 17 November. No date.
 - *13 November, past one in the morning; to Maud.* The roundabout: "We'll build it." No date.
 
 - *21 November; with Sabeth Crole.* She finds out whether his mam is safe, alone, writing nothing down, and tells only him; if she is well she is left be; if somebody is watching the door Sabeth will know it. In return, the coil rifle, when it is built: that is all of its price, and settles the favour.
 - *20 November; from Eddin Crabbe.* He will tell nobody what he saw at the bridge or at Low Halt. He keeps his word.
-- *20 November; to Gedge, Dunny, Miller and the boy.* Food, and work with him, beginning with hauling the coal. (And, said to Gedge's face: the Duchess will walk, and not be cut up for plate.)
+- *20 November; to Gedge, Dunny, Miller and the boy.* Food, and work with him, beginning with hauling the coal. (The Duchess walks: that part is done.)
 - *15 November; to Jem and Sandy.* Pay every **Saturday**, paid up to 15 November: Jem two silver a day and his dinners, Sandy four, with powder found and a small share of anything taken. In return, they do not steal from him and his. It lasts as long as it is useful.
 - *15 November; to Sabeth Crole.* The tripod, ten gold, paid for. Made on 23 November; to be given to her.
 - *Early September, before the story; to Sergeant Bea Marrable.* She opened the gate the night he ran, and it cost her her rank. He owes her for it. No due date; he does not know where she is.

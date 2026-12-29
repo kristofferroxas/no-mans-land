@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 6. Last milestone: Harrow Pit, the trap at the bend and the river cat, 16 to 18 November (took effect after the night's sleep). Before that: 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 7. Last milestone: the Duchess walking, 24 November (took effect after the night's sleep). Before that: 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 
@@ -26,7 +26,7 @@ Tobias "Toby" Wrenn, he/him, 31, human. Goes by Toby. Artificer (Armorer), 2024 
 |---|---|---|---|---|---|
 | 10 (+0) | 14 (+2) | 14 (+2) | 18 (+4) | 12 (+1) | 8 (-1) |
 
-HP: 45. Hit Dice: 6d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +5 (Alert). Proficiency: +3.
+HP: 52. Hit Dice: 7d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +5 (Alert). Proficiency: +3.
 
 Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7, Acrobatics +5, Perception +4, Survival +4, Athletics +3. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
 
@@ -43,10 +43,11 @@ Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7,
 ## Features and resources
 
 - **Extra Attack**: two attacks with the action. Jab, kick or Overrun on top, as the bonus action.
+- **Flash of Genius** (level 7): when he or anybody he can see within 30 ft fails an ability check or a saving throw, his reaction adds +4 to it. Four times a long rest.
 - **Armour model**: changed at a short or long rest with smith's tools. Now: Guardian.
 - **Defensive Field** (Guardian): bonus action while at half HP or less, 5 temporary HP.
 - **Infiltrator**: +5 ft speed, advantage on Stealth (cancels the half plate's disadvantage).
-- **Spell slots**: four 1st-level and two 2nd-level, back on a long rest. Save DC 15, attack +7.
+- **Spell slots**: four 1st-level and three 2nd-level, back on a long rest. Save DC 15, attack +7.
 - **Cantrips**: Mending, Mage Hand, Ray of Frost.
 - **Prepared**: Cure Wounds, False Life, Grease, Jump, Feather Fall, Blur (the last two pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter.
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
@@ -65,7 +66,8 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 - **The suit**: close-fitted half plate on a powered frame, coil in each gauntlet. Runs on a spirit core in the back plate. The left knee sticks in the cold (colour only, until something is agreed in play).
 - **The Overrun** (5 November; the mole's small governor, in the back plate): jab and kick together as one bonus action, twice between short rests. No flaw found.
 - **The shoulder guns** (7 November; the rifle and carbine cut down): they turn with the visor and fold behind the neck. Real cartridges. A bullet hole through the left one.
-- **The shock-gun** (4 November; on the wall at Low Halt, not carried): lightning, 3d6 down a 60-foot line, DC 14 Dexterity for half; one action; fires every round; Hob can work it. Runs on the mole's engine with the Duchess's governor. No flaw found. First fired by Hob on 7 November.
+- **The shock-gun** (4 November; on the wall at Low Halt; **not working since 24 November**, when its governor went back into the Duchess): lightning, 3d6 down a 60-foot line, DC 14 Dexterity for half; one action; fires every round; Hob can work it. Runs on the mole's engine with the Duchess's governor. No flaw found. First fired by Hob on 7 November.
+- **The Duchess, rebuilt** (24 November; with Marn, Maud, Gedge, Hob and Jem): a forty-foot walker, figures in `canon/stats.md`. She kneels and gets up by herself, and with her fire banked she walks within a minute. About a ton of coal for a day's walking. Crew of three. No flaw found.
 - **The order drum** (12 November; in Mabel, the charger): come, stand, follow, charge, by his voice from as far off as it can hear; a bonus action in a fight. No flaw found.
 - **The Low Halt traps and pipes** (12 November, with Maud and Marn): see `canon/subjects/low-halt.md`.
 - **Walt's mask** (14 November, with Maud; Walt wears it): warms the air he breathes, and winds itself on his breath. No flaw found.
