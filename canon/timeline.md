@@ -37,3 +37,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **20 November, noon**: four tons of coal, from the quarry (`canon/subjects/broken-bridge.md`).
 - **20 November, nine in the evening**: home, with the Duchess, the coal and the goats (`canon/subjects/low-halt.md`).
 - **20 November, night**: Eddin Crabbe, and the snowshoes (`canon/subjects/low-halt.md`).
+- **21 November**: the small hours on the platform; Sabeth Crole at the gate (`canon/subjects/sabeth-crole.md`).

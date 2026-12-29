@@ -8,7 +8,7 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 - She was asked to find Toby and had not said yes or no. She will not say who asked: "That's manners." (History: 9-11-11)
 - She says the paper on him is wrong, since thieves do not pay debts a day early, and that three lots went before anybody came to her. How she knew of the debt is not known. (History: 9-11-11)
 - She says that if she took the job there would be no warning, only a shot from a long way off while he sat by a window. (History: 9-11-11)
-- Free, with her case; came back to Low Halt on the 17th for her things. Her notebook, letter and purse (16 gold left) are still in Toby's room, and she has promised Varga forty gold and boots. (History: 9-11-17)
+- Free, with her case; came back to Low Halt on the 17th for her things. Toby gave back her notebook, letter and purse on the 21st. She has bought Varga boots, and owes him forty gold. (History: 9-11-21)
 - **Terms**: the tripod for ten gold, paid. Varga says that it is a rifle, and not a murder; it can be priced now. Toby may ask one favour when he knows what it is, and she may say no. (History: 9-11-15)
 - She shoots the horse, or the lamp, and takes a week to find a way not to kill. Nobody had noticed it before he did. (History: 9-11-15)
 - **Her signed promise** (15 November), on the back of a drawn kettle: "I will not take the job on Toby Wrenn. Not from them that asked, nor anyone, nor for any money. S. Crole." For her lifetime. She says that they will send somebody else, and not somebody who leaves apples. (History: 9-11-15)
@@ -48,3 +48,7 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 ### 9-11-17 (17 November, year nine)
 
 - She walked ahead all the way home and broke the trail in the snow, and did not say so.
+
+### 9-11-21 (21 November, year nine)
+
+- About to leave. Toby named the favour, to find his mam, and made it sound like bringing somebody in. She said no. (Not over at this save.)

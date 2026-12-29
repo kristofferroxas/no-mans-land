@@ -10,7 +10,7 @@ Tobias "Toby" Wrenn, he/him, 31, human. Goes by Toby. Artificer (Armorer), 2024 
 
 **At thirty paces**: an average-sized, lean man, a middleweight, nose broken twice, burn-scarred forearms, in a close-fitted homemade fighting frame: plates only where they matter, a coil in each gauntlet. Not a walking stove.
 
-**Growing up** (told to Maud, 21 November; the details are pencilled in, and Kris may change them): he had a mam, and things at home were always breaking. The first thing he mended was her clock, when he was small, because she had stopped asking what time it was. He got into brawls because he said true things to the wrong boys. Whether his mam is living is not settled.
+**Growing up** (told to Maud, 21 November; the details are pencilled in, and Kris may change them): he had a mam, and things at home were always breaking. The first thing he mended was her clock, when he was small, because she had stopped asking what time it was. He got into brawls because he said true things to the wrong boys. She used to write to him, and stopped; he does not know whether she is living, or whether the people after him have gone for her, and he will not go to her for fear of leading them there. Her name and where she lives are not settled.
 
 **Brilliant at**: machines, and reading a body in a fight. Fast, skilful, creative, hard to hit. Not the hardest hitter; hits several times. Boxing, plus a few kicks learned to survive. Not a full martial artist.
 

@@ -4,9 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-21 November, year nine of the war, a Thursday, **about two in the morning**, clear and freezing hard. **Low Halt, on the platform outside the ticket office.** Toby and Maud are under one blanket. She has told him about growing up in the yard, and he has told her about his mam, about learning to fix things, and about brawls when he was a boy. **She has just asked whether his mam is living, and he has not answered.** (Kris decides; nothing in the files says.) He has not slept yet.
+21 November, year nine of the war, a Thursday, **a little before nine in the morning**, white sun, hard frost. **Low Halt, by the gate.** Toby has had a full night's sleep. Sabeth Crole is leaving, with her case. He has given her back her purse, notebook and letter, and asked her, as the favour, to find his mam. It came out badly: she took it for a job of bringing somebody in, and has said no. **She has not gone yet, and it is his move.** Dr. Varga is beside them, in new boots.
 
-Eddin Crabbe, an old charcoal burner who had counted the Duchess's legs at the bridge, is asleep by the stove with his dog Tansy. He had told nobody, and has given his word; his tally is in Toby's pocket.
+In the engine shed Marn has begun on the Duchess, with Gedge on the hoist and Jem and Hob: the spine plate is on the floor. Corrie is milking goats. Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is in Toby's pocket.
 
 Home on the evening of the 20th with every piece of the Duchess, four tons of coal, seven goats and two kids, and seven more people. They eat when they have worked, by Pim's rule. Sandy and Nan are on the wall. Marn is getting the pieces into the shed. 
 
@@ -16,11 +16,11 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 6. HP 45/45.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 2/4, 2nd 2/2. Tinker's Magic 3/4. Heroic Inspiration: 0. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 179 gp 1 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 6. HP 45/45, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 179 gp 1 sp. An elephant gun (empty) and a little silver pistol (empty).
 
-**Mabel**: HP 60/60. **Maud**: HP 42/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
+**Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
-Left in his room, and Sabeth Crole's: her purse (16 gp), her notebook and her letter. Also there: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
+In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
 
 ## Next, in Toby's mind
 
@@ -28,6 +28,7 @@ Left in his room, and Sabeth Crole's: her purse (16 gp), her notebook and her le
 - The Duchess: every piece is in hand; she wants work, and tons of coal to run (four tons are on the wagon).
 - The tripod (paid for) and the coil rifle for Sabeth Crole, and what favour to ask her.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
+- **His mam**: she stopped writing. He does not dare go to her. Maud's idea: Sabeth Crole.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - Tessaly Weir, the city at the head of the river that makes boilers and cartridges for both sides.
 - Twenty-one gold more, and the boiler is paid for (200).
