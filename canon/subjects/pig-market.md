@@ -10,7 +10,8 @@ A wreckers' market and boxing ring, and the people met there.
 - Toby fought there as **the Gravedigger**. (History: 9-11-10)
 - The woman in the brown coat was Sabeth Crole: `canon/subjects/sabeth-crole.md`. (History: 9-11-11)
 - **Maud's boiler**: a double drum that would suit a forty-foot walker, 200 gold, with 50 down at Coldwater before 17 November. The other buyer is taking every boiler and all the coal, and will not say who for. (History: 9-11-10)
-- Maud was asked if he might see her again, and said that she was not answering that tonight. She comes to Low Halt on the 12th, to see the charger's seamless boiler. (History: 9-11-10)
+- **Maud and Toby**: she said she was not answering that tonight, and has not since. She is right about cams, will not do favours, and has had her yard nineteen years. He has called her gorgeous, and all one piece. On 12 November she put his arm round her: "You were going to *fall off*." (History: 9-11-12)
+- **The deposit, changed**: Mabel three days on Maud's floor at Coldwater before the 17th, measured in pieces and given back whole, instead of the 50 gold. There is a stove in the loft, and pigeons. (History: 9-11-12)
 
 ## Boxing, if it comes up again
 
@@ -22,3 +23,7 @@ Bare: AC 13, two punches +5, 1d6+2, jab +5, 1d4. A feint gives up one punch for 
 
 - Both of them went down and both got up. With 1 hit point against her 5, she offered a draw. He looked at her for some time, said "Drinks on me, gorgeous" to a silent hall, and shook her hand. Ten gold.
 - Thieves took the cart with the suit in it. He got it back, and six men with a bill were waiting. Maud came out and laid one flat: "I was *drinking* with him." She called his chest seam terrible; he has since done it again.
+
+### 9-11-12 (12 November, year nine)
+
+- Maud came to Low Halt for breakfast, in the tunnel, away from the window. For the rest of the day see `canon/subjects/brocks-barn.md` and `canon/subjects/tolleys-reach.md`.

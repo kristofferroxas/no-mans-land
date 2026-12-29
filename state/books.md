@@ -14,6 +14,8 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 10 November | The Pig Market, a draw with the Anvil | 10 gp | | 48 gp |
 | 10 November | A round for that end of the bar | | 1 gp | 47 gp |
 | 11 November | Pim Adair, the coal debt | | 40 gp | 7 gp |
+| 12 November | A tinker, for seeing nobody | | 1 gp | 6 gp |
+| 12 November | Tolley, for the winding engine | 15 gp | | 21 gp |
 
 ## Debts in coin
 

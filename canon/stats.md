@@ -9,3 +9,5 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Pim Adair | Trader | 22 | 12 | Shotgun +4, 2d6+2 | Close range; gives orders well when pushed |
 | Nan Cutlow | Finder, ex-railway police | 22 | 14 | Leaded lamp +4, 1d8+2 | At Low Halt on sufferance |
 | Teague | Captain | 22 | 14 | Rifle +5, 1d8+3 | Undecided about him |
+| Mabel | Cavalry engine | 60 | 16 | Two kicks +7, 2d6+4 | His word is a bonus action |
+| Maud | Boilermaker, boxer | 48 | 13 | Two punches +6, 1d8+3 | Does not do favours |

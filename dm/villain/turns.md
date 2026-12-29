@@ -441,3 +441,50 @@ Fifteen hours after turn 6. **Almost nothing moves.** Quillon has learned nothin
 - **12 November**, on the road to the barn: a tinker with a pack is sitting at one of the empty farms beside a cold kettle, and watches them go by (Perception 13 to think it odd).
 - **13 November**: the talk at the Pig Market now has a second half. Four men went after him in the night and none has come home. Nobody there is keen to be next.
 - The events of 12 November (Cray Landing) and 14 November (Coldwater) stand as they were.
+
+## Turn 8: 12 November, five in the evening, to 18 November
+
+Nine hours after turn 7. **Nobody new is sent.** Quillon has learned nothing. At Cray Landing Pym has had Stubb's news since noon and is waiting for Farrow, as in turn 4. None of them knows about Mabel, the ferry, or that Toby means to go to Coldwater.
+
+**Rolls**
+
+- The tinker holds his tongue for the gold (6 or more): 1d20 = **2**, no.
+- The squatter who waded off from Tolley's Reach finds a paid ear (11 or more): 1d20 = **1**, no. (His days, 1d4+1 = 2, not needed.) He tells it to nobody who matters, and tells it wrong.
+- Keel will take the charger as good for the 50 gp (11 or more): 1d20 = **3**, no.
+
+**The tinker**
+
+- He was frightened, and meant it when he promised. Then he had a night in a ditch to think about it, and it came to him that the gold proves the story. He ran away from the river, so he has to go round. **He reaches Cray Landing on 17 November**, not the 16th.
+- He sells what he saw: Toby, a broad woman, the barn road, and that Toby paid him to say nothing. Which engine, and where it went after that, he does not know. He is ashamed of it, and says that he was not hurt.
+- If Toby meets him again he gives the coin back before he is asked.
+
+**Keel and the boiler**
+
+- Keel does not know yet that a machine is to stand as the deposit. He hears it when Mabel comes into the yard, or when Maud says so.
+- His offer to Maud was for coin: 50 gp shown before the 17th, or he buys. He is a buyer of scrap and has seen many promises on legs. **He says that a loan of a machine is not 50 gp**, and that he will put his own money on the bench on the 17th.
+- The boiler is still Maud's, and he has no paper on it. **If she says that it is sold, it is sold.** He will argue, sneeze, offer her a fifth more, and then send word to the office. He does not order his two men to take it from her.
+- The two men are hired by the day. They stand in the way of anyone lifting it, because that is what they were told. They will not fight the Anvil and a cavalry engine for day wages: if it comes to blows, each checks nerve at the first man down, or at once if Mabel charges.
+- Coin settles it at once, with no argument.
+- If Toby arrives with Mabel, Keel's letter to the office tells Pym about both of them. It goes by the next boat down, two days.
+
+**Crole**
+
+- Her word covers her while Toby is away exactly as while he is there: until a minute to midnight on the 18th. If he is not back by then she waits for nobody. She says goodbye to whoever is on watch, asks for the case, and goes without it if refused.
+- Asked by anyone inside, she says so beforehand.
+
+**Lot four**
+
+- Strake still goes to the Pig Market road for the 16th. If Toby is at Coldwater then, lot four waits for nothing, and **does not move on Low Halt**: its orders are to stay away from the wall.
+
+**Unchanged**
+
+- The Tin Chapel tonight, with the roll for Bea still owing. The beer-seller on the 15th. Quillon has the report on the 15th.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: 15 November, or when he reaches Coldwater. Then Bea, Quillon's answer to the report, and what Pym makes of Keel's letter.
+
+**Surface, usable now**
+
+- **14 November**, Coldwater (replaces the earlier wording): two hired men with carbines are sitting in Maud's yard beside the boiler. They are civil. They were told 50 gp in coin before the 17th, and nobody has told them anything about a machine.
+- **15 November**: a tinker in a great hurry has been asking the way round to the river, and tried to change a gold piece for his supper. (Reaches him from anyone travelling the farm roads, at Tolley's ferry or at Low Halt.)
+- The tinker is gone from the barn road. Cray Landing (12 November) and the Pig Market (13 November) stand as they were.

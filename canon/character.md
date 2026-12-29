@@ -64,7 +64,7 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 - **The Overrun** (5 November; the mole's small governor, in the back plate): jab and kick together as one bonus action, twice between short rests. No flaw found.
 - **The shoulder guns** (7 November; the rifle and carbine cut down): they turn with the visor and fold behind the neck. Real cartridges. A bullet hole through the left one.
 - **The shock-gun** (4 November; on the wall at Low Halt, not carried): lightning, 3d6 down a 60-foot line, DC 14 Dexterity for half; one action; fires every round; Hob can work it. Runs on the mole's engine with the Duchess's governor. No flaw found. First fired by Hob on 7 November.
-- **The order drum** (12 November; for the charger, not fitted yet): come, stand, follow, charge, by his voice from as far off as it can hear; a bonus action in a fight. No flaw found.
+- **The order drum** (12 November; in Mabel, the charger): come, stand, follow, charge, by his voice from as far off as it can hear; a bonus action in a fight. No flaw found.
 - **The wire pistol** (6 November; at the gate, Low Halt): 2d8, DC 14 Dexterity for half, fires once and rings a bell. Fired on 7 November; reset on the 11th.
 - **The cutting trap** (4 November; spent): twelve shells on the shell line, slept and woken by the signal box lever. 8d6.
 

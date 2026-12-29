@@ -62,3 +62,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-12 (12 November, year nine)
 
 - At four in the morning four men from the Pig Market dropped a tin of sleeping smoke where his bed had been at ten. He had moved the bed under the window. He threw the tin back, went after them in his nightshirt, and Osk shot the one who would not stop. Three are on the long chain in the tunnel; one had been in the lane.
+- At dusk he came home on Mabel to tell Pim that he was going to Coldwater. "Nobody *does* that," she said. "They just go."

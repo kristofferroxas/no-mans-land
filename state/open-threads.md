@@ -17,6 +17,6 @@ Out of play, for Kris and the DM.
 
 When things go quiet, bring **one at most** through play. Most should be able to turn into a fight. When one is played, mark it here with the date and where it is recorded.
 
-- **The ferry at Tolley's Reach** (offered 9 November, not taken): six miles, 15 gold to free the winding engine; four men in the ferry house take tolls.
+- The ferry at Tolley's Reach: **played, 12 November** (`canon/subjects/tolleys-reach.md`).
 - **Sprague's camp**: three who ran, five hurt, no leader.
 - **The strongbox** at Cray Landing, first and third weeks.

@@ -17,3 +17,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **11 November**: Pim paid; the drum nearly done; Sabeth Crole at dusk (`canon/subjects/sabeth-crole.md`).
 - **11 November, night**: Sabeth Crole's word, to the 18th.
 - **12 November**: smoke at four; the drum finished; Maud to breakfast (`canon/subjects/low-halt.md`).
+- **12 November, day**: Mabel (`canon/subjects/brocks-barn.md`); the ferry (`canon/subjects/tolleys-reach.md`).

@@ -15,7 +15,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | Who (pronouns) | Why | Strength | What they know, and how | Heat | Last seen |
 |---|---|---|---|---|---|
 | Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Nan Cutlow, 5 November, the third lot |
-| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog | 1 | 3 November, going up the river from the bridge, the wrong way |
+| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog | 2 | 3 November, going up the river from the bridge, the wrong way |
 
 **The bounty, as anyone in the strip may have heard it**: far more alive than dead, and the suit undamaged. The money is real, paid exactly, on the day, at a river landing. Nobody who has taken the job can say who the client is.
 
@@ -39,6 +39,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 10 and 11 November | Sabeth Crole | How he fights, his name, Low Halt; that he hurt the wrong person | Whoever asked her | His prisoner |
 | 10 November | Three hundred people at the Pig Market | A boxer called the Gravedigger, who drew with the Anvil | Everyone | At large |
 | 10 November | About forty in the lane behind it, and those of the six who ran or came round, and two cart thieves | That the Gravedigger is Toby Wrenn; the suit; the road he went home by | Everyone, and anyone holding a bill | At large; the story is spreading |
+| 12 November | The tinker on the Brock road | Toby and Maud on a mule cart, before the horse | A man at the river, who has asked for a fellow in a suit | Paid and frightened; ran the other way |
+| 12 November | Two of the ferry house four, and Tolley | The suit, Mabel, Maud | Anyone | At large |
 | 12 November | Three bounty men from the Pig Market | Low Halt inside the wall, his room | Nobody yet | On the chain |
 
 ## Names he goes by

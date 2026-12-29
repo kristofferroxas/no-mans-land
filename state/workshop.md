@@ -14,7 +14,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 **The Duchess, rebuilt** (great: several rolls, each earned). Marn's idea: cut her down to forty feet, lighter in the chest. Two guns. Hob drives. Wanted, in any order, with a roll at the end of each:
 
-- A boiler. (Maud of Coldwater has one: 200 gold, 50 down before 17 November. The charger's own is small and perfect, and might drive half of her.)
+- A boiler. (Maud of Coldwater has one: 200 gold; the deposit is three days of measuring Mabel, before 17 November. The charger's own is small and perfect, and might drive half of her.)
 - A new spine plate (hers is cracked at the third).
 - Her governor (in the shock-gun).
 - Somewhere to work with a wall round it. **Done, 11 November: the engine shed.**
@@ -22,6 +22,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 ## Wanted
 
+- A shim for Mabel's off hind. (Trivial.)
 - Ram boots: kick much harder, leap without a spell. Medium, but they need both hip rams, and the Duchess has them.
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
 - Mend the left shoulder gun.

@@ -15,7 +15,9 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Maud, "the Anvil"**: she/her; about forty; champion of the Pig Market, boilermaker at Coldwater → `canon/subjects/pig-market.md`
 - **Sabeth Crole**: she/her; tall, tusked, grey plaits, apples; finds people for money; his prisoner since 11 November → `canon/subjects/sabeth-crole.md`
 - **Mr. Brock** (he/him) and his wife (she/her): farmers; the barn → `canon/subjects/brocks-barn.md`
-- **Tolley**: pronouns not stated; keeps the ferry at Tolley's Reach; not met → `state/open-threads.md`
+- **Tolley**: she/her; old, small, a hatchet; keeps the ferry → `canon/subjects/tolleys-reach.md`
+- **Rudge**: he/him; led the four in the ferry house; dead, 12 November → `canon/subjects/tolleys-reach.md`
+- **The tinker on the Brock road**: he/him; about fifty, red nose; sold news to a man at the river → `canon/subjects/brocks-barn.md`
 - **Toby Wrenn**: he/him; human, 31; the player's character → `canon/character.md`
 - **The envoy**: name and pronouns not stated (Kris will say when ready); Aldmark's own peace envoy; dead, killed by Toby → `canon/heat.md`
 - **Bea Marrable**: she/her; 52; sergeant, his corner-woman in the regimental ring; opened the gate the night he ran, at the cost of her rank; whereabouts unknown to him → `canon/promises.md`
