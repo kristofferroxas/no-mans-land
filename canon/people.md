@@ -16,6 +16,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Sabeth Crole**: she/her; tall, tusked, grey plaits, apples; finds people for money; his prisoner since 11 November → `canon/subjects/sabeth-crole.md`
 - **Mr. Brock** (he/him) and his wife (she/her): farmers; the barn → `canon/subjects/brocks-barn.md`
 - **Walt**: he/him; Maud's brother, back from the line with a bad chest → `canon/subjects/coldwater.md`
+- **J. Keel**: he/him; stout, civil, a cold; buys boilers for "the Office, at the *Punctual*" → `canon/subjects/coldwater.md`
 - **Tolley**: she/her; old, small, a hatchet; keeps the ferry → `canon/subjects/tolleys-reach.md`
 - **Rudge**: he/him; led the four in the ferry house; dead, 12 November → `canon/subjects/tolleys-reach.md`
 - **The tinker on the Brock road**: he/him; about fifty, red nose; sold news to a man at the river → `canon/subjects/brocks-barn.md`

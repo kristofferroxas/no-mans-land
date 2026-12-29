@@ -3,14 +3,21 @@
 ## As it stands
 
 - A small river town on a bend, a day north of Low Halt on Mabel, two by boat. A long quay with one lamp, a church with no top, a weir. (History: 9-11-13)
-- **Maud's yard** stands by itself on the bank this side of the town: a big brick shed, a gantry crane, water doors on to the river, a loft with a stove, a wall. **The gate is in pieces** (Mabel). (History: 9-11-13)
-- **The boiler**: twelve feet long, double drum, dead straight rivets. On the crane's hook, tarpaulin half off. Its brass gauges and taps are in a wheelbarrow, about 40 gold's worth, and are Maud's. (History: 9-11-13)
-- **Walt**: he/him, Maud's brother, long, mild, a bad chest from the line. In bed by eight as a rule. (History: 9-11-13)
-- **A barge**: flat, sound, forty feet, a ramp, at the water doors. Its owners are dead or tied up. (History: 9-11-13)
-- **Two river thieves**, tied to the anvil. They came for themselves, having heard that a man was giving money for boilers. (History: 9-11-13)
+- **Maud's yard** stands by itself on the bank this side of the town: a big brick shed, a crane, water doors on to the river. Empty since the night of 13 November, with no gate. Two river thieves were left tied to the anvil with a jug of water, and a file just out of reach. (History: 9-11-14)
+- **The boiler** (twelve feet long, double drum), her gauges, Maud's good tools, rivets, Walt and the cat are on **the barge**, flat, sound, forty feet, which was the thieves' and is now nobody's but theirs. (History: 9-11-14)
+- **Walt**: he/him, Maud's brother, long, mild, a bad chest from the line. (History: 9-11-13)
+- **J. Keel**: he/him, stout, with a cold; the man who has been buying every boiler. His letter, taken from a frightened young oarsman, is addressed to "the Office, at the *Punctual*, Cray Landing", and begins "Madam". It says that Wrenn is at Coldwater with the suit, a cavalry engine and a barge, that Keel will be civil and keep them talking, and that he would like his commission as before. The people buying boilers are the people paying for Toby. (History: 9-11-14)
+- **The mark**: three short strokes and a bar under them, inside Mabel's firebox door. Maud has seen it on scrap from both armies. (History: 9-11-14)
+- **The biscuit tin** holds the roundabout drawings, twenty-four named horses, her father's rivet gauge, three of her teeth, and the penny she did not spend when she was six. Nobody else knows about the penny. (History: 9-11-14)
 
 ## History
 
 ### 9-11-13 (13 November, year nine)
 
 - Toby and Maud arrived after nine at night to find five thieves loading the boiler, and Walt tied to a chair. Mabel came through the gate. The biscuit tin with the roundabout drawings went into the river, and Toby fetched it back with the unseen hand, a few yards above the weir. Maud kissed him in front of Walt.
+
+### 9-11-14 (the night of 13 to 14 November, and the day after, year nine)
+
+- They loaded the boiler in an hour. At eleven Toby stopped a skiff with no lamp and got the letter, and sent the oarsman home to his mother. They took the barge down the cut by the weir in the dark.
+- He told Maud that she was easy to talk to. Both their hearts were going like donkey engines.
+- By day Mabel towed the barge, and the two of them measured her on the walk. Her hip is a spring that steam only has to cock.

@@ -56,7 +56,7 @@ Each is reached by hands, not charm. Never require a talking roll. Any three poi
 - He knows only that somebody very rich keeps paying. Do not hurry the rest. First real clue by about level 4, the Weir named by about level 6, the whole of that night by about level 9.
 - Do not hint in narration. If he looks, he finds; if he asks about a thing in front of him, answer truly.
 - Do not tell him what he felt, saw or ought to have noticed that night. If a clue raises it, ask him.
-- Before naming the Weir's stamp to him, let him see it twice.
+- Before naming the Weir's stamp to him, let him see it twice. (Seen once: 14 November, inside Mabel's firebox door. Maud has seen it on both sides' scrap.)
 - Do not copy anything from this file into Halvard's or Bea's cards beyond what each of them knows.
 
 ## Names reserved (check before naming anyone new)
@@ -68,11 +68,15 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 ## Due in play (surface events waiting to reach him)
 
 - **12 November**: at Cray Landing the paymaster's barge, usually gone by now, is still tied up; after dark she has steam up, and two hired carbines on the landing stage. (Only by way of somebody from there.)
-- **13 November, about eleven at night, Coldwater**: a skiff with one man rowing hard and no lamp goes down past the water doors. Perception 12 for anyone awake there. The oarsman (AC 11, HP 6, unarmed, hired) stops if called to with any force. He has a letter to "The Office, at the *Punctual*, Cray Landing", signed J. Keel: Wrenn is at Coldwater with the suit, the engine and a forty-foot barge.
-- **14 November, about nine in the morning, Coldwater**: Josper Keel at the gate, hat in hand, stout, civil, a cold, with two men, carbines slung. The thieves were none of his; he is sorry about Walt. 50 gp in coin before the 17th and he goes away, or he puts down his own. He argues weakly against a machine as deposit. If Maud says that it is sold, he goes home; if it is gone, he does not chase. None of them wants a fight (Keel AC 10, HP 9; the men AC 12, HP 11, +3, 1d6+1).
+- **14 November, nine in the morning, Coldwater** (only from somebody who comes down from there): Keel found the yard empty, let the two thieves go, wedged up what was left of the gate against looters, touched nothing, and did not follow.
+- **14 November, about nine at night, Tolley's Reach**: a skiff goes down past the ferry, one man, a lamp in the bow, calling across to ask how far ahead the forty-foot barge is. Tolley hears it, and anyone still at the landing. An unarmed hired rower with Keel's second letter to the same Office: gone south on the barge with the boiler, the engine, the Anvil and her brother; see my first.
 - **15 November**: a tinker in a great hurry has been asking the way round to the river, and tried to change a gold piece for his supper. (From anyone on the farm roads, at Tolley's, or at Low Halt.)
 
-- **16 November, evening, Tolley's Reach**: a good river boat tied up below the ferry with four men in it, "fishing". Tolley has not seen them catch anything. Perception 12 from the bank to think it wrong, or hear it from Tolley. Before that evening there is no boat, by road or by water.
+- **16 November, evening, Tolley's Reach**: a good river boat tied up below the ferry with four men in it, "fishing". Tolley has not seen them catch anything. Perception 12 from the bank to think it wrong, or hear it from Tolley. Before that evening there is no boat, by road or by water. If the barge is still at the landing, they tie up next to it. Tolley could send word to Low Halt.
+
+## The mark, if he asks about it
+
+It is a maker's mark, not a secret one: a firm that sells openly to both armies. He can match it inside the Duchess's burst boiler, or on the cartridges Nan's crew carried. Marn, Pim, Nan or most bargemen can name the maker if asked straight out, no roll (the name is under "Names reserved": the city). It says who made the boilers and cartridges, not who is paying for him. Sabeth Crole, shown it: "I won't tell you that."
 
 ## Sabeth Crole's things, and how she behaves (tell him only what he looks for or asks)
 
@@ -82,4 +86,4 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 - **She answers** truthfully: name and trade; how she found him (a boxer short of money goes back to a ring); that she followed the cart; his left foot; the letter, which she wrote and has not sent, and says so before she is accused. **She refuses** who asked, where she came from, and the other nineteen; pain does not change it.
 - **For the coat and a warm place**: her word not to run before a day he names. If nobody asks for it, she does not mention that she has not given it. **For her freedom, coat and case**: a written promise never to take this job from anyone. She keeps her word. She will not work or fight for him, and says that somebody else will take the job.
 - Asked, she says that on the 18th at a minute to midnight she will leave, whether or not he is back, and that she would like her case.
-- More: `dm/villain/turns.md`, turns 6 to 10, for the villain's agent.
+- More: `dm/villain/turns.md`, turns 6 to 11, for the villain's agent.

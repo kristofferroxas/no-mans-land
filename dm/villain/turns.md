@@ -577,3 +577,51 @@ Half a day after turn 9. **Quillon has learned nothing new.** Pym knows his name
 - **13 November**, about eleven at night, Coldwater: a skiff puts out from a landing upstream of the yard and goes down past the water doors with one man rowing hard, and no lamp.
 - **14 November**, about nine in the morning, Coldwater (replaces the earlier wording): Josper Keel, stout, civil, with a cold, comes to the gate himself with two men, their carbines slung.
 - **15 November** (the tinker) and **16 November** (Tolley's Reach) stand as they were.
+
+## Turn 11: 14 November, noon, to 18 November
+
+Fourteen hours after turn 10. **Quillon has learned nothing new.** Pym hears today that Toby took the Coldwater road, as in turn 9. The letter in the skiff was stopped, so **she does not hear about the fight, the boiler or the barge on the 15th**. The oarsman has gone home and told nobody.
+
+**Rolls** (11 or more is yes)
+
+- The two thieves are still at the yard at nine, and tell Keel what they saw: 1d20 = **16**, yes.
+- Keel finds another rower this morning: 1d20 = **13**, yes.
+- A paid eye on the bank makes something of the barge by daylight: 1d20 = **11**, yes, only just. Days to reach Pym, 1d4: **3**, so 17 November.
+
+**Keel at the empty yard**
+
+- He came at nine with his two men, hat in hand, to a shut gate, a cold stove and two men filing at a chain. They told him that the boiler went on their own barge, with everybody, south, after midnight. He let them go. He was a good deal relieved.
+- **He did not chase it**, and he paid off his two men at noon. He touched nothing in the yard, and had the gate wedged shut so that nobody else would.
+- He does not know that his first letter was stopped. He takes the oarsman's silence for idleness. The second letter says: gone south on the barge with the boiler, the engine, the Anvil and her brother; see my first.
+- The second skiff left at about eleven this morning. It is hours behind the barge, passes Tolley's Reach at about nine tonight, and reaches Pym late on **16 November**. "See my first" tells her that a letter has gone astray.
+
+**What follows from it**
+
+- On the 16th Pym knows that he has a boiler, a barge and an engine, and that he probably has Keel's letter, with the names of her office and her boat in it. She does not run: the third week's pay is not finished. She moves the *Punctual* to the **far bank** at Cray Landing on the morning of the 17th, and has the ledger where she can burn it. If she is not at the landing stage, the money comes over by rowing boat.
+- She does not know that he has found the maker's mark, and would not think much of it. It is inside every boiler the Weir has sold.
+
+**Lot four**
+
+- Strake is on the river, coming up. He is still below the Reach by the evening of 16 November, with the same order. **If Toby lands at dusk today, he misses him by two days.**
+- Strake does not know that. He sits there until the 19th, as ordered, six miles from Low Halt. If the barge is still lying at the Reach he recognizes a river thief's barge, asks Tolley about it, and gets nothing. He then does the sensible thing and **waits by the barge**, since somebody will come back for it.
+- He does not go near the wall.
+
+**The mark**
+
+- Fair, and now seen twice. The Weir sells boilers openly to both sides, and has never hidden it. What is hidden is who pays for him. The mark does not prove that by itself.
+- The same mark is on things already near him: the cartridges that Nan's crew brought, and any opened boiler of the right make, the Duchess's among them.
+- Anybody in the trade who has bought a **new** boiler, or worked the lower river, can name the city if asked. Marn, Pim, Nan, Keel and most bargemen could. Maud buys scrap and builds her own, and never had cause to know.
+
+**Unchanged**
+
+- Crole keeps her word until the 18th. She knows the mark, and refuses to say so: that would be saying who asked.
+- The beer-seller on the 15th, the tinker on the 17th, and Quillon's reading of the report on the 15th.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: 15 or 16 November. Quillon's answer, tier 2 without Crole, and whatever he does about Cray Landing.
+
+**Surface, usable now**
+
+- **14 November**, about nine at night, Tolley's Reach: a skiff goes down past the ferry with one man rowing and a lamp in the bow. He calls out to ask how far ahead the forty-foot barge is. (Heard by Tolley, and by anyone still at the landing.)
+- **15 November** (the tinker) and **16 November** (Tolley's Reach) stand as they were. If the barge is left at the landing, the four men tie up next to it.
+- Keel's visit to the yard this morning is over. (He learns of it only from somebody who comes down from Coldwater.)

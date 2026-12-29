@@ -21,6 +21,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 **What Nan told him (5 November)**: contracts come on blue squared paper in a tidy hand; hers was no. 3: "The engineer T. Wrenn, living. The suit whole. Papers, if he has any, to be delivered unopened. Payment on the day." Notched white counters are handed in for the money. A cheerful halfling pays it out from a barge at Cray Landing, first and third weeks of the month. When a lot fails, a better one is sent.
 
+**From Keel's letter (13 November)**: the same office, at the *Punctual*, Cray Landing, pays for Toby and buys the boilers. Its head is a "Madam".
+
 **Before the story opened, two lots came for him**: about 19 September, three ragged wreckers with clubs and a fishing net; about 14 October, four deserters in new boots with matching new carbines, who asked for him by name. Whether any lived is not settled (ask Kris if it matters).
 
 ## Witnesses and survivors
@@ -42,7 +44,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 10 November | About forty in the lane behind it, and those of the six who ran or came round, and two cart thieves | That the Gravedigger is Toby Wrenn; the suit; the road he went home by | Everyone, and anyone holding a bill | At large; the story is spreading |
 | 12 November | The tinker on the Brock road | Toby and Maud on a mule cart, before the horse | A man at the river, who has asked for a fellow in a suit | Paid and frightened; ran the other way |
 | 12 November | Two of the ferry house four, and Tolley | The suit, Mabel, Maud | Anyone | At large |
-| 13 November | One river thief over the wall, and two tied up | The suit, Mabel, Maud and the boiler at Coldwater | Anyone on the river | One at large |
+| 13 November | Three river thieves (one over the wall, two left tied), a young oarsman, and J. Keel | The suit, Mabel and Maud at Coldwater; Keel does not know that his letter was stopped or that they left | Keel, and through him the *Punctual* | At Coldwater |
 | 12 November | Three bounty men from the Pig Market | Low Halt inside the wall, his room | Nobody yet | On the chain |
 
 ## Names he goes by

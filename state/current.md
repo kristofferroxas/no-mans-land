@@ -4,19 +4,23 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-13 November, year nine of the war, **about ten at night**. **Maud's yard, Coldwater.** Five river thieves were taking the boiler; three are dead, one got away, and two are tied to the anvil. Walt, Maud's brother, is safe by the stove with a mug and a blanket. The biscuit tin is back in Maud's lap. Mabel is standing in the shed with a sack over one lamp. **The boiler hangs ready on the crane, and there is a forty-foot barge at the water doors that nobody owns.** Toby has not said what he wants to do next.
+14 November, year nine of the war, **noon**. **The towpath south of Coldwater**, Mabel standing for water, the barge tied to her with the boiler lashed aboard, Walt at the helm and a cat. Toby and Maud are nose to nose inside Mabel's firebox. They have just found a mark punched inside the door, **three short strokes side by side and a bar underneath**, no name and no number. Maud has seen it on Aldmark scrap and on a Veshkan crawler too, and has asked: "Who makes boilers for *both*?" **He has not answered.**
+
+They will be at Tolley's Reach by dusk. From there it is six miles by road to Low Halt, with two tons of boiler.
 
 ## In hand
 
-**Level 5. HP 21/38.** AC 17 in the suit. Hit Dice 5/5. Spell slots: 1st 3/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 9 cartridges. Purse 21 gp.
+**Level 5. HP 38/38, everything back.** AC 17 in the suit. Hit Dice 5/5. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 9 cartridges. Purse 21 gp.
 
-**Mabel**: HP 60/60. **Maud**: HP 36/48. The Bag of Holding is empty.
+**Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty. In the chest plate, with contract no. 3 and the counters: **Keel's letter** (`canon/subjects/coldwater.md`).
 
 Left in his room at Low Halt, and Sabeth Crole's: her case (**not opened**), her purse (26 gp), her notebook and her letter. Also there: one smoke tin, a handcart, rope, a sack.
 
 ## Next, in Toby's mind
 
-- Three days of measuring Mabel, and the boiler home.
+- The boiler home, and the last day of measuring Mabel (Maud counts two of the three done).
+- Ram boots: they can be made without the Duchess's rams now.
+- The *Punctual*, at Cray Landing: the people who buy the boilers are the people who want him.
 - What to do with Sabeth Crole. He would like her for an ally.
 - Maud, and the roundabout.
 - Who A.T. is, and how he knew the place and the minute.
@@ -26,8 +30,7 @@ Left in his room at Low Halt, and Sabeth Crole's: her case (**not opened**), her
 
 ## Due
 
-- **Before 17 November**: Mabel's three days on Maud's floor are the deposit; she is here. The other buyer is still about.
-- **18 November, a minute to midnight**: Sabeth Crole's word runs out. *Three days from tomorrow ends on the 16th; the ride home is a day.*
+- **18 November, a minute to midnight**: Sabeth Crole's word runs out.
 - **15 November**: the paymaster is next due at Cray Landing, by Nan's reckoning.
 
 ## Read first
