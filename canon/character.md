@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 4. Last milestone: the Duchess and the mole, 3 November (took effect after the night's sleep). What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: a full second strike, Blur and Mirror Image at 5; flight well past that.)
+Level: 5. Last milestone: the mudlongs at the broken bridge, 8 November (took effect after the night's sleep). Before that: 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 
@@ -24,31 +24,32 @@ Tobias "Toby" Wrenn, he/him, 31, human. Goes by Toby. Artificer (Armorer), 2024 
 |---|---|---|---|---|---|
 | 10 (+0) | 14 (+2) | 14 (+2) | 18 (+4) | 12 (+1) | 8 (-1) |
 
-HP: 31. Hit Dice: 4d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +4 (Alert). Proficiency: +2.
+HP: 38. Hit Dice: 5d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +5 (Alert). Proficiency: +3.
 
-Saves: Con +4, Int +6, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +6, Acrobatics +4, Perception +3, Survival +3, Athletics +2. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
+Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7, Acrobatics +5, Perception +4, Survival +4, Athletics +3. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
 
 ## Attacks
 
 | Weapon | To hit | Damage | Range | Notes |
 |---|---|---|---|---|
-| Thunder gauntlet (Guardian) | +6 | 1d8+4 thunder | 5 ft | A target hit has disadvantage on attacks against anyone but him until his next turn |
-| Jab (bonus action, Guardian) | +6 | 1d8 thunder | 5 ft | House rule: the second gauntlet |
-| Stop-kick (bonus action) | +6 | 1d2 bludgeoning | 5 ft | House rule. Knee: speed halved until his next turn. Chest: pushed 5 ft. Up to Large |
-| Lightning launcher (Infiltrator) | +6 | 1d6+4 lightning, and 1d6 more once a turn | 90/300 ft | Replaces the gauntlets in that model |
-| Shoulder guns | +6 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or an action: two shots. Once a turn, one way or the other. Belt-fed, no reloading; 13 cartridges |
+| Thunder gauntlet (Guardian) | +7 | 1d8+4 thunder | 5 ft | A target hit has disadvantage on attacks against anyone but him until his next turn |
+| Jab (bonus action, Guardian) | +7 | 1d8 thunder | 5 ft | House rule: the second gauntlet |
+| Stop-kick (bonus action) | +7 | 1d2 bludgeoning | 5 ft | House rule. Knee: speed halved until his next turn. Chest: pushed 5 ft. Up to Large |
+| Lightning launcher (Infiltrator) | +7 | 1d6+4 lightning, and 1d6 more once a turn | 90/300 ft | Replaces the gauntlets in that model |
+| Shoulder guns | +7 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or in the action: one shot in place of each of his two attacks, or four shots with the whole action. Belt-fed, no reloading; 13 cartridges |
 
 ## Features and resources
 
+- **Extra Attack**: two attacks with the action. Jab, kick or Overrun on top, as the bonus action.
 - **Armour model**: changed at a short or long rest with smith's tools. Now: Guardian.
-- **Defensive Field** (Guardian): bonus action while at half HP or less, 4 temporary HP.
+- **Defensive Field** (Guardian): bonus action while at half HP or less, 5 temporary HP.
 - **Infiltrator**: +5 ft speed, advantage on Stealth (cancels the half plate's disadvantage).
-- **Spell slots**: three 1st-level, back on a long rest. Save DC 14, attack +6.
+- **Spell slots**: four 1st-level and two 2nd-level, back on a long rest. Save DC 15, attack +7.
 - **Cantrips**: Mending, Mage Hand, Ray of Frost.
-- **Prepared**: Cure Wounds, False Life, Grease, Jump, Feather Fall (pencilled in; Kris may swap it). Always: Magic Missile, Thunderwave.
+- **Prepared**: Cure Wounds, False Life, Grease, Jump, Feather Fall, Blur (the last two pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter.
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
-- **Replicated items** (2 at once): Goggles of Night (in the visor), Manifold Tool. Plans also known: Bag of Holding, Weapon +1.
-- **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 14).
+- **Replicated items** (2 at once): Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
+- **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 15).
 - **Heroic Inspiration**: one held at most; one back each long rest (human). Not on talk.
 
 Spells, plans, skills and feats were filled in by the DM at session zero; Kris may swap any of them freely until it is first used.
@@ -72,3 +73,4 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 
 - 3 November: a hatchet cut at the ribs, and Osk's bullet, both sewn with sail thread by Pim.
 - 4 November: Sprague's sabre, under the arm.
+- 8 November: a ring of small white scratches on the shin plate, and backward tooth marks all down the left side, from the mudlongs.

@@ -18,17 +18,17 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Pim Adair**: she/her; human, 44; wrecker and trader, holds Low Halt; talks for a living, lies for pleasure; has the bounty bill, and Toby on a chain; they had not met before → `canon/subjects/low-halt.md`, `dm/agents/pim-adair.md`
 - **Osk**: he/him; 23; Veshkan deserter in a green coat, kind face, good with a rifle; works for Pim; shot Toby and is very sorry → `canon/subjects/low-halt.md`
 - **Hob**: he/him; young, skinny, goggles, eyebrows burnt off, one boot; the Duchess's driver, unarmed but for a spanner; fled with Toby because Sprague hangs drivers who lose machines; grieves for the walker → `dm/agents/hob.md`
-- **Marn**: she/her; the Duchess's stoker and engineer, leather apron; taught Hob to drive; burned, alive; told Sprague not to come, and turned back → `canon/heat.md`
+- **Marn**: she/her; the Duchess's stoker and engineer; broad, square, very blue eyes, burned down one side; throws nuts; taught Hob to drive; does not like Toby; came to Low Halt on 9 November to rebuild the Duchess → `canon/subjects/low-halt.md`
 - **Tamsin**: she/her; about eighty, nearly blind; at Low Halt; bakes → `canon/subjects/low-halt.md`
 - **Wen**: he/him; twenty; handled powder for Sprague; works at Low Halt with two unnamed bricklayers, one of whom really can → `canon/subjects/low-halt.md`
 - **Sprague**: he/him; led the raiders; quiet, neat, grey; dead, 4 November → `canon/fights.md`
 - **Fenn**: he/him; Sprague's scout, long and thin, a split heel; dead, 4 November → `canon/fights.md`
 - **Wick**: he/him; raider with a hatchet; dead → `canon/fights.md`
-- **Pell**: pronouns not stated; nervous rifle in the bridge company; dead in the burst, 3 November (Toby has not been told by name) → `canon/subjects/broken-bridge.md`
-- **Teague**: they/them; captain of the bridge company; came to burn Toby's suit and him with it; prisoner → `canon/subjects/broken-bridge.md`
-- **The scorched green coat**: she/her; Veshkan, unnamed, laughs when it hurts; prisoner with Teague → `state/current.md`
-- **The big slow lad**: he/him; adult, unnamed, strapped knee; prisoner with Teague → `state/current.md`
-- **Addy**: pronouns not stated; bridge company, dug out from under a beam by Halvard; whether among the dead of 7 November is not settled → `canon/subjects/broken-bridge.md`
+- **Pell Gladys Anstey**: he/him; nineteen; nervous rifle in the bridge company; dead, 3 November; buried at the bridge → `canon/subjects/broken-bridge.md`
+- **Corporal Dace**: pronouns not stated; bridge company, owed everybody money; dead, 3 November; buried at the bridge → `canon/subjects/broken-bridge.md`
+- **Teague**: they/them; captain of the bridge company; came to kill him, unchained, undecided → `dm/agents/teague.md`
+- **Ilka**: she/her; Veshkan signaller, 41st, burned hands; knew Osk's ditch from the other end of a lamp; done with fighting him, does not like him → `canon/subjects/low-halt.md`
+- **Addy**: he/him; bridge company, big, slow, strapped knee; Halvard dug him out from under a beam; wants to sit down for a month → `canon/subjects/low-halt.md`
 - **Nan Cutlow**: she/her; about forty, one ear, ex-railway police, finder of people; came as "Mrs. Dunnock" on contract no. 3; now works at Low Halt → `canon/subjects/low-halt.md`
 - **Perce**: he/him; Nan's, the one with the blanket; at Low Halt → `canon/subjects/low-halt.md`
 - **The paymaster**: she/her; halfling, thirty-odd, cheerful, neat; a strongbox, a barge, four guards; not met, name unknown to Toby → `canon/subjects/low-halt.md`

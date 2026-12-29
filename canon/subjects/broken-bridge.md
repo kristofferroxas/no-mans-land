@@ -5,9 +5,11 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 ## As it stands
 
 - About a dozen soldiers, grey coats and green together, held a sandbag wall across a broken bridge, with one field gun. The gun is wrecked and the wall is breached. (History: 9-11-03)
-- Their captain, **Teague** (they/them): short, square, grey stubble. Twelve of them held it fourteen months. Five lived through the burst; with three stragglers they came for Toby on 7 November. Only Teague and two others are left, prisoners at Low Halt. (History: 9-11-07)
-- **Sprague** (he/him), who led the raiders, is dead, and so are most of his fighters. What is left is a camp, place unknown to Toby: Marn, a few who ran, and five who could not fight. (History: 9-11-04)
-- The Duchess, a sixty-foot walker, lies burst across the bridge. (History: 9-11-03)
+- Their captain, **Teague** (they/them): short, square, grey stubble. Twelve of them held it fourteen months. Five lived through the burst; with three stragglers they came for Toby on 7 November. Only Teague, Addy and Ilka are left, at Low Halt. (History: 9-11-09)
+- **Sprague** (he/him), who led the raiders, is dead, and so are most of his fighters. What is left is a camp, place unknown to Toby: three who ran, and five who could not fight. (History: 9-11-09)
+- The Duchess lies there under canvas with a false sign, MINED: no boiler, spine cracked at the third plate. Her hip rams and governor are at Low Halt. (History: 9-11-09)
+- Seven of the company are buried at the east end, under copper markers with their names. (History: 9-11-08)
+- **Mudlongs** came up from the river at night for the dead: grey, blind, legless, backward teeth. Four are dead, one of them a very big one. (History: 9-11-08)
 - **Halvard Oke** was there on the 3rd, lifted a beam off one of theirs called Addy, asked for Toby, and went up the river, the wrong way. (History: 9-11-07)
 
 ## History
@@ -23,3 +25,11 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 ### 9-11-07 (7 November, year nine)
 
 - Teague's attack on Low Halt: see `canon/subjects/low-halt.md`.
+
+### 9-11-08 (8 November, year nine)
+
+- Toby, Hob, Nan and Teague lifted the breastplate, fought four mudlongs in the dark, and buried the seven. Asked for a word over the graves, Toby asked if the mudlongs were edible. Teague said the words instead, and would not be spoken to after.
+
+### 9-11-09 (9 November, year nine)
+
+- Marn was found in the ribs at dawn, taking the left ram. Toby said they could remake the Duchess. She argued, and came.

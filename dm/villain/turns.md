@@ -180,3 +180,63 @@ Three days after turn 2. **Quillon still has learned nothing new**, and does not
 
 - On the morning of 8 November there are warm ashes and one wheel's rut by the wrecked wagon on the rise, about half a mile from Low Halt. Somebody sat there in the night with a handbarrow, facing the station, and left toward the river before light.
 - At the river landings the coal is still being bought up as fast as it comes in, and the price has gone up again.
+
+## Turn 4: 9 November, dusk, to 12 November
+
+Two days after turn 3. **Quillon still has learned nothing new.** Pym knows only of the explosion of the 4th until somebody reaches her on the 12th. This turn belongs to Farrow and Stubb, and to the watchers in the north.
+
+**Rolls**
+
+- The Tin Chapel (11 or more): 1d20 = **16**, yes, at last. Days to reach it, 1d6: **3**, so 12 November.
+- The watchers know Bea when they see her (11 or more): 1d20 = **1**, the worst they could do.
+- Farrow or Stubb saw or heard the fight at the bridge on the 8th (11 or more): 1d20 = **20**, a great stroke.
+- Farrow watches Low Halt unseen: 1d20+4 = 12+4 = **16**. Anyone truly keeping a lookout sees her on Perception 16.
+- Farrow knows Cutlow at that distance (10 or more): 1d20+2 = 10+2 = **12**, yes.
+- Stubb's news reaches Pym true (6 or more): 1d20 = **11**, yes.
+- Farrow is back on the 12th (6 or more; otherwise the 13th): 1d20 = **12**, yes, after dark.
+- Hands Pym can hire at the landing that night, 1d4: **2**.
+- (Rolled without a stated purpose and set aside, unused: 18, 6, 20, 1.)
+
+**What Stubb and Farrow have learned, and how**
+
+- **Stubb** was camped off the river road on the night of the 8th. He saw it from a long way off: fire on the bank by the broken bridge, big river beasts dying in it, the armoured shape by firelight, and two or three hard claps like thunder with no gun flash, that threw things back. He saw a cart and a few people, no faces. He did not go nearer, then or after.
+- **Farrow** met him on the 9th, paid him, and has all of it, with the fight of the 7th. She sent him on with a note.
+- So she knows that the suit **leaves the wall**, by cart, with only a few people round it.
+- **Neither knows** who was with him, that Teague is loose, that Marn has come over, what was buried or covered at the bridge, or about the false sign.
+
+**The move: Farrow counts, and does not knock**
+
+- **10 November.** She reaches the ground outside Low Halt about ten in the morning, leaves the mule in a fold, and watches from beyond rifle shot until dusk. She does not use the wagon on the rise: Stubb told her he left ashes there.
+- Early in the afternoon she makes out Cutlow, one ear and the lamp, loose, unguarded and working. Cutlow would know her at once, so **the coal-buying visit of turn 3 is off**. She asks nobody anything.
+- By eye she gets the two guns on the wall, a rough count of heads, the suit if it is out of doors, and two great steel rams with somebody at work on them. She takes that for a walker being built. She cannot see where he sleeps, hears no talk, and does not know his plans.
+- She leaves at dusk, rides by night and rests by day.
+- **What gives her away, fairly**: Perception 16 for a lookout on the 10th; afterwards, small shod hoofprints and a flattened place where someone lay all day. If chased she runs, and shoots only to get clear (AC 13, HP 16, +4, 1d8+2; the mule does 40 ft). On her: new exact coin, stamped cartridges, a count of Low Halt in pencil on blue squared paper. She was at the signing of contract no. 3. She does not know the client's name.
+
+**12 November, at Cray Landing**
+
+- Pym has kept the *Punctual* there past her usual day, waiting for her rider. Stubb comes in about noon, Farrow after dark.
+- **Lot three is closed as failed.** Cutlow is alive and has changed sides. Pym was not told so by anybody; she works it out from what Farrow saw. It follows that Cutlow may have talked about the landing, the day and the box.
+- She does **not** move the payday. Contracts say the 15th at Cray Landing, and they are kept to the letter. Instead, from that night: steam up, one line ashore, the ledger in her own cabin, and two hired carbines on the landing stage (AC 12, HP 11, +3, 1d6+1) besides her four guards. If the landing is attacked she cuts the line and saves the ledger before the coin.
+- She has no knowledge that Toby means to come, because he has decided nothing. This is ordinary care, and it **does not happen** if both Stubb and Farrow are stopped.
+- **Lot four** is signed that night, contract no. 4, one-notch counters. Leader **Abel Strake**, he/him, human, 40s, ex-harpooner on the river boats: AC 14, HP 22, +4, 1d8+2. Three hands, AC 12, HP 11, +3, 1d6+1.
+  - They are told not to go near the wall. They wait on the road between Low Halt and the bridge for him to come out with a cart, then come in fog or after dark.
+  - Their one counter is the **jump**: a weighted hook-line (DC 11 Str or he drops where he is, prone). The thunder goes in the report and is not answered yet.
+  - On that road no sooner than 15 November.
+- The report goes south by fast boat on the 12th. **Quillon has it about 15 November**, with Cutlow's failure in it. That opens tier 2. Crole then settles her terms, and cannot be near Low Halt before the last week of the month, with a full day's scouting first.
+
+**The Tin Chapel, 12 November**
+
+- Two watchers, no fighters, get there at last and do it badly. They ask after a grey-haired army woman aloud, among wreckers, on the first evening, and settle on the wrong person. Bea hears of it within the hour. She knows somebody is looking, not who, and from now on is ready to run.
+- Nothing certain goes back to Pym. Next turn: 1d20 for whether Bea goes to ground (11 or more, the Weir loses her) or stays and is found.
+
+**Unchanged**
+
+- **Halvard Oke** moves by his own roll. An unsigned note may be left for him from 12 November, naming the river road; it takes some days to find him.
+- The masts and the Reveille stand. Coal buying goes on at every landing.
+
+**Next turn**: 12 November, or at once if he stops Farrow, sets out for the river, or leaves the wall with a cart. If he reaches Cray Landing before the evening of the 12th, none of Pym's new care is in place. Then lot four, and Bea.
+
+**Surface, usable now**
+
+- **10 November**, late morning to dusk: a lone rider's mule is tethered in a fold of ground outside Low Halt, and somebody lies watching the station from beyond rifle shot (Perception 16 for anyone keeping a lookout). Nobody comes in. Afterwards, small shod hoofprints lead away toward the river.
+- **12 November**: at Cray Landing the paymaster's barge, which is usually gone by now, is still tied up. After dark she has steam up, and two hired carbines stand on the landing stage.

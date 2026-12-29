@@ -8,3 +8,6 @@ One line per day played, in order: the story date, then the main beats, with the
 - **5 November**: Nan Cutlow; the mole out; the Overrun; news of Halvard, and what Toby told them (`canon/subjects/low-halt.md`).
 - **6 November**: work.
 - **7 November**: Teague's attack at dusk; soup in the lamp room (`canon/subjects/low-halt.md`).
+- **7 November, later**: Teague's question, and the promise (`canon/subjects/low-halt.md`).
+- **8 November**: ashes on the rise; the mudlongs; seven graves (`canon/subjects/broken-bridge.md`).
+- **9 November**: Marn; home at dusk with the hip rams; Pim's forty gold (`canon/subjects/low-halt.md`).

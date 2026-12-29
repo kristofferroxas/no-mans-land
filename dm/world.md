@@ -6,9 +6,9 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 | Thread | Last state | Turn |
 |---|---|---|
-| The broken bridge | Empty, but for the Duchess | 3 |
-| Sprague's camp | Leaderless; Marn, three others and five hurt | 2 |
-| Halvard Oke | Up the river, no trail | 3 |
+| The Duchess | Under canvas at the bridge, marked MINED | 4 |
+| Sprague's camp | Leaderless; three who ran and five hurt; Marn has left them | 4 |
+| Halvard Oke | Up the river; heard thunder and saw fire back at the bridge | 4 |
 
 ## Turns
 
@@ -31,4 +31,9 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20+3 = 4 (heat 1 to 0), 1d20+3 = 9 holds, 1d20 = 6 holds. *Learned from Teague: up the river, the wrong way.*
 - **Teague** gathered three stragglers, followed the glow of the 4th, and attacked. *Learned.*
+- Other surface news waits in the DM's sealed notes until it reaches him.
+
+### Turn 4: 9 November, dusk
+
+- **Halvard**: 1d20+3 = 17, gains (heat 0 to 1). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.

@@ -2,7 +2,7 @@
 
 **Who**: she/her, human, 44; wrecker and trader, holder of Low Halt. A very good fur coat and very bad boots.
 
-**What she wants**: now, her station still standing and the week's work got out of him. In the long run, to be the person everyone in the strip has to buy from.
+**What she wants**: now, her forty gold by the 12th, and then a walker on her station. In the long run, to be the person everyone in the strip has to buy from.
 
 **What she fears**: losing the crates, and people seeing that she is worried.
 

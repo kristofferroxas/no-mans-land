@@ -8,3 +8,4 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Osk | Rifleman | 11 | 13 | Rifle +4, 1d10+2 | Pim's man for now |
 | Pim Adair | Trader | 22 | 12 | Shotgun +4, 2d6+2 | Close range; gives orders well when pushed |
 | Nan Cutlow | Finder, ex-railway police | 22 | 14 | Leaded lamp +4, 1d8+2 | At Low Halt on sufferance |
+| Teague | Captain | 22 | 14 | Rifle +5, 1d8+3 | Undecided about him |

@@ -14,3 +14,5 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 ## Debts in coin
 
 (Who he owes and who owes him, in money. Debts of other kinds are in `canon/promises.md`.)
+
+- **He owes Pim Adair 40 gp, by 12 November.** (9 November. It is what she spent on coal.)

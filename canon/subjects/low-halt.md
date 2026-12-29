@@ -5,7 +5,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ## As it stands
 
 - A small station at the end of a single-track line, its platform walled with railway sleepers with firing slots. One "barrel" is a length of pipe. The shock-gun is mounted on the wall; one sleeper is splintered. (History: 9-11-04)
-- Holding it: Pim, Osk, old Tamsin (nearly blind), and for the week Toby and Hob. Working there on sufferance: Wen and two bricklayers (Sprague's), Nan Cutlow, Perce and one more (hers). In the lamp room, on a chain: Teague and two others. (History: 9-11-07)
+- Holding it: Pim, Osk, old Tamsin (nearly blind), Toby and Hob. Also there: Ilka and Addy, unchained, by the stove; Teague, loose and undecided; Marn; Nan Cutlow, Perce and one more (hers); Wen and two bricklayers (Sprague's). (History: 9-11-09)
+- In the engine shed, promised to the rebuilding: the Duchess's two hip rams, one sound and one not. (History: 9-11-09)
 - The swivel gun is on the wall with the shock-gun, which can be swung to face the railway or the road. A pistol and a bell are on a wire at the gate. (History: 9-11-07)
 - Nan's two-ton chain hoist and handcart are there. A wrecked wagon on the rise, half a mile off, looks straight down on the station. (History: 9-11-05)
 - The brick tunnel is full of crates; only EGGS has been read. The pump has a new bronze seat. The dead end is plugged; the mole is out; the roof is nearly done. (History: 9-11-07)
@@ -37,3 +38,12 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-07 (7 November, year nine)
 
 - The roof, the pump seat, the wire pistol and the shoulder guns done. At dusk Teague and seven others attacked from the road. Five died; Osk buried the green coats himself. Toby carried the last three in alive.
+- In the lamp room he told Teague that he had known about the boiler and thought about it for about a minute. Teague did not forgive him, and said they would come for him when they mended. Addy and Ilka would not. He asked Teague what he could do to help, and promised to lift the Duchess off their dead.
+
+### 9-11-08 (8 November, year nine)
+
+- On the way out, Nan found warm ashes by the wrecked wagon on the rise: a tidy man with a barrow, heavy on the left foot, had watched the station all night and gone toward the river. Toby kept to the bridge road.
+
+### 9-11-09 (9 November, year nine)
+
+- Home at dusk with Marn and the hip rams. Pim's price for the rebuilding: forty gold by the 12th. Coal has gone up three times since September; somebody buys it at every landing. Nan spoke of the strongbox.

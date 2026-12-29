@@ -12,6 +12,9 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 (A single act still owed, with its due date.)
 
+- *9 November; to Pim Adair.* Forty gold, by **12 November**, for the coal she bought against the scrap: "I'll make it square." In return: the engine shed, the hoist, Marn's keep, and time to rebuild the Duchess, who guards Low Halt and is Pim's on Sundays.
+- *9 November; to Marn.* "We can remake her." And the Duchess's governor back. No date.
+
 - *3 November; to Pim Adair, on a handshake.* A week's work at Low Halt, to **10 November**: a new seat in the pump, the roof propped, the mole dug out. If he leaves before then, she still has her copy of the bill.
 
 - *Early September, before the story; to Sergeant Bea Marrable.* She opened the gate the night he ran, and it cost her her rank. He owes her for it. No due date; he does not know where she is.

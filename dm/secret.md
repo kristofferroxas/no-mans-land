@@ -61,11 +61,11 @@ Each is reached by hands, not charm. Never require a talking roll. Any three poi
 
 ## Names reserved (check before naming anyone new)
 
-Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Gough, Ilse Maranth, the *Punctual*, Dessa Pym, Ingrith Quillon, Sallow End, Tessaly Weir, Ambrose Threll, the Tin Chapel; Mrs. Dunnock (she/her, the name Nan Cutlow gives at Low Halt); Linnet Farrow; Corley Stubb.
+Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Gough, Ilse Maranth, the *Punctual*, Dessa Pym, Ingrith Quillon, Sallow End, Tessaly Weir, Ambrose Threll, the Tin Chapel; Mrs. Dunnock (she/her, the name Nan Cutlow gives at Low Halt); Linnet Farrow; Corley Stubb; Abel Strake (he/him).
 
 **His orders** (settled by Kris, 5 November in play): an army form with the initials A.T., which are Ambrose Threll's. The same initials are in Pym's ledger (clue 6). He also carries the drawings of the suit. He took nothing from the envoy that has been told.
 
 ## Due in play (surface events waiting to reach him)
 
-- **Morning, 8 November**: warm ashes and a single wheel's rut by the wrecked wagon on the rise, half a mile off. Somebody sat there in the night, facing the station, and left toward the river before light. (Only if somebody goes up there.)
-- At the river landings, coal is bought up as fast as it comes in, and dearer again.
+- **10 November, late morning to dusk**: a mule tethered in a fold of ground outside Low Halt, and somebody lying watching the station from beyond rifle shot. Perception 16 for anyone keeping a lookout. Nobody comes in. Afterwards, small shod hoofprints lead away toward the river.
+- **12 November**: at Cray Landing the paymaster's barge, usually gone by now, is still tied up. After dark she has steam up, and two hired carbines stand on the landing stage. (Reaches him only if somebody goes there, or comes from there.)
