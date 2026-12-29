@@ -4,21 +4,23 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-19 November, year nine of the war, a Tuesday, **a quarter to one**, hard frost, no wind; dark by half past four. **The broken bridge.** With Toby: Marn, Maud, Hob, Jem, Osk, the cart, and Mabel. All six mudlongs are dead, and the river is clear. **The Duchess's head and guns are on the cart, and it is full.** Still to get: the spine plate (under her, on the bank) and both legs, frozen in to the knee out on the river; an hour each. The ice bears a man, not the suit or Mabel. What comes out must be dragged home, go by water, or be fetched tomorrow. Marn is holding out an iron bar to whoever wants it. **Toby has not said what they do next** (Kris asked for suggestions).
+20 November, year nine of the war, a Wednesday, **six in the morning, still dark**, hard frost. **Camp under the broken bridge.** With Toby: Marn, Maud, Hob, Jem, Osk, the mule and cart, and Mabel. **Every piece of the Duchess is out**: head and guns on the cart, both legs and the spine plate on a plank sledge. The empty hull went into the river. The plan was to go home at first light, seven miles.
+
+**Four of Sprague's old people have crept into the camp**, unseen by Maud, who had the watch, and who has just been clubbed from behind (a critical; she is up, HP in the line below). One stands over her with a carbine, a second has a rifle on the sleepers, a third is cutting the mule loose, a fourth is at the food and the cart. HP 11, AC 12, +3; carbine and rifle 1d8+2, knife 1d6+1. Marn knows them: she lived in their camp. The helm woke Toby. **Initiative: Toby 17, them 14. It is his move.** He slept in the suit, and everybody else is just waking.
 
 At Low Halt: Pim, Walt, Sandy, Nan, Teague, Dr. Varga, and Sabeth Crole. The barge is chained at Tolley's, with Strake's eleven gold on the bow, which Toby has not said he wants.
 
 ## In hand
 
-**Level 6. HP 42/45.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 2/6. Spell slots: 1st 2/4, 2nd 1/2. Tinker's Magic 3/4. Heroic Inspiration: 1. Overrun 1/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 180 gp 2 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 6. HP 45/45, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 4/4, 2nd 2/2. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 180 gp 2 sp. An elephant gun (empty) and a little silver pistol (empty).
 
-**Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
+**Mabel**: HP 60/60. **Maud**: HP 42/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
 Left in his room, and Sabeth Crole's: her purse (16 gp), her notebook and her letter. Also there: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
 
 ## Next, in Toby's mind
 
-- The Duchess's bones from the bridge, before the river freezes hard. The barge can carry them.
+- **Rebuild the Duchess.** Every piece is in hand; she wants work, and tons of coal to run.
 - The tripod (paid for) and the coil rifle for Sabeth Crole, and what favour to ask her.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - Tessaly Weir, the city at the head of the river that makes boilers and cartridges for both sides.
@@ -34,7 +36,6 @@ Left in his room, and Sabeth Crole's: her purse (16 gp), her notebook and her le
 ## Due
 
 - **Every Saturday, next 23 November**: Jem 2 sp and Sandy 4 sp a day. (Paid up to 15 November.)
-- **About the night of 20 November**: the river at the bridge freezes hard, with the Duchess's bones in it.
 - **21 November**: the last pay day on the *Punctual*, a day and a half down the river; then she sails, sooner if the ice is bad.
 
 ## Read first

@@ -967,3 +967,52 @@ Sixteen hours after turn 16. **Lot four has failed.** Neither Quillon nor Pym kn
 - **19 November**, about noon, Tolley's Reach: the young woman on the mule crosses back, going south. She is tired and polite, asks nothing this time, and looks at the ice.
 - **21 November**: a bargeman stopping at Tolley's says that the pay-boat at Cray Landing is packing up. She has let her two extra men go, and they stood drinks for the whole landing and told everybody so. She sails at noon on the 22nd, before the ice. (At Low Halt by that evening.)
   - What he could notice from the telling alone: two men who were let go are being very loud about it. The bargeman, if asked, did not see either of them leave.
+
+## Turn 18: the night of 19 to 20 November, to 27 November
+
+A day and a half after turn 17. Nothing of Quillon's is near the broken bridge tonight, and **nothing of hers happens there**. Pym's report of the 17th reaches the Weir tomorrow. Farrow crossed at the Reach at noon, has spoken with Strake, and is at Cray Landing tomorrow.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- Quillon sees that he keeps leaving his wall: 1d20 = **15**, yes.
+- A paid eye hears the guns at the bridge, and finds the track home: 1d20 = **19**, yes. Days to reach Cray Landing, 1d4: **4**, so 24 November.
+- The Office has all the coal in by the 24th (8 or more): 1d20 = **1**, no, as badly as it could go.
+
+**Quillon, 20 November**
+
+- She reads: gone to Coldwater, home by river with a boiler and the Anvil, one letter not to be relied on. She lays it beside the count of the 10th and sees it at last. **He does not sit behind his wall. He goes out every two or three days, with a cart, for parts.** She works out what parts, from a list of what a forty-foot walker needs.
+- She does not know about the bridge, the pit, lot four or the forgery yet. That comes with the report of the 20th, on about the 23rd.
+- She changes the orders of the three hunters before they start: leave the station alone, learn the roads, and wait beside whatever he has still to fetch. By her list that is **coal, plate and oil**.
+- They leave the Weir on the **22nd**, and are at Cray Landing on the **25th**. The rest is as before: a full day's scouting, and **no shot before 27 November**.
+
+**The paid eye**
+
+- A charcoal burner. No fighter (AC 10, HP 5). He heard rifles and two great thumps on the 19th, went to look on the 20th after they had gone, and followed the ruts of the cart and the sledge to within sight of Low Halt. He counted loads by the depth of the ruts. He sees two great legs being carried into a shed.
+- **What gives him away, fairly**: a lookout at Low Halt on the afternoon of the 20th sees him on Perception 14, a man on his own on the rise, on snowshoes. Afterwards there are snowshoe prints on top of the cart ruts, up to the rise and back.
+- He gets to Cray Landing on the 24th and finds the *Punctual* gone. He waits, because he is owed. **On the 25th he sells it to the three hunters.** Then they know that the walker has legs, and which road he uses.
+- If he is stopped or bought, they know only what Quillon's list tells them.
+
+**The coal**
+
+- Keel's last coal came down from above Coldwater on the *Patience*, a plain sixty-foot barge with about **thirty tons**, meant to reach Cray Landing on the 21st. The ice took her on the night of the 19th, **a mile and a half above Tolley's Reach**, off the far bank from the towpath. She is fast by the 20th, and does not come out before the thaw without an engine to pull her.
+- *Aboard*: a master, **Hallam Voss**, he/him, human, 60, rheumatic and owed a month's pay; his two hands, unarmed; and two carbines that Keel hired in Coldwater (AC 12, HP 11, +3, 1d6+1). They run short of food on the 22nd and are out by the 24th.
+- They do not know what the coal is for. The papers say "The Office, Cray Landing" and are on blue squared paper. The ice is four inches thick at the banks and two in the middle: it carries a man, not Mabel, until about the 25th.
+- Voss would sooner be paid than be brave. The carbines were hired to keep off thieves, and mean it until one of them is hurt. **Nobody is coming to help them.** Pym hears of it on the 21st and cannot do anything. She writes it off, and it annoys her for a week.
+- **From 26 November the hunters know of it too**, and that he needs coal. If the *Patience* is still there with coal in her on the 27th, that is where they wait: one on the towpath side in the alders, one on the far bank, one in the barge's own cabin.
+
+**Cray Landing**
+
+- As in turn 17, from the 20th to noon on the 22nd. Pym does not know that Strake gave Toby Farrow's name, the boat and the dates. She supposes that Keel's letters gave him the first two.
+
+**Unchanged**
+
+- The mark: he has the name of the Weir now, as a firm that sells to both sides. That is true, and it is all that he has.
+- Crole is out of it. The masts and the Reveille stand. **Halvard Oke** moves by his own roll.
+
+**Next turn**: 22 or 23 November, or when he sets out for Cray Landing or the coal.
+
+**Surface, usable now**
+
+- **21 November** (the pay-boat packing up) stands as it was.
+- The young woman on the mule crossed going south at noon on the 19th, as expected. (Tolley's word of it is at Low Halt by the 20th.)
+- **22 November**: Tolley sends word that a coal barge is stuck fast in the ice a mile and a half above the Reach, off the far bank, with smoke from her cabin and two men with carbines walking up and down on her. Her master has been across to ask Tolley for bread, and could not pay for it.

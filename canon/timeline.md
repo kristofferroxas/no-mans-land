@@ -32,3 +32,5 @@ One line per day played, in order: the story date, then the main beats, with the
 - **18 November, eleven**: the river cat, and the mark on the cartridges (`canon/subjects/tolleys-reach.md`).
 - **18 November, evening**: three weeks' food, and the name of the mark (`canon/subjects/low-halt.md`).
 - **19 November**: the helm of awareness; back to the broken bridge; Jem nearly dies; the head and guns (`canon/subjects/broken-bridge.md`).
+- **19 November, afternoon**: every piece of the Duchess is out of the river (`canon/subjects/broken-bridge.md`).
+- **20 November, six in the morning**: Sprague's leavings, in the camp.

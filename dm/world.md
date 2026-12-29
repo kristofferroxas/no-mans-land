@@ -6,9 +6,9 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 | Thread | Last state | Turn |
 |---|---|---|
-| The Duchess | Under canvas at the bridge, marked MINED | 4 |
-| Sprague's camp | Leaderless; three who ran and five hurt; Marn has left them | 4 |
-| Halvard Oke | Closer: he has the region again | 19 November, morning |
+| The Duchess | In pieces with Toby; hull in the river | 18 |
+| Sprague's camp | Hungry; four of them came for the camp at the bridge | 18 |
+| Halvard Oke | Closer: he has the region again | 18 |
 
 ## Turns
 
@@ -114,3 +114,9 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 ### 19 November, a quarter past ten (no villain turn, mid-fight)
 
 - **Halvard**: 1d20 = 17, gains (heat 0 to 1). *Not learned.*
+
+### Turn 18: the night of 19 to 20 November
+
+- **Halvard**: 1d20+3 = 8, holds (heat 1). *Not learned.*
+- **Sprague's camp**: the night roll was a 3; four of them, drawn by a day of noise and a fire. *He learns of it at once.*
+- Other surface news waits in the DM's sealed notes until it reaches him.
