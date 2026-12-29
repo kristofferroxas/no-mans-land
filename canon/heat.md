@@ -29,7 +29,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 | Date | Who got away | What they saw | Whom they could tell | Status |
 |---|---|---|---|---|
-| 3 and 4 November | A few of Sprague's who ran, and five hurt | The suit; that he was at Low Halt and good with shells | Anyone who comes to their camp | At large |
+| 3 and 4 November | A few of Sprague's who ran, and five hurt | The suit; that he was at Low Halt and good with shells | Anyone who comes to their camp | Four taken at the bridge, 20 November; three hurt at the camp |
 | 7 and 8 November | A tidy man with a barrow, heavy on the left foot | Low Halt all night: the shock-gun and the shoulder guns in use | Somebody at the river | Gone toward the river |
 | 3 November | Hob, the driver | All of it, from the head | Has told Pim about the handcar; more is not known | With Toby at Low Halt |
 | 3 and 7 November | Teague, Addy and Ilka | That he hid and warned them late; all the guns at Low Halt | Anyone, if they leave | At Low Halt |

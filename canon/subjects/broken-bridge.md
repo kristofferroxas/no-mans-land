@@ -6,7 +6,7 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 
 - About a dozen soldiers, grey coats and green together, held a sandbag wall across a broken bridge, with one field gun. The gun is wrecked and the wall is breached. (History: 9-11-03)
 - Their captain, **Teague** (they/them): short, square, grey stubble. Twelve of them held it fourteen months. Five lived through the burst; with three stragglers they came for Toby on 7 November. Only Teague, Addy and Ilka are left, at Low Halt. (History: 9-11-09)
-- **Sprague** (he/him), who led the raiders, is dead, and so are most of his fighters. What is left is a camp, place unknown to Toby: three who ran, and five who could not fight. (History: 9-11-09)
+- **Sprague** (he/him), who led the raiders, is dead, and so are most of his fighters. What is left is a camp, which Marn can find: Gedge (she/her, shaved head, did the winches), Dunny (he/him), Miller (he/him), a boy (he/him, a cold sore), and three hurt. They are starving, and have tons of coal. (History: 9-11-20)
 - The Duchess's empty hull is in the river. Her head, guns, legs and spine plate were taken away on the 19th and 20th. (History: 9-11-19)
 - Seven of the company are buried at the east end, under copper markers with their names. (History: 9-11-08)
 - **Mudlongs** came up from the river at night for the dead: grey, blind, legless, backward teeth. Four are dead, one of them a very big one. Six more, under the ice, were killed on the 19th, and nothing else was seen in the water. They go to whatever is loudest. (History: 9-11-19)
@@ -44,4 +44,4 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 
 ### 9-11-20 (20 November, year nine)
 
-- Before light, four of what was left of Sprague's camp crept in, and clubbed Maud on her watch. (Not over at this save.)
+- Before light, four of what was left of Sprague's camp crept in, and clubbed Maud on her watch. Toby pulled the rifle away with a hand out of his blanket, went through the fire, and put Gedge down; Maud put down Dunny. The other two gave up. All four are alive.

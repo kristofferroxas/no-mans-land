@@ -7,7 +7,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 | Thread | Last state | Turn |
 |---|---|---|
 | The Duchess | In pieces with Toby; hull in the river | 18 |
-| Sprague's camp | Hungry; four of them came for the camp at the bridge | 18 |
+| Sprague's camp | Four taken alive by Toby; three hurt and the coal at the camp | 18 |
 | Halvard Oke | Closer: he has the region again | 18 |
 
 ## Turns
@@ -120,3 +120,4 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 - **Halvard**: 1d20+3 = 8, holds (heat 1). *Not learned.*
 - **Sprague's camp**: the night roll was a 3; four of them, drawn by a day of noise and a fire. *He learns of it at once.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
+- 20 November, six in the morning: the four were taken alive. No new turn run.

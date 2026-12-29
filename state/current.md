@@ -6,7 +6,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 20 November, year nine of the war, a Wednesday, **six in the morning, still dark**, hard frost. **Camp under the broken bridge.** With Toby: Marn, Maud, Hob, Jem, Osk, the mule and cart, and Mabel. **Every piece of the Duchess is out**: head and guns on the cart, both legs and the spine plate on a plank sledge. The empty hull went into the river. The plan was to go home at first light, seven miles.
 
-**Four of Sprague's old people have crept into the camp**, unseen by Maud, who had the watch, and who has just been clubbed from behind (a critical; she is up, HP in the line below). One stands over her with a carbine, a second has a rifle on the sleepers, a third is cutting the mule loose, a fourth is at the food and the cart. HP 11, AC 12, +3; carbine and rifle 1d8+2, knife 1d6+1. Marn knows them: she lived in their camp. The helm woke Toby. **Initiative: Toby 17, them 14. It is his move.** He slept in the suit, and everybody else is just waking.
+Four of what was left of Sprague's camp crept in for the mule, the cart and the Duchess ("She's ours. We dug her out"), and clubbed Maud on her watch. It took one turn. **Gedge** and **Dunny** are out cold and alive; **Miller**, by the mule, and **a boy** with a cold sore, on the cart with an armful of fish, have their hands up. Nobody of Toby's is badly hurt. They have eaten their horse, and there are three hurt left at their camp. **Marn says that there are tons of coal up there**, three weeks' worth carted for the Duchess and hardly burned; she knows where it is. **Toby has not said what he does with the four, or about the coal.** It will be light in an hour.
 
 At Low Halt: Pim, Walt, Sandy, Nan, Teague, Dr. Varga, and Sabeth Crole. The barge is chained at Tolley's, with Strake's eleven gold on the bow, which Toby has not said he wants.
 
@@ -20,7 +20,7 @@ Left in his room, and Sabeth Crole's: her purse (16 gp), her notebook and her le
 
 ## Next, in Toby's mind
 
-- **Rebuild the Duchess.** Every piece is in hand; she wants work, and tons of coal to run.
+- **Rebuild the Duchess.** Every piece is in hand; she wants work, and tons of coal to run (there is some at Sprague's old camp).
 - The tripod (paid for) and the coil rifle for Sabeth Crole, and what favour to ask her.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - Tessaly Weir, the city at the head of the river that makes boilers and cartridges for both sides.
