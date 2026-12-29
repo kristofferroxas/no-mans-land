@@ -14,6 +14,8 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 **The Duchess, rebuilt** (great: several rolls, each earned). Marn's idea: cut her down to forty feet, lighter in the chest. Two guns. Hob drives. Wanted, in any order, with a roll at the end of each:
 
+**Four stages, a roll each, about a day apiece; the Duchess's crew gives advantage** (Marn's plan, 21 November): 1, the spine, **done 21 November** (26 against 15; extra: sprung on the pattern of Mabel's hip, so she can kneel, and get up by herself). 2, the boiler. 3, the legs. 4, the guns and governor, and lighting her.
+
 - A boiler. **Set down in the shed, 15 November (rolled 20 against 14).** Maud's until paid for: 200 gold; the deposit is three days of measuring Mabel, all done on 17 November.
 - **All out of the river, 19 November: the spine plate, both legs, the head and the guns.** At Low Halt since 20 November.
 - Her governor (in the shock-gun).

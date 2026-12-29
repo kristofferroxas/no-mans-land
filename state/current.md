@@ -4,9 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-21 November, year nine of the war, a Thursday, **a little before nine in the morning**, white sun, hard frost. **Low Halt, by the gate.** Sabeth Crole is leaving, with her case, purse, notebook and letter. She misunderstood the favour, said no, and then understood it. **They have shaken hands: she will find out whether his mam is safe, by herself, and tell only him, and that is the whole price of the coil rifle.** She is waiting for three things before she goes: his mam's name, where the last letter came from, and one thing to say to her that nobody else would know. **Toby has not given them** (Kris decides). Dr. Varga is beside them, in new boots.
+21 November, year nine of the war, a Thursday, **about seven in the evening**, clear, freezing. **Low Halt, supper in the engine shed.** **Stage one of the Duchess is done** (the spine; 26 against 15, with an extra: she can kneel and get up). Next is stage two, the boiler.
 
-In the engine shed Marn has begun on the Duchess, with Gedge on the hoist and Jem and Hob: the spine plate is on the floor. Corrie is milking goats. Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is in Toby's pocket.
+Tolley's lad has just brought word from a bargeman. At Cray Landing the pay-boat is packing up. The little lady has let her two extra carbines go, and they stood drinks for the whole landing, and told everybody. **She sails at noon tomorrow, the 22nd, before the ice.** The bargeman did not see either man leave. Toby has noticed that it is being told very loudly, like the barge that tied itself up. It is a day and a half by water; Mabel, going all night, might just do it. **Everybody is looking at him. He has not said what he does.**
+
+Sabeth Crole left in the morning for Carrow, a mill town on the Aldmark side, to find out about **Nell Wrenn**, his mam. She will be back by 5 December, or has found something. Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is in Toby's pocket.
 
 Home on the evening of the 20th with every piece of the Duchess, four tons of coal, seven goats and two kids, and seven more people. They eat when they have worked, by Pim's rule. Sandy and Nan are on the wall. Marn is getting the pieces into the shed. 
 
@@ -28,7 +30,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - The Duchess: every piece is in hand; she wants work, and tons of coal to run (four tons are on the wagon).
 - The tripod (paid for) and the coil rifle for Sabeth Crole; the rifle is the price of news of his mam.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
-- **His mam**: she stopped writing. He does not dare go to her. Sabeth Crole is to look.
+- **His mam, Nell Wrenn, of Carrow**: she stopped writing. Sabeth Crole has gone to look.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - Tessaly Weir, the city at the head of the river that makes boilers and cartridges for both sides.
 - Twenty-one gold more, and the boiler is paid for (200).
@@ -44,7 +46,8 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 ## Due
 
 - **Every Saturday, next 23 November**: Jem 2 sp and Sandy 4 sp a day. (Paid up to 15 November.)
-- **21 November**: the last pay day on the *Punctual*, a day and a half down the river; then she sails, sooner if the ice is bad.
+- **22 November, noon**: the *Punctual* sails from Cray Landing, a day and a half down the river.
+- **5 December**: Sabeth Crole is due back.
 
 ## Read first
 

@@ -127,3 +127,4 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20 = 7, holds (heat 1). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
+- **Tell the villain agent at turn 20**: Sabeth Crole has left for Carrow, on the Aldmark side, to see whether Nell Wrenn, his mam, is safe, and whether she is watched; nobody knows but Toby, Varga and Maud. Ask it what is there.

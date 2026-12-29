@@ -32,7 +32,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **The tinker on the Brock road**: he/him; about fifty, red nose; sold news to a man at the river → `canon/subjects/brocks-barn.md`
 - **Toby Wrenn**: he/him; human, 31; the player's character → `canon/character.md`
 - **The envoy**: name and pronouns not stated (Kris will say when ready); Aldmark's own peace envoy; dead, killed by Toby → `canon/heat.md`
-- **Toby's mam**: she/her; stopped writing; name, place and whether she lives not known → `canon/character.md`
+- **Nell Wrenn**: she/her; Toby's mam, about sixty, of Carrow, a mill town; stopped writing → `canon/character.md`
 - **Bea Marrable**: she/her; 52; sergeant, his corner-woman in the regimental ring; opened the gate the night he ran, at the cost of her rank; whereabouts unknown to him → `canon/promises.md`
 - **Pim Adair**: she/her; human, 44; wrecker and trader, holds Low Halt; talks for a living, lies for pleasure; has the bounty bill, and Toby on a chain; they had not met before → `canon/subjects/low-halt.md`, `dm/agents/pim-adair.md`
 - **Osk**: he/him; 23; Veshkan deserter in a green coat, kind face, good with a rifle; works for Pim; shot Toby and is very sorry → `canon/subjects/low-halt.md`

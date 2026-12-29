@@ -96,3 +96,5 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-21 (21 November, year nine)
 
 - Late, on the platform, Toby and Maud told each other about growing up.
+- The spine of the Duchess was cut, sprung and pinned in a day by Toby, Marn, Maud, Gedge, Jem and Hob. Hob's hat was cut in half.
+- That evening Tolley sent word that the pay-boat at Cray Landing sails at noon on the 22nd.
