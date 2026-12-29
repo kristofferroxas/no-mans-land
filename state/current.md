@@ -4,9 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-24 November, year nine of the war, a Sunday, **about three in the afternoon**, low white sky, a little less cold. **On the river, a mile and a half above Tolley's Reach.** Toby came for the coal barge **Patience** with Maud, Osk, Jem, Hob, Mabel and the wagon on runners; Marn, Gedge and the rest stayed to hang the Duchess's guns. Stage four (guns, governor, lighting her) is still to be rolled.
+24 November, year nine of the war, a Sunday, **about nine at night**, low cloud, still. **Low Halt, the engine shed.** Toby is home from the coal barge **Patience** with four tons on the wagon, and with her master, **Hallam Voss**, and his two hands, who have had their soup. Pim has taken them on, by her usual rule: eat when you have worked.
 
-The two carbines had gone in the night. Aboard: the master, **Hallam Voss**, and two unarmed hands, starving; they had burned their hatches and not the cargo, because it was not theirs. Toby fed them, and Voss said to take the coal. Toby rigged a rope across the ice, with Mabel hauling sledges from the bank. **Ten tons are on the near bank: four on the wagon, six in a heap. About twenty are still in the barge.** Her papers are on blue squared paper, "The Office, Cray Landing", the same paper and the same hand as Toby's contract no. 3. **Voss has asked for a warm place for the three of them. Toby has not answered,** nor said what becomes of the heap, the other twenty tons, or the papers.
+**Marn, Gedge and the crew have hung the Duchess's guns while he was away.** What is left of stage four is the governor and lighting her: a roll, DC 15, with advantage, by Toby. The governor is in the shock-gun on the wall, so the wall loses the shock-gun when it comes out (or he makes another). **Everybody is waiting to hear whether he lights her tonight or in the morning.**
+
+Hidden (20 against 13): six tons in a heap on the near bank, a mile and a half above Tolley's, under reeds and snow; and about twenty tons still aboard the *Patience*, her fire out and snow over her hatches. Ice: Mabel can perhaps stand in mid-channel from tomorrow, a loaded wagon in three days.
+
+Her papers (now in the chest plate): loaded above Coldwater, signed J. Keel; due at Cray Landing on the 21st; "last of the season"; blue squared paper, the same hand as contract no. 3. The *Punctual* sailed a day after she was due, and did not wait.
 
 At Low Halt, three trench hounds are on a chain by the wall, fed, collars off: **King** (big, black and grey, grave), **Paco** (young, sand coloured, soft) and **Ellie** (thin, grey, half an ear, clever). They sit, stay and eat on Toby's word only, and are not safe with goats. Maud does not like dogs.
 
@@ -29,7 +33,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 ## Next, in Toby's mind
 
 - **First: the Duchess walking, at the base. Second: a regular food supply.** (Said to everybody, 20 November.)
-- The Duchess: every piece is in hand; she wants work, and tons of coal to run (four from the quarry, ten from the *Patience*).
+- The Duchess: every piece is in hand; she wants work, and tons of coal to run (eight at home, six on the river bank, twenty aboard the *Patience*).
 - The coil rifle for Sabeth Crole (her tripod is made); the rifle is the price of news of his mam.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
 - **His mam, Nell Wrenn, of Carrow**: she stopped writing. Sabeth Crole has gone to look.

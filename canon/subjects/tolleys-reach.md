@@ -45,3 +45,4 @@ The ferry on the way to Coldwater.
 ### 9-11-24 (24 November, year nine)
 
 - The coal barge *Patience* lies frozen in, a mile and a half above the Reach, off the far bank. Her two guards deserted in the night. Toby brought food to the master, Hallam Voss, and his two hands, and hauled ten tons to the near bank by rope, with Mabel pulling from the shore. About twenty tons are left aboard. Her papers come from "The Office, Cray Landing", on blue squared paper, in the hand of contract no. 3.
+- Toby took Voss and his hands home, with four tons, and hid the other six on the bank and the twenty in the barge. Her papers were signed by Keel, for Cray Landing on the 21st, "last of the season".
