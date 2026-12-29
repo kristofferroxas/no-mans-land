@@ -41,3 +41,7 @@ The ferry on the way to Coldwater.
 - They looked at the bend from the hill and saw all four: broken ice, a sack on the rope, bare patches in the reeds, a man being a branch. Osk took the tree, and Mabel took the reeds. Strake hooked Toby clean off her back all the same.
 - For food, and for his freedom, Strake put an iron in a sixteen-foot river cat. Toby was in her mouth for a bit, and let off a Thunderwave. Mabel was pulled into seven feet of water, being nine feet tall, and killed the cat there with a kick. On Strake's cartridges was the mark from the firebox.
 - Strake stayed to dress the fish for a crown, and talked: hired on the night of the 12th on the *Punctual*, by a little cheerful halfling they call Madam, who keeps one book; four guards of her own and two hired carbines; one is **Linnet**, the young woman on the mule. They knew from an old man with a barrow that Toby jumps. She pays out till the 21st, then goes down the river. The kit came new out of a crate. After him comes "somebody better". Then he rowed up the river, and not down.
+
+### 9-11-24 (24 November, year nine)
+
+- The coal barge *Patience* lies frozen in, a mile and a half above the Reach, off the far bank. Her two guards deserted in the night. Toby brought food to the master, Hallam Voss, and his two hands, and hauled ten tons to the near bank by rope, with Mabel pulling from the shore. About twenty tons are left aboard. Her papers come from "The Office, Cray Landing", on blue squared paper, in the hand of contract no. 3.

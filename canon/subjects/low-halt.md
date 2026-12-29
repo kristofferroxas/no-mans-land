@@ -21,7 +21,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **Dr. Varga** came on the 17th. Sabeth Crole is there for her things. (History: 9-11-17)
 - **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty, or two with Gedge's people fed as well. (History: 9-11-18)
 - **The Duchess's parts, four tons of coal, seven goats and two kids** came on 20 November; hounds killed two goats on the 23rd, and that leaves the one-horned billy, one nanny in milk, three others and the kids, with Gedge, Dunny, Miller, the boy, Corrie and two more. (History: 9-11-20)
-- **Three trench hounds**, war dogs, on a chain by the wall. They were army-trained, and sit, stay and eat when Toby tells them to; not to be trusted near the goats. Teague has handled dogs. (History: 9-11-22)
+- **Three trench hounds**, war dogs, on a chain by the wall: King (he, big, black and grey, tag 14), Paco (he, young, sand coloured with a black face, tag 31) and Ellie (she, thin, grey, half an ear). They were army-trained, and sit, stay and eat when Toby tells them to; not to be trusted near the goats. Teague has handled dogs. (History: 9-11-22)
 
 ## History
 
