@@ -99,3 +99,4 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20 = 2, loses ground; stays at heat 0. *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
+- 18 November, ten in the morning: no turn run at this update; Strake's fate is not settled. **Run turn 17 after it is**, and tell the villain agent that lot four failed at the bend, three dead, Strake taken.

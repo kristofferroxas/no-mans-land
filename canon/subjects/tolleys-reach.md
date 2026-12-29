@@ -12,7 +12,9 @@ The ferry on the way to Coldwater.
 - **Dobbs**: he/him, about sixty, stout, bald, forty-one years a river postman; frightened, honest, goes red when he lies. He takes Keel's letters to the *Punctual*, where a little cheerful lady gives him a biscuit. She ought to have gone by the tenth, but is still there with steam up and two armed men on the landing, waiting for something. (History: 9-11-14)
 - **Jem and Sandy** went to Low Halt with Toby. (History: 9-11-15) See `canon/subjects/low-halt.md`.
 - **Colin**: he/him, the third of them, has a wife; let go at first light on the 15th with soup and two silver. (History: 9-11-15)
-- **The barge** went from the landing in the night of 16 to 17 November. It is half a mile downriver, at a bend with alders, tied up, with nobody aboard. (History: 9-11-17)
+- **The barge** is at a bend with alders, half a mile downriver, tied at both ends: bait, and Toby has it back. (History: 9-11-18)
+- **Abel Strake**: he/him, lean, grey stubble, an oilskin, square and sensible, throws a hook and line like a harpooner. Laid the trap; taken alive. AC 14, HP 22. (History: 9-11-18)
+- **A young woman on a mule**, pleasant, with a pistol and brand new coin, crossed going north on the evening of the 17th. She asked whether the old postman had stopped on Thursday, and who had talked to him. Tolley said that she did not know any postman. (History: 9-11-18)
 
 ## History
 
@@ -33,3 +35,7 @@ The ferry on the way to Coldwater.
 ### 9-11-17 (17 November, year nine)
 
 - Tolley sent a lad to Low Halt about the barge, and had him say twice that it was tied up.
+
+### 9-11-18 (18 November, year nine)
+
+- They looked at the bend from the hill and saw all four: broken ice, a sack on the rope, bare patches in the reeds, a man being a branch. Osk took the tree, and Mabel took the reeds. Strake hooked Toby clean off her back all the same.
