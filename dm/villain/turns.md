@@ -682,3 +682,44 @@ She is cheerful, gives the man a hot drink, and checks everything, because she a
 - **15 November** (the tinker) stands as it was.
 - **16 November**, evening, Tolley's Reach: as before. If the thieves' barge is still at the landing, the river boat ties up close beside it, and one of the four goes aboard to look round. Tolley sees him do it.
 - The skiff of the 14th is used.
+
+## Turn 13: 15 November, half past three in the morning, to 18 November
+
+Five and a half hours after turn 12. **Nothing moves.** The five at Tolley's landing were river men acting for themselves. Nobody of Quillon's was near enough to see or hear it.
+
+**Rolls** (11 or more is yes)
+
+- The man who fled north finds Keel and tells him where Toby is: 1d20 = **7**, no. He is soaked and on foot, goes to ground with a cousin on the towpath, and says that he fell in.
+- A paid eye sees the timber wagon on the road to Low Halt: 1d20 = **5**, no.
+- (Rolled and set aside: Keel writes again, **20**, days **1**. That depended on the man reaching him. He has nothing new to write.)
+
+**The letter**
+
+- Settled: Dobbs reaches Cray Landing about **noon on 16 November**. The forgery mentions no earlier letter, so there is no advantage for that. He was given true words and paid, so he rolls **straight**. The test stands exactly as written in turn 12.
+- One true answer could hurt. If Pym asks "Did anybody stop you?", he was told to stick to the truth, and "it is a letter, Keel did give me one, the river is cold" walks past the question. That is what the second roll is about. He wins: she takes it for a cold old man's rambling. He loses: she hears that he has not answered.
+- He knows nothing of the fight at the landing, because he left before it.
+
+**The three who were taken**
+
+- None of them knows Pym, Strake or the Weir. The gunner and Jem know only what the river knows: a stout man with a cold pays for boilers and asks no questions.
+- If any is let go and heads downriver, he may meet Strake on the 16th and will sell what he knows for a drink: that Toby went home to Low Halt by road with the boiler. **If one is let go before then, roll 1d20 at the next turn; 11 or more, Strake hears it.** Strake still does not go near the wall.
+
+**Lot four and the barge**
+
+- Strake ties up at the Reach on the evening of the 16th, as before.
+- If the barge is **at the landing**, he waits beside it for whoever comes back. If it is **gone**, he watches the ferry. If it is **sunk or stripped**, he understands that nobody is coming back for it, and turns to the ferry as well.
+- If it comes **down the river past him** with people aboard, he goes for it as in turn 10.
+
+**Unchanged**
+
+- The beer-seller gets to Pym today, and the tinker on the 17th. The towpath eye, who saw the barge going south, comes in on the 17th, and his roll is in turn 12.
+- Quillon reads the report of the 12th today. Her answer is next turn's.
+- Crole's word ends on the 18th at a minute to midnight.
+- **Halvard Oke** moves by his own roll. The masts, the coal and the Reveille stand.
+
+**Next turn**: 16 November, after the letter is rolled. Then Quillon's answer, and tier 2 without Crole.
+
+**Surface, usable now**
+
+- **15 November** (the tinker) stands as it was.
+- **16 November**, evening, Tolley's Reach, stands: a good river boat with four men, fishing and catching nothing. If the barge is at the landing they tie up beside it and one goes aboard. If it is not, they tie up where they can see the ferry.

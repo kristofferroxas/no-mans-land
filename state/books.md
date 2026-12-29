@@ -16,6 +16,7 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 11 November | Pim Adair, the coal debt | | 40 gp | 7 gp |
 | 12 November | A tinker, for seeing nobody | | 1 gp | 6 gp |
 | 12 November | Tolley, for the winding engine | 15 gp | | 21 gp |
+| 14 November | Dobbs, to carry a letter | | 2 gp | 19 gp |
 
 ## Debts in coin
 

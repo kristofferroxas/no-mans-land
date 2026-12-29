@@ -19,6 +19,8 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **J. Keel**: he/him; stout, civil, a cold; buys boilers for "the Office, at the *Punctual*" → `canon/subjects/coldwater.md`
 - **Dobbs**: he/him; old river postman; carries Keel's letters → `canon/subjects/tolleys-reach.md`
 - **Tolley**: she/her; old, small, a hatchet; keeps the ferry → `canon/subjects/tolleys-reach.md`
+- **Jem**: he/him; big, young, broken nose; came to steal the barge, now lifts for Toby → `canon/subjects/tolleys-reach.md`
+- **Rudge's gunner**: he/him; sandy, sharp, name not given; by Tolley's stove → `canon/subjects/tolleys-reach.md`
 - **Rudge**: he/him; led the four in the ferry house; dead, 12 November → `canon/subjects/tolleys-reach.md`
 - **The tinker on the Brock road**: he/him; about fifty, red nose; sold news to a man at the river → `canon/subjects/brocks-barn.md`
 - **Toby Wrenn**: he/him; human, 31; the player's character → `canon/character.md`

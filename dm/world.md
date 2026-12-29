@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | Under canvas at the bridge, marked MINED | 4 |
 | Sprague's camp | Leaderless; three who ran and five hurt; Marn has left them | 4 |
-| Halvard Oke | Lost again; the trail ends at the river | 12 |
+| Halvard Oke | Has picked up talk of a trail again | 13 |
 
 ## Turns
 
@@ -76,4 +76,9 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 ### Turn 12: 14 November, ten at night
 
 - **Halvard**: 1d20 = 4, loses ground (heat 1 to 0). *Not learned.*
+- Other surface news waits in the DM's sealed notes until it reaches him.
+
+### Turn 13: 15 November, half past three in the morning
+
+- **Halvard**: 1d20 = 15, gains (heat 0 to 1). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.

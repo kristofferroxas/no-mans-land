@@ -16,6 +16,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *12 November; to and from Maud.* Mabel to her yard at Coldwater **before 17 November**, three days on her floor, as the deposit on the boiler (200 gold in all). She gives Mabel back whole. Two days of the three are counted as done (14 November), and the boiler is on its way. He did not want it written down.
 - *13 November, past one in the morning; to Maud.* The roundabout: "We'll build it." No date.
 
+- *15 November; to Jem.* Soup, and work: lifting. No wage named yet.
 - *Early September, before the story; to Sergeant Bea Marrable.* She opened the gate the night he ran, and it cost her her rank. He owes her for it. No due date; he does not know where she is.
 
 ## Owed to him
