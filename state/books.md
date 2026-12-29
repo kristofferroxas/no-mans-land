@@ -24,6 +24,7 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 16 November | The rest of Stannard's box (38 gp) | 38 gp | | 191 gp 2 sp |
 | 16 November | Sandy, his share | | 10 gp | 181 gp 2 sp |
 | 18 November | Abel Strake, a crown for dressing the fish | | 1 gp | 180 gp 2 sp |
+| 20 November | Eddin Crabbe, eleven sacks of charcoal | | 1 gp 1 sp | 179 gp 1 sp |
 
 ## Debts in coin
 

@@ -4,9 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-20 November, year nine of the war, a Wednesday, **about half past ten at night**, clear stars, freezing hard. **Two miles east of the rise, at a turf hut beside a smoking charcoal kiln, in a stand of dead trees.** Toby (in the suit) and Osk have followed one man's snowshoe prints here from the rise; he is not tall, limps, and rested twice, and no prints lead away. A terrier has heard them and is barking. The light in the hut has just gone out, and somebody has gone out by the back, in his socks, toward the river. The snowshoes are at the front, wet, beside a hand sledge half packed for a journey. **It is Toby's move.** (What he finds out: `dm/secret.md`, "Due in play".)
+20 November, year nine of the war, a Wednesday, **near midnight**, freezing hard. **Low Halt, on the platform outside the ticket office.** The prints were **Eddin Crabbe's**, an old charcoal burner, two miles east. He saw the Duchess's legs at the bridge and counted the loads, and was going to sell it to the little lady at Cray Landing for a gold piece. He has told nobody. Toby bought his eleven sacks and brought him home for soup, with his dog Tansy; he has given his word to say nothing. His tally, on a shingle, is in Toby's pocket. He is asleep by the stove.
 
-Home tonight with every piece of the Duchess, four tons of coal, seven goats and two kids, and seven more people. They eat when they have worked, by Pim's rule. **Pim knows about the prints**, has shut the gate, and put Sandy and Nan on the wall. Marn is getting the pieces into the shed. Maud has been told that he likes her very much, and is to talk to him later.
+Maud has come to find Toby, since he said to talk to him later. **She has just asked him what he wants her to talk about.** He has not slept, and everything else can wait for the morning.
+
+Home tonight with every piece of the Duchess, four tons of coal, seven goats and two kids, and seven more people. They eat when they have worked, by Pim's rule. Sandy and Nan are on the wall. Marn is getting the pieces into the shed. 
 
 At Low Halt: everybody, with Pim, Walt, Sandy, Nan, Teague, Dr. Varga, and Sabeth Crole. The barge is chained at Tolley's, with Strake's eleven gold on the bow, which Toby has not said he wants.
 
@@ -14,7 +16,7 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 6. HP 45/45.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 2/4, 2nd 2/2. Tinker's Magic 3/4. Heroic Inspiration: 0. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 180 gp 2 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 6. HP 45/45.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 6/6. Spell slots: 1st 2/4, 2nd 2/2. Tinker's Magic 3/4. Heroic Inspiration: 0. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 179 gp 1 sp. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60. **Maud**: HP 42/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -25,9 +27,10 @@ Left in his room, and Sabeth Crole's: her purse (16 gp), her notebook and her le
 - **First: the Duchess walking, at the base. Second: a regular food supply.** (Said to everybody, 20 November.)
 - The Duchess: every piece is in hand; she wants work, and tons of coal to run (four tons are on the wagon).
 - The tripod (paid for) and the coil rifle for Sabeth Crole, and what favour to ask her.
+- Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - Tessaly Weir, the city at the head of the river that makes boilers and cartridges for both sides.
-- Twenty gold more, and the boiler is paid for (200).
+- Twenty-one gold more, and the boiler is paid for (200).
 - For food: a garden against the south wall of the boiler house, under glass, warmed by waste steam (Corrie was a head gardener); goats' milk; three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
 - Ram boots: they can be made without the Duchess's rams now.
 - The *Punctual*, at Cray Landing: the people who buy the boilers are the people who want him.

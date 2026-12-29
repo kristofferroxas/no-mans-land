@@ -16,6 +16,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *12 November; to Maud.* Two hundred gold for the boiler. The deposit, three days of measuring Mabel, was met on 17 November. No date.
 - *13 November, past one in the morning; to Maud.* The roundabout: "We'll build it." No date.
 
+- *20 November; from Eddin Crabbe.* He will tell nobody what he saw at the bridge or at Low Halt. He keeps his word.
 - *20 November; to Gedge, Dunny, Miller and the boy.* Food, and work with him, beginning with hauling the coal. (And, said to Gedge's face: the Duchess will walk, and not be cut up for plate.)
 - *15 November; to Jem and Sandy.* Pay every **Saturday**, paid up to 15 November: Jem two silver a day and his dinners, Sandy four, with powder found and a small share of anything taken. In return, they do not steal from him and his. It lasts as long as it is useful.
 - *15 November; to Sabeth Crole.* The tripod, ten gold, paid for. To be made.

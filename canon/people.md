@@ -41,6 +41,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Wen**: he/him; twenty; handled powder for Sprague; works at Low Halt with two unnamed bricklayers, one of whom really can → `canon/subjects/low-halt.md`
 - **Sprague**: he/him; led the raiders; quiet, neat, grey; dead, 4 November → `canon/fights.md`
 - **Gedge**, **Dunny**, **Miller**, a boy and **Corrie**: she, he, he, he, she; Sprague's old camp; taken alive at the bridge, 20 November → `canon/subjects/broken-bridge.md`
+- **Eddin Crabbe**: he/him; sixties, thin, black to the elbows, slightly deaf, a limp; charcoal burner two miles east; sold news, now at Low Halt for soup; his dog **Tansy** (she/her), old, five teeth → `canon/subjects/low-halt.md`
 - **Fenn**: he/him; Sprague's scout, long and thin, a split heel; dead, 4 November → `canon/fights.md`
 - **Wick**: he/him; raider with a hatchet; dead → `canon/fights.md`
 - **Pell Gladys Anstey**: he/him; nineteen; nervous rifle in the bridge company; dead, 3 November; buried at the bridge → `canon/subjects/broken-bridge.md`
