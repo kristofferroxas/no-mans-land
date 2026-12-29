@@ -35,3 +35,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **19 November, afternoon**: every piece of the Duchess is out of the river (`canon/subjects/broken-bridge.md`).
 - **20 November, six in the morning**: Sprague's leavings, in the camp.
 - **20 November, noon**: four tons of coal, from the quarry (`canon/subjects/broken-bridge.md`).
+- **20 November, nine in the evening**: home, with the Duchess, the coal and the goats (`canon/subjects/low-halt.md`).

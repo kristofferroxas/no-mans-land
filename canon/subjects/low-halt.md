@@ -20,6 +20,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **The boiler** is in the engine shed, on Marn's chalk square. It is Maud's until it is paid for. (History: 9-11-15)
 - **Dr. Varga** came on the 17th. Sabeth Crole is there for her things. (History: 9-11-17)
 - **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty, or two with Gedge's people fed as well. (History: 9-11-18)
+- **The Duchess's parts, four tons of coal, seven goats (a one-horned billy, two in milk) and two kids** came on 20 November, with Gedge, Dunny, Miller, the boy, Corrie and two more. (History: 9-11-20)
 
 ## History
 
@@ -84,3 +85,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-18 (18 November, year nine)
 
 - Toby turned the bag upside down in front of Pim, who had been cutting the bread thinner since Friday and telling nobody. Maud built the smokehouse in an hour. At supper Osk put a cartridge on the table, and Marn named the mark: **Tessaly Weir**, a city at the head of the river, with a dam; the best iron there is; on nobody's side, and sells to who is buying.
+
+### 9-11-20 (20 November, year nine)
+
+- Home at nine in the evening with the Duchess in pieces. One person's snowshoe prints went up the rise that looks down on the station, and back. Tolley's word: the young woman on the mule crossed south at noon on the 19th.
