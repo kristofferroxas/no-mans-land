@@ -9,7 +9,7 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 - **Sprague** (he/him), who led the raiders, is dead, and so are most of his fighters. What is left is a camp, place unknown to Toby: three who ran, and five who could not fight. (History: 9-11-09)
 - The Duchess lies there under canvas with a false sign, MINED: no boiler, spine cracked at the third plate. Her hip rams and governor are at Low Halt, and her head and guns are on the cart. (History: 9-11-19)
 - Seven of the company are buried at the east end, under copper markers with their names. (History: 9-11-08)
-- **Mudlongs** came up from the river at night for the dead: grey, blind, legless, backward teeth. Four are dead, one of them a very big one. Six more were under the ice on the 19th; two of those are dead so far. They go to whatever is loudest. (History: 9-11-19)
+- **Mudlongs** came up from the river at night for the dead: grey, blind, legless, backward teeth. Four are dead, one of them a very big one. Six more, under the ice, were killed on the 19th, and nothing else was seen in the water. They go to whatever is loudest. (History: 9-11-19)
 - **Halvard Oke** was there on the 3rd, lifted a beam off one of theirs called Addy, asked for Toby, and went up the river, the wrong way. (History: 9-11-07)
 
 ## History
@@ -39,3 +39,4 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 - Toby came back for the Duchess with Marn, Maud, Hob, Jem, Osk and Mabel, a night or so before the river would shut. Marn wished her good morning. Jem struck the ice, and things under it heard.
 - Toby shouted to Jem to run, tied a rope to himself, and went out. Jem slipped, and was bitten down; Toby went through the ice, brought him round with a Cure Wounds, and killed the one that had his leg. Another took Jem down again in his arm. Mabel hauled the two of them out, with one mudlong still on; Maud finished it. Jem was one failed roll from dead when Toby brought him back, and his first words were that he had dropped the hammer. Marn cried, and said that she had six.
 - After an hour by a fire they got the head and the guns on to the cart.
+- The clang of the guns brought the other four up the bank. Out of the water they were slow, and Mabel, Toby, Maud and Osk killed all of them; Mabel jumped clean over Hob. Jem's sledgehammer is on the river bed.

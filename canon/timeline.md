@@ -31,4 +31,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **18 November, morning**: the trap at the bend (`canon/subjects/tolleys-reach.md`).
 - **18 November, eleven**: the river cat, and the mark on the cartridges (`canon/subjects/tolleys-reach.md`).
 - **18 November, evening**: three weeks' food, and the name of the mark (`canon/subjects/low-halt.md`).
-- **19 November**: the helm of awareness; back to the broken bridge (`canon/subjects/broken-bridge.md`).
+- **19 November**: the helm of awareness; back to the broken bridge; Jem nearly dies; the head and guns (`canon/subjects/broken-bridge.md`).

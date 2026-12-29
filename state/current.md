@@ -4,15 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-19 November, year nine of the war, a Tuesday, **about half past twelve**, hard frost, no wind. **The broken bridge.** With Toby: Marn, Maud, Hob, Jem, Osk, the cart, and Mabel. **The Duchess's head and guns are on the cart.** Still to get: the spine plate (under her, on the bank) and both legs, frozen in to the knee out on the river, an hour each with bars and hammers. The ice bears a man, not the suit or Mabel.
-
-The fight in the water is won, and Jem lives. They have had an hour by the fire. **Four mudlongs are left**, HP 22 (one has 18), AC 12, +5, 1d8+3, and they hold on. The noise of the loading has brought them: they are coming up out of the hole on to the bank, forty feet off, and only Toby knows, by the helm. On land they are slow, and Mabel can reach them. **It is Toby's move; he is first.** He has worked out that they go to whatever is loudest, and could be drawn away from the legs by it.
+19 November, year nine of the war, a Tuesday, **a quarter to one**, hard frost, no wind; dark by half past four. **The broken bridge.** With Toby: Marn, Maud, Hob, Jem, Osk, the cart, and Mabel. All six mudlongs are dead, and the river is clear. **The Duchess's head and guns are on the cart, and it is full.** Still to get: the spine plate (under her, on the bank) and both legs, frozen in to the knee out on the river; an hour each. The ice bears a man, not the suit or Mabel. What comes out must be dragged home, go by water, or be fetched tomorrow. Marn is holding out an iron bar to whoever wants it. **Toby has not said what they do next** (Kris asked for suggestions).
 
 At Low Halt: Pim, Walt, Sandy, Nan, Teague, Dr. Varga, and Sabeth Crole. The barge is chained at Tolley's, with Strake's eleven gold on the bow, which Toby has not said he wants.
 
 ## In hand
 
-**Level 6. HP 42/45.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 2/6. Spell slots: 1st 2/4, 2nd 1/2. Tinker's Magic 3/4. Heroic Inspiration: 1. Overrun 2/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 180 gp 2 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 6. HP 42/45.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 2/6. Spell slots: 1st 2/4, 2nd 1/2. Tinker's Magic 3/4. Heroic Inspiration: 1. Overrun 1/2. Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 180 gp 2 sp. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
