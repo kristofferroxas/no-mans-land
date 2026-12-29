@@ -6,9 +6,9 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 | Thread | Last state | Turn |
 |---|---|---|
-| The broken bridge | See turn 1. Its survivors have a grudge and no gun | 1 |
+| The broken bridge | Empty, but for the Duchess | 3 |
 | Sprague's camp | Leaderless; Marn, three others and five hurt | 2 |
-| Halvard Oke | Went to the bridge and lost the trail there | 2 |
+| Halvard Oke | Up the river, no trail | 3 |
 
 ## Turns
 
@@ -25,4 +25,10 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Sprague**: rolled for tonight, came at nine by the line, and died. Marn broke and turned back with three others. *Learned from the powder man.*
 - **Halvard**: 1d20+3 = 5, loses ground (heat 2 to 1). *Not learned.*
+- Other surface news waits in the DM's sealed notes until it reaches him.
+
+### Turn 3: 7 November, eight in the evening
+
+- **Halvard**: 1d20+3 = 4 (heat 1 to 0), 1d20+3 = 9 holds, 1d20 = 6 holds. *Learned from Teague: up the river, the wrong way.*
+- **Teague** gathered three stragglers, followed the glow of the 4th, and attacked. *Learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.

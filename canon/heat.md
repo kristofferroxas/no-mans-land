@@ -14,10 +14,12 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 | Who (pronouns) | Why | Strength | What they know, and how | Heat | Last seen |
 |---|---|---|---|---|---|
-| Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Two lots before the opening |
-| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit | 1 | The night of the killing |
+| Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Nan Cutlow, 5 November, the third lot |
+| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog | 0 | 3 November, going up the river from the bridge, the wrong way |
 
 **The bounty, as anyone in the strip may have heard it**: far more alive than dead, and the suit undamaged. The money is real, paid exactly, on the day, at a river landing. Nobody who has taken the job can say who the client is.
+
+**What Nan told him (5 November)**: contracts come on blue squared paper in a tidy hand; hers was no. 3: "The engineer T. Wrenn, living. The suit whole. Papers, if he has any, to be delivered unopened. Payment on the day." Notched white counters are handed in for the money. A cheerful halfling pays it out from a barge at Cray Landing, first and third weeks of the month. When a lot fails, a better one is sent.
 
 **Before the story opened, two lots came for him**: about 19 September, three ragged wreckers with clubs and a fishing net; about 14 October, four deserters in new boots with matching new carbines, who asked for him by name. Whether any lived is not settled (ask Kris if it matters).
 
@@ -27,9 +29,11 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 |---|---|---|---|---|
 | 3 and 4 November | Marn, the stoker, with a few others | The suit; that he goes for the engine first; that he is at Low Halt and good with shells | Anyone who comes to Sprague's camp | Alive, known to Toby |
 | 3 November | Hob, the driver | All of it, from the head | Has told Pim about the handcar; more is not known | With Toby at Low Halt |
-| 3 November | What is left of the bridge company | A man in a suit came out of the walker, hid, then shouted | Anyone | See `dm/world.md` |
+| 3 and 7 November | Teague and two others | That he hid and warned them late; all the guns at Low Halt | Depends what he does with them | Prisoners at Low Halt |
 | 3 November | Pim, Osk and whoever else is at Low Halt | His name, face and suit | The bounty's payers | He works there to 10 November |
-| 4 November | Three prisoners | All of the last fight | Depends what he does with them | At Low Halt |
+| 4 November | Wen and two bricklayers | All of Sprague's last fight, and since | Anyone, if they leave | Working at Low Halt |
+| 5 November | Nan Cutlow, Perce and one more | How he was taken off guard, and how he fights | The paymaster, if they went back | Working at Low Halt; not missed until the third week |
+| 5 November | Pim, Hob, Osk, Nan | That he killed the envoy, on orders | Anyone | Told by him |
 | 4 November | Both trench lines, and the whole valley | A great flash and a red glow at the shell line | Everyone | Not who, or why |
 
 ## Names he goes by

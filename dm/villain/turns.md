@@ -128,3 +128,55 @@ About a day and a half after turn 1. **Quillon still has learned nothing new**: 
 
 - At first light on 5 November, a one-eared woman with a heavy lamp, three helpers (one with a slung carbine) and a grey canvas-covered handcart come up to Low Halt in the open, on the side away from the shell line. She calls herself Mrs. Dunnock and offers heavy lifting with a chain hoist, for boots and brass off the dead raiders.
 - A coal-seller who had been camped a few miles off packed up before dawn and went toward the river, his load unsold.
+
+## Turn 3: 7 November, eight in the evening, to the morning of 8 November
+
+Three days after turn 2. **Quillon still has learned nothing new**, and does not know that lot three has failed. Neither does Pym. Nobody of Cutlow's got away, and the coal-seller left before she knocked. This turn belongs to the paid eyes.
+
+**Rolls**
+
+- The Tin Chapel (11 or more): 1d20 = **4**, no. The watchers are still in the wrong district.
+- Marn finds a buyer (15 or more): 1d20 = **8**, no.
+- The coal-seller's report reaches Pym with nothing added or lost (6 or more): 1d20 = **11**, true as he saw it. Hours after dawn on 8 November, 1d6: **4**, so about eleven in the morning.
+- Days for Pym's rider to reach Low Halt, 1d6: **2**, so 10 November.
+- A paid eye close enough to make something of tonight's fight (11 or more): 1d20 = **20**, a great stroke.
+- Days for that eye to reach Cray Landing on foot, 1d6: **4**, so 12 November.
+- The eye and the rider meet on the road (11 or more): 1d20 = **14**, yes, on 9 November.
+- The eye gets away unseen: 1d20+3 = 12+3 = **15**, yes (12 needed). The camp can still be found by anyone who walks out there.
+- (Rolled and set aside: word of Cutlow's failure, **16**, because nobody could have carried it; and the search for Threll, **6**, no.)
+
+**The second eye: Corley Stubb**
+
+- He/him, human, 50s, a rag-and-bone man with a handbarrow, no fighter (AC 10, HP 6). He knows the bounty as everybody does, and takes Pym's coin for news.
+- He was on the rise by the old wrecked wagon this evening, drawn by the glow of the 4th and the thought of brass.
+- **What he saw, by eye, in the dark**: about eight people go at the station and none come back. Lightning off the wall. Fast gunfire that did not stop to reload, coming from a man's height and moving about. A tall armoured shape that jumped farther than a man can. He is sure it is the suit in the bounty.
+- **What he does not know**: who the eight were, that three live, anything said, that Cutlow is there, how the guns work, how badly Toby is hurt, or that he has told Low Halt about the envoy.
+- He starts for the river before dawn on 8 November.
+
+**The move: Pym sends somebody to look**
+
+- On the 8th, at Cray Landing, she learns only this: a great explosion of shells at a station called Low Halt on the night of the 4th. It is worth one rider, not a crew. She does not connect it with Cutlow, whom she does not expect to hear from until the third week.
+- The rider is **Linnet Farrow**, she/her, human, 26, one of Pym's four guards, on a mule. AC 13, HP 16, +4, 1d8+2 (pistol). She leaves at noon on the 8th, so Pym has three guards until she is back. She knows Cutlow by sight: she held the lamp when contract no. 3 was signed.
+- On the 9th she meets Stubb, pays him and has the whole of it. She sends him on to Pym with a note, and goes on to count for herself.
+- **At Low Halt, 10 November**: she watches for half a day from outside rifle shot. Then, if it looks safe, she comes in as a buyer of coal and lamp spirit, and pays fairly. She wants the number of guns, where he sleeps, when he is out of the suit, and what became of Cutlow. She starts no fight and runs if known.
+- **What gives her away, fairly** (1d20+4 against Insight): Cutlow knows her face, and she knows Cutlow's. Her coin is new and exact, her pistol cartridges carry the stamp, and she asks about walls when she came about coal.
+
+**What follows, unless stopped**
+
+- Stubb reaches Pym on 12 November. She can sign **lot four** that day: tier 1 again, because nobody has yet shown her that lot three is lost. If Farrow gets back (12 November at the earliest) with news of Cutlow, then lot three is closed as failed.
+- Lot four reaches Low Halt no sooner than 15 November. The one counter it may carry is against what Stubb truthfully saw, the **jump**: a weighted hook-line thrown at a man in the air or landing (DC 11 Str or he drops where he is, prone). They will also know to come in fog or after dark, off the line of the wall gun. They know nothing of Thunderwave, or of how Cutlow was beaten.
+- If neither Stubb nor Farrow gets through, Pym knows only about the explosion, and there is no lot four before the third week.
+- Quillon has it all by barge about 15 November.
+
+**Unchanged**
+
+- **Halvard Oke**: he has gone the wrong way up the river. Nobody can point him back before Stubb's news lands. A note may be left for him from 12 November.
+- **Crole**, the masts and the Reveille stand. No tier moves up until a failure is known. Coal buying goes on at the landings.
+- Toby knows about the strongbox and Cray Landing. **Pym does not know that he knows**, and has taken no precaution. The barge is there through the 9th at least, then moves on, and is back in the third week.
+
+**Next turn**: 10 November, or as soon as he goes near the river or anyone stops Stubb or Farrow. Settle what Farrow learns. Tin Chapel again (11 or more).
+
+**Surface, usable now**
+
+- On the morning of 8 November there are warm ashes and one wheel's rut by the wrecked wagon on the rise, about half a mile from Low Halt. Somebody sat there in the night with a handbarrow, facing the station, and left toward the river before light.
+- At the river landings the coal is still being bought up as fast as it comes in, and the price has gone up again.

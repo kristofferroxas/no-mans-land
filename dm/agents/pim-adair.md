@@ -12,7 +12,7 @@
 
 **Voice**: warm, quick, "love", "my loves". Lies for pleasure. Calls him "Toby", or "love".
 
-**Knows**: the bounty bill; his name and the suit; that he blew up the Duchess; that Sprague is dead; what the shock-gun can do.
+**Knows**: the bounty bill; his name and the suit; that he blew up the Duchess; that Sprague is dead; that he killed the envoy, on orders; that he is lying about having no papers; what the shock-gun can do.
 
 **Believes about him**: that he is simple, except about machines and fighting. He called her "Captain" and meant it, and she does not know what to do about that.
 

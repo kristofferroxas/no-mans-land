@@ -36,7 +36,7 @@ Saves: Con +4, Int +6, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +6,
 | Jab (bonus action, Guardian) | +6 | 1d8 thunder | 5 ft | House rule: the second gauntlet |
 | Stop-kick (bonus action) | +6 | 1d2 bludgeoning | 5 ft | House rule. Knee: speed halved until his next turn. Chest: pushed 5 ft. Up to Large |
 | Lightning launcher (Infiltrator) | +6 | 1d6+4 lightning, and 1d6 more once a turn | 90/300 ft | Replaces the gauntlets in that model |
-| Carbine | +4 | 1d8+2 piercing | 80/240 ft | Fenn's party's; 8 cartridges |
+| Shoulder guns | +6 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or an action: two shots. Once a turn, one way or the other. Belt-fed, no reloading; 13 cartridges |
 
 ## Features and resources
 
@@ -55,13 +55,15 @@ Spells, plans, skills and feats were filled in by the DM at session zero; Kris m
 
 ## Gear and ammunition
 
-The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a grey army coat with the badges cut off. A carbine and 8 cartridges. He needs parts. Purse: `state/books.md`.
+The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a grey army coat with the badges cut off. **Behind the back plate, in oilskin, and secret**: his orders for the night of the killing (an army form, place and hour in block capitals, two initials, **A.T.**; he never found out whose), and the drawings of the suit. **In the chest plate**: contract no. 3 on blue squared paper, and three white enamel counters with one notch each. Purse: `state/books.md`.
 
 ## Inventions
 
 - **The suit**: close-fitted half plate on a powered frame, coil in each gauntlet. Runs on a spirit core in the back plate. The left knee sticks in the cold (colour only, until something is agreed in play).
-
-- **The shock-gun** (4 November; on the wall at Low Halt, not carried): lightning, 3d6 down a 60-foot line, DC 14 Dexterity for half; one action; fires every round; Hob can work it. Runs on the mole's engine with the Duchess's governor. No flaw found. Not yet fired.
+- **The Overrun** (5 November; the mole's small governor, in the back plate): jab and kick together as one bonus action, twice between short rests. No flaw found.
+- **The shoulder guns** (7 November; the rifle and carbine cut down): they turn with the visor and fold behind the neck. Real cartridges. A bullet hole through the left one.
+- **The shock-gun** (4 November; on the wall at Low Halt, not carried): lightning, 3d6 down a 60-foot line, DC 14 Dexterity for half; one action; fires every round; Hob can work it. Runs on the mole's engine with the Duchess's governor. No flaw found. First fired by Hob on 7 November.
+- **The wire pistol** (6 November; at the gate, Low Halt): 2d8, DC 14 Dexterity for half, fires once and rings a bell. Fired on 7 November; wants resetting.
 - **The cutting trap** (4 November; spent): twelve shells on the shell line, slept and woken by the signal box lever. 8d6.
 
 ## Scars, perks and keepsakes

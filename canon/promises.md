@@ -20,6 +20,8 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 (What others have promised or owe him.)
 
+- *5 November; from Pim.* If Halvard comes, nobody at Low Halt touches him unless Toby is on the floor. Then they will.
+
 - *3 November; from Pim Adair, for the week.* Food, a door that bolts on his side, no chain then or after, half the scrap of the mole, and her copy of the bill burned in front of him on the last day.
 
 ## Done or released (this month)

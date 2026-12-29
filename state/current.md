@@ -1,33 +1,31 @@
 # Where the story stands
 
-Session zero and the first session were played on 28 December 2026 (the session is still running).
+Session zero and the first session were played on 28 and 29 December 2026 (the session is still running).
 
 ## Now
 
-4 November, year nine of the war, **about ten at night**. The end of the platform at **Low Halt**, fog, something still burning up the cutting. The fight with Sprague is over and he is dead. Toby stands by the captured swivel gun on its trolley. Pim is beside him with a lantern and the shotgun. Hob sits on the ballast next to **the powder man**, who is twenty and holding the teacup. Osk stands over two more prisoners, broken and burnt black, by the sleeper wall. Tamsin is about.
+7 November, year nine of the war, **about eight in the evening**. The lamp room under the signal box at **Low Halt**: brick, no window, one good door. Three prisoners from the broken bridge sit on blankets, wrists on one long chain through a ring: **Captain Teague**, one eye swollen shut; a **scorched Veshkan woman in a green coat**; and a **big slow lad** with a strapped knee, crying quietly. Toby sits opposite on a bucket with a pot of soup and four mugs, suit off. He has said "Sorry. Do you want soup?"
 
-Pim has just asked Toby what becomes of the three prisoners: work on the roof, let them walk, or shoot them. "You caught them. You're the one who says." He offered the powder man soup. **He has not answered her.**
+Teague has just asked him: "You came off that machine. You stood behind my milk cart. Did you *know* it was going to burst?" **He has not answered.** (He did know; `canon/fights.md`.)
 
 ## In hand
 
-**Level 4. HP 24/31.** Hit Dice 4/4. Spell slots 1/3. Tinker's Magic 4/4. Heroic Inspiration: none. AC 17, suit on, Guardian. Purse 18 gp. Carbine, 8 cartridges.
+**Level 4. HP 18/31.** Hit Dice 4/4. Spell slots 2/3. Tinker's Magic 4/4. Heroic Inspiration: none. Overrun 0/2 (short rest). AC 12 now; 17 in the suit, which is in Guardian and a few steps away. Shoulder guns: 13 cartridges in the belt, a hole through the left one (still works). Purse 18 gp.
 
-On the trolley, not yet shared out: the swivel gun (loaded, powder and shot for six more), a rifle and 11 cartridges, a good sabre, a pistol and 5 rounds, Sprague's copy of the bill.
-
-Low Halt's wall: the shock-gun (`canon/character.md`, Inventions). The cutting trap is spent.
+Behind the suit's back plate: his orders and the suit drawings. In the chest plate: contract no. 3 and three white counters.
 
 ## Next, in Toby's mind
 
-- Decide about the prisoners.
-- Keep his week with Pim: a new pump seat, the roof, the rest of the mole dug out.
-- A governor for the suit: the one he took is in the shock-gun.
+- Answer Teague, and settle what becomes of the three.
+- See out the week with Pim: pump done, roof nearly, mole out.
+- Halvard, personally, when he comes.
 - (Kris adds to this.)
 
 ## Due
 
-- **10 November**: the week at Low Halt ends; Pim burns her copy of the bill (6 days left).
-- **About 8 November**: the penny patch in the pump gives out (five or six days from the 3rd).
+- **10 November**: the week at Low Halt ends; Pim burns her copy of the bill (3 days left).
+- **Third week of November**: the paymaster is at Cray Landing again, and somebody starts to wonder about Nan.
 
 ## Read first
 
-`canon/subjects/low-halt.md`, `dm/agents/pim-adair.md`, `dm/agents/hob.md`, `canon/heat.md`, `dm/world.md`, `state/workshop.md`, and the "Due in play" lines at the end of `dm/secret.md`.
+`canon/subjects/low-halt.md`, `canon/subjects/broken-bridge.md`, `canon/people.md`, `dm/agents/pim-adair.md`, `dm/agents/hob.md`, `canon/heat.md`, and "Due in play" at the end of `dm/secret.md`.

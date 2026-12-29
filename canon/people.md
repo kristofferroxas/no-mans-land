@@ -20,12 +20,18 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Hob**: he/him; young, skinny, goggles, eyebrows burnt off, one boot; the Duchess's driver, unarmed but for a spanner; fled with Toby because Sprague hangs drivers who lose machines; grieves for the walker → `dm/agents/hob.md`
 - **Marn**: she/her; the Duchess's stoker and engineer, leather apron; taught Hob to drive; burned, alive; told Sprague not to come, and turned back → `canon/heat.md`
 - **Tamsin**: she/her; about eighty, nearly blind; at Low Halt; bakes → `canon/subjects/low-halt.md`
-- **The powder man**: he/him; twenty; unnamed; Sprague's, now a prisoner at Low Halt with two others → `state/current.md`
+- **Wen**: he/him; twenty; handled powder for Sprague; works at Low Halt with two unnamed bricklayers, one of whom really can → `canon/subjects/low-halt.md`
 - **Sprague**: he/him; led the raiders; quiet, neat, grey; dead, 4 November → `canon/fights.md`
 - **Fenn**: he/him; Sprague's scout, long and thin, a split heel; dead, 4 November → `canon/fights.md`
 - **Wick**: he/him; raider with a hatchet; dead → `canon/fights.md`
-- **Pell**: pronouns not stated; nervous rifle in the bridge company; fate unknown to Toby → `canon/subjects/broken-bridge.md`
-- **The bridge captain**: they/them; unnamed; fate unknown to Toby → `canon/subjects/broken-bridge.md`
+- **Pell**: pronouns not stated; nervous rifle in the bridge company; dead in the burst, 3 November (Toby has not been told by name) → `canon/subjects/broken-bridge.md`
+- **Teague**: they/them; captain of the bridge company; came to burn Toby's suit and him with it; prisoner → `canon/subjects/broken-bridge.md`
+- **The scorched green coat**: she/her; Veshkan, unnamed, laughs when it hurts; prisoner with Teague → `state/current.md`
+- **The big slow lad**: he/him; adult, unnamed, strapped knee; prisoner with Teague → `state/current.md`
+- **Addy**: pronouns not stated; bridge company, dug out from under a beam by Halvard; whether among the dead of 7 November is not settled → `canon/subjects/broken-bridge.md`
+- **Nan Cutlow**: she/her; about forty, one ear, ex-railway police, finder of people; came as "Mrs. Dunnock" on contract no. 3; now works at Low Halt → `canon/subjects/low-halt.md`
+- **Perce**: he/him; Nan's, the one with the blanket; at Low Halt → `canon/subjects/low-halt.md`
+- **The paymaster**: she/her; halfling, thirty-odd, cheerful, neat; a strongbox, a barge, four guards; not met, name unknown to Toby → `canon/subjects/low-halt.md`
 
 ## Name clashes and struck names
 

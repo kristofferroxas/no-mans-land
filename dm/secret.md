@@ -61,9 +61,11 @@ Each is reached by hands, not charm. Never require a talking roll. Any three poi
 
 ## Names reserved (check before naming anyone new)
 
-Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Gough, Ilse Maranth, the *Punctual*, Dessa Pym, Ingrith Quillon, Sallow End, Tessaly Weir, Ambrose Threll, the Tin Chapel; Mrs. Dunnock (she/her, the name Nan Cutlow gives at Low Halt).
+Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Gough, Ilse Maranth, the *Punctual*, Dessa Pym, Ingrith Quillon, Sallow End, Tessaly Weir, Ambrose Threll, the Tin Chapel; Mrs. Dunnock (she/her, the name Nan Cutlow gives at Low Halt); Linnet Farrow; Corley Stubb.
+
+**His orders** (settled by Kris, 5 November in play): an army form with the initials A.T., which are Ambrose Threll's. The same initials are in Pym's ledger (clue 6). He also carries the drawings of the suit. He took nothing from the envoy that has been told.
 
 ## Due in play (surface events waiting to reach him)
 
-- **First light, 5 November, about seven**: a one-eared woman with a heavy lamp, three helpers (one with a slung carbine) and a grey canvas-covered handcart come up to Low Halt in the open, on the side away from the shell line. She offers heavy lifting with a chain hoist, and asks for boots and brass off the dead as pay.
-- A coal-seller camped a few miles off packed up before dawn and went toward the river, his load unsold. (Only if somebody would mention it.)
+- **Morning, 8 November**: warm ashes and a single wheel's rut by the wrecked wagon on the rise, half a mile off. Somebody sat there in the night, facing the station, and left toward the river before light. (Only if somebody goes up there.)
+- At the river landings, coal is bought up as fast as it comes in, and dearer again.

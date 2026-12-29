@@ -12,7 +12,7 @@
 
 **Voice**: chatty about engines, small-voiced about people. Talks to bolts.
 
-**Knows**: that Toby pulled the governor; that Marn is alive, burned, and cross; that she turned back tonight.
+**Knows**: that Toby pulled the governor; that Marn is alive, burned, and cross; that she turned back on 4 November; that he killed the envoy.
 
 **Believes about him**: that he tells the truth, and that this is not always a kindness.
 

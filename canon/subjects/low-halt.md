@@ -5,13 +5,14 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ## As it stands
 
 - A small station at the end of a single-track line, its platform walled with railway sleepers with firing slots. One "barrel" is a length of pipe. The shock-gun is mounted on the wall; one sleeper is splintered. (History: 9-11-04)
-- Holding it: Pim, Osk, old Tamsin (nearly blind), and for the week Toby and Hob. (History: 9-11-04)
-- The brick tunnel is full of crates; only EGGS has been read. The pump runs on two flattened pennies, good to about 8 November, and wants a new valve seat. The dead end is plugged by the fallen arch, with the rest of the mole under it; a new prop stands in the roof. (History: 9-11-03)
+- Holding it: Pim, Osk, old Tamsin (nearly blind), and for the week Toby and Hob. Working there on sufferance: Wen and two bricklayers (Sprague's), Nan Cutlow, Perce and one more (hers). In the lamp room, on a chain: Teague and two others. (History: 9-11-07)
+- The swivel gun is on the wall with the shock-gun, which can be swung to face the railway or the road. A pistol and a bell are on a wire at the gate. (History: 9-11-07)
+- Nan's two-ton chain hoist and handcart are there. A wrecked wagon on the rise, half a mile off, looks straight down on the station. (History: 9-11-05)
+- The brick tunnel is full of crates; only EGGS has been read. The pump has a new bronze seat. The dead end is plugged; the mole is out; the roof is nearly done. (History: 9-11-07)
 - Toby sleeps in the ticket office: cot, stove, a shutter with a heart cut in it, a new bolt on the inside. (History: 9-11-03)
 - A full water tower stands over the signal box steps on three good legs and one bad; its release chain hangs by the platform. (History: 9-11-03)
 - **The shell line**: runs up to the road by the broken bridge. Old humming shells line the cutting; a sharp knock sets them off, and unscrewing the brass collar puts one to sleep. Twelve of them went off about halfway up on 4 November. (History: 9-11-04)
 - Pim also has a mule, a cart and three and a half sacks of flour that were not paid for. (History: 9-11-04)
-- Sprague's people used to buy flour here. (History: 9-11-04)
 
 ## History
 
@@ -25,3 +26,14 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - Toby and Hob rigged the cutting. Toby told Hob he could not say whether Marn had got out.
 - Fenn and a fat man were on the platform buying flour. Toby killed both; the dog ran home. Fenn's paper: "19 can fight. 5 can't. The swivel gun. No ladders", and "M. is burned but talking." Toby showed it to Hob.
 - The shock-gun was finished at eight. Sprague came down the line at nine, and died on his own gun trolley. Three prisoners.
+- Toby set the three prisoners to work.
+
+### 9-11-05 (5 November, year nine)
+
+- "Mrs. Dunnock" offered a hoist and tried to snare Toby in the tunnel. He beat her; Osk shot her carbine man. She gave up her name, Nan Cutlow, her contract and her counters, and stayed to work.
+- He told Pim he had no papers. She did not believe him and did not say so; he thinks it went well.
+- Nan told him of a huge polite man with a maul, asking for him near the bridge on the 3rd. He told Pim, Hob, Osk and Nan that he killed the envoy, and told Osk that he had been given orders to stop an enemy. Pim now knows what the bounty is about.
+
+### 9-11-07 (7 November, year nine)
+
+- The roof, the pump seat, the wire pistol and the shoulder guns done. At dusk Teague and seven others attacked from the road. Five died; Osk buried the green coats himself. Toby carried the last three in alive.

@@ -42,5 +42,6 @@ No sexual violence, harm to children, detailed torture or animal cruelty. Intima
 (Newest last.)
 
 - Heroic Inspiration is spent after seeing the roll. (28 Dec 2026, as played.)
+- When he gives a standing order for a fight ("until I drop them all"), the DM may play his rounds in a row, stopping if something changes. With fists, he says whether a downed enemy lives. (29 Dec 2026, as played.)
 - Toby is a soldier by habit: given an officer, he does as he is told. "I'm used to being a soldier." (28 Dec 2026)
 - Mage Hand can snatch a held object: the holder makes a Dexterity save against his spell DC. (28 Dec 2026, as played.)
