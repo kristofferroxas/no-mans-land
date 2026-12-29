@@ -9,7 +9,7 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 - She says the paper on him is wrong, since thieves do not pay debts a day early, and that three lots went before anybody came to her. How she knew of the debt is not known. (History: 9-11-11)
 - She says that if she took the job there would be no warning, only a shot from a long way off while he sat by a window. (History: 9-11-11)
 - Free, with her case; came back to Low Halt on the 17th for her things. Toby gave back her notebook, letter and purse on the 21st. She has bought Varga boots, and owes him forty gold. (History: 9-11-21)
-- **Terms**: the tripod for ten gold, paid. Varga says that it is a rifle, and not a murder; it can be priced now. Toby may ask one favour when he knows what it is, and she may say no. (History: 9-11-15)
+- **Terms**: the tripod for ten gold, paid. Varga says that it is a rifle, and not a murder; it can be priced now. The rifle's price is news of his mam, agreed on the 21st. (History: 9-11-21)
 - She shoots the horse, or the lamp, and takes a week to find a way not to kill. Nobody had noticed it before he did. (History: 9-11-15)
 - **Her signed promise** (15 November), on the back of a drawn kettle: "I will not take the job on Toby Wrenn. Not from them that asked, nor anyone, nor for any money. S. Crole." For her lifetime. She says that they will send somebody else, and not somebody who leaves apples. (History: 9-11-15)
 - She will not work for him: "The whole of what I've got is that I'm on nobody's side." But she buys things, and she takes no presents. Her reach is thirty-three inches; she shoots lying down, one shot, and is never in a hurry. She had a brother who got things out of people by not talking. (History: 9-11-15)
@@ -51,4 +51,4 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 
 ### 9-11-21 (21 November, year nine)
 
-- About to leave. Toby named the favour, to find his mam, and made it sound like bringing somebody in. She said no. (Not over at this save.)
+- About to leave. Toby named the favour, to find his mam, and made it sound like bringing somebody in. She said no: she never took a wife for a husband, or a mother for a son. He asked what she had thought he wanted. Nobody had ever before asked her whether somebody was all right. She took it, as the whole price of the rifle: "I'm not working for you. I'm buying a gun."

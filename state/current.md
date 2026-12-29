@@ -4,7 +4,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-21 November, year nine of the war, a Thursday, **a little before nine in the morning**, white sun, hard frost. **Low Halt, by the gate.** Toby has had a full night's sleep. Sabeth Crole is leaving, with her case. He has given her back her purse, notebook and letter, and asked her, as the favour, to find his mam. It came out badly: she took it for a job of bringing somebody in, and has said no. **She has not gone yet, and it is his move.** Dr. Varga is beside them, in new boots.
+21 November, year nine of the war, a Thursday, **a little before nine in the morning**, white sun, hard frost. **Low Halt, by the gate.** Sabeth Crole is leaving, with her case, purse, notebook and letter. She misunderstood the favour, said no, and then understood it. **They have shaken hands: she will find out whether his mam is safe, by herself, and tell only him, and that is the whole price of the coil rifle.** She is waiting for three things before she goes: his mam's name, where the last letter came from, and one thing to say to her that nobody else would know. **Toby has not given them** (Kris decides). Dr. Varga is beside them, in new boots.
 
 In the engine shed Marn has begun on the Duchess, with Gedge on the hoist and Jem and Hob: the spine plate is on the floor. Corrie is milking goats. Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is in Toby's pocket.
 
@@ -26,9 +26,9 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 - **First: the Duchess walking, at the base. Second: a regular food supply.** (Said to everybody, 20 November.)
 - The Duchess: every piece is in hand; she wants work, and tons of coal to run (four tons are on the wagon).
-- The tripod (paid for) and the coil rifle for Sabeth Crole, and what favour to ask her.
+- The tripod (paid for) and the coil rifle for Sabeth Crole; the rifle is the price of news of his mam.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
-- **His mam**: she stopped writing. He does not dare go to her. Maud's idea: Sabeth Crole.
+- **His mam**: she stopped writing. He does not dare go to her. Sabeth Crole is to look.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - Tessaly Weir, the city at the head of the river that makes boilers and cartridges for both sides.
 - Twenty-one gold more, and the boiler is paid for (200).
