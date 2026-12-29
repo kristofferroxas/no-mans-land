@@ -57,3 +57,4 @@ The ferry on the way to Coldwater.
 
 - The *Patience* was emptied. At four, three polite strangers in white coats, with long cases, asked Tolley for a room, heard from a guard where Toby was, and went off up the hill.
 - Toby walked up the hill alone to talk to them. The grey woman offered to take him quietly and leave everybody else be. He offered soup, and said that he would win.
+- She did not believe that he would win, but saw that he was worried for her. Lyle wanted to take him there and then, and she would not have it: he had come up with his hand open. She gave him that night, and promised not to come to Low Halt. She had been told that he had killed a man of peace. He went home, and nobody fired.
