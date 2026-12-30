@@ -4,13 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-11 December, year nine of the war, a Wednesday, **after breakfast**, thawing, rain in the wind. **Low Halt.** Everybody has slept.
+11 December, year nine of the war, a Wednesday, **evening**, sleet. **Low Halt, the workshop table.** A day's work is done.
 
-**The taser punch is made, bar the wiring** (`state/workshop.md`): Toby tried the half-wound right glove on Halvard, who stood on his toes for three seconds and tasted pennies. The left coil is to be wound today and both wired on Thursday the 12th. Toby has still to choose the extra.
+**The taser punch**: both coils are wound, to be wired up by tomorrow evening. **The extra is quiet**: no bang, by taking hold of somebody.
+
+**Overmere.** Threll has laid out a way to Marshal Sele: sixty miles west, twelve hours in the *Obedience*, through the Aldmark wire in the dark at a place that he has marked, and under the second lock of the old canal by ten on a Sunday; she comes out of chapel at eleven, with a different orderly each week, picked by whoever has his old desk. He says not to leave it long. Toby could not tell whether he was honest. **Not settled**: this Sunday, the 15th, straight from meeting Mr. Ambler, or Sunday the 22nd; and who goes.
 
 **Linnet's note is dealt with.** On the 7th she had slipped Fitch a scrap: "Boat taken. Wrenn has the book. D.P. alive." Toby found the torn paper and asked, and she told him. She thinks that he was only sad about it; what he thought was that he should have killed her, and if she crosses them again he means to put her out in the cold. She and Madam each wrote a letter (a row about a mule; "The child has been spoken to. H.O. has him. All in hand. D.P."). The tinker carried them in at dusk with his own story, and the man on the doors believed all of it, and burned the scrap.
 
-**Saturday the 14th, noon, the *Punctual***: the man on the doors, **Mr. Septimus Ambler**, is coming himself, with Fitch, to pay his respects to Madam. **Toby means to buy him.** Madam says that six gold a week goes on hats, and that ten would hold him until somebody offered eleven; he was a ticket inspector on that same line, with a cap and a badge, and nobody calls him by his name. Linnet says that he wants somebody to say "Mister".
+**Saturday the 14th, noon, the *Punctual***: the man on the doors, **Mr. Septimus Ambler**, is coming himself, with Fitch, to pay his respects to Madam. **Toby means to buy him.** Madam says that six gold a week goes on hats, and that ten would hold him until somebody offered eleven; he was a ticket inspector on that same line, with a cap and a badge, and nobody calls him by his name. Linnet says that he wants somebody to say "Mister". He always asks for a third too much, and thinks a man a fool who pays it. **Toby has something for him**: behind a door painted shut in the station, an old **cap with a brass badge, INSPECTOR OF THE LINE**, and an ivory-handled ticket punch that cuts a star.
 
 **Colonel Threll** is in the lamp room, on the other side of the wall from Sims, with **Halvard on the door**. Linnet has moved in with Madam, with Nan next door. Toby has told him, "**You live if you're useful.**" **Six cells** are being built along the back of the engine shed, paid for (30 gp), ready on the 14th (Marn on the iron, Dell and Ned on the bricks). He wrote four signed sheets on Overmere in the night: the gates, the guard changes, and the canal with its second lock.
 
