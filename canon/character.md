@@ -70,6 +70,7 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 - **The Duchess, rebuilt** (24 November; with Marn, Maud, Gedge, Hob and Jem): a forty-foot walker, figures in `canon/stats.md`. She kneels and gets up by herself, and with her fire banked she walks within a minute. About a ton of coal for a day's walking. Crew of three. No flaw found.
 - **Signal flares** (25 November, with Maud): six; red, white or green by a twist of the cap, and they burn even in water.
 - **Mabel's shield** (27 November; with Marn, Maud, Gedge and Hob, from half a scrap boiler): a curved prow with a slot and a chain skirt. From in front, Mabel is AC 21, and whoever rides behind it cannot be shot. **Two wings fold out and cover her sides the same way**, at half speed. Nothing behind. On or off in ten minutes. No flaw found.
+- **Maud's gauntlets** (28 November, with Maud, for her): iron, plain, black; no switch, the wrist feels her shoulder turn; the fingers fold back so that she can hold a pencil; her dad's rivet pattern on the knuckles. 1d8+5 thunder; the Haymaker throws ten feet.
 - **The order drum** (12 November; in Mabel, the charger): come, stand, follow, charge, by his voice from as far off as it can hear; a bonus action in a fight. No flaw found.
 - **The Low Halt traps and pipes** (12 November, with Maud and Marn): see `canon/subjects/low-halt.md`.
 - **Walt's mask** (14 November, with Maud; Walt wears it): warms the air he breathes, and winds itself on his breath. No flaw found.

@@ -13,7 +13,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - Nan's two-ton chain hoist and handcart are there. A wrecked wagon on the rise, half a mile off, looks straight down on the station. (History: 9-11-05)
 - The brick tunnel is full of crates; only EGGS has been read. The pump has a new bronze seat. The dead end is plugged; the mole is out; the roof is nearly done. (History: 9-11-07)
 - Toby sleeps in the ticket office: cot, stove, a shutter with a heart cut in it, a new bolt on the inside. (History: 9-11-03)
-- The water tower over the signal box steps lost its fourth leg on 28 November, and is empty until it is mended. (History: 9-11-03)
+- The water tower over the signal box steps has a new fourth leg, down to the rock, since 28 November. (History: 9-11-03)
 - **The shell line**: runs up to the road by the broken bridge. Old humming shells line the cutting; a sharp knock sets them off, and unscrewing the brass collar puts one to sleep. Twelve of them went off about halfway up on 4 November. (History: 9-11-04)
 - Pim also has a mule, a cart and three and a half sacks of flour that were not paid for. (History: 9-11-04)
 - **New at Low Halt**: Jem (he/him, big, young, broken nose; lifts), Sandy (he/him, small, sharp, a gunner eleven years on the river boats; steals; "just nicks things"), and Walt with a cat, as a guest. (History: 9-11-15)
@@ -22,6 +22,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty, or two with Gedge's people fed as well. (History: 9-11-18)
 - **The Duchess's parts, four tons of coal, seven goats and two kids** came on 20 November; hounds killed two goats on the 23rd, and that leaves the one-horned billy, one nanny in milk, three others and the kids, with Gedge, Dunny, Miller, the boy, Corrie and two more. (History: 9-11-20)
 - **More food**: a clamp of turnips on one of the empty farms, four loads still to fetch, and seed potatoes; about ten days' worth. A fence is going up, and a glasshouse on the south wall. Six coloured flares. (History: 9-11-25)
+- **Swine**: an old boar and three young sows, penned since 28 November; three more made pork. A net, and forty-three tons of coal. (History: 9-11-28)
 - **Three trench hounds**, war dogs, on a chain by the wall: King (he, big, black and grey, tag 14), Paco (he, young, sand coloured with a black face, tag 31) and Ellie (she, thin, grey, half an ear). They were army-trained, and sit, stay and eat when Toby tells them to; not to be trusted near the goats. Teague has handled dogs. (History: 9-11-22)
 
 ## History
@@ -123,3 +124,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - Lyle told him where the contracts come from: a counting house in Tessaly Weir. Toby sent the brothers off without their weapons, to bury Hester, and left the gate open to them for later.
 - He paid Maud for the boiler that night. She is stopping on.
 - Before dawn on the 28th the bad leg of the water tower went. Toby emptied it and webbed it, Maud fetched Tamsin out over the ice, and Hob caught the tank in the Duchess's hand.
+
+### 9-11-28 (28 November, year nine)
+
+- The tower was mended, the coal brought home and a net made, all in a day. Toby and Maud made her a pair of iron gauntlets, the first thing that anybody had made for her.
+- Gedge and Jem met wild swine while looking for turnips. Toby, Maud, Osk, Teague, King and Mabel fetched Jem down from his tree, and brought home pork, and four of them alive to breed.

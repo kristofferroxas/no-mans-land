@@ -48,3 +48,7 @@ No sexual violence, harm to children, detailed torture or animal cruelty. Intima
 - Mage Hand can snatch a held object: the holder makes a Dexterity save against his spell DC. (28 Dec 2026, as played.)
 - **Sleep is marked with a page break** (29 Dec 2026, Kris: "a page break/very big line instead of a dot to denote sleep"): a rule, a large heading "🌙 *He sleeps.*", another rule, then the new date and what came back. Smaller jumps keep the small dot.
 - The Telekinetic shove may be used to wrench a held object away (Strength save, his DC). Mage Hand itself still costs an action. (29 Dec 2026, as ruled in play.)
+
+## Companions
+
+- **Maud levels when Toby does**, provided that she was in it with him. Kris: "I don't want her to get outgrown by Toby if they're partners." (30 Dec 2026)

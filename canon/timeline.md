@@ -44,4 +44,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **25 November**: the work shared out; Keel taken at Tolley's Reach (`canon/subjects/tolleys-reach.md`).
 - **26 November**: the *Patience* emptied; three strangers at the Reach (`canon/subjects/tolleys-reach.md`).
 - **27 November**: three beds of straw at an empty farm, Mabel's shield, and the fight in the cutting (`canon/subjects/low-halt.md`).
-- **28 November**: the water tower (`canon/subjects/low-halt.md`).
+- **28 November**: the water tower, Maud's gauntlets and the swine (`canon/subjects/low-halt.md`).
