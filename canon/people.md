@@ -69,3 +69,4 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Constance Avery**: she/her; dead; the envoy, killed by Toby in early September; round, clear, schoolteacher's handwriting → `canon/heat.md`
 - **Marshal Winifred Sele**: she/her; commands the Aldmark line, from Overmere, sixty miles west; sent Constance Avery (known only from Halvard) → `canon/heat.md`
 - **Madam** ("D.P." on her slate): she/her; halfling, about sixty, cheerful; keeps the ledger of the *Punctual* and pays out the contracts → `canon/subjects/cray-landing.md`
+- **Mr. Tidy**: he/him; drove the *Obedience*; fond of his tea → `canon/subjects/cray-landing.md`

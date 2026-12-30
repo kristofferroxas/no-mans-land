@@ -52,3 +52,7 @@ No sexual violence, harm to children, detailed torture or animal cruelty. Intima
 ## Companions
 
 - **Maud levels when Toby does**, provided that she was in it with him. Kris: "I don't want her to get outgrown by Toby if they're partners." (30 Dec 2026)
+
+## Update warnings (Kris, 4 December in the story)
+
+The warning came far too often. Give it only when a real batch has built up (a whole fight, a day, a money change, or a large correction), once, and not again until after the next save.
