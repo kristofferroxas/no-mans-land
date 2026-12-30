@@ -6,9 +6,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 2 December, year nine of the war, a Monday, **about half past seven in the morning**, getting light, snow just stopped. **Low Halt, the engine shed.** **Halvard Oke is on the staff.** Toby beat him in the road yesterday at dusk, alone and fairly, spared him, and took the cuffs off. His word is given: nobody at Low Halt is touched while he is under its roof, and he will not come for Toby while A.T. is living; Toby has promised that he goes in first when A.T. is found. He is not fit to walk for a week, cannot bear to lie in bed, and is breaking coal sitting down. **The smoke of the place can be seen for nine miles**, and he followed it here: dried a day and broken to the size of an egg, the coal burns nearly white. Marn has taken that badly, and is doing it. Toby would like to make him faster.
 
-**Mr. Harker's cart is at the gate**, come early, to go to the Pig Market. Toby has not said whether he goes, or whom he sends.
+**Halvard has gone with Mr. Harker**, on the box of the cart, to the Pig Market and back, past the burnt tree where three of Sprague's old people stop carts (a girl with a pistol, two lads). Home by dark. 8 gold. **He left the maul behind, with Maud**, under Toby's bed, sooner than take it to a market.
 
-**THE MAUL HELD THE TRUCE**: four sheets, two seals, real, signed by General Ilse Maranth for Veshka and by **Constance Avery**, the envoy, for Aldmark (Kris left her name to the DM, and may change it). It takes effect at noon on the day after it is shown to the commanders of both armies. Article Three: prisoners home in thirty days. Article Six: the ground between the lines belongs to whoever is found living on it. **Article Eleven: within ninety days both armies turn their siege guns on Tessaly Weir, break its dam and divide its works.** So Toby sees why somebody there has been paying for him alive, "papers unopened". The fourth sheet is seals and names. **Only Toby, Halvard, Maud, Nan and Addy know, and nobody else is to be told for now.** It is back in the maul, in a soldered tube, proof against water and fire, locked to Halvard's hand and Toby's gauntlet together, and the maul no longer rings. Halvard keeps it.
+**Toby is hearing about Number Nine dump**, and has not said whether he goes, or with whom.
+
+**THE MAUL HELD THE TRUCE**: four sheets, two seals, real, signed by General Ilse Maranth for Veshka and by **Constance Avery**, the envoy, for Aldmark (Kris left her name to the DM, and may change it). It takes effect at noon on the day after it is shown to the commanders of both armies. Article Three: prisoners home in thirty days. Article Six: the ground between the lines belongs to whoever is found living on it. **Article Eleven: within ninety days both armies turn their siege guns on Tessaly Weir, break its dam and divide its works.** So Toby sees why somebody there has been paying for him alive, "papers unopened". The fourth sheet is seals and names. **Only Toby, Halvard, Maud, Nan and Addy know, and nobody else is to be told for now.** It is back in the maul, in a soldered tube, proof against water and fire, locked to Halvard's hand and Toby's gauntlet together, and the maul no longer rings. It is Halvard's to keep.
 
 **Where it is to go**: to **Marshal Winifred Sele**, who commands the whole Aldmark line, at **Overmere**, sixty miles west. She sent Miss Avery herself; a week later the papers said that there had never been any talks. After her, somebody on the Veshkan side who will listen. No date.
 
@@ -26,9 +28,8 @@ Yesterday Toby and Maud mended Mrs. Cobb's wheel and sluice, and the mill grinds
 
 At home: Jem and Sandy are paid up to the 29th. **The first of the coil rifle's four stages is done**; next the big coil in the butt, then the glass, then the lock. He is minded to make the lock so that it will not fire at himself, Maud or his mam (DC 17 instead of 15); Maud says that Sabeth ought to be told, and he has not said. Marn found new copper in Maud's eyebrow at breakfast; Toby said, "Can't say," and she has let it lie. Food is good to February.
 
-**Pim's other two jobs**:
+**Pim's other job**:
 - **Number Nine dump**, eight miles west, near the old line: army shells of the Duchess's size, left behind in the spring. No pay; what they carry. A machine still stands sentry, and nobody has told it that the army left.
-- **Mr. Harker's cart**, Monday, to the Pig Market and back, past what is left of Sprague's camp: 8 gold.
 
 **Noll** (the oldest, bad knee), **Pask** and Sims (locked in the lamp room) were bounty men, sworn off the bounty on the 29th, fed, and not chained.
 

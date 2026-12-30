@@ -58,7 +58,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Perce**: he/him; Nan's, the one with the blanket; at Low Halt → `canon/subjects/low-halt.md`
 - **Noll, Pask and Sims**: he/him, all three; the bounty men of 12 November. Noll is the oldest and has the bad knee. Sworn off the bounty and unchained, 29 November; Sims was caught on 1 December, slipping off to sell a drawing → `canon/subjects/low-halt.md`
 - **Mrs. Cobb**, the widow: she/her; about seventy; miller, six miles east → `canon/subjects/cobbs-mill.md`
-- **Mr. Harker**: he/him; carter; wants company past Sprague's camp (known only from Pim) → `state/current.md`
+- **Mr. Harker**: he/him; carter, about sixty, all neck; thirty-one years on the road; does not like to be laughed at → `state/current.md`
 - **The paymaster**: she/her; halfling, thirty-odd, cheerful, neat; a strongbox, a barge, four guards; not met, name unknown to Toby → `canon/subjects/low-halt.md`
 
 ## Name clashes and struck names
