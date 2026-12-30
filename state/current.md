@@ -4,9 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-1 December, year nine of the war, a Sunday, **ten to one in the morning**, thick fog, snow on the ground. **Low Halt, outside the gap in the east side.** Toby is in his shirt and boots, with a lamp. **Sims is on his knees in front of him, hands behind his head, unarmed.** King caught him slipping off, with a pack, a ham, and a drawing in his hat: the wall and every one of the watch, the Duchess and her five shells, and where Toby sleeps, "with the big woman". Toby has called it treason, and told him to kneel. **He has not said or done what comes next.** Teague is there with their rifle down, and has the drawing in their top pocket; King is a foot away; Noll and Pask are watching from the edge of the light.
+1 December, year nine of the war, a Sunday, **about half past ten in the morning**, clear sun on snow. **Low Halt, the ticket office**, with the door shut: Toby and **Sabeth Crole**, back from Carrow, telling him about his mam. So far: **Nell Wrenn is well**; nobody is watching the house (she looked for two days); she works three days a week in the mending room at the mill; the clock goes; **she never stopped writing**, every second Sunday. Her letters come back stamped *No such man on the strength of this regiment*: seven of them, **the first stamped 3 September**. Toby has worked out that the army never takes a name off that fast, so that somebody had his struck off in a hurry. **She has more to tell**, and is waiting. The rifle is her price (one stage of four done), and her tripod is ready to hand over.
 
-Sims says that he was going to the Pig Market, to the man on the doors, who pays a gold for a name and five for a drawing, and sends it up to the lady on the boat; that he has told him nothing yet; that there is only the one drawing; and that he would have come back by Tuesday. Teague had followed him from the pump, and says that he met nobody.
+Outside, Pim is having her Sunday on the Duchess. **Sims** is in the lamp room, locked in, no chain: Toby knocked the wind out of him in the night for treason, and burned the drawing. What happens to him next is not settled. Sabeth saw Hester's grave on the way, and knew the name.
 
 Yesterday Toby and Maud mended Mrs. Cobb's wheel and sluice, and the mill grinds; a sack of flour is home, and one comes every week. **The shock-gun works again**, with the governor from the wire thing, and it has a second setting.
 
@@ -16,7 +16,7 @@ At home: Jem and Sandy are paid up to the 29th. **The first of the coil rifle's 
 - **Number Nine dump**, eight miles west, near the old line: army shells of the Duchess's size, left behind in the spring. No pay; what they carry. A machine still stands sentry, and nobody has told it that the army left.
 - **Mr. Harker's cart**, Monday, to the Pig Market and back, past what is left of Sprague's camp: 8 gold.
 
-**Noll** (the oldest, bad knee), **Pask** and Sims were bounty men, sworn off the bounty on the 29th, fed, and not chained.
+**Noll** (the oldest, bad knee), **Pask** and Sims (locked in the lamp room) were bounty men, sworn off the bounty on the 29th, fed, and not chained.
 
 **The eleven crates marked EGGS** are out of a wrecked Veshkan survey train: lenses and prisms, drawn copper, spring steel, every piece stamped. The army would shoot Pim for them. **He shook on a deal with her tonight** (`canon/promises.md`): he cleans off the stamps and takes what he needs; she gets a lamp, her shock-gun (done), fur boots and the rest. **Only Toby, Maud and Pim know. To everybody else, Marn included, they are eggs.** 
 
@@ -36,11 +36,11 @@ Her papers (now in the chest plate): loaded above Coldwater, signed J. Keel; due
 
 At Low Halt, three trench hounds are on a chain by the wall, fed, collars off: **King** (big, black and grey, grave), **Paco** (young, sand coloured, soft) and **Ellie** (thin, grey, half an ear, clever). They sit, stay and eat on Toby's word only, and are not safe with goats. Maud does not like dogs.
 
-Sabeth Crole left on the 21st for Carrow, a mill town on the Aldmark side, to find out about **Nell Wrenn**, his mam. She will be back by 5 December, or has found something. Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is in Toby's pocket.
+Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is in Toby's pocket.
 
 ## In hand
 
-**Level 7. HP 40/52.** AC 17 in the suit, Guardian (gauntlets); 12 out of it, as now. Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 60/60. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -53,7 +53,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - The coil rifle for Sabeth Crole, one stage of four done (her tripod is made); it is the price of news of his mam.
 - Pim's side of the deal: the stamps, the lamp on the tower, her boots. Then spyglasses for the wall.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
-- **His mam, Nell Wrenn, of Carrow**: she stopped writing. Sabeth Crole has gone to look.
+- **His mam, Nell Wrenn, of Carrow**: well, and still writing; her letters are sent back. Who struck him off, and why so fast?
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - **Tessaly Weir**, the city at the head of the river that makes boilers and cartridges for both sides: the contracts on him are given out there. Somebody there told a clerk about the envoy.
 - Food is good to February: pork, fish, turnips. Then a garden against the south wall of the boiler house, under glass, warmed by waste steam (Corrie was a head gardener); goats' milk; three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
@@ -68,7 +68,6 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 ## Due
 
 - **Every Saturday, next 7 December**: Jem 2 sp and Sandy 4 sp a day. (Paid up to 29 November.)
-- **5 December**: Sabeth Crole is due back.
 
 ## Read first
 

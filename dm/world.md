@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | In pieces with Toby; hull in the river | 18 |
 | Sprague's camp | Four taken alive by Toby; three hurt and the coal at the camp | 18 |
-| Halvard Oke | Days behind, on the right river | 27 |
+| Halvard Oke | **Here** (heat 4): he reaches Low Halt at dusk on 1 December, by the road from Cobb's Mill, alone, on foot, openly | |
 
 ## Turns
 
@@ -159,3 +159,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 ### 29 November, night
 
 - **Halvard**: 1d20+3 = 6, then 1d20 = 1: no gain (heat 3). *Not learned.*
+
+### 1 December, morning
+
+- **Halvard**: 1d20+3 = 18, gains (heat 3 to 4: here). The noise of the two gauntlets at Cobb's Mill, and Mrs. Cobb's wheel turning again, brought him to the mill on the evening of the 30th. *Not learned.*

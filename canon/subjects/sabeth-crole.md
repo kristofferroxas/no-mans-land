@@ -53,3 +53,7 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 
 - About to leave. Toby named the favour, to find his mam, and made it sound like bringing somebody in. She said no: she never took a wife for a husband, or a mother for a son. He asked what she had thought he wanted. Nobody had ever before asked her whether somebody was all right. She took it, as the whole price of the rifle: "I'm not working for you. I'm buying a gun."
 - "Payment for a gun," said Toby, "from a work friend," and she laughed so loudly that the hammering stopped. He gave her Nell Wrenn, Carrow, and "keep your left up". She left on foot, and will be back by 5 December, or has found something. "And don't sit by the window."
+
+### 9-12-01 (1 December, year nine)
+
+- Back in the morning by the hill road, past Hester Quade's grave. In the ticket office she told him that his mam was well and unwatched, and had never stopped writing: the letters come back, *No such man on the strength of this regiment*, seven of them, the first stamped 3 September.

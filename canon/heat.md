@@ -21,6 +21,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 **What Nan told him (5 November)**: contracts come on blue squared paper in a tidy hand; hers was no. 3: "The engineer T. Wrenn, living. The suit whole. Papers, if he has any, to be delivered unopened. Payment on the day." Notched white counters are handed in for the money. A cheerful halfling pays it out from a barge at Cray Landing, first and third weeks of the month. When a lot fails, a better one is sent.
 
+**From Sabeth Crole (1 December)**: Toby's name was struck off the army's books by 3 September. His mam's letters are sent back; nobody watches her house.
+
 **From Sims (1 December)**: the man on the doors at the Pig Market pays a gold for a name and five for a drawing, and sends it up to the lady on the boat.
 
 **From Lyle (27 November)**: contract no. 5 was given out by a clerk in a counting house in Tessaly Weir, for "the client", who has told him that Toby beat to death an envoy carrying a peace. The pay-boat is back at Cray Landing in the first week of December.
