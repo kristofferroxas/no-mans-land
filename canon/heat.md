@@ -29,6 +29,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 **From Madam (7 December)**: Threll is most likely at the blockhouse at Garrick's Cut, with twelve men or so, since a coal order on 19 October. Tower iron is going to four "weather stations" in January, the first on Lantern Hill. She keeps her word not to name the client.
 
+**The man on the doors has had a note from Linnet since 7 December**: "Boat taken. Wrenn has the book. D.P. alive." Toby does not know what he has done with it.
+
 **From Fitch's bag (7 December)**: watchers on the roads sell what they see to the man on the doors at the Pig Market, who sends it to the *Punctual* every Saturday. They have the Duchess standing, the pegs of the wall, and Halvard gone in and not come out. The tinker on the Brock road is one.
 
 **From the ledger of the *Punctual* (4 and 5 December)**: **A.T. is Colonel Ambrose Threll**, of Aldmark's intelligence staff. The office bought up his debts, and on 2 September had his note of hand "for the loan of one engineer". It paid the same day for a theatrical cylinder with a man's voice calling for his mother, and for two mortars and forty shells to fire on a flare that never came. Threll left his office on 12 October with his papers, and they have been looking for him. The book never names "the client".

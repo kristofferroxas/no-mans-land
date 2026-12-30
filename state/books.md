@@ -61,5 +61,6 @@ By the rule of 5 December, a fifth of what a job pays is for those who went: Mau
 | 5 December | The wall, with a gate and a tower | | 200 gp | 637 gp 6 sp |
 | 5 December | The signal box: door, floor, stove | | 15 gp | 622 gp 6 sp |
 | 5 December | Repairs to the *Punctual* | | 40 gp | 582 gp 6 sp |
+| 10 December | Six cells, along the back of the engine shed | | 30 gp | 552 gp 6 sp |
 
 Set aside and not yet handed over; none of it is bought.

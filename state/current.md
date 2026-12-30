@@ -4,9 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-10 December, year nine of the war, a Tuesday, **about nine in the morning**. **Low Halt.** Toby, Maud, Halvard and Osk came home from Garrick's Cut at one in the morning in the *Obedience*, and have slept.
+10 December, year nine of the war, a Tuesday, **a little after nine in the morning**. **Low Halt, Madam's room**, with Madam and Linnet, the door shut. Toby, Maud, Halvard and Osk came home from Garrick's Cut at one in the morning in the *Obedience*, and have slept.
 
-**Colonel Threll** is in the lamp room, on the other side of the wall from Sims, with **Halvard on the door**. Linnet has moved in with Madam, with Nan next door. Toby has told him, "**You live if you're useful.**" Toby has drawn plans for a row of cells, not yet built or paid for.
+**Linnet's note.** On Saturday the 7th, when she shook Fitch's hand, Linnet gave him a scrap of the shortbread tin's lining: "Boat taken. Wrenn has the book. D.P. alive." Toby found the torn corner this morning, asked her, and she told him all of it. She had thought that somebody would come and fetch Madam; Madam says that they would have come to tidy up. The man on the doors has had it since Saturday night, and nobody has come. **At dusk today the tinker goes into the Pig Market to tell the same man that Halvard has Toby in the lamp room and it is all in hand.** The two stories cannot both be true. Seven hours; two to the Market on Mabel. **Not settled**: whether to stop the tinker, let him go, send a line in Madam's hand, or go in person; and what to do about Linnet.
+
+**Colonel Threll** is in the lamp room, on the other side of the wall from Sims, with **Halvard on the door**. Linnet has moved in with Madam, with Nan next door. Toby has told him, "**You live if you're useful.**" **Six cells** are being built along the back of the engine shed, paid for (30 gp), ready on the 14th (Marn on the iron, Dell and Ned on the bricks). He wrote four signed sheets on Overmere in the night: the gates, the guard changes, and the canal with its second lock.
 
 **Threll knows that Toby has the treaty**: he guessed it, because nobody asked him where it was. He has not been told where it is, and said that he did not want to know. **What he gave for it** (Toby could not tell whether it was true):
 - Papers for Marshal Sele go through Intelligence at Overmere, and somebody new got his desk "very quickly". Handing it in at the gate would put it in that man's hands.
@@ -46,7 +48,7 @@ On the night of the 4th Toby and Halvard read the ledger; then Toby showed him t
 - H. Oke, sightings, five notes, no charge.
 - 12 Oct: Threll "gone from his office. Papers with him. Looked for." No address.
 
-**The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Perce and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (mended, and quiet; away with Toby), the Duchess (left leg went into an old dugout at the ford; she limps), **582 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and Linnet, who bolted north at the ford and was run down. What happens to them is not settled.
+**The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Perce and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (mended, and quiet; away with Toby), the Duchess (left leg went into an old dugout at the ford; she limps), **552 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and Linnet, who bolted north at the ford and was run down. What happens to them is not settled.
 
 **In hand**: five smokes (20 feet across, a minute), one flash-bang (10 feet, Con DC 16 or blind and deaf until the end of their next turn), and **one sleep smoke** (`state/workshop.md`). **The real truce is in a soldered iron box behind a loose brick at the far end of the tunnel**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
 
