@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 7. Last milestone: the Duchess walking, 24 November (took effect after the night's sleep). Before that: 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 8. Last milestone: Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Toby has still to choose Intelligence +2 or a feat). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 
@@ -26,7 +26,7 @@ Tobias "Toby" Wrenn, he/him, 31, human. Goes by Toby. Artificer (Armorer), 2024 
 |---|---|---|---|---|---|
 | 10 (+0) | 14 (+2) | 14 (+2) | 18 (+4) | 12 (+1) | 8 (-1) |
 
-HP: 52. Hit Dice: 7d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +5 (Alert). Proficiency: +3.
+HP: 59. Hit Dice: 8d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +5 (Alert). Proficiency: +3.
 
 Saves: Con +5, Int +7, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +7, Acrobatics +5, Perception +4, Survival +4, Athletics +3. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
 
@@ -70,6 +70,7 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 - **The Duchess, rebuilt** (24 November; with Marn, Maud, Gedge, Hob and Jem): a forty-foot walker, figures in `canon/stats.md`. She kneels and gets up by herself, and with her fire banked she walks within a minute. About a ton of coal for a day's walking. Crew of three. No flaw found.
 - **Signal flares** (25 November, with Maud): six made, five left; red, white or green by a twist of the cap, and they burn even in water.
 - **Mabel's shield** (27 November; with Marn, Maud, Gedge and Hob, from half a scrap boiler): a curved prow with a slot and a chain skirt. From in front, Mabel is AC 21, and whoever rides behind it cannot be shot. **Two wings fold out and cover her sides the same way**, at half speed. Nothing behind. On or off in ten minutes. No flaw found.
+- **The maul's lock** (1 December, with Maud and Halvard, for him): a soldered brass tube packed in ash and clay, a black iron cap with no join to see, opened by Halvard's hand and Toby's gauntlet together; it sounds solid.
 - **Maud's gauntlets** (28 November, with Maud, for her): iron, plain, black; no switch, the wrist feels her shoulder turn; the fingers fold back so that she can hold a pencil; her dad's rivet pattern on the knuckles. 1d8+5 thunder; the Haymaker throws ten feet.
 - **The order drum** (12 November; in Mabel, the charger): come, stand, follow, charge, by his voice from as far off as it can hear; a bonus action in a fight. No flaw found.
 - **The Low Halt traps and pipes** (12 November, with Maud and Marn): see `canon/subjects/low-halt.md`.

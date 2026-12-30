@@ -21,7 +21,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 **What Nan told him (5 November)**: contracts come on blue squared paper in a tidy hand; hers was no. 3: "The engineer T. Wrenn, living. The suit whole. Papers, if he has any, to be delivered unopened. Payment on the day." Notched white counters are handed in for the money. A cheerful halfling pays it out from a barge at Cray Landing, first and third weeks of the month. When a lot fails, a better one is sent.
 
-**From the maul (1 December)**: the truce that the envoy was carrying was real, signed by both sides, and hidden in the haft of Halvard's maul since Veshka. Known only to Toby, Halvard, Maud, Nan and Addy. Its Article Eleven would have both armies destroy Tessaly Weir. The envoy was Constance Avery (she/her). Halvard was drawn away for ten minutes by a voice calling out in the shell holes, and found nobody there; Toby's orders give ten past two.
+**From the maul (1 December)**: the truce that the envoy was carrying was real, signed by both sides, and hidden in the haft of Halvard's maul since Veshka. Known only to Toby, Halvard, Maud, Nan and Addy. Its Article Eleven would have both armies destroy Tessaly Weir. The envoy was Constance Avery (she/her). Halvard was drawn away for ten minutes by a voice calling out in the shell holes, and found nobody there; Toby's orders give ten past two. A man from Tessaly Weir came to service her ward on 1 September, and read over her shoulder. Somebody has been sending Halvard unsigned notes of where Toby was seen, on blue squared paper.
 
 **From Sabeth Crole (1 December)**: Toby's name was struck off the army's books by 3 September. His mam's letters are sent back; nobody watches her house.
 

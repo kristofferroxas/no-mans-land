@@ -10,7 +10,7 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Nan Cutlow | Finder, ex-railway police | 22 | 14 | Leaded lamp +4, 1d8+2 | At Low Halt on sufferance |
 | Teague | Captain | 22 | 14 | Rifle +5, 1d8+3 | Undecided about him |
 | Mabel | Cavalry engine | 60 | 16 | Two kicks +7, 2d6+4 | His word is a bonus action |
-| Maud | Boilermaker, boxer | 60 | 14 | Two punches +7, 1d8+5 thunder (her gauntlets) | **Haymaker**, once a fight: 3d8+5, and they are on their back, ten feet off. Strength +7. She levels when Toby does, if she was in it. Does not do favours |
+| Maud | Boilermaker, boxer | 68 | 14 | Two punches +7, 1d8+5 thunder (her gauntlets) | **Haymaker**, twice a fight (level 8, 2 December): 3d8+5, and they are on their back, ten feet off. Strength +7. She levels when Toby does, if she was in it. Does not do favours |
 | Jem | Lifter | 11 | 12 | Club +3, 1d6+2 | Will not go home with nothing |
 | Sandy | Gunner | 11 | 12 | Carbine +3, 1d8+2 | Good behind anything big |
 | Trench hound | War dog, gone wild | 11 | 13 | Bite +4, 1d6+2 | Speed 40; pulls a man down (Strength, DC 11); never barks |

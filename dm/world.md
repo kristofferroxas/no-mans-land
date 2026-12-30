@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | In pieces with Toby; hull in the river | 18 |
 | Sprague's camp | Four taken alive by Toby; three hurt and the coal at the camp | 18 |
-| Halvard Oke | At Low Halt (heat 4), beaten and unconscious in the road, dusk, 1 December | |
+| Halvard Oke | A guest at Low Halt, knees strapped, a week from walking; no longer hunting Toby while A.T. lives | |
 
 ## Turns
 
@@ -163,3 +163,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 ### 1 December, morning
 
 - **Halvard**: 1d20+3 = 18, gains (heat 3 to 4: here). The noise of the two gauntlets at Cobb's Mill, and Mrs. Cobb's wheel turning again, brought him to the mill on the evening of the 30th. *Not learned.*
+
+### 2 December, morning
+
+- **For the next villain turn**: Halvard has stopped hunting, and nobody outside knows. The truce is found; five people know. Do not let any outsider know of it without a way that it reached them.
