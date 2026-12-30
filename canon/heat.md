@@ -29,7 +29,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 **From Madam (7 December)**: Threll is most likely at the blockhouse at Garrick's Cut, with twelve men or so, since a coal order on 19 October. Tower iron is going to four "weather stations" in January, the first on Lantern Hill. She keeps her word not to name the client.
 
-**The man on the doors has had a note from Linnet since 7 December**: "Boat taken. Wrenn has the book. D.P. alive." Toby does not know what he has done with it.
+**The man on the doors, since 10 December**, believes that Halvard has Toby in the lamp room, that it is all in hand, and that Linnet's note of the 7th was a girl in a temper; he burned it. He means to call on Madam on the 14th.
 
 **From Fitch's bag (7 December)**: watchers on the roads sell what they see to the man on the doors at the Pig Market, who sends it to the *Punctual* every Saturday. They have the Duchess standing, the pegs of the wall, and Halvard gone in and not come out. The tinker on the Brock road is one.
 
