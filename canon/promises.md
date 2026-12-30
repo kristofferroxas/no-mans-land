@@ -29,6 +29,8 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *15 November; to Jem and Sandy.* Pay every **Saturday**, paid up to 29 November: Jem two silver a day and his dinners, Sandy four, with powder found and a small share of anything taken. In return, they do not steal from him and his. It lasts as long as it is useful.
 - *Early September, before the story; to Sergeant Bea Marrable.* She opened the gate the night he ran, and it cost her her rank. He owes her for it. No due date; he does not know where she is.
 
+- *9 December; to Sergeant Orla Brack and her ten.* Food, with bacon, and a fifth of any job that they go on; the machine gun stays at Garrick's Cut; and the truth, always, about who is coming.
+
 ## Owed to him
 
 (What others have promised or owe him.)

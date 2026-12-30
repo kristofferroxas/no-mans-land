@@ -39,6 +39,15 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 
 - No wages since 5 December.
 
+## Colonel Threll's case, with Toby
+
+| Date | What | In | Out | Total |
+|---|---|---|---|---|
+| 9 December | In the case | 210 gp | | 210 gp |
+| 9 December | Back pay for the garrison: seven at 9, three at 12, the sergeant 18 | | 117 gp | 93 gp |
+
+By the rule of 5 December, a fifth of what a job pays is for those who went: Maud, Halvard and Osk. Not yet settled for this one.
+
 ## The strongbox, at Low Halt
 
 | Date | What | In | Out | Total |

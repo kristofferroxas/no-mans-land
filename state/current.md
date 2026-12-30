@@ -4,13 +4,12 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-9 December, year nine of the war, a Monday, **about a quarter past six in the evening**, black dark, bitterly cold. **The colonel's room, upstairs in the blockhouse at Garrick's Cut** (`canon/subjects/garricks-cut.md`). **The place is taken, and nobody is dead.**
+9 December, year nine of the war, a Monday, **about eight in the evening**, black dark, bitterly cold. **On the way home from Garrick's Cut in the *Obedience***, about five hours' walk, with Maud driving, Osk on the gun, Halvard in the back (**83/112**), and **Colonel Threll**, tied. Toby wants him alive and not free: he is for the lamp room at Low Halt, and Linnet is to move in with Madam, with Nan next door (Toby has not said so to anybody at home yet).
 
-- **Colonel Threll** is tied to his own chair with a bloody nose. He shot Halvard twice through the door (**83/112**); Halvard raised the maul, and Toby's hand on his arm stopped him. The pistol is under the bed.
+**The blockhouse is Toby's** (`canon/subjects/garricks-cut.md`). **Sergeant Orla Brack** and her ten hold it for him, for food and a fifth of any job that they go on, the same as Low Halt, with their back pay paid (117 gp) and the machine gun kept. She has been told the truth about who may come: Quillon of Tessaly Weir. **She has not been told about the truce.** Nobody was killed.
+
 - **He has told it all, under threat, and has been promised nothing**: whoever is behind it is **Ingrith Quillon, the Sovereign of Tessaly Weir**. The Weir arms both sides; under Article Eleven the two armies were to go down together and shut it. She made the envoy's ward, so she knew the place and the minute. Toby was picked to hit the ward, fail, and raise the alarm, and the mortars were to fire on the flare, on everybody. Threll's own part was for a card debt of four thousand. He told Marshal Sele that Avery had died on the road; she knew nothing (he lied about that first, and took it back). He will swear to all of it, and has asked whether he will live. **Toby has not answered.**
-- **The dispatch case is Toby's, and open**: the report of a Veshkan officer at the crossing, on blue squared paper, dated 2 September, the day before he was seen; the order standing down the patrol at Bea's gate, over Threll's name; a slip taking T. Wrenn off the strength, dated 3 September; Toby's file, with "Adequate. Loud. No family of consequence." in the margin; and 210 gp.
-- **To settle**: where to keep the colonel (Toby wants him alive and not free), and what to do with the eleven, who have not been paid since 1 November.
-- **Maud** has tied up all seven of the others with their bootlaces; their rifles are down the privy. **Osk** is a mile south with the *Obedience* and four more, tied round a birch: Wilf, Pask, the sergeant (she/her, fifty, iron-grey hair) and a big old soldier. Toby has the sergeant's five keys.
+- **The dispatch case is Toby's, and open**: the report of a Veshkan officer at the crossing, on blue squared paper, dated 2 September, the day before he was seen; the order standing down the patrol at Bea's gate, over Threll's name; a slip taking T. Wrenn off the strength, dated 3 September; Toby's file, with "Adequate. Loud. No family of consequence." in the margin; and what is left of its money, 93 gp.
 
 **Toby and Maud are friends again.** She will work beside Dell but not eat with him, and wants to be told when Toby is seeing red. If he asks her a thing, he has to want the answer.
 
