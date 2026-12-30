@@ -14,6 +14,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 - *13 November, past one in the morning; to Maud.* The roundabout: "We'll build it." No date.
 
+- *1 December; to Sabeth Crole.* A dozen of Corrie's eggs in vinegar, for carrying the letter to his mam.
 - *30 November; to Mrs. Cobb.* A window.
 - *29 November; with Maud, both ways, shaken on.* Shouting is allowed; never being mean. If either is ever going, they say so to the other's face.
 - *29 November; to Pim, shaken on.* He cleans the stamps off everything in the eleven crates. She gets a great lamp on the water tower, the shock-gun mended for the wall (**done 30 November**), a pair of proper boots with fur in, and whatever is left over, to sell for herself. He takes what he needs for the coil rifle, the governor and the ram boots. **Nobody but Maud is to hear of it**, not even Marn or Walt; if it gets out, he stands in front of Pim, in the suit.
@@ -23,13 +24,13 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *20 November; from Eddin Crabbe.* He will tell nobody what he saw at the bridge or at Low Halt. He keeps his word.
 - *20 November; to Gedge, Dunny, Miller and the boy.* Food, and work with him, beginning with hauling the coal. (The Duchess walks: that part is done.)
 - *15 November; to Jem and Sandy.* Pay every **Saturday**, paid up to 29 November: Jem two silver a day and his dinners, Sandy four, with powder found and a small share of anything taken. In return, they do not steal from him and his. It lasts as long as it is useful.
-- *15 November; to Sabeth Crole.* The tripod, ten gold, paid for. Made on 23 November; to be given to her.
 - *Early September, before the story; to Sergeant Bea Marrable.* She opened the gate the night he ran, and it cost her her rank. He owes her for it. No due date; he does not know where she is.
 
 ## Owed to him
 
 (What others have promised or owe him.)
 
+- *1 December; from Sabeth Crole.* His letter, put into his mam's hand by the middle of January.
 - *30 November; from Mrs. Cobb.* A sack of flour every week, for as long as she grinds.
 
 - *12 November; from Tolley.* Free passage on the ferry for him, Maud and Mabel, for her lifetime.

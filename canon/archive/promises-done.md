@@ -12,3 +12,4 @@ Done or released promises, moved here from `canon/promises.md` at each update, o
 - *18 November; to Abel Strake.* His freedom, upriver, for landing the river cat. Done the same day.
 - *9 November; to Marn.* To remake the Duchess, with her governor back. Done, 24 November.
 - *12 November; to Maud.* Two hundred gold for the boiler. Paid in full, 27 November.
+- *15 November; to Sabeth Crole.* The tripod, paid for. Given to her on 1 December.

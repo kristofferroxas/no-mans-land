@@ -143,3 +143,5 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-01 (1 December, year nine)
 
 - At ten to one in the morning King caught Sims outside the gap in the fog, with a ham, and a drawing of the wall, the watch, the Duchess and Toby's room, to sell at the Pig Market. Toby called it treason. He knocked the wind out of him, locked him in the lamp room without a chain, and burned the drawing. Noll and Pask took him there.
+- In the afternoon he found Lyle and Bram at the middle farm, digging turnips to bring him, and took them home, with four hares and a tin of seeds out of the loft.
+- At dusk Halvard Oke was standing in the road outside the gate.

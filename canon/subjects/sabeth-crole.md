@@ -57,3 +57,5 @@ A finder of people, for money. What Toby knows of her; the rest is in the DM's s
 ### 9-12-01 (1 December, year nine)
 
 - Back in the morning by the hill road, past Hester Quade's grave. In the ticket office she told him that his mam was well and unwatched, and had never stopped writing: the letters come back, *No such man on the strength of this regiment*, seven of them, the first stamped 3 September.
+- Two men in officers' boots, without badges, had come in September to ask if he had been home. His mam told them to wipe their feet, and they never came back. Sabeth did not speak to her. "Don't use the post. They'd open it."
+- He gave her the tripod, and showed her the barrel. She will carry a letter south after New Year, for a dozen eggs. He wrote that he was happy, that he had met a woman who keeps her left up, and that the clock wants oil.
