@@ -4,9 +4,12 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-9 December, year nine of the war, a Monday, **just after one in the afternoon**, grey, still, bitterly cold; dark by half past four. **On the track, a mile south of Garrick's Cut, in the *Obedience***, with Maud driving, Halvard, and Osk on the gun. Nobody there has heard them. They have come for Colonel Threll, and **Halvard goes in first**.
+9 December, year nine of the war, a Monday, **about six in the evening**, black dark, still, bitterly cold. **Inside the blockhouse at Garrick's Cut, at the head of the iron stair**, after Colonel Threll. **Mid-fight: Toby's turn.** Nothing louder than a cough yet, and nobody below knows that it is an attack.
 
-**What they can see and know**: smoke on the hill; one lookout, cold, in the birches along the top of the cutting; two men with a wood sledge went out this morning along this track and have not come back. From Halvard, who marched through in the second year: a long straight cutting with steep sides, a tunnel at the end stopped up by a blockhouse, a gun in the top looking down the line; the tunnel's other end is over the hill, in a gully, and was half down even then; the roof is lower than the bank. **Toby has not chosen a way in, nor whether to go now or in the dark.**
+- **Taken on the track, without a shot**: Wilf and Pask with the wood sledge, then **the sergeant** who runs the place (she/her, fifty, iron-grey hair) and a big old soldier who came to look for them. All four are tied round a birch, blanketed and gagged, a mile south, with **Osk** and the *Obedience*. Toby has the sergeant's ring of five keys.
+- **In by the roof hatch**: Toby, Maud and Halvard. Upstairs: the gun room on the left (Maud has choked its one gunner asleep; the machine gun looks down the cutting), and on the right a shut door, whose light has just gone out: somebody in there has heard them.
+- **Below, the guardroom**: six men and one sleep smoke. Four are asleep, for a minute from now; two are awake and coughing, one feeling for the bar of the front door, one at the foot of the stair. They save again next turn (Con DC 16) if they are still in it.
+- **Toby's plan**: quiet as long as it lasts, sleep and tie any group; if they are caught, the flash-bang, and hit hard. Halvard is on the second step, in front, with the flash-bang and one smoke; Maud is in the gun room door. All three wear nose plugs (ten minutes).
 
 **Toby and Maud are friends again.** She will work beside Dell but not eat with him, and wants to be told when Toby is seeing red. If he asks her a thing, he has to want the answer.
 
@@ -38,7 +41,7 @@ On the night of the 4th Toby and Halvard read the ledger; then Toby showed him t
 
 **The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Perce and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (mended, and quiet; away with Toby), the Duchess (left leg went into an old dugout at the ford; she limps), **582 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and Linnet, who bolted north at the ford and was run down. What happens to them is not settled.
 
-**In hand**: five smokes (20 feet across, a minute), one flash-bang (10 feet, Con DC 16 or blind and deaf until the end of their next turn), and **two sleep smokes** (`state/workshop.md`). **The real truce is in a soldered iron box behind a loose brick at the far end of the tunnel**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
+**In hand**: five smokes (20 feet across, a minute), one flash-bang (10 feet, Con DC 16 or blind and deaf until the end of their next turn), and **one sleep smoke** (`state/workshop.md`). **The real truce is in a soldered iron box behind a loose brick at the far end of the tunnel**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
 
 **Home from Number Nine**: nineteen shells (**the Duchess has twenty-four**), two field telephones and a mile of wire, eleven greatcoats, thirty-odd tins of peaches, and a heavy sledge. **Stage two of the coil rifle is done** (extra: it winds in half an hour); the glass and the lock are left.
 
@@ -86,7 +89,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 1/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
