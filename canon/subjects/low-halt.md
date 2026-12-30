@@ -118,3 +118,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - Coming home with the coal, the second sledge went through the roof of an old drain in the cutting, two miles out. Toby held it with a web, Maud and Jem lifted, he pulled Amos out with the unseen hand, and Mabel drew the sledge back. Nobody was lost.
 - On the morning of the 27th Gedge found that three people had slept in the wash house of an empty farm.
+- He made a shield for Mabel in one day. It began to crack in the last heat, and he saved it.

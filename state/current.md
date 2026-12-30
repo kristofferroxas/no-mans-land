@@ -4,11 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-27 November, year nine of the war, a Wednesday, **about ten in the morning**, bright, hard frost. **Low Halt, the yard.** All five loads came home last night. Toby said that they outgun the hunters if they want him, and has not said how.
+27 November, year nine of the war, a Wednesday, **about half past four in the afternoon**, dusk, hard frost, no wind. **Low Halt, the yard.**
 
-**Gedge and Jem have just come back from the turnips.** Somebody slept last night in the wash house of the middle farm of the three empty ones, on the road to Mr. Brock's: warm ashes, three beds of straw, a pipe knocked out on the sill, and three sets of tracks going off at first light toward the hill road.
+**Mabel's shield is finished and on her** (19 against 14, on Inspiration; figures in `canon/character.md`). Toby made it to charge the three hunters with. **They are lying up in the cutting now**, two miles out on the hill road. From the wall Osk has seen them settle: a white coat laid out on the left bank for show, with the grey woman lying some way behind it; one on the right bank, further on; and one who went under the road, into the mouth of the drain, where he looks at the back of anybody coming home. **Toby has not said who goes, or how, or whether the Duchess comes.**
 
-**The cutting**, two miles out on the hill road: forty yards long, narrow, a hollow behind the lip on each side, and a stone drain under it, three feet high, that opens behind anybody coming home. Teague and Toby both think that it is where they will do it. The drain's roof has fallen in at the middle of the road; the hole wants planks. On the evening of the 26th nobody had been there yet.
+The cutting is forty yards long and narrow, with a hollow behind the lip on each side. The drain under it is three feet high; its roof has fallen in, and there is a hole in the middle of the road. They sleep in the wash house of the middle one of the three empty farms on Mr. Brock's road (three beds of straw, warm ashes).
 
 **Thirteen more tons are in a heap on the bank**, a mile and a half above Tolley's Reach, badly hidden (9 against 13).
 
@@ -32,7 +32,7 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Six signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 2/2. **Six signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
