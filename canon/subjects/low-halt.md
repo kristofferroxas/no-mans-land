@@ -17,7 +17,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **The shell line**: runs up to the road by the broken bridge. Old humming shells line the cutting; a sharp knock sets them off, and unscrewing the brass collar puts one to sleep. Twelve of them went off about halfway up on 4 November. (History: 9-11-04)
 - Pim also has a mule, a cart and three and a half sacks of flour that were not paid for. (History: 9-11-04)
 - **New at Low Halt**: Jem (he/him, big, young, broken nose; lifts), Sandy (he/him, small, sharp, a gunner eleven years on the river boats; steals; "just nicks things"), and Walt with a cat, as a guest. (History: 9-11-15)
-- **The boiler** is in the engine shed, on Marn's chalk square. It is Maud's until it is paid for. (History: 9-11-15)
+- **The boiler** is in the engine shed, on Marn's chalk square. It is in the Duchess, and paid for (27 November). (History: 9-11-15)
 - **Dr. Varga** came on the 17th. Sabeth Crole is there for her things. (History: 9-11-17)
 - **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty, or two with Gedge's people fed as well. (History: 9-11-18)
 - **The Duchess's parts, four tons of coal, seven goats and two kids** came on 20 November; hounds killed two goats on the 23rd, and that leaves the one-horned billy, one nanny in milk, three others and the kids, with Gedge, Dunny, Miller, the boy, Corrie and two more. (History: 9-11-20)
@@ -121,3 +121,5 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - He made a shield for Mabel in one day. It began to crack in the last heat, and he saved it.
 - At dusk on the 27th Toby took the three hunters from behind in the cutting, to a plan of his own. Hester was killed. Lyle and his brother were taken alive.
 - Lyle told him where the contracts come from: a counting house in Tessaly Weir. Toby sent the brothers off without their weapons, to bury Hester, and left the gate open to them for later.
+- He paid Maud for the boiler that night. She is stopping on.
+- Before dawn on the 28th the bad leg of the water tower went.

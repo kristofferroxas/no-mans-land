@@ -11,3 +11,4 @@ Done or released promises, moved here from `canon/promises.md` at each update, o
 - *15 November; to Sabeth Crole.* To fetch Varga out of Harrow Pit. Done, 16 and 17 November.
 - *18 November; to Abel Strake.* His freedom, upriver, for landing the river cat. Done the same day.
 - *9 November; to Marn.* To remake the Duchess, with her governor back. Done, 24 November.
+- *12 November; to Maud.* Two hundred gold for the boiler. Paid in full, 27 November.

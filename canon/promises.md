@@ -12,7 +12,6 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 (A single act still owed, with its due date.)
 
-- *12 November; to Maud.* Two hundred gold for the boiler. The deposit, three days of measuring Mabel, was met on 17 November. No date.
 - *13 November, past one in the morning; to Maud.* The roundabout: "We'll build it." No date.
 
 - *27 November; to Lyle and Bram.* They may come and stay at Low Halt later, if they bring news and find a source of food. (They, for their part, are to forget the contract.)

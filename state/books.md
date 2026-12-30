@@ -27,6 +27,7 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 20 November | Eddin Crabbe, eleven sacks of charcoal | | 1 gp 1 sp | 179 gp 1 sp |
 | 23 November | Jem and Sandy, wages, 16 to 22 November | | 4 gp 2 sp | 174 gp 9 sp |
 | 27 November | Hester's purse, contract no. 5 | 34 gp | | 208 gp 9 sp |
+| 27 November | Maud, for the boiler, in full | | 200 gp | 8 gp 9 sp |
 
 ## Debts in coin
 
