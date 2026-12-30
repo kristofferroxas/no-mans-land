@@ -16,7 +16,6 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 |---|---|---|---|---|---|
 | Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Nan Cutlow, 5 November, the third lot |
 | Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog | 0 | 3 November, going up the river from the bridge, the wrong way |
-| A grey woman, "Hes", with Lyle and one more | The bounty | Three long rifles, white sheets; patient; will not come to Low Halt | Him by sight, Mabel, the people with him, and the way the loads go home; that he "killed a man of peace" | 4 | 26 November, dusk, the hill above the coal; they gave him that night |
 
 **The bounty, as anyone in the strip may have heard it**: far more alive than dead, and the suit undamaged. The money is real, paid exactly, on the day, at a river landing. Nobody who has taken the job can say who the client is.
 

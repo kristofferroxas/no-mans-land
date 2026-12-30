@@ -4,15 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-27 November, year nine of the war, a Wednesday, **about half past four in the afternoon**, dusk, hard frost, no wind. **Low Halt, the yard.**
+27 November, year nine of the war, a Wednesday, **about twenty past five in the evening**, dark, hard frost. **The cutting on the hill road, two miles from Low Halt.** The fight with the three hunters is over, in a quarter of a minute. **The grey woman, Hester, is dead**, on the left bank, by Toby's Magic Missile. **Lyle** (HP 9/22) has dropped his knife and gone up to her. **His brother** is out cold on the right bank, breathing (Mabel). Nobody of Toby's is lost.
 
-**Mabel's shield is finished and on her** (19 against 14, on Inspiration; figures in `canon/character.md`). Toby made it to charge the three hunters with. **They are lying up in the cutting now**, two miles out on the hill road. From the wall Osk has seen them settle: a white coat laid out on the left bank for show, with the grey woman lying some way behind it; one on the right bank, further on; and one who went under the road, into the mouth of the drain, where he looks at the back of anybody coming home. **Toby has not said who goes, or how, or whether the Duchess comes.**
+With Toby: Mabel in her new shield, Maud, Teague, Osk, and Nan, shot low in the leg (15/22). Teague has laid out what the woman had on her: contract no. 5 on blue squared paper, six white counters with two notches, 34 gp, new cartridges with the maker's mark, and a count of the wall at Low Halt. (The 34 gp is not in the purse: Toby has not taken it.) Three good long rifles. **Lyle has asked what happens now. Toby has not answered.** The Duchess is at home with Hob, Marn and Sandy.
 
-The cutting is forty yards long and narrow, with a hollow behind the lip on each side. The drain under it is three feet high; its roof has fallen in, and there is a hole in the middle of the road. They sleep in the wash house of the middle one of the three empty farms on Mr. Brock's road (three beds of straw, warm ashes).
+The road is open again. There is a hole in the middle of the cutting that wants planks.
 
 **Thirteen more tons are in a heap on the bank**, a mile and a half above Tolley's Reach, badly hidden (9 against 13).
 
-**Three hunters are after him, and only him, alive.** He walked up the hill and talked to them. The grey woman who leads them (fifties, thin, courteous, called "Hes" by one of them) promised him the night of the 26th. She never goes early. From the 27th she will do her work, but **she will not come to Low Halt**: "I don't frighten people in their houses." With her: Lyle, thirty-one, impatient, sick of biscuit, who asked what kind of soup it was; and one more, not yet heard. Long rifles, white sheets. They have been told that Toby is a brute who killed a man of peace: **somebody has told them about the envoy.**
+The grey woman had been told that Toby was a brute who killed a man of peace: **somebody told her about the envoy.**
 
 Keel and his four guards are tied up at the ferry house, with Perce and Tolley. Toby has Keel's list: eleven big boilers and about two hundred tons of coal since September, all sent south, none sold on. Maud's dad's chair is home, by the stove in Toby's room.
 
@@ -32,9 +32,9 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 2/2. **Six signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 3/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 2/2. **Six signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
 
-**Mabel**: HP 60/60. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
+**Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
 In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
 
