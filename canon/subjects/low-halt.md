@@ -180,3 +180,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-11 (11 December, year nine)
 
 - The rifle got its glass. Behind a door painted shut in the ticket office cupboard, Toby found an old inspector's cap and ticket punch.
+
+### 9-12-12 (12 December, year nine)
+
+- Teague left for Overmere. The coil rifle was finished, and the taser punch. At ten at night a second mole came up under the line of the new wall.
