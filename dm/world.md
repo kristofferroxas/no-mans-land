@@ -149,4 +149,4 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20 = 19, gains (heat 2 to 3: close, days behind). *Not learned.*
 - **Tell the villain agent at turn 22**: he talked to Quade on the 26th; the roof of the culvert in the cutting has fallen in, open to the sky in mid-road; Toby and Teague have marked the cutting as the place; Gedge found the three beds at the farm; the watch on the wall saw three white figures on the hill road by day.
-- **Also for turn 22**: Quade is dead (27 November, dusk), and both brothers are taken alive. Nobody got away.
+- **Also for turn 22**: Quade is dead (27 November, dusk), and both brothers were let go, unarmed, that evening, with Hester's body, told to forget the contract, and that they may come back with news and a source of food (it has a roll for this).

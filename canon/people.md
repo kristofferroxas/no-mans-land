@@ -35,7 +35,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Nell Wrenn**: she/her; Toby's mam, about sixty, of Carrow, a mill town; stopped writing → `canon/character.md`
 - **Hallam Voss**: he/him; master of the coal barge *Patience*; honest about other people's coal; at Low Halt with his two hands since 24 November → `canon/subjects/tolleys-reach.md`
 - **Hester**, the grey hunter ("Hes"): she/her; fifties, thin, courteous; led three. **Dead, 27 November**, killed by Toby → `canon/subjects/low-halt.md`
-- **Lyle**: he/him; thirty-one, impatient, hungry; and **his brother** (he/him), not named yet. Taken on 27 November → `canon/subjects/low-halt.md`
+- **Lyle**: he/him; thirty-one, impatient, hungry; and **Bram**: he/him; his elder brother. Hester's two; let go unarmed on 27 November, and may come back with news and food → `canon/subjects/low-halt.md`
 - **Amos**: he/him; the oldest of Keel's four sledge drivers, now Toby's → `canon/subjects/tolleys-reach.md`
 - **Bea Marrable**: she/her; 52; sergeant, his corner-woman in the regimental ring; opened the gate the night he ran, at the cost of her rank; whereabouts unknown to him → `canon/promises.md`
 - **Pim Adair**: she/her; human, 44; wrecker and trader, holds Low Halt; talks for a living, lies for pleasure; has the bounty bill, and Toby on a chain; they had not met before → `canon/subjects/low-halt.md`, `dm/agents/pim-adair.md`

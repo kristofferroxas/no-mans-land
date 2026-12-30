@@ -21,6 +21,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 **What Nan told him (5 November)**: contracts come on blue squared paper in a tidy hand; hers was no. 3: "The engineer T. Wrenn, living. The suit whole. Papers, if he has any, to be delivered unopened. Payment on the day." Notched white counters are handed in for the money. A cheerful halfling pays it out from a barge at Cray Landing, first and third weeks of the month. When a lot fails, a better one is sent.
 
+**From Lyle (27 November)**: contract no. 5 was given out by a clerk in a counting house in Tessaly Weir, for "the client", who has told him that Toby beat to death an envoy carrying a peace. The pay-boat is back at Cray Landing in the first week of December.
+
 **From Keel's letter (13 November)**: the same office, at the *Punctual*, Cray Landing, pays for Toby and buys the boilers. Its head is a "Madam".
 
 **Before the story opened, two lots came for him**: about 19 September, three ragged wreckers with clubs and a fishing net; about 14 October, four deserters in new boots with matching new carbines, who asked for him by name. Whether any lived is not settled (ask Kris if it matters).
@@ -31,6 +33,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 |---|---|---|---|---|
 | 3 and 4 November | A few of Sprague's who ran, and five hurt | The suit; that he was at Low Halt and good with shells | Anyone who comes to their camp | Four taken at the bridge, 20 November; three hurt at the camp |
 | 7 and 8 November | A tidy man with a barrow, heavy on the left foot | Low Halt all night: the shock-gun and the shoulder guns in use | Somebody at the river | Gone toward the river |
+| 27 November | Lyle and Bram, two of the three hunters | Everything in the cutting: the prow, the sparks, the flare; Low Halt from a distance, and the Duchess | Anybody they meet; the clerk at Tessaly Weir | Let go by Toby, unarmed |
 | 3 November | Hob, the driver | All of it, from the head | Has told Pim about the handcar; more is not known | With Toby at Low Halt |
 | 3 and 7 November | Teague, Addy and Ilka | That he hid and warned them late; all the guns at Low Halt | Anyone, if they leave | At Low Halt |
 | 3 November | Pim, Osk and whoever else is at Low Halt | His name, face and suit | The bounty's payers | He works there to 10 November |

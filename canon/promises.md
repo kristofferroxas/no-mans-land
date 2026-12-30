@@ -15,6 +15,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *12 November; to Maud.* Two hundred gold for the boiler. The deposit, three days of measuring Mabel, was met on 17 November. No date.
 - *13 November, past one in the morning; to Maud.* The roundabout: "We'll build it." No date.
 
+- *27 November; to Lyle and Bram.* They may come and stay at Low Halt later, if they bring news and find a source of food. (They, for their part, are to forget the contract.)
 - *21 November; with Sabeth Crole.* She finds out whether his mam is safe, alone, writing nothing down, and tells only him; if she is well she is left be; if somebody is watching the door Sabeth will know it. In return, the coil rifle, when it is built: that is all of its price, and settles the favour.
 - *20 November; from Eddin Crabbe.* He will tell nobody what he saw at the bridge or at Low Halt. He keeps his word.
 - *20 November; to Gedge, Dunny, Miller and the boy.* Food, and work with him, beginning with hauling the coal. (The Duchess walks: that part is done.)

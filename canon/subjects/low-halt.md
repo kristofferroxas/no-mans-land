@@ -120,3 +120,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - On the morning of the 27th Gedge found that three people had slept in the wash house of an empty farm.
 - He made a shield for Mabel in one day. It began to crack in the last heat, and he saved it.
 - At dusk on the 27th Toby took the three hunters from behind in the cutting, to a plan of his own. Hester was killed. Lyle and his brother were taken alive.
+- Lyle told him where the contracts come from: a counting house in Tessaly Weir. Toby sent the brothers off without their weapons, to bury Hester, and left the gate open to them for later.

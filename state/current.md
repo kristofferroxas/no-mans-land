@@ -4,15 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-27 November, year nine of the war, a Wednesday, **about twenty past five in the evening**, dark, hard frost. **The cutting on the hill road, two miles from Low Halt.** The fight with the three hunters is over, in a quarter of a minute. **The grey woman, Hester, is dead**, on the left bank, by Toby's Magic Missile. **Lyle** (HP 9/22) has dropped his knife and gone up to her. **His brother** is out cold on the right bank, breathing (Mabel). Nobody of Toby's is lost.
+27 November, year nine of the war, a Wednesday, **about eight in the evening**, dark, hard frost. **Low Halt, supper.** The fight in the cutting is won, and everybody is home. Hester, the grey hunter, is dead. **Toby let the brothers go**, Lyle (HP 9/22) and Bram, without their weapons, and with Hester on their hand sledge to bury. They are to forget the contract; they may come back and stay later, if they bring news, and find a source of food. He did not answer when Lyle asked whether it was true about the envoy.
 
-With Toby: Mabel in her new shield, Maud, Teague, Osk, and Nan, shot low in the leg (15/22). Teague has laid out what the woman had on her: contract no. 5 on blue squared paper, six white counters with two notches, 34 gp, new cartridges with the maker's mark, and a count of the wall at Low Halt. (The 34 gp is not in the purse: Toby has not taken it.) Three good long rifles. **Lyle has asked what happens now. Toby has not answered.** The Duchess is at home with Hob, Marn and Sandy.
+**What Lyle said**: contract no. 5 was given out by a clerk at a tall desk in a counting house in **Tessaly Weir**, inside the wall, for "the client". They set out on the 22nd. A woman called Crole was to have led them, and never answered. Three hundred gold on delivery, alive, the suit whole, papers unopened, at Cray Landing on the pay-boat, which is **back in the first week of December**. The clerk read out: "He is an army boxer. He beat to death an envoy who was carrying a peace." Hester said that there was a bit gone out of the middle.
 
-The road is open again. There is a hole in the middle of the cutting that wants planks.
+Nan is shot in the calf (15/22), and Dr. Varga has her. **Toby has enough gold to pay Maud for the boiler (200), and has not said that he will.** The road is open, with a hole in the middle of the cutting that wants planks.
 
 **Thirteen more tons are in a heap on the bank**, a mile and a half above Tolley's Reach, badly hidden (9 against 13).
-
-The grey woman had been told that Toby was a brute who killed a man of peace: **somebody told her about the envoy.**
 
 Keel and his four guards are tied up at the ferry house, with Perce and Tolley. Toby has Keel's list: eleven big boilers and about two hundred tons of coal since September, all sent south, none sold on. Maud's dad's chair is home, by the stove in Toby's room.
 
@@ -32,7 +30,7 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 3/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 2/2. **Six signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and the four men's new ones to be sorted. Purse 174 gp 9 sp. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 3/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 208 gp 9 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -47,8 +45,8 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
 - **His mam, Nell Wrenn, of Carrow**: she stopped writing. Sabeth Crole has gone to look.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
-- Tessaly Weir, the city at the head of the river that makes boilers and cartridges for both sides.
-- Twenty-five gold and a silver more, and the boiler is paid for (200).
+- **Tessaly Weir**, the city at the head of the river that makes boilers and cartridges for both sides: the contracts on him are given out there. Somebody there told a clerk about the envoy.
+- The boiler (200 to Maud): he can pay for it now.
 - For food: a garden against the south wall of the boiler house, under glass, warmed by waste steam (Corrie was a head gardener); goats' milk; three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
 - Ram boots: they can be made without the Duchess's rams now.
 - The *Punctual*, at Cray Landing: the people who buy the boilers are the people who want him.
