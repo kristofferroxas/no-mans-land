@@ -4,7 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-2 December, year nine of the war, a Monday, **about nine in the evening**. **Low Halt, the far end of the tunnel**, now Toby's second workshop, with Maud. They are at **stage two of the coil rifle, the big coil in the butt**. **The Corporal**, the sentry machine from Number Nine, is there too, stood down and whole; he wants a new drum of words, a new gun drum, and two or three days on the bench (medium, DC 14) before he can walk a patrol. He is also the excuse for being down there with the crates. Home from Number Nine: nineteen shells (**the Duchess has twenty-four**), 140 cartridges, two field telephones and a mile of wire, eleven greatcoats, forty tins of peaches, and a heavy sledge.
+2 December, year nine of the war, a Monday, **about ten in the evening**. **Low Halt, the far end of the tunnel**, now Toby's second workshop, with Maud. **Stage two of the coil rifle, the big coil, is done** (20 against 15; extra: it winds in half an hour). The glass and the lock are left. They are drawing up what to do with the Corporal.
+
+**The Corporal's words are a man's voice on a wax drum**, that can be wound up and left anywhere. Toby has thought of the man whom Halvard heard calling in the shell holes, where there was nobody. **He has told no one yet, not even Maud**, who saw him go white.
+
+ **The Corporal**, the sentry machine from Number Nine, is there too, stood down and whole; he wants a new drum of words, a new gun drum, and two or three days on the bench (medium, DC 14) before he can walk a patrol. He is also the excuse for being down there with the crates. Home from Number Nine: nineteen shells (**the Duchess has twenty-four**), 140 cartridges, two field telephones and a mile of wire, eleven greatcoats, forty tins of peaches, and a heavy sledge.
 
 **Halvard Oke is on the staff**, back from Mr. Harker's cart: the burnt-tree three took one look at him and gave the wife's parcel back. His word: nobody at Low Halt is touched while he is under its roof, and he will not come for Toby while A.T. is living; he goes in first when A.T. is found. He cannot walk for a week; he breaks coal. His maul is under Toby's bed. **At the Pig Market the man on the doors gave him another blue note**, waiting since Saturday: "Low Halt. He sleeps by the ticket window. He has a large woman and a small wall. The client would think it a kindness if you were quick." **So they know where Toby is, and think that Halvard is still hunting him.** Toby: "Good. Then they're slow."
 
@@ -18,13 +22,13 @@ Lyle and Bram are living at Low Halt now.
 
 **Level 8** has taken hold, for Toby (Intelligence 20) and for Maud (a second Haymaker in a fight).
 
-**His mam, Nell Wrenn, is well** (`canon/subjects/sabeth-crole.md`). Her letters come back stamped *No such man on the strength of this regiment*, the first on 3 September: somebody had his name struck off in a hurry. He has written to her, and Sabeth Crole will carry it. She has her tripod; she will be about until the rifle is ready (one stage of four done).
+**His mam, Nell Wrenn, is well** (`canon/subjects/sabeth-crole.md`). Her letters come back stamped *No such man on the strength of this regiment*, the first on 3 September: somebody had his name struck off in a hurry. He has written to her, and Sabeth Crole will carry it. She has her tripod; she will be about until the rifle is ready (two stages of four done).
 
 **Sims** is in the lamp room, locked in, no chain; what happens to him next is not settled. Lyle asked again whether it was true about the envoy; Toby asked him about seeds, and Lyle took that for his answer, and will not ask again.
 
 Yesterday Toby and Maud mended Mrs. Cobb's wheel and sluice, and the mill grinds; a sack of flour is home, and one comes every week. **The shock-gun works again**, with the governor from the wire thing, and it has a second setting.
 
-At home: Jem and Sandy are paid up to the 29th. **The first of the coil rifle's four stages is done**; next the big coil in the butt, then the glass, then the lock. He is minded to make the lock so that it will not fire at himself, Maud or his mam (DC 17 instead of 15); Maud says that Sabeth ought to be told, and he has not said. Marn found new copper in Maud's eyebrow at breakfast; Toby said, "Can't say," and she has let it lie. Food is good to February.
+At home: Jem and Sandy are paid up to the 29th. The coil rifle: two stages of four done. He is minded to make the lock so that it will not fire at himself, Maud or his mam (DC 17 instead of 15); Maud says that Sabeth ought to be told, and he has not said. Marn found new copper in Maud's eyebrow at breakfast; Toby said, "Can't say," and she has let it lie. Food is good to February.
 
 **Noll** (the oldest, bad knee), **Pask** and Sims (locked in the lamp room) were bounty men, sworn off the bounty on the 29th, fed, and not chained.
 
@@ -60,7 +64,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 - The Duchess walks. **Now: a regular food supply.** (His two priorities, 20 November.)
 - Coal for the Duchess, about a ton for a day's walking: forty-three tons at home. She has twenty-four shells. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
-- The coil rifle for Sabeth Crole, one stage of four done (her tripod is made); it is the price of news of his mam.
+- The coil rifle for Sabeth Crole, two stages of four done (she has her tripod); it is the price of news of his mam.
 - Pim's side of the deal: the stamps, the lamp on the tower, her boots. Then spyglasses for the wall.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
 - **His mam, Nell Wrenn, of Carrow**: well, and still writing; her letters are sent back. Who struck him off, and why so fast?
