@@ -30,8 +30,12 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
 - Mend the left shoulder gun.
 - **The tripod**, drawn for Sabeth Crole, 15 November (rolled 27): a slow screw, a spirit level, a sheepskin cradle, a long back leg for shooting off a slope. Small. Ten gold, paid. **Made, 23 November (12 against 10); waiting for her.**
-- **The coil rifle**, drawn for her, 15 November: coils down the barrel and the big one in the butt, no powder, no flash, no smoke. It winds for an hour, below hearing, for one shot. Great: a week or more, with spring steel, copper and glass. It would suit one person in the world.
+- **The coil rifle**, drawn for her, 15 November: coils down the barrel and the big one in the butt, no powder, no flash, no smoke. It winds for an hour, below hearing, for one shot. Great: a week or more, with spring steel, copper and glass. It would suit one person in the world. **Four stages, DC 15 each, advantage with Maud**: 1, the barrel and its coils, **done 29 November** (17); 2, the big coil in the butt; 3, the glass; 4, the lock, and sighting it with her.
 - **The stopping slug**, for that rifle. Solved on paper, 17 November, with Varga (18 against 17): it feels the heartbeat and waits for the safe moment, then locks every muscle for about a minute. About one in four hundred would die of it.
 - Two old boilers from Keel's sledges: the good one, half the size of the Duchess's; and half of the scrap one (the other half is Mabel's shield).
 - **The cold store**, in the tunnel, 29 November (15 against 13). Medium. Works.
-- **In Pim's eleven crates** (found 29 November; hers, not his yet): ground lenses and prisms, coils of drawn copper, spring steel. Enough for the coil rifle, a new governor and ram boots.
+- **In Pim's eleven crates** (found 29 November; his to use by the deal, `canon/promises.md`): ground lenses and prisms, coils of drawn copper, spring steel. Enough for the coil rifle, a new governor and ram boots.
+- **The great lamp**, for the water tower: the dinner plate lens and the Duchess's spare burner; lights a man at half a mile and blinds him. Medium, two days, DC 14. Promised to Pim.
+- **Spyglasses** for the corners of the wall. Small, an evening the pair.
+- **The stamps**: grind, melt or polish them off, an evening a crate; eleven crates.
+- **Pim's boots**, with fur in. Small.

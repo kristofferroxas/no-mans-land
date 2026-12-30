@@ -155,3 +155,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 
 - **Halvard**: 1d20+3 = 8, holds (heat 3). *Not learned.*
 - Other surface news waits in the DM's sealed notes until it reaches him.
+
+### 29 November, night
+
+- **Halvard**: 1d20+3 = 6, then 1d20 = 1: no gain (heat 3). *Not learned.*

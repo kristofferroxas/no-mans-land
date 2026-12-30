@@ -11,7 +11,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - In the engine shed, now cleared by Marn and given over to the rebuilding: the Duchess's two hip rams, one sound and one not. (History: 9-11-09)
 - The swivel gun is on the wall with the shock-gun, which can be swung to face the railway or the road. A pistol and a bell are on a wire at the gate. (History: 9-11-07)
 - Nan's two-ton chain hoist and handcart are there. A wrecked wagon on the rise, half a mile off, looks straight down on the station. (History: 9-11-05)
-- **The cold store** takes up the brick tunnel from the pump to the third arch; Pim's eleven crates, marked EGGS, are at the far end: lenses, copper and spring steel from a wrecked Veshkan survey train. Only Toby knows. The pump has a new bronze seat. The dead end is plugged; the mole is out; the roof is nearly done. (History: 9-11-07)
+- **The cold store** takes up the brick tunnel from the pump to the third arch; Pim's eleven crates, marked EGGS, are at the far end: lenses, copper and spring steel from a wrecked Veshkan survey train. Only Toby and Maud know. The pump has a new bronze seat. The dead end is plugged; the mole is out; the roof is nearly done. (History: 9-11-07)
 - Toby sleeps in the ticket office: cot, stove, a shutter with a heart cut in it, a new bolt on the inside. (History: 9-11-03)
 - The water tower over the signal box steps has a new fourth leg, down to the rock, since 28 November. (History: 9-11-03)
 - **The shell line**: runs up to the road by the broken bridge. Old humming shells line the cutting; a sharp knock sets them off, and unscrewing the brass collar puts one to sleep. Twelve of them went off about halfway up on 4 November. (History: 9-11-04)
@@ -133,4 +133,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-11-29 (29 November, year nine)
 
 - Three bounty men got off their chain with a spoon and were found in the smokehouse, eating. Toby talked to them through the door. They swore off the bounty, and helped to cut ice for the cold store.
-- That evening he looked in one of Pim's crates.
+- That evening he looked in one of Pim's crates. Pim owned up, and they shook on a deal. He showed Maud the same night, and they began the coil rifle.

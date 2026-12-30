@@ -4,11 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-29 November, year nine of the war, a Friday, **about five in the evening**, dark, still, very cold. **Low Halt, the tunnel.** **The cold store is built** (15 against 13): river ice in sawdust, a door with a drain flap, hooks along the roof, from the pump to the third arch. The pork is hung, the bacon is in salt and smoke, and the food is good to February.
+29 November, year nine of the war, a Friday, **about eleven at night**, dark, still, very cold. **Low Halt, the far end of the tunnel, behind the cold store**, with the door shut: Toby and Maud, and the eleven crates. **The first of the coil rifle's four stages, the barrel and its coils, is done** (17 against 15). Next: the big coil in the butt, then the glass, then the lock. The cold store is built, the bacon is in salt and smoke, and the food is good to February.
 
-**The three bounty men** worked their chain loose with a spoon in the night, and got as far as the smokehouse. Toby offered them food and peace if they swore off the bounty, and they swore: **Noll** (the oldest, bad knee), **Pask**, and **Sims** (he swore first, and did not look at him). They have cut ice all day for their supper. They are not chained.
+**The three bounty men** worked their chain loose with a spoon in the night, and got as far as the smokehouse. Toby offered them food and peace if they swore off the bounty, and they swore: **Noll** (the oldest, bad knee), **Pask**, and **Sims** (he swore first, and did not look at him). They are not chained, and are fed with everybody else.
 
-**The eleven crates marked EGGS** are out of a wrecked survey train, last August: lenses and prisms in straw, drawn copper in coils, and spring steel in oiled paper, all with a Veshkan survey stamp. Toby has opened one, after finding and stopping Pim's trick on the lid. Pim owned up. The Veshkan army would shoot her for them, and she has nobody she dares to sell them to. **They are everything that the coil rifle wants, and a governor for the shock-gun, and ram boots besides.** She has asked what he will give her for them. **He has not answered.** Nobody else knows.
+**The eleven crates marked EGGS** are out of a wrecked Veshkan survey train: lenses and prisms, drawn copper, spring steel, every piece stamped. The army would shoot Pim for them. **He shook on a deal with her tonight** (`canon/promises.md`): he cleans off the stamps and takes what he needs; she gets a lamp, her shock-gun, fur boots and the rest. **Only Toby, Maud and Pim know. To everybody else, Marn included, they are eggs.** Marn wondered aloud at supper.
+
+At supper Sims asked Sandy what day the pay-boat was due, and King lay and watched him. Toby noticed the dog, and thought no more of it.
 
 At Low Halt: the old boar is **Bubba**, in his pen with three young sows. The water tower stands and is filling. **Forty-three tons** of coal. Pim and Tamsin sleep in the shed till the signal box has a door and a floor; the new fence has a hole in it. Keel and his four are still tied up at Tolley's, eating her bread.
 
@@ -26,13 +28,7 @@ Her papers (now in the chest plate): loaded above Coldwater, signed J. Keel; due
 
 At Low Halt, three trench hounds are on a chain by the wall, fed, collars off: **King** (big, black and grey, grave), **Paco** (young, sand coloured, soft) and **Ellie** (thin, grey, half an ear, clever). They sit, stay and eat on Toby's word only, and are not safe with goats. Maud does not like dogs.
 
-The *Punctual* sailed at noon on the 22nd with the two "let go" men waving from her deck. He was right not to run. When the Duchess walks he will go and see the lady with her.
-
 Sabeth Crole left on the 21st for Carrow, a mill town on the Aldmark side, to find out about **Nell Wrenn**, his mam. She will be back by 5 December, or has found something. Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is in Toby's pocket.
-
-At Low Halt: everybody, with Pim, Walt, Sandy, Nan, Teague, Dr. Varga, and Sabeth Crole. The barge is chained at Tolley's, with Strake's eleven gold on the bow, which Toby has not said he wants.
-
-Toby has told everybody his two priorities: first, the Duchess walking, at the base; second, a regular food supply.
 
 ## In hand
 
@@ -46,14 +42,14 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 - The Duchess walks. **Now: a regular food supply.** (His two priorities, 20 November.)
 - Coal for the Duchess, about a ton for a day's walking: forty-three tons at home. She has five shells. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
-- The wall has no shock-gun until he makes another governor.
-- The coil rifle for Sabeth Crole (her tripod is made); the rifle is the price of news of his mam.
+- The coil rifle for Sabeth Crole, one stage of four done (her tripod is made); it is the price of news of his mam.
+- Pim's side of the deal: the stamps, the lamp on the tower, the governor, her boots. Then spyglasses for the wall.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
 - **His mam, Nell Wrenn, of Carrow**: she stopped writing. Sabeth Crole has gone to look.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - **Tessaly Weir**, the city at the head of the river that makes boilers and cartridges for both sides: the contracts on him are given out there. Somebody there told a clerk about the envoy.
 - Food is good to February: pork, fish, turnips. Then a garden against the south wall of the boiler house, under glass, warmed by waste steam (Corrie was a head gardener); goats' milk; three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
-- Ram boots: they can be made without the Duchess's rams now.
+- Ram boots: the steel for them is in the crates.
 - The *Punctual*, back at Cray Landing in the first week of December: the people who buy the boilers are the people who want him.
 - Sabeth Crole: she is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
 - Maud, and the roundabout.

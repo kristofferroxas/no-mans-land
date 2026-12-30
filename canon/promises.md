@@ -14,6 +14,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 - *13 November, past one in the morning; to Maud.* The roundabout: "We'll build it." No date.
 
+- *29 November; to Pim, shaken on.* He cleans the stamps off everything in the eleven crates. She gets a great lamp on the water tower, the shock-gun mended for the wall, a pair of proper boots with fur in, and whatever is left over, to sell for herself. He takes what he needs for the coil rifle, the governor and the ram boots. **Nobody but Maud is to hear of it**, not even Marn or Walt; if it gets out, he stands in front of Pim, in the suit.
 - *29 November; to Noll, Pask and Sims.* Not to be hurt, and to be fed, so long as they come in peace and are sworn off the bounty.
 - *27 November; to Lyle and Bram.* They may come and stay at Low Halt later, if they bring news and find a source of food. (They, for their part, are to forget the contract.)
 - *21 November; with Sabeth Crole.* She finds out whether his mam is safe, alone, writing nothing down, and tells only him; if she is well she is left be; if somebody is watching the door Sabeth will know it. In return, the coil rifle, when it is built: that is all of its price, and settles the favour.
