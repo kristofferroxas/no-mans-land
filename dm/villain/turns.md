@@ -1368,3 +1368,85 @@ A week after turn 22. **Tier 3 is lost**, with the pay-boat, the ledger and Pym.
 - **18 December**, Low Halt: Dobbs, with a letter for Mr. Wrenn.
 - **21 and 22 December**, the river road: four people in white plate, walking in step, with a closed white sledge. No fires at night.
 - **23 December**, noon, Cray Landing: as the letter says.
+
+## Turn 24: 7 December, evening, to 14 December
+
+Two days after turn 23. **Quillon still knows nothing** and hears it on the 12th from the bargeman, as written.
+
+**Rolls**
+
+- The man on the doors believes Linnet's note (8 or more): 1d20 = **1**, no.
+- He has another way to the Weir than the boat (11 or more): 1d20 = **4**, no. (Days, **6**, not needed.)
+- He hires men of his own (11 or more): 1d20 = **6**, no. (How many, **5**, not needed.)
+- Threll has heard about the *Punctual* (11 or more): 1d20 = **6**, no.
+- Threll is sober on the 9th (10 or more): 1d20 = **14**, yes.
+- His men are on the edge of turning on him (11 or more): 1d20 = **8**, no. They grumble, and stay.
+- The wood party hears the quieted walker at half a mile (12 or more): 1d20+2 = 13+2 = **15**, yes.
+
+### 1. The note
+
+- The man on the doors reads it on the 7th by a bad lamp. Fitch has just told him that he shook hands with the girl, that Madam met him on the road in good spirits, and that he was paid to the penny. Nobody who has lost a boat pays six gold. He decides that the girl has quarrelled with her mistress and is making trouble, or that Wrenn's people passed it off on Fitch. He puts it in his hatband.
+- **It does not go to the Weir, now or later.** The boat was his only road there. On the 10th the tinker tells him that all is in hand, which suits him.
+- He is not quite easy. **On the 14th** he goes down with Fitch himself to have a look at Madam, with the note still in his hat. If she is not there, or does not meet his eye, he believes it at once.
+- **Before 14 December the office can do nothing.** Brandreth leaves the Weir on the 13th, as in turn 23, with what the landing families saw. Nobody has warned Threll, and nobody could.
+
+### 2. The blockhouse at Garrick's Cut
+
+*The ground.* A railway cutting, three hundred yards long, forty feet deep and thirty wide at the bottom, running north into a hill. At the north end is a tunnel mouth, and the blockhouse is built across it like a cork: grey concrete, two floors, flat roof, narrow slits. The three strokes are cast over the door. The roof is fifteen feet below the lip of the hill. Snow lies a foot deep on top and drifts to the waist in the cutting. Dead birches stand along the west lip.
+
+*Inside.* Below: a guardroom with a stove and bunks, a store with coal and tins, and the door through to the tunnel. Above, by an iron stair: the gun room, facing down the cutting, and Threll's room behind it. Walls three feet thick. The *Obedience*'s gun chips them. It does not break them.
+
+*Ways in.*
+
+1. **The front.** Down the cutting to a steel door (AC 19, HP 60, or DC 17 with thieves' tools, two minutes). Wire with tins on it at a hundred yards (Perception 12, or Dex DC 13 not to rattle). Then **six mines** between the rails, sixty to thirty yards out, laid by a lazy man in two rows: Perception 14 to see the square dips in the snow, DC 13 to lift one, 4d6 and DC 13 Dex for half. The gun covers it all.
+2. **The roof.** Drop or climb fifteen feet from the lip (DC 12). A stovepipe, warm, and a hatch bolted underneath: DC 16 Str, or a hand that works bolts from the other side of a plate. It opens on the head of the stair. Anyone below hears boots on the roof on Perception 13.
+3. **The tunnel.** The north portal is in a gully four hundred yards over the hill, half fallen in. It is a crawl past a dead train, black, dripping, with bad air in the middle: DC 12 Con or one level of exhaustion, none with a mask. At the end is an iron door, barred on the inside, which nobody has opened since October and nobody watches.
+4. **The coal chute.** West side, at the foot of the wall, two feet square, a flap with a padlock (DC 13). It goes down into the store. The suit has to come off, or go in the bag. The gun cannot see the last ten yards of wall on that side.
+5. **The walker on the lip.** One round of stamping brings down snow and earth on the roof and blocks the slits: the gun is blind until it is dug out, and nobody inside sleeps through it. Within twenty feet of the lip the ground may go: DC 13 to see it, or she slides.
+
+*The people* (eleven, and Threll)
+
+| Who | Stats |
+|---|---|
+| **Sergeant Orla Brack**, she/her, 50, runs the place | AC 16, HP 52, two attacks, +6, 1d8+3 |
+| Three old soldiers | AC 15, HP 32, +5, 1d10+3 rifle |
+| Seven others, one of them **Ludd**, he/him, 22, the cook | AC 13, HP 16, +4, 1d8+2 carbine |
+| **Threll** | AC 13, HP 44, two shots, +6, 1d10+3 pistol |
+| The machine gun in the upper slit, two to serve it | Down the cutting only, 20 ft wide, 300 ft long: DC 14 Dex, 4d6, half on a save. After three bursts it takes a round to change the belt |
+
+- *At midday*: two on the gun, one on the west lip among the birches with a whistle, two out for wood along the track to the south, the rest in the guardroom. Brack goes round every hour. Threll is upstairs, writing.
+- *After dark*: one on the gun, dozing, one inside the front door, nobody on the lip because it is too cold, the rest asleep below by nine. Threll does not sleep before three.
+- **The wood party** hears the walker at half a mile on the 9th if she comes up the track by day. They run back, and the place is shut and manned in ten minutes. If she is left a mile off, or comes after dark, or they are caught first, nobody knows.
+- *Mood*: owed since the first of November, bored, on tinned mutton. Brack stays because she took his money and thinks poorly of people who do not finish. The three old soldiers stay because she does. They check nerve (DC 10) when Brack is down, or four are. **The seven run or sit down as soon as the inside is lost.** None of them will die for Threll.
+- *Who would sell him*: Ludd, for his back pay (9 gp) and a ride out. He goes to the spring in the birches alone at four every afternoon with two buckets. He can leave the chute unlocked, and knows about the stove.
+- *What they know*: that he is "Mr. Ambrose", an officer in trouble. Nothing about the envoy.
+
+*The dispatch case.* In the small stove in Threll's own room, which is never lit, and he is always cold: that is the tell (Perception 11, or anybody's common sense). In it: the report of an enemy officer crossing, on blue squared paper, dated the day before the sighting that it describes; Toby's file, "adequate, loud, no family of consequence"; the slip of 3 September taking his name off the strength; the order standing down the patrol at the gate; and 210 gp in notes and coin.
+
+- There is a can of lamp oil beside it and matches on the sill. **To burn it takes Threll one full turn at the stove**, and the next turn it is past saving. He will not do it while he thinks that he can still sell it.
+
+### 3. Threll
+
+- *State of mind*: sober on the 9th, neat, shaved, thin, unwell. He is writing it all down as a letter to nobody, and it gets kinder to him at each draft. He expects white armour to come for him. He has not thought once about Wrenn coming.
+- *When he hears trouble*: pistol, then the case on the table, then the back of the room. He sends the men to the front.
+- *When he sees Halvard*: he does not know the face. He knows the maul, from the file. He sits down. He says, "You were supposed to be ten minutes." It is the truest thing that he says all night, and he hears it himself.
+- *When he sees Toby*: "You were supposed to be *loud*."
+- *What he offers*, in this order: money; the case; his name at the foot of a full statement; the name of the person who bought him, and her city, **which he does know and will say**, for his life. He would stand up before a marshal and say it again if he thought that he would live through it.
+- *What he lies about*: that Marshal Sele knew, and gave the order (**false**: he told her that the envoy had died before anything was signed). That he believed the report (**false**). That he tried to call it off at midnight (**false**). That he has another copy lodged with a lawyer (**false**). Against his Deception, 1d20+6. The dates in the case give the lie to the second one by themselves.
+- *What he tells truly*: the debts; that the shells were meant to fall on everybody there; that Toby was picked to make a noise; that he does not know what became of the truce, and has wondered every day.
+- *If he is cornered with nothing to sell*, he shoots at whoever is nearest, not at himself, and then gives up.
+
+### 4. After
+
+- Two shots or a burst carry about three miles. Nobody within that distance cares.
+- If any of the eleven is let go, they scatter. Roll 1d20 at the next turn: on 11 or more one of them sells the story at the Pig Market by the 14th.
+- **If Threll is dead or taken before the 17th**, the bill goes up all the same, because Quillon does not know.
+
+**Next turn**: 14 December, or as soon as the blockhouse is settled.
+
+**Surface, usable now**
+
+- **8 December, on**: Linnet has stopped trying the lock, and is easy and civil. A corner is torn off the lining paper of the shortbread tin, and Madam's pencil is shorter than it was. (Anyone who looks: Investigation 12.)
+- **9 December**, Garrick's Cut: by day, one thread of smoke above the hill, seen for two miles; two men's tracks and a wood sledge on the track to the south. At four, a lad with two buckets.
+- **10 December**, the Pig Market: the tinker is heard, stood a drink, and believed.
+- **14 December**, about noon, Cray Landing: Fitch does not come alone. The man on the doors is with him, in his good hat.
