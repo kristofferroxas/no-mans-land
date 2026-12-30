@@ -42,3 +42,5 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Pim's boots**, with fur in. Small.
 - **The cuffs**, for Halvard, 1 December, with Maud (26 against 13): half-inch plate, a bar between, sheepskin inside, opened by a stud that answers only to Toby's gauntlet or Maud's. DC 25 to break. Extra: they pull back, and ring all over the station.
 - **The maul's lock and tube**, 1 December, with Maud (26 against 14). Extra: it no longer sounds hollow. The cuffs are off, and in the shed.
+- **The Corporal**: a new drum of words, a new gun drum, his works cleaned. Medium, two or three days, DC 14. AC 17, HP 75, one gun +6, 2d8+3, two shots, speed 20.
+- **Two field telephones and a mile of wire**, from Number Nine. Unused.

@@ -150,4 +150,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-02 (2 December, year nine)
 
 - Halvard woke under the same roof as Toby, for the first time, with his hands free.
-- Halvard told them that he had found them by their smoke, and how to burn it white. Toby took him on. The same morning he sent him out on Mr. Harker's cart, to sit.
+- Halvard told them that he had found them by their smoke, and how to burn it white. Toby took him on. The same morning he sent him out on Mr. Harker's cart, to sit. Halvard brought back another blue note. Toby brought home the Corporal, shells and peaches (`canon/subjects/number-nine.md`), and set up a second bench at the far end of the tunnel.
