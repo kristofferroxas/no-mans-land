@@ -34,3 +34,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The stopping slug**, for that rifle. Solved on paper, 17 November, with Varga (18 against 17): it feels the heartbeat and waits for the safe moment, then locks every muscle for about a minute. About one in four hundred would die of it.
 - Two old boilers from Keel's sledges: the good one, half the size of the Duchess's; and half of the scrap one (the other half is Mabel's shield).
 - **The cold store**, in the tunnel, 29 November (15 against 13). Medium. Works.
+- **In Pim's eleven crates** (found 29 November; hers, not his yet): ground lenses and prisms, coils of drawn copper, spring steel. Enough for the coil rifle, a new governor and ram boots.

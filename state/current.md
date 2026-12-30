@@ -8,7 +8,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **The three bounty men** worked their chain loose with a spoon in the night, and got as far as the smokehouse. Toby offered them food and peace if they swore off the bounty, and they swore: **Noll** (the oldest, bad knee), **Pask**, and **Sims** (he swore first, and did not look at him). They have cut ice all day for their supper. They are not chained.
 
-Moving Pim's crates to the far end, Toby found one, stencilled EGGS, that is far too heavy, and does not sound like eggs. **Pim has sat down on it. He has not asked her.**
+**The eleven crates marked EGGS** are out of a wrecked survey train, last August: lenses and prisms in straw, drawn copper in coils, and spring steel in oiled paper, all with a Veshkan survey stamp. Toby has opened one, after finding and stopping Pim's trick on the lid. Pim owned up. The Veshkan army would shoot her for them, and she has nobody she dares to sell them to. **They are everything that the coil rifle wants, and a governor for the shock-gun, and ram boots besides.** She has asked what he will give her for them. **He has not answered.** Nobody else knows.
 
 At Low Halt: the old boar is **Bubba**, in his pen with three young sows. The water tower stands and is filling. **Forty-three tons** of coal. Pim and Tamsin sleep in the shed till the signal box has a door and a floor; the new fence has a hole in it. Keel and his four are still tied up at Tolley's, eating her bread.
 
