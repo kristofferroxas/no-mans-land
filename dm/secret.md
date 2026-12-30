@@ -101,7 +101,7 @@ It is a maker's mark, not a secret one: a firm that sells openly to both armies.
 - **Sandy** (5 December, a natural 1): he took the end of his wages far too well, and Toby did not see it (6). He wants his four silver a day, and he knows where the box is and how the lamp room locks. He took a soap print of the strongbox lock the same morning, and Toby found it at noon (21).
 - **Turn 23, due in play** (surface events; run turn 24 on 18 December, or sooner if Madam goes free or he acts on what she trades):
   - 6 December, evening: two quiet men with carbines cross at Tolley's, going north, paying double. Word by the 7th.
-  - 7 December, noon, the *Punctual*: a runner from the man on the doors, with a bag ("Usual for Madam"): a week of names, a bill for 6 gp, and that Sims has not come back. AC 10, HP 5.
+  - 7 December, noon, the *Punctual*: a runner (**Fitch**; Linnet has told Toby about him) from the man on the doors, with a bag ("Usual for Madam"): a week of names, a bill for 6 gp, and that Sims has not come back. AC 10, HP 5.
   - 8 December, Cray Landing: a bargeman buys fish, looks at the boat for a long time, goes back down. Perception 11.
   - 17 December, the Pig Market: a new bill, blue squared paper: "Ambrose Threll, late a colonel. Five hundred gold, living. His papers with him, unopened."
   - 18 December, Low Halt: Dobbs brings an unsigned letter. Text in `dm/villain/turns.md`, turn 23, "The letter".
