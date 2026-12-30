@@ -75,6 +75,6 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Fitch**: he/him; little, bad chest; carries the weekly bag from the man on the doors at the Pig Market to Madam → `canon/subjects/cray-landing.md`
 - **Dell**: he/him; river thief of Coldwater, went over the wall on 13 November; led the ambush at the level crossing → `canon/subjects/low-halt.md`
 - **Ned**: he/him; about eighteen; Dell's brother → `canon/subjects/low-halt.md`
-- **Wilf and Pask**: he/him, both; two of the garrison at Garrick's Cut, unpaid → `canon/subjects/garricks-cut.md`
+- **Wilf and Tull**: he/him, both; two of the garrison at Garrick's Cut, unpaid → `canon/subjects/garricks-cut.md`
 - **Ingrith Quillon**: she/her; the Sovereign of Tessaly Weir; "the client" → `canon/heat.md`
 - **Sergeant Orla Brack**: she/her; about fifty; holds the blockhouse at Garrick's Cut for Toby → `canon/subjects/garricks-cut.md`
