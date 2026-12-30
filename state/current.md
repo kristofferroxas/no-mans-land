@@ -4,12 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-30 November, year nine of the war, a Saturday, **about half past eight in the morning**, fog and white frost. **Low Halt, the engine shed, by Pim's wages table.** Jem and Sandy are paid up to the 29th. **The first of the coil rifle's four stages, the barrel and its coils, is done** (17 against 15). Next: the big coil in the butt, then the glass, then the lock. He is minded to make the lock so that it will not fire at himself, Maud or his mam (DC 17 instead of 15); Maud says that Sabeth ought to be told, and he has not said. The food is good to February.
+30 November, year nine of the war, a Saturday, **about noon**, fog. **Cobb's Mill, by the race** (`canon/subjects/cobbs-mill.md`), with Maud, Osk and Mabel. The wire thing in the race is dead. Mrs. Cobb has paid the 15 gold, and there is a sack of flour a week from now on, **as soon as the mill can grind**: the sluice is jammed shut with its hand wheel off, and the big wheel is half off its bearing (a small job with Maud, not yet begun). Toby has the thing's brass governor in his hand, which would do for the shock-gun. The suit is in **Infiltrator**.
 
-**Marn found new drawn copper in Maud's eyebrow at breakfast**, and asked where it was from. Toby said, "Can't say." She knows now that there is something, and has let it lie.
+At home: Jem and Sandy are paid up to the 29th. **The first of the coil rifle's four stages is done**; next the big coil in the butt, then the glass, then the lock. He is minded to make the lock so that it will not fire at himself, Maud or his mam (DC 17 instead of 15); Maud says that Sabeth ought to be told, and he has not said. Marn found new copper in Maud's eyebrow at breakfast; Toby said, "Can't say," and she has let it lie. Food is good to February.
 
-**He asked Pim for other jobs, and she has given him three** (he has not chosen):
-- **Cobb's Mill**, six miles east, on a stream. Widow Cobb's wheel has been stopped for ten days by something made of wire in the race; it has had her mule. She pays 15 gold, and a sack of flour a week for as long as she grinds.
+**Pim's other two jobs**:
 - **Number Nine dump**, eight miles west, near the old line: army shells of the Duchess's size, left behind in the spring. No pay; what they carry. A machine still stands sentry, and nobody has told it that the army left.
 - **Mr. Harker's cart**, Monday, to the Pig Market and back, past what is left of Sprague's camp: 8 gold.
 
@@ -39,7 +38,7 @@ Sabeth Crole left on the 21st for Carrow, a mill town on the Aldmark side, to fi
 
 ## In hand
 
-**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 4 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 40/52.** AC 17 in the suit, Infiltrator (launcher). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 60/60. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -71,4 +70,4 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 ## Read first
 
-`canon/subjects/harrow-pit.md`, `canon/subjects/coldwater.md`, `canon/subjects/pig-market.md` (Maud), `canon/subjects/low-halt.md`, `canon/subjects/tolleys-reach.md`, `canon/subjects/brocks-barn.md` (Mabel), `canon/subjects/sabeth-crole.md`, `canon/promises.md`, `canon/heat.md`, `state/workshop.md`, `dm/agents/pim-adair.md`, `dm/agents/maud.md`, and "Due in play" at the end of `dm/secret.md`.
+`canon/subjects/harrow-pit.md`, `canon/subjects/coldwater.md`, `canon/subjects/pig-market.md` (Maud), `canon/subjects/low-halt.md`, `canon/subjects/tolleys-reach.md`, `canon/subjects/cobbs-mill.md`, `canon/subjects/brocks-barn.md` (Mabel), `canon/subjects/sabeth-crole.md`, `canon/promises.md`, `canon/heat.md`, `state/workshop.md`, `dm/agents/pim-adair.md`, `dm/agents/maud.md`, and "Due in play" at the end of `dm/secret.md`.
