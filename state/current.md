@@ -4,7 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-7 December, year nine of the war, a Saturday, **about half past nine in the morning**, bright, a wind getting up. **The field behind the signal box, Low Halt.** Last night Dell, a river thief, and seven more took Maud, Osk and Mabel at the level crossing, for the strongbox, and beat Maud nearly to death; Toby, Halvard and the Duchess got them back, and the lathe. One was killed and one ran. **Six were taken**: Dell (the leader), his brother **Ned** (about eighteen; he held his ground, and gave up only when Toby fired his darts at the sky), and four others. **Toby has brought all six out to the field. He means to let Ned and his brother go, and to execute the other four. Nobody has been shot yet**; Maud has just said that Ned's brother is Dell. Pim says that there are forty-six mouths, and soup until February for thirty.
+7 December, year nine of the war, a Saturday, **about noon**, bright, a wind getting up. **On the road down to Cray Landing**, with Madam, Linnet and Mabel's cart; late, for Fitch.
+
+**This morning, in the field behind the signal box**: last night Dell, a river thief, and seven more had taken Maud, Osk and Mabel at the level crossing for the strongbox, and beat Maud nearly to death; one was killed there and one ran. Of the six who were taken, Toby killed one, a big man in a red scarf, with the gauntlet, and badly hurt another. **He asked Maud what was fair for Dell: his right hand, and to be put on the river, and she did not want to see him again.** Toby let the other three go, carrying the hurt man, and **kept Dell and his brother Ned (about eighteen), together, to work**; they buried their friend. The hand has not been taken, and Maud has not said that she is content. Pim says that there are forty-odd mouths, and soup until February for thirty. Maud's hand is mended.
 
 **Today, noon, the *Punctual***, two hours off: Fitch comes with the bag. Madam and Linnet are dressed and ready to go. An awning has to be found.
 
@@ -78,7 +80,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 3/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
