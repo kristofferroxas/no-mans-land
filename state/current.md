@@ -4,17 +4,19 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-5 December, year nine of the war, a Thursday, **about four in the afternoon**. **Low Halt, the tunnel workshop.** Everybody has slept. Last night Toby and Halvard read the ledger; then Toby showed him the Corporal's wax drum, and Halvard understood what had called him away. He wept, and thanked him. He means to go in first on Threll, and asked where a frightened man with papers would go; nobody here knows.
+6 December, year nine of the war, a Friday, **about seven in the evening**, dark, fog, very cold. **The level crossing, three miles south of Low Halt, on the Coldwater road.** Bringing the lathe home, Maud, Osk and Mabel were stopped by eight people under **Dell**, the river thief who went over the wall at Coldwater; the two carbines who ran from Cray Landing had told him of Madam's strongbox, and he wanted it for ransom. A white flare fetched Toby, with Halvard and the Duchess. **The fight is won.** Maud was beaten badly (26/68 after Toby's Cure Wounds) and knocked Dell out herself; she has her gauntlets back. Osk is whole. **Mabel is in the ditch, chained by the legs, not much hurt; the lathe is on the sledge, unhurt.** The Duchess took 18 from a dropped rail. **Not settled**: what is to be done with Dell (out cold), one more knocked out by Halvard, three whom Maud hurt, and one with a knife, still up on the cutting, who has not run and has not given up.
+
+On the night of the 4th Toby and Halvard read the ledger; then Toby showed him the Corporal's wax drum, and Halvard understood what had called him away. He wept, and thanked him. He means to go in first on Threll, and asked where a frightened man with papers would go; nobody here knows.
 
 **No more wages** (`canon/promises.md`): everybody works for soup, the same, and a fifth of any job that pays is set aside for those who went on it, for things useful to the camp, as Toby approves. Jem and Sandy are paid off. Out of the box Toby has approved: Maud's lathe to be fetched from Coldwater, plate for the *Obedience*'s firebox, gloves for Marn, boots and a steam whistle for Hob, physic for Dr. Varga. Then he bought **a proper wall** (twelve feet, rails in it, a gate for the Duchess, a tower at the east corner; two weeks, ready about the 19th), a door, floor and stove for **the signal box** (Addy is at it), and **the repair of the *Punctual***, which is to haul freight. He asked Hallam Voss to be her master, badly, and Voss was offended; he does want it, and might come round if he saw her, or somebody else asked, or there was a paper with his name on it.
 
 **Sandy** took a soap print of the strongbox lock, and had thought of taking what his wages would have come to. Nothing is missing. Toby frightened him into a faint, and **keeps him: Jem is to watch him, and answers for it** (Toby means Jem no harm, and has not told him so). The strongbox is bolted to the floor, rings a bell in the signal box if the padlock is turned, and opens only to Toby's gauntlet or Maud's.
 
-**Linnet** had thought that Madam was dead. Toby mended her face and took her to see her, with no string. She will not promise to stay, and sleeps in a locked room. Madam is as good as blind without her spectacles, which are in the drawer with the shortbread on the *Punctual*; she has not said so.
+**Linnet** had thought that Madam was dead. Toby mended her face and took her to see her, with no string. She will not promise to stay, and sleeps in a locked room; on the night of the 5th she tried the lock, broke her wire in it, and nobody can open the door until it is mended. Madam is as good as blind without her spectacles, which are in the drawer with the shortbread on the *Punctual*; she has not said so.
 
 **Saturday the 7th, noon, the *Punctual***: **Fitch**, a small man with a bad chest, comes from the man on the doors at the Pig Market with a bag for Madam: a week of who has been seen, where, and by whom. He says, "Usual for Madam"; she gives him a biscuit and six gold. He is harmless, and will bolt from strangers with rifles. **He will not come aboard unless the striped awning is out**, and it was used to stop the hole. Plan: Toby takes Madam and Linnet there to meet him.
 
-**Maud goes to Coldwater for the lathe** with Mabel and Osk, at first light on the 6th; Perce takes Osk's place at the boat. **Toby is at work on the Corporal** (faces, a soft gun).
+**The Corporal walks the pegs of the new wall every night**: he knows every face at Low Halt, and has a sandbag gun (Con DC 14 or out for a minute), and never needs winding. Perce is at the boat with Teague.
 
 **What the ledger says** (it writes only "the client", never a name):
 - 1 Sept: C. Avery's ward serviced; the draft seen, and the client told the same night.
@@ -28,7 +30,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **In hand**: five smokes (20 feet across, a minute), one flash-bang (10 feet, Con DC 16 or blind and deaf until the end of their next turn), and **two sleep smokes** (`state/workshop.md`). **The real truce is in a soldered iron box behind a loose brick at the far end of the tunnel**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
 
-**The Corporal**, the sentry machine from Number Nine, is there, stood down and whole. **Toby has chosen a list of faces and a soft setting on the gun** (`state/workshop.md`): two days on the bench, DC 12, advantage with Maud; not begun. Home from Number Nine as well: nineteen shells (**the Duchess has twenty-four**), two field telephones and a mile of wire, eleven greatcoats, thirty-odd tins of peaches, and a heavy sledge. **Stage two of the coil rifle is done** (extra: it winds in half an hour); the glass and the lock are left.
+**Home from Number Nine**: nineteen shells (**the Duchess has twenty-four**), two field telephones and a mile of wire, eleven greatcoats, thirty-odd tins of peaches, and a heavy sledge. **Stage two of the coil rifle is done** (extra: it winds in half an hour); the glass and the lock are left.
 
 **Halvard Oke is on the staff**, back from Mr. Harker's cart: the burnt-tree three took one look at him and gave the wife's parcel back. His word: nobody at Low Halt is touched while he is under its roof, and he will not come for Toby while A.T. is living; he goes in first when A.T. is found. He breaks coal.  **At the Pig Market the man on the doors gave him another blue note**, waiting since Saturday: "Low Halt. He sleeps by the ticket window. He has a large woman and a small wall. The client would think it a kindness if you were quick." **So they know where Toby is, and think that Halvard is still hunting him.** Toby: "Good. Then they're slow."
 
@@ -74,9 +76,9 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 3/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Four signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 53/59.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 3/4, 2nd 2/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
-**Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
+**Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 26/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
 In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
 

@@ -159,3 +159,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-05 (5 December, year nine)
 
 - After midnight Toby and Halvard read Madam's ledger in the ticket office, and learned who A.T. is, and what had called Halvard away. In the morning he ended the wages, from the top of a crate, and promised a fifth of the jobs instead. The wall was laid out the same day. At noon he found soap in the lock of the strongbox, and had Sandy in. He kept Sandy, with Jem to watch him, and made the strongbox safe. He took Linnet to see Madam; she told him about Fitch, who brings a bag to the *Punctual* every Saturday.
+
+### 9-12-06 (6 December, year nine)
+
+- Toby finished the Corporal, who walks the wall at night. Linnet broke her wire in the lock of her own door.
+- Maud, Osk and Mabel were ambushed at the level crossing on the way home with the lathe, for the strongbox. Toby, Halvard and the Duchess fetched them out.
