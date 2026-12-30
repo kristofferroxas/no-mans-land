@@ -4,12 +4,12 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-9 December, year nine of the war, a Monday, **about six in the evening**, black dark, still, bitterly cold. **Inside the blockhouse at Garrick's Cut, at the head of the iron stair**, after Colonel Threll. **Mid-fight: Toby's turn.** Nothing louder than a cough yet, and nobody below knows that it is an attack.
+9 December, year nine of the war, a Monday, **about a quarter past six in the evening**, black dark, bitterly cold. **The colonel's room, upstairs in the blockhouse at Garrick's Cut** (`canon/subjects/garricks-cut.md`). **The place is taken, and nobody is dead.**
 
-- **Taken on the track, without a shot**: Wilf and Pask with the wood sledge, then **the sergeant** who runs the place (she/her, fifty, iron-grey hair) and a big old soldier who came to look for them. All four are tied round a birch, blanketed and gagged, a mile south, with **Osk** and the *Obedience*. Toby has the sergeant's ring of five keys.
-- **In by the roof hatch**: Toby, Maud and Halvard. Upstairs: the gun room on the left (Maud has choked its one gunner asleep; the machine gun looks down the cutting), and on the right a shut door, whose light has just gone out: somebody in there has heard them.
-- **Below, the guardroom**: six men and one sleep smoke. Four are asleep, for a minute from now; two are awake and coughing, one feeling for the bar of the front door, one at the foot of the stair. They save again next turn (Con DC 16) if they are still in it.
-- **Toby's plan**: quiet as long as it lasts, sleep and tie any group; if they are caught, the flash-bang, and hit hard. Halvard is on the second step, in front, with the flash-bang and one smoke; Maud is in the gun room door. All three wear nose plugs (ten minutes).
+- **Colonel Threll** is tied to his own chair with a bloody nose. He shot Halvard twice through the door (**83/112**); Halvard raised the maul, and Toby's hand on his arm stopped him. The pistol is under the bed.
+- **What he has said**: he owed four thousand at cards, somebody was "very kind about it", and then asked for an engineer: "somebody noisy, with no family of any consequence". He picked Toby off a list, from his name on a pump. He first said that Marshal Sele had ordered it, which was a lie; he has owned that she did not know, and that he told her that Avery had died on the road. Halvard has seen her cry at the signing.
+- **What he offers**: the name of the person behind it, and the city, to be said again in front of anybody, **if Toby and Halvard both give their word that he will live**. Neither has answered. He says there are two hundred gold in the leather case, which is on the table, not locked and not yet opened. The room is freezing, with an unlit stove, a can of lamp oil and matches.
+- **Maud** has tied up all seven of the others with their bootlaces; their rifles are down the privy. **Osk** is a mile south with the *Obedience* and four more, tied round a birch: Wilf, Pask, the sergeant (she/her, fifty, iron-grey hair) and a big old soldier. Toby has the sergeant's five keys.
 
 **Toby and Maud are friends again.** She will work beside Dell but not eat with him, and wants to be told when Toby is seeing red. If he asks her a thing, he has to want the answer.
 
