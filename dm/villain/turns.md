@@ -1207,3 +1207,26 @@ Three days after turn 20. Nothing reaches Quillon or Pym about the sledges: nobo
 - **26 November, four in the afternoon, Tolley's yard**: three people in white coats, with long cases, ask for a room. One of the guards shouts. They apologize and go away up the hill side. Tolley's lad can be at the coal with it by a quarter to five.
 - **26 November, half past four to half past five, the hill above the coal**: Perception 18, a wink of light off glass, six hundred yards back.
 - **27 November**: the midday message of turn 20 falls away. In its place, fresh tracks of three people from the ferry house up over the hill, and smoke from an empty farm.
+
+## Turn 22 (part): Lyle, 27 November, half past five in the evening
+
+Not a full turn. No rolls. The three hunters are finished: Hester Quade is dead, and Lyle and his elder brother **Bram** (he/him, human, 36, name and age new here) are taken. Nobody got away, so **neither Pym nor Quillon knows**.
+
+**What Lyle knows**, and tells truthfully if asked
+
+- *From earlier turns*: they were retained at the Weir in the middle of the month and told to wait, because somebody named Crole was to lead them. She never answered, and on the 22nd they were sent without her. They reached Cray Landing on the 25th, found the pay-boat gone, and had a note from the ferryman. Contract no. 5: alive, the suit whole, papers unopened, pay on the day. They had nothing against him.
+- *New here, small*: a clerk retained them, in a counting-house inside the wall, at a tall desk. He paid Quade 36 gp down for the three, of which 34 are left. Another 300 was due on delivery. Quade carried the contract and dealt with the clerk alone. He and Bram stood by the door.
+- *New here*: Quade asked the clerk what the man had done, as she always did. He looked at a paper and read it out: "He is an army boxer. He beat to death an envoy who was carrying a peace." Quade made it "a man of peace" afterwards. It is true as far as it goes, and it leaves out that he was sent. That is Quillon's way.
+- *Delivery*: to the pay-boat at Cray Landing. As she had gone, they were to hold him in the ferryman's loft on the far bank until the first week of December.
+
+**What he does not know**: the client's name (the clerk said "the client"), why anybody wants the suit or the papers, that Toby was under orders, the truce, Threll, Keel, the masts, or who comes next.
+
+**Held back until asked**
+
+- *Who could afford it, in that city?* He has thought about it, and has a guess: the clerk stood up when he said "the client", and people there only do that for one person, the Sovereign. It is a guess, and he says so.
+- *Is there anybody better than you?* The counters go by notches, and theirs had two. He saw a tray with threes in it. Inside the wall there are guards in white plate, and he would not care to meet them.
+
+**What follows**
+
+- Tier 2 has failed. Pym learns it when they do not come down on the 1st or meet the boat in the first week of December, and Quillon about three days after that. Tier 3 does not start before she knows.
+- If either brother is let go, roll 1d20 at the next turn: on 11 or more he goes back to the Weir for the rest of his pay, and tells it. Lyle hates Toby less than he expects to. Bram has not woken yet.
