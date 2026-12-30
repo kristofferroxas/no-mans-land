@@ -15,6 +15,8 @@ A wreckers' market and boxing ring, and the people met there.
 - **The roundabout**: what she would build if she had no yard. Twenty-four horses, three abreast, a double crank offset by a third, a brass boiler in the middle. Her drawings are in a biscuit tin. The two of them drew it out on the back of the suit's drawings; Mabel is in it, and a small girl by the boiler. He said "We'll build it." (History: 9-11-13)
 - **The deposit, changed**: Mabel three days on Maud's floor at Coldwater before the 17th, measured in pieces and given back whole, instead of the 50 gold. There is a stove in the loft, and pigeons. (History: 9-11-12)
 
+- **The man on the doors is Septimus Ambler**, once a ticket inspector on that tram and railway line. He buys what people see on the roads, and sends it to the *Punctual* every Saturday, for six gold. He spends it on hats, and likes to be called Mister. (History: 9-12-10)
+
 ## Boxing, if it comes up again
 
 Bare: AC 13, two punches +5, 1d6+2, jab +5, 1d4. A feint gives up one punch for advantage and 2d6+2 on the other. A slip gives up a punch, or takes -2 on it, to put her first punch at disadvantage. Down at 0: Constitution, DC 13, to beat the count and rise on 5. Damage is mostly bruises: about half comes back with a sit-down.
@@ -34,3 +36,7 @@ Bare: AC 13, two punches +5, 1d6+2, jab +5, 1d4. A feint gives up one punch for 
 
 - After the traps were set, he told her about Bea and then about the envoy, with his hands on her shoulders, and showed her his orders. She had a brother up there in September. She told him that somebody had used him like a hammer, and that she would want to know whose hand it was. She noticed the time on the order: ten past two, exact, and the place to the yard.
 - He told her that he had named Mabel after her. She said that the hens knew.
+
+### 9-12-10 (10 December, year nine)
+
+- From a slag heap half a mile off, Toby, Maud and Osk watched the tinker deliver two letters to the man on the doors, who believed them.

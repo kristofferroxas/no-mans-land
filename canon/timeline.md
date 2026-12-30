@@ -57,3 +57,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **8 December**: the *Obedience* mended (`canon/subjects/low-halt.md`).
 - **9 December**: the blockhouse at Garrick's Cut, and Colonel Threll taken (`canon/subjects/garricks-cut.md`).
 - **10 December**: Threll at Low Halt; plans for cells (`canon/subjects/low-halt.md`).
+- **11 December**: a wet Wednesday; Mr. Ambler's name (`canon/subjects/pig-market.md`).

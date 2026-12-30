@@ -175,4 +175,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 ### 9-12-10 (10 December, year nine)
 
-- Colonel Threll was brought in at one in the morning and put in the lamp room, with Halvard on the door. Linnet moved in with Madam. Toby drew plans for cells. The cells were begun. Toby found out about Linnet's note to Fitch, and she told him what was in it. Two letters went into the Pig Market with the tinker, and Toby watched them land, through the new scope.
+- Colonel Threll was brought in at one in the morning and put in the lamp room, with Halvard on the door. Linnet moved in with Madam. Toby drew plans for cells. The cells were begun. Toby found out about Linnet's note to Fitch, and she told him what was in it. Two letters went into the Pig Market with the tinker, and Toby watched them land, through the new scope. That night Toby tried half a taser punch on Halvard.

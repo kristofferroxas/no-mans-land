@@ -4,11 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-10 December, year nine of the war, a Tuesday, **about half past five in the evening**, freezing. **A slag heap half a mile from the Pig Market**, with Maud and Osk and the new spotting scope; it is ring night, and Maud is missing her first tenth in sixteen years. Toby, Maud, Halvard and Osk came home from Garrick's Cut at one this morning, and have slept.
+11 December, year nine of the war, a Wednesday, **after breakfast**, thawing, rain in the wind. **Low Halt.** Everybody has slept.
+
+**The taser punch is made, bar the wiring** (`state/workshop.md`): Toby tried the half-wound right glove on Halvard, who stood on his toes for three seconds and tasted pennies. The left coil is to be wound today and both wired on Thursday the 12th. Toby has still to choose the extra.
 
 **Linnet's note is dealt with.** On the 7th she had slipped Fitch a scrap: "Boat taken. Wrenn has the book. D.P. alive." Toby found the torn paper and asked, and she told him. She thinks that he was only sad about it; what he thought was that he should have killed her, and if she crosses them again he means to put her out in the cold. She and Madam each wrote a letter (a row about a mule; "The child has been spoken to. H.O. has him. All in hand. D.P."). The tinker carried them in at dusk with his own story, and the man on the doors believed all of it, and burned the scrap.
 
-**Saturday the 14th, noon, the *Punctual***: the man on the doors is coming himself, with Fitch, to pay his respects to Madam. **Not settled** what to do about him.
+**Saturday the 14th, noon, the *Punctual***: the man on the doors, **Mr. Septimus Ambler**, is coming himself, with Fitch, to pay his respects to Madam. **Toby means to buy him.** Madam says that six gold a week goes on hats, and that ten would hold him until somebody offered eleven; he was a ticket inspector on that same line, with a cap and a badge, and nobody calls him by his name. Linnet says that he wants somebody to say "Mister".
 
 **Colonel Threll** is in the lamp room, on the other side of the wall from Sims, with **Halvard on the door**. Linnet has moved in with Madam, with Nan next door. Toby has told him, "**You live if you're useful.**" **Six cells** are being built along the back of the engine shed, paid for (30 gp), ready on the 14th (Marn on the iron, Dell and Ned on the bricks). He wrote four signed sheets on Overmere in the night: the gates, the guard changes, and the canal with its second lock.
 
