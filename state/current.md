@@ -4,9 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-1 December, year nine of the war, a Sunday, **about a quarter to five, nearly dark**, clear, hard frost. **The road outside the gate at Low Halt.** Toby has beaten **Halvard Oke**, alone, by his terms, and knocked him out. **Halvard is alive**, lying in the road, badly hurt (both knees, ribs, two bullet wounds, frost). He could have hit Toby when Toby was on his back, and would not: "I'll not do it like that." He said that the envoy was a woman, quick, that she had a gold ward, and that he was ten minutes away that night.
+1 December, year nine of the war, a Sunday, **nine at night**, clear, hard frost. **Low Halt, Nan's room.** Toby beat **Halvard Oke** in the road at dusk, alone, by his terms, and knocked him out. When Toby was on his back Halvard would not hit him: "I'll not do it like that." He said that the envoy was a woman, quick, with a gold ward, and that he was ten minutes away that night. Dr. Varga has strapped his knees, ribs and jaw (he will not walk for a week). He is in a bed, **in cuffs that Toby and Maud made for him**, with Nan and her shotgun in the chair, and is **just waking up**. Toby has brought him a plate of bacon and eggs.
 
-**The maul is lying next to him.** It is hollow: old iron, with a new brass cap on the end of the haft, held by left-hand screws, which is how they do it in Veshka. Toby noticed in the fight. Nobody else has, and **he has not touched it**. Lyle and Bram are inside, with turnips, four hares and a tin of seeds. Nobody at Low Halt laid a hand on Halvard, as was promised, and they are all coming out of the gate now. **What happens to Halvard is Toby's to say.**
+**The maul is on the bench in the engine shed.** It is hollow for the last foot and a half: old iron, with a new brass cap held by left-hand screws, which is how they do it in Veshka. Only Toby and Maud know. **He has not opened it, because it is Halvard's, and means to ask him.** Lyle and Bram are living at Low Halt now.
 
 **Level 8 is won** (for Toby, and for Maud, 7 to 8 with him), and takes hold with the next sleep: 7 more hit points, and a feat or two points to choose.
 

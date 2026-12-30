@@ -39,3 +39,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Spyglasses** for the corners of the wall. Small, an evening the pair.
 - **The stamps**: grind, melt or polish them off, an evening a crate; eleven crates.
 - **Pim's boots**, with fur in. Small.
+- **The cuffs**, for Halvard, 1 December, with Maud (26 against 13): half-inch plate, a bar between, sheepskin inside, opened by a stud that answers only to Toby's gauntlet or Maud's. DC 25 to break. Extra: they pull back, and ring all over the station.
