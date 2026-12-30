@@ -6,7 +6,7 @@ Files that go with this one: `canon/people.md`, `canon/heat.md`, `canon/subjects
 
 - A landing stage on the river, with a ferry loft and net sheds. The pay-boat *Punctual* ties up here in the first and third weeks of the month: a long low barge, a striped awning, yellow curtains. (History: 9-12-04)
 - Since the evening of 4 December the *Punctual* is in Toby's hands, tied up at the stage, and her patch needs doing properly. (History: 9-12-04)
-- The *Obedience*, a dove-grey walker with white rivets, half the Duchess's size, is at Low Halt, and wants a new firebox. (History: 9-12-04)
+- The *Obedience*, a dove-grey walker with white rivets, half the Duchess's size, belongs to Low Halt, with a new firebox, and walks quietly. (History: 9-12-04)
 
 ## History
 

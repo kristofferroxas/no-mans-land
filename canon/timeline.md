@@ -54,3 +54,5 @@ One line per day played, in order: the story date, then the main beats, with the
 - **5 December**: the ledger read (`canon/heat.md`).
 - **6 December**: the Corporal walks; the level crossing (`canon/subjects/low-halt.md`).
 - **7 December**: the six from the crossing; Fitch is due (`canon/subjects/low-halt.md`).
+- **8 December**: the *Obedience* mended (`canon/subjects/low-halt.md`).
+- **9 December**: Toby, Maud, Halvard and Osk go to Garrick's Cut for Colonel Threll.
