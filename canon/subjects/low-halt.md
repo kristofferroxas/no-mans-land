@@ -158,4 +158,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 ### 9-12-05 (5 December, year nine)
 
-- After midnight Toby and Halvard read Madam's ledger in the ticket office, and learned who A.T. is, and what had called Halvard away.
+- After midnight Toby and Halvard read Madam's ledger in the ticket office, and learned who A.T. is, and what had called Halvard away. In the morning he ended the wages, from the top of a crate, and promised a fifth of the jobs instead.

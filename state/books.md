@@ -31,11 +31,23 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 30 November | Jem and Sandy, wages, 23 to 29 November | | 4 gp 2 sp | 4 gp 7 sp |
 | 30 November | Mrs. Cobb, for clearing the race | 15 gp | | 19 gp 7 sp |
 | 2 December | Mr. Harker, for Halvard's sitting, and one over | 9 gp | | 28 gp 7 sp |
+| 5 December | Jem and Sandy, wages to the 5th, the last | | 3 gp 6 sp | 25 gp 1 sp |
 
 ## Debts in coin
 
 (Who he owes and who owes him, in money. Debts of other kinds are in `canon/promises.md`.)
 
-- Wages, paid on Saturdays, from 15 November: Jem 2 sp a day, Sandy 4 sp a day.
+- No wages since 5 December.
 
-**Not in the purse**: 885 gp in the strongbox taken from the *Punctual* on 4 December, now at Low Halt; not divided yet.
+## The strongbox, at Low Halt
+
+| Date | What | In | Out | Total |
+|---|---|---|---|---|
+| 4 December | From the *Punctual* | 885 gp | | 885 gp |
+| 5 December | Maud's lathe, fetching and a belt | | 10 gp | 875 gp |
+| 5 December | Plate for the *Obedience*'s firebox | | 25 gp | 850 gp |
+| 5 December | Gloves for Marn | | 4 sp | 849 gp 6 sp |
+| 5 December | Boots for Hob, 1 gp; a steam whistle, 3 gp | | 4 gp | 845 gp 6 sp |
+| 5 December | Bandages and physic, Dr. Varga | | 8 gp | 837 gp 6 sp |
+
+Set aside and not yet handed over; none of it is bought.

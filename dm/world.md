@@ -167,3 +167,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 ### 2 December, morning
 
 - **For the next villain turn**: Halvard has stopped hunting, and nobody outside knows. The truce is found; five people know. Do not let any outsider know of it without a way that it reached them.
+
+### 5 December, morning
+
+- Villain turn 23 run. No more blue notes for Halvard. What is due is in `dm/secret.md`.

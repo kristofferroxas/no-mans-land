@@ -46,3 +46,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Two field telephones and a mile of wire**, from Number Nine. Unused.
 - **Five smokes and two flash-bangs**, 3 December, with Maud and Marn (24 against 13). Smoke: 20 feet across, a minute. Flash-bang: 10 feet, Con DC 16 or blind and deaf until the end of their next turn.
 - **Three sleep smokes**, 3 December, with Varga (23 against 15). 15 feet across; Con DC 16 or asleep for a minute, unless hurt or shaken awake; a second save the next turn for anybody still breathing it. In the open, the wind takes it in a turn. Extra: **six pairs of nose plugs**, good for ten minutes, that keep it out. The pin can be drawn by the unseen hand.
+- **A firebox for the *Obedience***: plate bought, made here once Maud's lathe is home from Coldwater. AC 16, HP 75, gun 2d10, 80 ft, every other round; stamp 2d8+4. Medium, DC 14.

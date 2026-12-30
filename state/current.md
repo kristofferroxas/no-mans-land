@@ -4,7 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-5 December, year nine of the war, a Thursday, **about one in the morning**. Nobody has slept. **Low Halt, the ticket office**, with Halvard in the doorway and **Madam** in Pim's chair, under the shoulder gun. She offered to read the ledger aloud for a boat out and her silence; Toby would not deal ("You can sell me out still"), and he and Halvard have read it for themselves (27 against 17: he has her shorthand).
+5 December, year nine of the war, a Thursday, **about eleven in the morning**, sun on snow. **Low Halt, the yard.** Everybody has slept. Last night Toby and Halvard read the ledger; then Toby showed him the Corporal's wax drum, and Halvard understood what had called him away. He wept, and thanked him. He means to go in first on Threll, and asked where a frightened man with papers would go; nobody here knows.
+
+**No more wages** (`canon/promises.md`): everybody works for soup, the same, and a fifth of any job that pays is set aside for those who went on it, for things useful to the camp, as Toby approves. Jem and Sandy are paid off. Out of the box Toby has approved: Maud's lathe to be fetched from Coldwater, plate for the *Obedience*'s firebox, gloves for Marn, boots and a steam whistle for Hob, physic for Dr. Varga. **He is asking what else the money should go on**: a proper wall was spoken of, about 200 gold.
 
 **What the ledger says** (it writes only "the client", never a name):
 - 1 Sept: C. Avery's ward serviced; the draft seen, and the client told the same night.
@@ -14,13 +16,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 - H. Oke, sightings, five notes, no charge.
 - 12 Oct: Threll "gone from his office. Papers with him. Looked for." No address.
 
-**Halvard has just read the line about the cylinder.** Toby had guessed it on the 2nd, from the Corporal's drum, and had not told him.
-
-**The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Osk and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (wants a firebox), the Duchess (left leg went into an old dugout at the ford; she limps), **885 gold in the strongbox, not divided**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and **Linnet**, who bolted north on her mule at the ford, was run down and knocked out, and is locked in the lamp room with Sims. What happens to them is not settled.
+**The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Osk and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (wants a firebox), the Duchess (left leg went into an old dugout at the ford; she limps), **837 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and **Linnet**, who bolted north on her mule at the ford, was run down and knocked out, and is locked in the lamp room with Sims. What happens to them is not settled.
 
 **In hand**: five smokes (20 feet across, a minute), one flash-bang (10 feet, Con DC 16 or blind and deaf until the end of their next turn), and **two sleep smokes** (`state/workshop.md`). **The real truce is in a soldered iron box behind a loose brick at the far end of the tunnel**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
-
-**The Corporal's words are a man's voice on a wax drum**, that can be wound up and left anywhere. Toby has thought of the man whom Halvard heard calling in the shell holes, where there was nobody. He told Maud only that the drum is good and that he can make it better; she knows that it is not all. He knocked it off the bench this morning, and caught it before it spoke (Flash of Genius). It is in a tin. Halvard was told only, "Our new Corporal. I'll tell you later."
 
 **The Corporal**, the sentry machine from Number Nine, is there, stood down and whole. **Toby has chosen a list of faces and a soft setting on the gun** (`state/workshop.md`): two days on the bench, DC 12, advantage with Maud; not begun. Home from Number Nine as well: nineteen shells (**the Duchess has twenty-four**), two field telephones and a mile of wire, eleven greatcoats, thirty-odd tins of peaches, and a heavy sledge. **Stage two of the coil rifle is done** (extra: it winds in half an hour); the glass and the lock are left.
 
@@ -42,7 +40,7 @@ Lyle and Bram are living at Low Halt now.
 
 Yesterday Toby and Maud mended Mrs. Cobb's wheel and sluice, and the mill grinds; a sack of flour is home, and one comes every week. **The shock-gun works again**, with the governor from the wire thing, and it has a second setting.
 
-At home: Jem and Sandy are paid up to the 29th. The coil rifle: two stages of four done. He is minded to make the lock so that it will not fire at himself, Maud or his mam (DC 17 instead of 15); Maud says that Sabeth ought to be told, and he has not said. Marn found new copper in Maud's eyebrow at breakfast; Toby said, "Can't say," and she has let it lie. Food is good to February.
+At home: The coil rifle: two stages of four done. He is minded to make the lock so that it will not fire at himself, Maud or his mam (DC 17 instead of 15); Maud says that Sabeth ought to be told, and he has not said. Marn found new copper in Maud's eyebrow at breakfast; Toby said, "Can't say," and she has let it lie. Food is good to February.
 
 **Noll** (the oldest, bad knee), **Pask** and Sims (locked in the lamp room) were bounty men, sworn off the bounty on the 29th, fed, and not chained.
 
@@ -68,7 +66,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 2/3. Flash of Genius 3/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 1/2. **Four signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 28 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Four signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 

@@ -1280,3 +1280,91 @@ Two days after turn 21, and following on from the note about Lyle. Quillon does 
 
 - **2 December**, about noon, the gate at Low Halt: Lyle and Bram, on foot, with their hands in sight, four hares on a stick, and news of a herd of wild swine.
 - **The swine**: in the oak wood behind the last of the three empty farms, about seven miles from Low Halt. Fourteen or so, rooting under the snow for acorns. Two or three hundredweight of meat apiece on the big ones. An old boar, the size of a pony, has had two dogs and somebody's leg already.
+
+## Turn 23: 5 December, late morning, covering 28 November to 24 December
+
+A week after turn 22. **Tier 3 is lost**, with the pay-boat, the ledger and Pym. As of this morning **Quillon knows none of it**.
+
+**Canon first.** Pym has been played as about sixty. That stands over the card. The blue note at the Pig Market on 2 December was Pym's, written on her round before she came up, from what the man on the doors had sent her. It stands.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- The two carbines tell the man on the doors at the Pig Market (8 or more): 1d20 = **4**, no.
+- The people at the landing tell a bargeman, and he takes it south: 1d20 = **11**, yes, only just. Days to the Weir, from the 5th, 1d4+3: 4+3 = **7**, so **12 December**.
+- Quillon reckons that the ledger has been read: 1d20 = **16**, yes.
+- Quillon finds Threll from her own books: 1d20 = **10**, no.
+- The first mast is brought forward: 1d20 = **3**, no. It stays with January.
+- Days for Brandreth to come up, from the 13th, 1d6+5: 5+5 = **10**, so **23 December**.
+- (Rolled and set aside, because they hung on the carbines talking: the doorman's word south, **19**, days **4**; new chancers, **12**.)
+
+**Who learns what, how, and when**
+
+| Who | What | How | When |
+|---|---|---|---|
+| The two carbines | Toby holding Pym, the suit, Halvard on his side, the red flare. Not the walker's fall, the ledger, or the boat | By eye | 4 December. They are ashamed of having run, and go home upriver by Tolley's. They tell nobody who matters |
+| The landing families and the ferryman | The boat taken, the small lady carried off, a great dark walker, a grey one lying down, a very big man with a hammer walking beside the man in the suit | By eye. The ferryman heard none of it | 4 December |
+| The man on the doors | Nothing. He thinks that the *Punctual* is paying out as usual | He sends his weekly list and his bill down to her by a runner, as he does each time | The runner gets there on 7 December |
+| Quillon | All that the families saw. No cards from Pym since the 4th | The bargeman | **12 December** |
+| Threll | Nothing | | |
+| Anyone outside | The truce, that Halvard has it no longer, Number Nine, the Corporal | **No way at all.** Nobody of theirs may know it | Never, until somebody tells it |
+
+- The office's picture until the 12th is the old one: that Halvard is hunting him, that the hunters are late, and that the walker is on its way.
+- Sims's drawing was burned. The man on the doors knows only that Sims has not come back.
+
+**Quillon, 12 December**
+
+- She does not raise her voice. She asks the bargeman how tall the dark walker was, twice, and has him given dinner. Then she takes the page about six weeks off her drafting table and puts it in the stove.
+- She reckons, rightly, that the book is lost and has been read. She goes through what is in it. It does not have her name in it. **It has two names that lead to her: Threll and Dray.** Dray is moved to rooms inside the works, with a guard on the stair, for their comfort.
+- **Threll must be found before the engineer finds him.** She has looked since October and does not know where he is. She puts up a price for him.
+- Halvard has gone over. She strikes him out. She does not know why he went, and it bothers her, because he could not be bought. **It does not lead her to the maul**: she has never known where the truce was, and still thinks that Toby or Bea has it.
+- **She buys her own people back.** Pym has kept her books for twenty years and is owed it. She writes to Toby herself for the first time, unsigned, and means every word.
+- She has now seen tier 3 fail. **Tier 4 goes: Captain Lucan Brandreth and three of the Enamel Guard**, contract no. 7, four-notch counters. They leave on the 13th, by boat to the edge of the ice and then on foot, hauling a closed white sledge.
+
+**The letter** (at Low Halt on **18 December**, brought by Dobbs, on foot, on his rounds)
+
+"Mr. Wrenn. You have in your keeping a servant of mine and eleven others. I will pay six hundred gold for the lady, unhurt, and forty for each of the rest who wishes to come. My officer will be at Cray Landing at noon on the 23rd, with the money. Nobody of mine will lift a hand to you or yours from the time you have this until sunrise on the 24th. After that I shall go on as before. I should be sorry not to meet you. The walker was well stood down. You will find the firebox easier to patch from the inside."
+
+- Blue squared paper, in a different hand from the contracts: larger, upright, an engineer's. No name. She would sign it if he asked the officer who wrote it. Brandreth is told to say, "She says that you may ask her that yourself."
+- **It is kept to the letter by everybody who is hers.** If Toby breaks it first, it is over at that moment.
+
+**Brandreth, from the 23rd**
+
+- At Cray Landing at noon with the coin, courteous and stiff. He counts his people. He tells no lies except one, if the crossing is spoken of: he says that the observer deserted.
+- He takes a good look at Toby, Mabel and whatever else comes, and that is his scouting.
+- **From sunrise on the 24th** they are after him: Brandreth (AC 18, HP 75, two attacks, +7, 1d10+4) and three Guards (AC 17, HP 45, +6, 2d6+4, shock-pike, DC 13 Con or no reactions for a round). They swap a hurt man out, fix him with pikes, and want him alive.
+- **Their one counter** is what the families saw: **a red flare goes up, and everybody comes running.** They carry three red flares of their own, and mean to draw his people off to the wrong place first. *Tells*: theirs burn whiter at the edge, and go up from where nobody of his ought to be. Perception 13 to see that it is the wrong red. A head count settles it.
+- Where and how is written at the next turn, after the 18th.
+
+**Pym, if she is pressed**
+
+- She is cheerful, exact and not easily frightened. She keeps her contracts because nothing else in her life has kept still. She never asked what the sums were for, and it is beginning to be a burden to her.
+- **She will not name the client**, for coin, fear or freedom. She does not lie about it: if he says the name himself, she looks at her hands and says, "I do the sums, Mr. Wrenn."
+- *What she has to trade*, honestly (new here, unless it is in an earlier turn):
+  1. **Threll.** She does not know where he is, and has said so in the book. But a coal order was paid on 19 October in two old Aldmark notes that she had herself given to him in September, by number. It was for **the blockhouse at Garrick's Cut**, "for Mr. Ambrose, twelve men". She thought it odd and wrote it on her blotter, not in the ledger. She has told nobody, because nobody asked. That is worth her freedom to her.
+  2. **The freight.** There is another book for it, at the yard. She has booked twelve barge loads of tower iron for January, for **four "weather stations"** down the middle of the strip, with riggers at good wages. She knows where the first is to stand: **Lantern Hill**, nine miles below Cray Landing. The others are only numbers to her. She thinks that it is a great deal of iron for weather.
+  3. **What comes next.** Four notches. "They are not hired. They live there." White plate, four or five of them, and a captain who is always polite. They could be here before the year is out.
+  4. **Her house.** Who takes the office's coin in the strip: the man on the doors, the tinker, Stubb with the barrow, two coal-sellers. All she asks is that nobody is hurt for it.
+  5. **Bea Marrable.** The office has looked for her since October and lost her on 12 November at a prize ring in the north, the Tin Chapel. She gives that for nothing, if he asks, since it is good news.
+- *What she wants*: the boat back, or a passage south; her two hurt guards seen to; her spectacles; and that he tells her what the cylinder was for. **If she is shown the drum, or told about the wounded man who was not there, she stops being cheerful.** After that she gives 1 and 2 for nothing, and still will not say the name.
+
+**Threll**
+
+- At Garrick's Cut with his eleven, drinking. He has heard nothing. If Toby goes there before the end of the year, nobody of Quillon's is there. From the 17th anybody who fancies the money may look for him.
+
+**Unchanged**
+
+- Keel at the ferry house: nobody comes for him. Sabeth Crole is out of it. The masts begin in January, the Guard's march in February, the Reveille on 21 March.
+- Bea is where the DM puts her.
+
+**Next turn**: 18 December, or when he goes to Garrick's Cut or Lantern Hill, or lets Pym go.
+
+**Surface, usable now**
+
+- **6 December**, evening, Tolley's Reach: two men with carbines ask to be put across, going north. They are quiet, pay double, and will not say where they have been.
+- **7 December**, about noon, Cray Landing: a runner from the man on the doors at the Pig Market walks up the plank of the *Punctual* with a bag, and says, "Usual for Madam."
+- **8 December**, Cray Landing: a bargeman walks up from the edge of the ice to buy fish from the families. He looks at the boat for some time, does not come over, and goes back down.
+- **After 2 December** no more blue notes come for Halvard.
+- **17 December**, the Pig Market: a new bill. "Ambrose Threll, late a colonel. Five hundred gold, living. His papers with him, unopened."
+- **18 December**, Low Halt: Dobbs, with a letter for Mr. Wrenn.
+- **21 and 22 December**, the river road: four people in white plate, walking in step, with a closed white sledge. No fires at night.
+- **23 December**, noon, Cray Landing: as the letter says.
