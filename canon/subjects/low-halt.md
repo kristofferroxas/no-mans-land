@@ -172,3 +172,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-08 (8 December, year nine)
 
 - The *Obedience* got her firebox, and walks quietly.
+
+### 9-12-10 (10 December, year nine)
+
+- Colonel Threll was brought in at one in the morning and put in the lamp room, with Halvard on the door. Linnet moved in with Madam. Toby drew plans for cells.

@@ -23,6 +23,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 **From a blue note to Halvard (2 December, waiting at the Pig Market since 30 November)**: they know that Toby is at Low Halt and where he sleeps, and believe that Halvard is still coming for him.
 
+**Also from Threll, on the road (9 December), unproved**: letters to Marshal Sele are opened by Intelligence at Overmere, where his desk was filled very quickly; she walks the old canal alone on Sundays after chapel; General Maranth was alive, under arrest, in October. **He knows that Toby has the treaty**, and not where.
+
 **From Colonel Threll and his case (9 December)**: the client is **Ingrith Quillon, Sovereign of Tessaly Weir**. She wants no treaty, because its eleventh article would shut her city. Toby, Maud and Halvard know.
 
 **From Madam (7 December)**: Threll is most likely at the blockhouse at Garrick's Cut, with twelve men or so, since a coal order on 19 October. Tower iron is going to four "weather stations" in January, the first on Lantern Hill. She keeps her word not to name the client.

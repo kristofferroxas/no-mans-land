@@ -4,7 +4,14 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-9 December, year nine of the war, a Monday, **about eight in the evening**, black dark, bitterly cold. **On the way home from Garrick's Cut in the *Obedience***, about five hours' walk, with Maud driving, Osk on the gun, Halvard in the back (**83/112**), and **Colonel Threll**, tied. Toby wants him alive and not free: he is for the lamp room at Low Halt, and Linnet is to move in with Madam, with Nan next door (Toby has not said so to anybody at home yet).
+10 December, year nine of the war, a Tuesday, **about nine in the morning**. **Low Halt.** Toby, Maud, Halvard and Osk came home from Garrick's Cut at one in the morning in the *Obedience*, and have slept.
+
+**Colonel Threll** is in the lamp room, on the other side of the wall from Sims, with **Halvard on the door**. Linnet has moved in with Madam, with Nan next door. Toby has told him, "**You live if you're useful.**" Toby has drawn plans for a row of cells, not yet built or paid for.
+
+**Threll knows that Toby has the treaty**: he guessed it, because nobody asked him where it was. He has not been told where it is, and said that he did not want to know. **What he gave for it** (Toby could not tell whether it was true):
+- Papers for Marshal Sele go through Intelligence at Overmere, and somebody new got his desk "very quickly". Handing it in at the gate would put it in that man's hands.
+- She walks alone every Sunday after chapel, along the old canal to the second lock, two miles, with one orderly a long way behind. She has done it since her son was killed.
+- **General Maranth**, who signed for Veshka, was arrested for treason in September and her copy burned; she had not been shot by October.
 
 **The blockhouse is Toby's** (`canon/subjects/garricks-cut.md`). **Sergeant Orla Brack** and her ten hold it for him, for food and a fifth of any job that they go on, the same as Low Halt, with their back pay paid (117 gp) and the machine gun kept. She has been told the truth about who may come: Quillon of Tessaly Weir. **She has not been told about the truce.** Nobody was killed.
 
@@ -89,7 +96,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 1/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 

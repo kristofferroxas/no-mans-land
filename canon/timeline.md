@@ -56,3 +56,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **7 December**: the six from the crossing; Fitch is due (`canon/subjects/low-halt.md`).
 - **8 December**: the *Obedience* mended (`canon/subjects/low-halt.md`).
 - **9 December**: the blockhouse at Garrick's Cut, and Colonel Threll taken (`canon/subjects/garricks-cut.md`).
+- **10 December**: Threll at Low Halt; plans for cells (`canon/subjects/low-halt.md`).
