@@ -1450,3 +1450,68 @@ Two days after turn 23. **Quillon still knows nothing** and hears it on the 12th
 - **9 December**, Garrick's Cut: by day, one thread of smoke above the hill, seen for two miles; two men's tracks and a wood sledge on the track to the south. At four, a lad with two buckets.
 - **10 December**, the Pig Market: the tinker is heard, stood a drink, and believed.
 - **14 December**, about noon, Cray Landing: Fitch does not come alone. The man on the doors is with him, in his good hat.
+
+## Turn 25: 8 December to 14 December, noon
+
+A week after turn 24. Quillon hears about the boat on the **12th**, as written. Nobody on her side knows about Garrick's Cut, Threll, Teague's errand, the forged letters or the truce.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- Septimus Ambler brings a minder (8 or more): 1d20 = **3**, no. (How many, 1d2 = 2, not needed.)
+- The two letters have left him uneasy: 1d20 = **5**, no.
+- He has his book with him: 1d20 = **3**, no.
+- His Insight, once he is aboard: 1d20+5 = 6+5 = **11**.
+- The fight at Low Halt on the 12th was heard, and somebody sold it to him: 1d20 = **14**, yes.
+- Brandreth gets away on the 12th and not the 13th: 1d20 = **7**, no. His progress by the 14th: 1d20 = **10**, ordinary.
+- (Rolled and set aside: Quillon hears about Garrick's Cut, **20**. Nobody got away and nobody was near, so there is no way for it to have reached her. Also the bargeman's arrival, **19**, which was settled in turn 23.)
+
+### 1. Mr. Ambler and Fitch, 14 December
+
+- **How they come**: on foot, the two of them alone, about ten minutes before noon. Ambler has a stick, a grey bowler hat and polished boots, and has stopped behind a hedge to wipe them. Fitch carries the bag and coughs.
+- **Mood**: excellent. He is sorry to have doubted Madam, and has bought her a quarter of tea. He expects to be thanked.
+- **What he wants, in his own order**: to be asked to sit down; to be told that the business at Low Halt was well handled, and that he had a hand in it; the six gold; two gold more a week, which he has been working up to since October; and to know what the noise was on Thursday night. One of his watchers lay on the rise on the 13th and saw something the size of a railway carriage being cut up in the yard. It does not fit "all in hand", but he supposes that Madam can explain it.
+- **What he notices**: on 11 he takes the boat as he finds it, so long as Madam and Linnet are seen first, and are easy. If a guard of Toby's is in plain view, or anyone corrects Madam, or Toby walks in without a word from her, he knows at once.
+- **When he understands**, he is quiet for the length of a breath and looks for the door. Then he takes off his hat. He has no loyalty to anybody. He is afraid of being made to look foolish in front of Fitch, more than of the suit.
+- **His price**: he asks **fifteen** a week. His floor is **ten**, with one more for Fitch, whom he does not mention unless Fitch coughs. He respects being beaten down and despises being paid what he asks.
+- **What he sells for it**: the doors, the wall where bills are posted, and twelve pairs of eyes from Coldwater to the ice. He will pass on what he is told to pass on. He knows Madam, and "the office", and no name behind it. His book is at the Pig Market, in a hatbox, under a hat that nobody would steal.
+- **Cap and punch**: he does not make a joke of it. He asks where they were found. He puts the cap on, takes it off and holds it. If somebody calls him **Mr. Ambler** within the next minute, the asking price falls to twelve by itself.
+- **If he is slighted** (laughed at, called by the wrong name, bought in front of Fitch as if he were a dog): he agrees to anything, civilly, and sells it before the week is out.
+- **If he is cornered**: he has a two-barrelled pocket pistol, and will not use it on a man in armour. AC 11, HP 14, +4, 1d8+1, two shots. He talks. If he is hurt or locked up, the twelve go unpaid on Saturday the 21st and look for another buyer.
+- *On him*: 14 gp, the pistol, a silver watch that is not his, the tea, a list for the week, and a bill for eight gold, not six.
+
+**The test of him** comes on **16 December**. A rider from the edge of the ice brings him Threll's bill to post, and a note: the boat is lost, do not go to it, write to a new address, and **fifteen a week from today**. The DM rolls 1d20 when it comes. **On 11 or more he sends Fitch to Low Halt with it the same night.** On less he posts the bill, takes the money and says nothing.
+
+| What was done on the 14th | Modifier |
+|---|---|
+| He was given the cap, and called Mr. Ambler | +5 |
+| He was beaten down to twelve or less, and knows that it was fair | +2 |
+| Fitch was paid, too | +1 |
+| He was paid what he first asked | -3 |
+| He was threatened, and nothing worse | -2 |
+| He was slighted, hurt or locked up | -8 |
+
+### 2. Quillon, and Brandreth
+
+- As in turn 23: the page in the stove, Dray moved, the letter written, tier 4 ordered. Three things more:
+- **She shuts the river.** From the 13th no Weir boat goes up past the last lock below the ice without her pass. It is partly to keep the news in, and partly to see who complains.
+- **She takes Ambler on directly**, by the rider above, since Pym's hand is gone from it.
+- She sets nobody on Low Halt before the 24th. The letter is on its way, and she keeps to it, although it has not been read yet.
+- **Brandreth** left the Weir at first light on the 13th in a closed launch, with three Guards, the white sledge and 1,040 gp: six hundred for Pym and forty each for eleven. **At noon on the 14th he is on the river, about thirty-five miles up from the Weir.** He is at the edge of the ice on the 16th, goes on foot from there, and is at Cray Landing on the 23rd.
+- Dobbs is given the letter at the edge of the ice on the 16th, and is at Low Halt on the 18th.
+
+### 3. The landing families
+
+- They have talked to one bargeman and have been given a sovereign for it. They have thought since that it may have been unwise. If Toby's people have been decent to them, they say so to Perce before the 14th. If nobody has spoken to them, they keep out of sight.
+
+**Unchanged**
+
+- The events of the 17th, 18th, 21st to 22nd and 23rd, except that the bill goes up only if Ambler posts it.
+- Lantern Hill, the masts and the Reveille stand.
+
+**Next turn**: 16 December for the test, or the 18th for the letter.
+
+**Surface, usable now**
+
+- **13 December**, about ten in the morning, Low Halt: a man lying on the rise with a glass for a quarter of an hour, looking at what is being cut up in the yard (Perception 14). He goes off towards the Pig Market.
+- **13 and 14 December**, Cray Landing: no boats at the edge of the ice. The flour boat, which comes every second Friday, has not come. The families remark on it.
+- **14 December**, ten to twelve, Cray Landing: a grey bowler hat, a stick, a small man with a bag. Nobody behind them.
