@@ -47,4 +47,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **28 November**: the water tower, Maud's gauntlets and the swine (`canon/subjects/low-halt.md`).
 - **29 November**: the cold store, and three men in the smokehouse (`canon/subjects/low-halt.md`).
 - **30 November**: wages, three jobs from Pim, and the wire thing (`canon/subjects/cobbs-mill.md`).
-- **1 December**: King catches Sims; news and a letter for his mam; Toby beats Halvard in the road (`canon/subjects/low-halt.md`).
+- **1 December**: King catches Sims; news and a letter for his mam; Toby beats Halvard in the road; the truce is found in the maul (`canon/subjects/low-halt.md`).

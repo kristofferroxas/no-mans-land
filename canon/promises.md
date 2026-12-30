@@ -30,6 +30,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 (What others have promised or owe him.)
 
+- *1 December; from Halvard Oke.* He will not come at Toby, or touch anybody at Low Halt, "under this roof", until he has walked out from under it. After that he promises only to come from the front.
 - *1 December; from Sabeth Crole.* His letter, put into his mam's hand by the middle of January.
 - *30 November; from Mrs. Cobb.* A sack of flour every week, for as long as she grinds.
 

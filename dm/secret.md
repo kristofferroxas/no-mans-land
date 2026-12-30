@@ -19,6 +19,8 @@ The DM's own notes for consistency. Not for Kris.
 
 ## Where the truce is now
 
+**Found, 1 December, about half past nine at night, at Low Halt.** Toby has read page one of four; Article Eleven (the siege guns, the dam and the works of Tessaly Weir) is on page three, and he will find it by reading on, with no roll. What follows is how it came there.
+
 **In the haft of Halvard Oke's trench maul.** The envoy did not trust a dispatch case. In Veshka they had the haft bored and re-capped, and told Halvard only that a crack had been mended. He has carried it ever since, two months, hunting Toby with it. It is oilskin-wrapped, legible, with both signatures. Veshka's own copy was burned when General Maranth was arrested for treason; Aldmark denies there ever was one.
 
 It is still in force if shown to both armies. Showing it means both trench lines, and Quillon will spend everything she has to prevent it.
@@ -76,7 +78,7 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 - **Pim's other two jobs** (30 November; the mill is done). *Number Nine*: a sentry walker, twelve feet, AC 17, HP 75, one repeating gun +6, 2d8+3, 100 feet, two shots; it challenges first, and wants a password, and it can be talked to by an engineer; twenty-odd shells that fit. *Harker*: honest; Sprague's three who ran stop the cart.
 - **Lyle and Bram** are home with him (1 December), honest. Lyle has guesses held back until asked: who in the city the client might be, and who comes after a two-notch crew (`dm/villain/turns.md`, turn 22, part).
 - **The *Punctual*** is back at Cray Landing on 4 December. A slate on the stage says "Back on the 4th. D.P." **If he sets out for Cray Landing, read turn 22, "CRAY LANDING", first.** Lyle has honest guesses held back until asked: who in the city the client might be, and who comes after a two-notch crew (turn 22, part).
-- **Halvard** was beaten at dusk on 1 December and is alive, out cold. He comes round in 1d4 hours, or at once with a Cure Wounds. Run a decision check on what he does then: the fight was fair, he offered it, and he lost. Explanations still sound like excuses; the maul, the speaking cylinder and the orders are things, not explanations. The maul lies in the road (clue 8): opening it needs only a left-hand turn, no roll. **It holds the truce.**
+- **Halvard** is in Nan's bed, cuffed, on his word till he walks out. He will not talk about the ten minutes: asked where he was when she died, he puts down the fork and says "No." He will not hear the killing explained. The truce is a thing, not an explanation, and gives him something new to decide: run a decision check when he has taken it in.
 - **Keel** still has 110 gp of the office's money on him, and has not said so. Nobody misses him before about 5 December.
 - **If he sets out for Cray Landing on any day, first read `dm/villain/turns.md`, turn 17, "THE *PUNCTUAL*".** What is there depends on the date. Nobody from there is at the broken bridge.
 

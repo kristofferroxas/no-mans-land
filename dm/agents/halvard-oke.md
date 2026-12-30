@@ -12,7 +12,7 @@
 
 **Voice**: few words, courteous, tired. Calls him "Wrenn".
 
-**Knows**: that Toby killed the envoy, and that he wears a suit he built; where he lives, and that about thirty people live with him. That Toby beat him alone and fairly on 1 December, and left him alive.
+**Knows**: that Toby killed the envoy, and that he wears a suit he built; where he lives, and that about thirty people live with him. That Toby beat him alone and fairly on 1 December, and left him alive. That the envoy's truce was in his own maul for two months (1 December).
 
 **Believes about him**: that he knew whom he was hitting.
 

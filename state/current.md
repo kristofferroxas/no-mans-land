@@ -4,9 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-1 December, year nine of the war, a Sunday, **nine at night**, clear, hard frost. **Low Halt, Nan's room.** Toby beat **Halvard Oke** in the road at dusk, alone, by his terms, and knocked him out. When Toby was on his back Halvard would not hit him: "I'll not do it like that." He said that the envoy was a woman, quick, with a gold ward, and that he was ten minutes away that night. Dr. Varga has strapped his knees, ribs and jaw (he will not walk for a week). He is in a bed, **in cuffs that Toby and Maud made for him**, with Nan and her shotgun in the chair, and is **just waking up**. Toby has brought him a plate of bacon and eggs.
+1 December, year nine of the war, a Sunday, **nine at night**, clear, hard frost. **Low Halt, Nan's room.** Toby beat **Halvard Oke** in the road at dusk, alone, by his terms, and knocked him out. When Toby was on his back Halvard would not hit him: "I'll not do it like that." He said that the envoy was a woman, quick, with a gold ward, and that he was ten minutes away that night. Dr. Varga has strapped his knees, ribs and jaw (he will not walk for a week). He is in Nan's bed, in cuffs that Toby and Maud made. He has given **his word: a truce with everybody here, "not under this roof", until he walks out**; after that he would only come from the front. He would not agree to talk about that night, or his ten minutes. He ate the bacon and eggs.
 
-**The maul is on the bench in the engine shed.** It is hollow for the last foot and a half: old iron, with a new brass cap held by left-hand screws, which is how they do it in Veshka. Only Toby and Maud know. **He has not opened it, because it is Halvard's, and means to ask him.** Lyle and Bram are living at Low Halt now.
+**THE MAUL HELD THE TRUCE.** With Halvard's leave, and with him looking first, Toby undid the brass cap. Inside, in oilskin, was a real, signed end to the war: both seals, Aldmark's and Veshka's; signed for Veshka by General Ilse Maranth, and for Aldmark by the envoy. It takes effect at noon on the day after it is shown to both armies. Halvard had carried it for two months and never known. **Toby has read only the first page of four.** In the room: Toby, Halvard, Maud, Nan, Addy. Nobody else knows. **The envoy's name is on it, and Kris has been asked what it is.**
+
+Lyle and Bram are living at Low Halt now.
 
 **Level 8 is won** (for Toby, and for Maud, 7 to 8 with him), and takes hold with the next sleep: 7 more hit points, and a feat or two points to choose.
 
