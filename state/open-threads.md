@@ -6,7 +6,7 @@ Out of play, for Kris and the DM.
 
 (Each: the question, the date asked, and his answer with the date once given.)
 
-- The envoy's name and pronouns, and the minute after the helmet came off. (28 Dec 2026; whenever he is ready.)
+- The envoy's name and pronouns, and the minute after the helmet came off. (28 Dec 2026; whenever he is ready.) In play on 1 December, year nine, Halvard called the envoy "she"; Kris was told, and may still change it.
 - The calendar: on or not? (28 Dec 2026)
 
 ## Waiting on him

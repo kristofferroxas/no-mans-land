@@ -4,7 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-1 December, year nine of the war, a Sunday, **about half past four, dusk**, clear, hard frost. **The road outside the gate at Low Halt.** Toby is on Mabel, in the suit, coming home from the middle farm with **Lyle and Bram**, half a sack of turnips, four hares and a tin of seeds. **Halvard Oke is standing in the road**, alone, with his maul. He learned the way from Mrs. Cobb. Maud is at the gate, the watch is on the wall, the Duchess is in the yard; nobody has touched him, as was promised. **His terms**: send the two in with the supper; then here, now, the two of them alone, Toby off the horse, the suit and whatever he can carry allowed, the walker to stay in the yard. He would wait till first light if he were plainly asked. Toby has not answered.
+1 December, year nine of the war, a Sunday, **about twenty to five, dusk**, clear, hard frost. **The road outside the gate at Low Halt, in the middle of a fight with Halvard Oke**, the two of them alone, by his terms: the suit and what Toby can carry, no horse, the walker in the yard. Lyle and Bram are inside, with half a sack of turnips, four hares and a tin of seeds. Maud, Addy and the watch are on the wall, and are keeping out of it, as was promised.
+
+**Five turns gone, and he has not been touched.** Toby shot him, sent darts, webbed him against the bank at the bend, slipped round him, and hit him with frost. **Halvard: HP 77/112**, AC 15; his field gate has been wrenched away from him, and he is out of the web a second time, or nearly; about 30 feet from Toby, slowed by 10. Toby has his back to his own gate now, and the open road. The web is still up (concentration). **It is Toby's turn.** Halvard said that the envoy was a woman, quick, and that he was ten minutes away.
 
 **His mam, Nell Wrenn, is well** (`canon/subjects/sabeth-crole.md`). Her letters come back stamped *No such man on the strength of this regiment*, the first on 3 September: somebody had his name struck off in a hurry. He has written to her, and Sabeth Crole will carry it. She has her tripod; she will be about until the rifle is ready (one stage of four done).
 
@@ -42,7 +44,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 7/7. Spell slots: 1st 3/4, 2nd 2/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 4 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 60/60. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
