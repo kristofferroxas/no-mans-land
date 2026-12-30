@@ -35,7 +35,7 @@ No sexual violence, harm to children, detailed torture or animal cruelty. Intima
 - **Romance**: possible, never pushed, slow.
 - **Levels**: start at 3, by milestones, so that he can "learn the character along the way".
 - **Edition**: 2024.
-- **Modules**: the workshop is on. The calendar is off: Kris is "considering" it, to "remember what I wanted to do next". Until he says so, that list is kept under "Next, in Toby's mind" in `state/current.md`.
+- **Modules**: the workshop is on (28 Dec 2026). The calendar is on (30 Dec 2026), with a tally of builds and no tasks. What Toby means to do is still kept under "Next, in Toby's mind" in `state/current.md`.
 
 ## Rulings in play
 

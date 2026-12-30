@@ -7,7 +7,7 @@ Out of play, for Kris and the DM.
 (Each: the question, the date asked, and his answer with the date once given.)
 
 - The minute after the helmet came off. (28 Dec 2026; whenever he is ready.) The envoy's name is settled in play as Constance Avery, she/her, chosen by the DM at Kris's leave (1 December, year nine); he may still change it.
-- The calendar: on or not? (28 Dec 2026)
+- The calendar: on or not? (28 Dec 2026) **On, 30 Dec 2026.**
 
 ## Waiting on him
 

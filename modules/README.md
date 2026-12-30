@@ -10,6 +10,6 @@ Systems ready but **switched off**. Kris switches one on ("switch on the worksho
 | `drill.md` | Rolled training: tallies, a floor, perks at ten mornings, rust. For shooting, sparring, or a squad. | off |
 | `procurement.md` | A buyer with a spending ceiling: powder, steel, food, parts. (Somebody else does the haggling.) | off |
 | `works.md` | Points toward levels for real work outside jobs: a machine finished, a bridge held. | off |
-| `calendar.md` | A published page of what is set on each day. | off |
+| `calendar.md` | A published page of what is set on each day, with a tally of builds. | **on** (30 Dec 2026) |
 | `journal.md` | A journal, field notes or letters he writes in play, kept whole. | off |
 | `price-book.md` | Daily market prices, rolled. Probably the least use here. | off |

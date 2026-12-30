@@ -8,7 +8,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **The taser punch**: both coils are wound, to be wired up by tomorrow evening. **The extra is quiet**: no bang, by taking hold of somebody.
 
-**Overmere.** Threll has laid out a way to Marshal Sele: sixty miles west, twelve hours in the *Obedience*, through the Aldmark wire in the dark at a place that he has marked, and under the second lock of the old canal by ten on a Sunday; she comes out of chapel at eleven, with a different orderly each week, picked by whoever has his old desk. He says not to leave it long. Toby could not tell whether he was honest. **Not settled**: this Sunday, the 15th, straight from meeting Mr. Ambler, or Sunday the 22nd; and who goes.
+**Overmere.** Threll has laid out a way to Marshal Sele: sixty miles west, twelve hours in the *Obedience*, through the Aldmark wire in the dark at a place that he has marked, and under the second lock of the old canal by ten on a Sunday; she comes out of chapel at eleven, with a different orderly each week, picked by whoever has his old desk. He says not to leave it long. Toby could not tell whether he was honest. **Settled: Sunday the 22nd**, leaving on Saturday the 21st. **Teague goes ahead to scout**, on foot, from first light on Thursday the 12th, to see whether she really walks; they ought to be back about the 19th. Nan takes their place at the *Punctual*. Who goes on the 22nd is not settled.
 
 **Linnet's note is dealt with.** On the 7th she had slipped Fitch a scrap: "Boat taken. Wrenn has the book. D.P. alive." Toby found the torn paper and asked, and she told him. She thinks that he was only sad about it; what he thought was that he should have killed her, and if she crosses them again he means to put her out in the cold. She and Madam each wrote a letter (a row about a mule; "The child has been spoken to. H.O. has him. All in hand. D.P."). The tinker carried them in at dusk with his own story, and the man on the doors believed all of it, and burned the scrap.
 
@@ -112,28 +112,18 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 ## Next, in Toby's mind
 
-- **Garrick's Cut**, and Colonel Threll. Halvard goes in first.
-- An answer to the man on the doors, by Saturday the 14th, in Madam's hand or Walt's.
-- The Duchess walks. **Now: a regular food supply.** (His two priorities, 20 November.)
-- Coal for the Duchess, about a ton for a day's walking: forty-three tons at home. She has twenty-four shells. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
-- The coil rifle for Sabeth Crole, two stages of four done (she has her tripod); it is the price of news of his mam.
-- Pim's side of the deal: the stamps, the lamp on the tower, her boots. Then spyglasses for the wall.
-- Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
-- **His mam, Nell Wrenn, of Carrow**: well, and still writing; her letters are sent back. Who struck him off, and why so fast?
-- Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
-- **Tessaly Weir**, the city at the head of the river that makes boilers and cartridges for both sides: the contracts on him are given out there. Somebody there told a clerk about the envoy.
-- Food is good to February: pork, fish, turnips. Then a garden against the south wall of the boiler house, under glass, warmed by waste steam (Corrie was a head gardener); goats' milk; three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
-- Ram boots: the steel for them is in the crates.
-- The *Punctual*, back at Cray Landing in the first week of December: the people who buy the boilers are the people who want him.
-- Sabeth Crole: she is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
+(Dates and builds are on the calendar, `state/calendar.html`.)
+
+- **The truce to Marshal Sele**, on the 22nd; after her, somebody on the Veshkan side. General Maranth may be alive.
+- Mr. Ambler, on Saturday: buy him.
+- **Ingrith Quillon, of Tessaly Weir**; and the tower iron for four "weather stations", the first on Lantern Hill, in January.
+- The coil rifle for Sabeth Crole; it is the price of news of his mam. She is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
+- **His mam, Nell Wrenn, of Carrow**: well, and still writing; her letters are sent back.
+- Pim's side of the deal: the stamps, the lamp on the tower, her boots.
+- Food is good to February. Then the glasshouse, goats' milk, three empty farms, a net from Strake's sister.
+- Hallam Voss, as master of the *Punctual*.
 - Maud, and the roundabout.
-- **Who A.T. is**, and how he knew the place and the minute. Somebody called Halvard away at two, so that ten past two would find her alone.
-- **The truce**: to get it in front of both armies.
 - (Kris adds to this.)
-
-## Due
-
-- **Every Saturday, next 7 December**: Jem 2 sp and Sandy 4 sp a day. (Paid up to 29 November.)
 
 ## Read first
 

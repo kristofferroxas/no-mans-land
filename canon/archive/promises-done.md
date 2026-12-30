@@ -13,3 +13,8 @@ Done or released promises, moved here from `canon/promises.md` at each update, o
 - *9 November; to Marn.* To remake the Duchess, with her governor back. Done, 24 November.
 - *12 November; to Maud.* Two hundred gold for the boiler. Paid in full, 27 November.
 - *15 November; to Sabeth Crole.* The tripod, paid for. Given to her on 1 December.
+
+Done by 11 December: the wages ended on 5 December, paid up; Halvard went in first at Garrick's Cut on 9 December.
+
+- *15 November; to Jem and Sandy.* Pay every **Saturday**, paid up to 29 November: Jem two silver a day and his dinners, Sandy four, with powder found and a small share of anything taken. In return, they do not steal from him and his. It lasts as long as it is useful.
+- *1 December; to Halvard Oke.* When A.T. is found, Halvard goes in first.
