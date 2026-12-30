@@ -59,6 +59,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 12 November | Two of the ferry house four (the gunner is at Tolley's again since the 15th), and Tolley | The suit, Mabel, Maud | Anyone | At large |
 | 13 November | Three river thieves (one over the wall, two left tied), a young oarsman, and J. Keel | The suit, Mabel and Maud at Coldwater; Keel does not know that his letter was stopped or that they left | Keel, and through him the *Punctual* | At Coldwater |
 | 14 November | Dobbs, the postman | Toby, the forged letter, and where they all are | The *Punctual* | Gone south with it, 14 November, paid 2 gp |
+| 4 December | Two hired carbines from the *Punctual* | Toby on the plank with Madam, the suit, Halvard and the maul on his side, the red flare | Anyone up the road | At large |
 | 20 November | Eddin Crabbe, charcoal burner | The Duchess's legs and guns at the bridge; where Low Halt is, and its wall | Nobody, by his word | At Low Halt |
 | 18 November | Abel Strake | Toby, Osk, Sandy, Mabel, and how they saw the trap | Nobody, by his bargain; he goes upriver to a sister | Gone up the river, 18 November |
 | 17 November | Linnet, a guard from the *Punctual*, on a mule | Only that Tolley says she knows no postman | The *Punctual* | Gone north |

@@ -68,3 +68,4 @@ One line per named person (and named animal), so that the DM can check a name, p
 Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, Cass Hollin, Ines Corvane, Aldous Rook, Maren Rook, Vesna Tarr, Sabine Lisle, Ketch, Emeric Vane, Jory Finch, Old Margit.
 - **Constance Avery**: she/her; dead; the envoy, killed by Toby in early September; round, clear, schoolteacher's handwriting → `canon/heat.md`
 - **Marshal Winifred Sele**: she/her; commands the Aldmark line, from Overmere, sixty miles west; sent Constance Avery (known only from Halvard) → `canon/heat.md`
+- **Madam** ("D.P." on her slate): she/her; halfling, about sixty, cheerful; keeps the ledger of the *Punctual* and pays out the contracts → `canon/subjects/cray-landing.md`
