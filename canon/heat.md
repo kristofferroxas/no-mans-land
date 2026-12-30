@@ -23,6 +23,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 **From a blue note to Halvard (2 December, waiting at the Pig Market since 30 November)**: they know that Toby is at Low Halt and where he sleeps, and believe that Halvard is still coming for him.
 
+**From Colonel Threll and his case (9 December)**: the client is **Ingrith Quillon, Sovereign of Tessaly Weir**. She wants no treaty, because its eleventh article would shut her city. Toby, Maud and Halvard know.
+
 **From Madam (7 December)**: Threll is most likely at the blockhouse at Garrick's Cut, with twelve men or so, since a coal order on 19 October. Tower iron is going to four "weather stations" in January, the first on Lantern Hill. She keeps her word not to name the client.
 
 **From Fitch's bag (7 December)**: watchers on the roads sell what they see to the man on the doors at the Pig Market, who sends it to the *Punctual* every Saturday. They have the Duchess standing, the pegs of the wall, and Halvard gone in and not come out. The tinker on the Brock road is one.

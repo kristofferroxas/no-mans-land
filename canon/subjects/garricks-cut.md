@@ -13,4 +13,5 @@ An old railway cutting about thirty miles north-west of Low Halt. Colonel Ambros
 
 ### 9-12-09 (9 December, year nine)
 
-- Toby, Maud, Halvard and Osk came in the *Obedience*. They took four of the garrison on the track without a shot, and went in by the roof after dark. They put the guardroom to sleep and tied it up. Threll shot Halvard twice, and Halvard did not kill him. Threll owned to his card debt, and that Marshal Sele had known nothing.
+- Toby, Maud, Halvard and Osk came in the *Obedience*. They took four of the garrison on the track without a shot, and went in by the roof after dark. They put the guardroom to sleep and tied it up. Threll shot Halvard twice, and Halvard did not kill him. Threll owned to his card debt, and that Marshal Sele had known nothing. Then he named Ingrith Quillon of Tessaly Weir, and Toby opened the dispatch case.
+- **In the case**: a report dated the day before the sighting; the order standing down the gate patrol; the slip taking Toby off the strength, 3 September; Toby's file; 210 gp.

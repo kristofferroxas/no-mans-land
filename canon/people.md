@@ -70,9 +70,10 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Marshal Winifred Sele**: she/her; commands the Aldmark line, from Overmere, sixty miles west; sent Constance Avery (known only from Halvard) → `canon/heat.md`
 - **Madam** ("D.P." on her slate): she/her; halfling, about sixty, cheerful; keeps the ledger of the *Punctual* and pays out the contracts → `canon/subjects/cray-landing.md`
 - **Mr. Tidy**: he/him; drove the *Obedience*; fond of his tea → `canon/subjects/cray-landing.md`
-- **Colonel Ambrose Threll** (A.T.): he/him; Aldmark intelligence staff; gave the order; gone from his office since 12 October → `canon/heat.md`
+- **Colonel Ambrose Threll** (A.T.): he/him; Aldmark intelligence staff; gave the order; taken at Garrick's Cut, 9 December → `canon/subjects/garricks-cut.md`
 - **E. Dray**: pronouns not stated; instrument maker; built the cylinder with the voice (known only from the ledger) → `canon/heat.md`
 - **Fitch**: he/him; little, bad chest; carries the weekly bag from the man on the doors at the Pig Market to Madam → `canon/subjects/cray-landing.md`
 - **Dell**: he/him; river thief of Coldwater, went over the wall on 13 November; led the ambush at the level crossing → `canon/subjects/low-halt.md`
 - **Ned**: he/him; about eighteen; Dell's brother → `canon/subjects/low-halt.md`
 - **Wilf and Pask**: he/him, both; two of the garrison at Garrick's Cut, unpaid → `canon/subjects/garricks-cut.md`
+- **Ingrith Quillon**: she/her; the Sovereign of Tessaly Weir; "the client" → `canon/heat.md`
