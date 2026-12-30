@@ -4,7 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-2 December, year nine of the war, a Monday, **about seven in the morning**, still dark, light snow. **Low Halt, Toby's room.** Yesterday at dusk Toby beat **Halvard Oke** in the road, alone and by his terms, and spared him. Halvard is in Nan's bed, **with the cuffs off** (Toby took them off at midnight), knees and ribs strapped, not able to walk for a week. His word is given: nobody at Low Halt is touched while he is under its roof, and he will not come for Toby while A.T. is living. **Toby has promised him that he goes in first when A.T. is found.** Everybody else at Low Halt knows only that he is a guest.
+2 December, year nine of the war, a Monday, **about half past seven in the morning**, getting light, snow just stopped. **Low Halt, the engine shed.** **Halvard Oke is on the staff.** Toby beat him in the road yesterday at dusk, alone and fairly, spared him, and took the cuffs off. His word is given: nobody at Low Halt is touched while he is under its roof, and he will not come for Toby while A.T. is living; Toby has promised that he goes in first when A.T. is found. He is not fit to walk for a week, cannot bear to lie in bed, and is breaking coal sitting down. **The smoke of the place can be seen for nine miles**, and he followed it here: dried a day and broken to the size of an egg, the coal burns nearly white. Marn has taken that badly, and is doing it. Toby would like to make him faster.
+
+**Mr. Harker's cart is at the gate**, come early, to go to the Pig Market. Toby has not said whether he goes, or whom he sends.
 
 **THE MAUL HELD THE TRUCE**: four sheets, two seals, real, signed by General Ilse Maranth for Veshka and by **Constance Avery**, the envoy, for Aldmark (Kris left her name to the DM, and may change it). It takes effect at noon on the day after it is shown to the commanders of both armies. Article Three: prisoners home in thirty days. Article Six: the ground between the lines belongs to whoever is found living on it. **Article Eleven: within ninety days both armies turn their siege guns on Tessaly Weir, break its dam and divide its works.** So Toby sees why somebody there has been paying for him alive, "papers unopened". The fourth sheet is seals and names. **Only Toby, Halvard, Maud, Nan and Addy know, and nobody else is to be told for now.** It is back in the maul, in a soldered tube, proof against water and fire, locked to Halvard's hand and Toby's gauntlet together, and the maul no longer rings. Halvard keeps it.
 
@@ -14,7 +16,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 Lyle and Bram are living at Low Halt now.
 
-**Level 8 has taken hold**, for Toby and for Maud. **He has not yet chosen**: Intelligence up by two, or a feat (Speedy, War Caster or Tough were offered). Maud has a second Haymaker in a fight.
+**Level 8** has taken hold, for Toby (Intelligence 20) and for Maud (a second Haymaker in a fight).
 
 **His mam, Nell Wrenn, is well** (`canon/subjects/sabeth-crole.md`). Her letters come back stamped *No such man on the strength of this regiment*, the first on 3 September: somebody had his name struck off in a hurry. He has written to her, and Sabeth Crole will carry it. She has her tripod; she will be about until the rifle is ready (one stage of four done).
 
@@ -52,7 +54,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 4 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 4 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 

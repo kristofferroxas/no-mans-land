@@ -26,6 +26,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 - **The steam bed**, a garden (Corrie's idea, 20 November): a pipe of waste steam under a bed at the south wall of the boiler house, and glass. Not rolled for yet.
 - Maud's roundabout: twenty-four horses, three abreast. (Great. Drawn, 13 November.)
+- **Leg irons for Halvard** (Toby's idea, 2 December): spring steel braces, hip to heel, on the pattern of Mabel's hip. They would carry him while his knees mend, and take him from 25 feet a turn to 40. Medium, two days, DC 14, advantage with Maud. The steel is in the crates (Pim's deal gives it for the rifle, the governor and the boots; this would want asking).
 - **Ram boots**: kick much harder, leap without a spell. Medium, two days, DC 14. Since 14 November they need only spring steel and copper pipe, on the pattern of Mabel's hip.
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
 - Mend the left shoulder gun.
