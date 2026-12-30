@@ -57,6 +57,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Nan Cutlow**: she/her; about forty, one ear, ex-railway police, finder of people; came as "Mrs. Dunnock" on contract no. 3; now works at Low Halt → `canon/subjects/low-halt.md`
 - **Perce**: he/him; Nan's, the one with the blanket; at Low Halt → `canon/subjects/low-halt.md`
 - **Noll, Pask and Sims**: he/him, all three; the bounty men of 12 November. Noll is the oldest and has the bad knee. Sworn off the bounty and unchained, 29 November → `canon/subjects/low-halt.md`
+- **Widow Cobb**: she/her; miller, six miles east; a stopped wheel. **Mr. Harker**: he/him; carter, wants company past Sprague's camp. Both known only from Pim, 30 November → `state/current.md`
 - **The paymaster**: she/her; halfling, thirty-odd, cheerful, neat; a strongbox, a barge, four guards; not met, name unknown to Toby → `canon/subjects/low-halt.md`
 
 ## Name clashes and struck names

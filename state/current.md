@@ -4,11 +4,18 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-29 November, year nine of the war, a Friday, **about eleven at night**, dark, still, very cold. **Low Halt, the far end of the tunnel, behind the cold store**, with the door shut: Toby and Maud, and the eleven crates. **The first of the coil rifle's four stages, the barrel and its coils, is done** (17 against 15). Next: the big coil in the butt, then the glass, then the lock. The cold store is built, the bacon is in salt and smoke, and the food is good to February.
+30 November, year nine of the war, a Saturday, **about half past eight in the morning**, fog and white frost. **Low Halt, the engine shed, by Pim's wages table.** Jem and Sandy are paid up to the 29th. **The first of the coil rifle's four stages, the barrel and its coils, is done** (17 against 15). Next: the big coil in the butt, then the glass, then the lock. He is minded to make the lock so that it will not fire at himself, Maud or his mam (DC 17 instead of 15); Maud says that Sabeth ought to be told, and he has not said. The food is good to February.
+
+**Marn found new drawn copper in Maud's eyebrow at breakfast**, and asked where it was from. Toby said, "Can't say." She knows now that there is something, and has let it lie.
+
+**He asked Pim for other jobs, and she has given him three** (he has not chosen):
+- **Cobb's Mill**, six miles east, on a stream. Widow Cobb's wheel has been stopped for ten days by something made of wire in the race; it has had her mule. She pays 15 gold, and a sack of flour a week for as long as she grinds.
+- **Number Nine dump**, eight miles west, near the old line: army shells of the Duchess's size, left behind in the spring. No pay; what they carry. A machine still stands sentry, and nobody has told it that the army left.
+- **Mr. Harker's cart**, Monday, to the Pig Market and back, past what is left of Sprague's camp: 8 gold.
 
 **The three bounty men** worked their chain loose with a spoon in the night, and got as far as the smokehouse. Toby offered them food and peace if they swore off the bounty, and they swore: **Noll** (the oldest, bad knee), **Pask**, and **Sims** (he swore first, and did not look at him). They are not chained, and are fed with everybody else.
 
-**The eleven crates marked EGGS** are out of a wrecked Veshkan survey train: lenses and prisms, drawn copper, spring steel, every piece stamped. The army would shoot Pim for them. **He shook on a deal with her tonight** (`canon/promises.md`): he cleans off the stamps and takes what he needs; she gets a lamp, her shock-gun, fur boots and the rest. **Only Toby, Maud and Pim know. To everybody else, Marn included, they are eggs.** Marn wondered aloud at supper.
+**The eleven crates marked EGGS** are out of a wrecked Veshkan survey train: lenses and prisms, drawn copper, spring steel, every piece stamped. The army would shoot Pim for them. **He shook on a deal with her tonight** (`canon/promises.md`): he cleans off the stamps and takes what he needs; she gets a lamp, her shock-gun, fur boots and the rest. **Only Toby, Maud and Pim know. To everybody else, Marn included, they are eggs.** 
 
 At supper Sims asked Sandy what day the pay-boat was due, and King lay and watched him. Toby noticed the dog, and thought no more of it.
 
@@ -32,7 +39,7 @@ Sabeth Crole left on the 21st for Carrow, a mill town on the Aldmark side, to fi
 
 ## In hand
 
-**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 8 gp 9 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 4 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 60/60. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -59,7 +66,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 ## Due
 
-- **Every Saturday, next 30 November**: Jem 2 sp and Sandy 4 sp a day. (Paid up to 22 November.)
+- **Every Saturday, next 7 December**: Jem 2 sp and Sandy 4 sp a day. (Paid up to 29 November.)
 - **5 December**: Sabeth Crole is due back.
 
 ## Read first

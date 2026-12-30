@@ -134,3 +134,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - Three bounty men got off their chain with a spoon and were found in the smokehouse, eating. Toby talked to them through the door. They swore off the bounty, and helped to cut ice for the cold store.
 - That evening he looked in one of Pim's crates. Pim owned up, and they shook on a deal. He showed Maud the same night, and they began the coil rifle.
+
+### 9-11-30 (30 November, year nine)
+
+- Marn saw the new copper on Maud. "Can't say," said Toby. Marn asked no more.

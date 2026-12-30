@@ -46,3 +46,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **27 November**: three beds of straw at an empty farm, Mabel's shield, and the fight in the cutting (`canon/subjects/low-halt.md`).
 - **28 November**: the water tower, Maud's gauntlets and the swine (`canon/subjects/low-halt.md`).
 - **29 November**: the cold store, and three men in the smokehouse (`canon/subjects/low-halt.md`).
+- **30 November**: wages, and three jobs from Pim (`state/current.md`).
