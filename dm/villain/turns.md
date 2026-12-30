@@ -1230,3 +1230,53 @@ Not a full turn. No rolls. The three hunters are finished: Hester Quade is dead,
 
 - Tier 2 has failed. Pym learns it when they do not come down on the 1st or meet the boat in the first week of December, and Quillon about three days after that. Tier 3 does not start before she knows.
 - If either brother is let go, roll 1d20 at the next turn: on 11 or more he goes back to the Weir for the rest of his pay, and tells it. Lyle hates Toby less than he expects to. Bram has not woken yet.
+
+## Turn 22: 28 November, eight in the morning, to 5 December
+
+Two days after turn 21, and following on from the note about Lyle. Quillon does not know that tier 2 has failed.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- Lyle goes back to the Weir for his pay: 1d20 = **9**, no. Bram: 1d20 = **9**, no.
+- The day that the *Punctual* is back, December, 1d4+2: 2+2 = **4**.
+- Somebody else short of coal follows the sledge tracks to the heap above the Reach: 1d20 = **2**, no. It has not been found. (The day, 1d4 = 3, not needed.)
+- Quillon is uneasy that the hunters have sent nothing: 1d20 = **16**, yes.
+
+**Lyle and Bram**
+
+- They buried Hester on the 28th behind the farm where they had slept, under a thorn tree, with stones on top because the ground was iron. Bram said the words.
+- **They do not go back and they do not send word.** They would have to say that they lost her. There is 300 gp that they did not earn, and a clerk who will want 36 back. And Lyle cannot leave alone what Toby did not answer.
+- They take up his offer because it is a fair one. They have knives and snare wire. Without the rifles they cannot hunt what they have found, so they bring the news of it: that is all the food that they have to give.
+- They mean no harm and have nothing hidden. **They would talk to nobody outside about Low Halt.** If they are turned off at the gate they go east to look for harvest work, in December, which shows how much they know about farms.
+
+**Quillon, about 28 November**
+
+- Quade was to send a card down from Cray Landing by the ice road when she had looked at the ground. None has come. Quillon has not seen the grade fail, so **she does not send the next one**. But she makes it ready, and moves it to where it can be used.
+- **Tier 3**, contract no. 6, three-notch counters: four contract soldiers and a rented walker with its driver, the *Obedience*. The walker goes down the bank beside the *Punctual*, which needs something to break the ice in front of her anyway.
+- They are at **Cray Landing with the boat on 4 December**. When Quade is not there, and the ferryman says that she went up the river on the 25th and never came down, Pym calls it failed on the evening of the **5th**. She has that authority in writing.
+- They can start up the river road on the 6th. The walker makes about ten miles in a day in the snow. **Not at Low Halt before 8 December.** Their one counter is for what Quade's crew was beaten by, if anybody lives to tell it, and nobody has: so they have only the clap of air and "he goes out for coal, plate and oil".
+
+**CRAY LANDING, from dusk on 4 December** (if he goes there)
+
+- *Until the 4th* there is nobody at the landing but the ferryman, a deaf man with a loft, and two families in the net sheds. A post on the stage has a slate on it: "Back on the 4th. D.P."
+- *From the 4th*: the *Punctual* at the stage with steam up. Pym (AC 13, HP 27, +5, 1d8+3), her four guards (AC 13, HP 16, +4, 1d8+2), the two carbines (AC 12, HP 11, +3, 1d6+1), the four soldiers (AC 14, HP 16, +4, 1d10+2) in the net shed nearest to the road, and the *Obedience* on the bank (AC 16, HP 75, +6, stamp 2d8+4, or gun 2d10, 80 ft, reloads every other round; rear firebox AC 12, and 20 damage there stops it; the driver bails out at half).
+- The Duchess is a surprise to all of them. Nobody has told them that she stands. At the first sight of her the carbines and the soldiers check nerve, DC 10.
+- The strongbox holds about 900 gp. The ledger is in Pym's cabin, and there is a stove a step away from it: one full round to burn, and it can be stopped.
+- *Tells*: white rivets on the walker. Smoke from two funnels and not one, seen for three miles in clear weather. The great square footprints on the bank.
+- She does not leave before the 11th unless she is driven off.
+
+**Keel**
+
+- Pym expects nine tons and two boilers on the 5th, and gets neither. She adds him to the list of things that have gone wrong up the river, and draws a circle round Low Halt.
+
+**Unchanged**
+
+- Sabeth Crole home on 1 December, as in turn 20. She comes by the hill road, and sees a new grave under a thorn tree and two men digging turnips badly.
+- The water tower was an accident and none of hers. The masts and the Reveille stand. **Halvard Oke** moves by his own roll.
+
+**Next turn**: 2 or 4 December, or when he sets out for Cray Landing.
+
+**Surface, usable now**
+
+- **2 December**, about noon, the gate at Low Halt: Lyle and Bram, on foot, with their hands in sight, four hares on a stick, and news of a herd of wild swine.
+- **The swine**: in the oak wood behind the last of the three empty farms, about seven miles from Low Halt. Fourteen or so, rooting under the snow for acorns. Two or three hundredweight of meat apiece on the big ones. An old boar, the size of a pony, has had two dogs and somebody's leg already.

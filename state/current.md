@@ -4,7 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-28 November, year nine of the war, a Thursday, **half past four in the morning**, black, bitterly cold. **Low Halt, the yard, by the ticket office.** The bad leg of the **water tower** is buckling, shaken by four days of the Duchess walking about, and the tower is leaning over the signal box, with **Pim and old Tamsin** inside. Toby is in his shirt. His web tore (9 against 17). He pulled the release chain (26), so the tank is emptying: perhaps three tons now, not twenty, but the water has gone down the steps and into the signal box, and knocked both of them down in it. **The tank comes down at the end of Toby's next turn.** A second web is DC 13, now that it is empty. Hob is awake, and in the Duchess's head: she will be moving in about half a minute, which is too long. Maud is at the door behind him.
+28 November, year nine of the war, a Thursday, **about eight in the morning**, clear, colder than it has been yet. **Low Halt, the engine shed, breakfast.** At half past four the bad leg of the **water tower** went, shaken by the Duchess's walking. Toby let the water go, held the tower with a second web, and the Duchess took the tank. Pim and Tamsin were in the signal box; Maud carried Tamsin out, and Toby brought her back from the cold (she is well, and cross). Nobody was lost.
+
+**What is broken**: the tower wants a new leg (a small job, with the Duchess to hold it, and Marn says a footing dug down to rock); the signal box has no door, no step rail, and a floor of ice, so that Pim and Tamsin are sleeping in the shed. Until the tower stands there is no head of water for the Duchess, the glasshouse or the goats, only the hand pump. **Toby has not said what he does with the day.**
 
 Last evening he paid Maud the two hundred for the boiler. She said that she had no call to be here, and then that she was not here for the boiler. The brothers, Lyle and Bram, were let go, with Hester to bury; they may come back, with news and a source of food.
 
@@ -32,7 +34,7 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 2/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 8 gp 9 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 3/4, 2nd 1/3. Flash of Genius 3/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 8 gp 9 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 48/48. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -50,7 +52,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - **Tessaly Weir**, the city at the head of the river that makes boilers and cartridges for both sides: the contracts on him are given out there. Somebody there told a clerk about the envoy.
 - For food: a garden against the south wall of the boiler house, under glass, warmed by waste steam (Corrie was a head gardener); goats' milk; three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
 - Ram boots: they can be made without the Duchess's rams now.
-- The *Punctual*, at Cray Landing: the people who buy the boilers are the people who want him.
+- The *Punctual*, back at Cray Landing in the first week of December: the people who buy the boilers are the people who want him.
 - Sabeth Crole: she is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
 - Maud, and the roundabout.
 - Who A.T. is, and how he knew the place and the minute.

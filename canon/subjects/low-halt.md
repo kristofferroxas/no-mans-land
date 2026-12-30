@@ -13,7 +13,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - Nan's two-ton chain hoist and handcart are there. A wrecked wagon on the rise, half a mile off, looks straight down on the station. (History: 9-11-05)
 - The brick tunnel is full of crates; only EGGS has been read. The pump has a new bronze seat. The dead end is plugged; the mole is out; the roof is nearly done. (History: 9-11-07)
 - Toby sleeps in the ticket office: cot, stove, a shutter with a heart cut in it, a new bolt on the inside. (History: 9-11-03)
-- A full water tower stands over the signal box steps on three good legs and one bad; its release chain hangs by the platform. (History: 9-11-03)
+- The water tower over the signal box steps lost its fourth leg on 28 November, and is empty until it is mended. (History: 9-11-03)
 - **The shell line**: runs up to the road by the broken bridge. Old humming shells line the cutting; a sharp knock sets them off, and unscrewing the brass collar puts one to sleep. Twelve of them went off about halfway up on 4 November. (History: 9-11-04)
 - Pim also has a mule, a cart and three and a half sacks of flour that were not paid for. (History: 9-11-04)
 - **New at Low Halt**: Jem (he/him, big, young, broken nose; lifts), Sandy (he/him, small, sharp, a gunner eleven years on the river boats; steals; "just nicks things"), and Walt with a cat, as a guest. (History: 9-11-15)
@@ -122,4 +122,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - At dusk on the 27th Toby took the three hunters from behind in the cutting, to a plan of his own. Hester was killed. Lyle and his brother were taken alive.
 - Lyle told him where the contracts come from: a counting house in Tessaly Weir. Toby sent the brothers off without their weapons, to bury Hester, and left the gate open to them for later.
 - He paid Maud for the boiler that night. She is stopping on.
-- Before dawn on the 28th the bad leg of the water tower went.
+- Before dawn on the 28th the bad leg of the water tower went. Toby emptied it and webbed it, Maud fetched Tamsin out over the ice, and Hob caught the tank in the Duchess's hand.
