@@ -155,3 +155,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-03 (3 December, year nine)
 
 - Toby and Maud woke in the tunnel workshop. Halvard came to fetch Toby to see the smoke, which was nearly gone. Pim said that the pay-boat was due the next day. That day they planned to go to it, with Toby as Halvard's prisoner. Toby copied the truce, hid the real one, eased Halvard's knees, and made grenades with Maud and Marn, and a sleep smoke with Varga.
+
+### 9-12-05 (5 December, year nine)
+
+- After midnight Toby and Halvard read Madam's ledger in the ticket office, and learned who A.T. is, and what had called Halvard away.

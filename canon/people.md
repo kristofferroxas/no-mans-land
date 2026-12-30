@@ -70,3 +70,5 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Marshal Winifred Sele**: she/her; commands the Aldmark line, from Overmere, sixty miles west; sent Constance Avery (known only from Halvard) → `canon/heat.md`
 - **Madam** ("D.P." on her slate): she/her; halfling, about sixty, cheerful; keeps the ledger of the *Punctual* and pays out the contracts → `canon/subjects/cray-landing.md`
 - **Mr. Tidy**: he/him; drove the *Obedience*; fond of his tea → `canon/subjects/cray-landing.md`
+- **Colonel Ambrose Threll** (A.T.): he/him; Aldmark intelligence staff; gave the order; gone from his office since 12 October → `canon/heat.md`
+- **E. Dray**: pronouns not stated; instrument maker; built the cylinder with the voice (known only from the ledger) → `canon/heat.md`

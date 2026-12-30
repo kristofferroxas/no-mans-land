@@ -38,4 +38,4 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 
 - Wages, paid on Saturdays, from 15 November: Jem 2 sp a day, Sandy 4 sp a day.
 
-**Not in the purse**: 885 gp in the strongbox of the *Punctual*, taken on 4 December; not divided yet.
+**Not in the purse**: 885 gp in the strongbox taken from the *Punctual* on 4 December, now at Low Halt; not divided yet.

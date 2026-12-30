@@ -51,3 +51,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **2 December**: Number Nine (`canon/subjects/number-nine.md`); Halvard a guest at Low Halt (`canon/subjects/low-halt.md`).
 - **3 December**: the smoke gone; talk of the pay-boat (`canon/subjects/low-halt.md`).
 - **4 December**: the pay-boat (`canon/subjects/cray-landing.md`).
+- **5 December**: the ledger read (`canon/heat.md`).

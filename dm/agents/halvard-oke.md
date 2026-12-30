@@ -24,3 +24,4 @@
 - **He is not charmed by Toby.** An explanation sounds to him like an excuse.
 - **In a fight**: walks through punches to land one. Hard to put down, slow to turn, easily kicked off balance once. He learns. He leaves only when he can no longer stand, or when staying would kill someone who has no part in it.
 - **On the staff at Low Halt** (2 December): breaks coal, cannot lie in bed ("I shut my eyes, and it's two o'clock"). Dry, now and then.
+- **Knows, since 5 December**: A.T. is Colonel Ambrose Threll; the voice in the shell hole was a machine, bought for the purpose.

@@ -4,15 +4,23 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-4 December, year nine of the war, a Wednesday, **about half past six in the evening**, dark, hard frost. **Cray Landing.** The fight is won, and the pay-boat ***Punctual*** is Toby's: he webbed the hole in her side, Maud put the engine astern, Linnet steered, Halvard held the rope, and the Duchess hauled her in short of the ice. She is tied up at the stage, and floats; the patch needs doing properly. Toby came aboard as Halvard's prisoner, put the cabin to sleep and took **the green ledger, which is inside his breastplate**.
+5 December, year nine of the war, a Thursday, **about one in the morning**. Nobody has slept. **Low Halt, the ticket office**, with Halvard in the doorway and **Madam** in Pim's chair, under the shoulder gun. She offered to read the ledger aloud for a boat out and her silence; Toby would not deal ("You can sell me out still"), and he and Halvard have read it for themselves (27 against 17: he has her shorthand).
 
-**Taken**: ten people. Madam (asleep in her cabin), Linnet, three guards (one shot in the leg), four contract soldiers, and Mr. Tidy, who drove the *Obedience*. **What is to be done with them is not settled.** Also **a strongbox with 885 gold** (not divided, not in the purse), the *Obedience* (whole, but for her firebox), four long rifles, two carbines and three pistols. All of Toby's people are here: Maud, Halvard (ribs bandaged, 10 down), Teague, Osk, Hob, Marn, Mabel and the Duchess.
+**What the ledger says** (it writes only "the client", never a name):
+- 1 Sept: C. Avery's ward serviced; the draft seen, and the client told the same night.
+- 2 Sept: **Colonel Ambrose Threll, Aldmark intelligence staff**. His debts bought up. Received, his note of hand, for the loan of one engineer. **That is A.T.**
+- 2 Sept: to E. Dray, instrument maker, for a **theatrical cylinder: one voice, male, Aldmark, calling for his mother**.
+- 2 Sept: two mortars and forty shells, "to fire on flare". Later: "No flare. Not used."
+- H. Oke, sightings, five notes, no charge.
+- 12 Oct: Threll "gone from his office. Papers with him. Looked for." No address.
 
-**What the ledger says**: under Toby's name, first line, "2 Sept. Recd., of A.T., his note of hand. For the loan of one engineer." That is money coming in, dated before Toby had done anything. Contract 5 is marked failed; the walker is no. 6. The rest of the book, sixty pages, is unread.
+**Halvard has just read the line about the cylinder.** Toby had guessed it on the 2nd, from the Corporal's drum, and had not told him.
+
+**The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Osk and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (wants a firebox), the Duchess (left leg went into an old dugout at the ford; she limps), **885 gold in the strongbox, not divided**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and **Linnet**, who bolted north on her mule at the ford, was run down and knocked out, and is locked in the lamp room with Sims. What happens to them is not settled.
 
 **In hand**: five smokes (20 feet across, a minute), one flash-bang (10 feet, Con DC 16 or blind and deaf until the end of their next turn), and **two sleep smokes** (`state/workshop.md`). **The real truce is in a soldered iron box behind a loose brick at the far end of the tunnel**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
 
-**The Corporal's words are a man's voice on a wax drum**, that can be wound up and left anywhere. Toby has thought of the man whom Halvard heard calling in the shell holes, where there was nobody. He has told no one. He told Maud only that the drum is good and that he can make it better; she knows that it is not all. He knocked it off the bench this morning, and caught it before it spoke (Flash of Genius). It is in a tin. Halvard was told only, "Our new Corporal. I'll tell you later."
+**The Corporal's words are a man's voice on a wax drum**, that can be wound up and left anywhere. Toby has thought of the man whom Halvard heard calling in the shell holes, where there was nobody. He told Maud only that the drum is good and that he can make it better; she knows that it is not all. He knocked it off the bench this morning, and caught it before it spoke (Flash of Genius). It is in a tin. Halvard was told only, "Our new Corporal. I'll tell you later."
 
 **The Corporal**, the sentry machine from Number Nine, is there, stood down and whole. **Toby has chosen a list of faces and a soft setting on the gun** (`state/workshop.md`): two days on the bench, DC 12, advantage with Maud; not begun. Home from Number Nine as well: nineteen shells (**the Duchess has twenty-four**), two field telephones and a mile of wire, eleven greatcoats, thirty-odd tins of peaches, and a heavy sledge. **Stage two of the coil rifle is done** (extra: it winds in half an hour); the glass and the lock are left.
 
@@ -60,7 +68,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 2/3. Flash of Genius 4/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 1/2. **Four signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 28 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 2/3. Flash of Genius 3/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 1/2. **Four signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 28 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
