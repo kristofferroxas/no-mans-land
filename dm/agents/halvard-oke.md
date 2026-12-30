@@ -2,7 +2,7 @@
 
 **Who**: he/him, 45; the dead envoy's bodyguard. Huge. No machine, only a trench maul. Hunts Toby in person.
 
-**What he wants**: now, Toby in front of him. In the long run, to stop owing a death.
+**What he wants**: now, A.T. (Until 1 December, Toby in front of him.) In the long run, to stop owing a death.
 
 **What he fears**: that the ten minutes he was away from his post were the whole of it.
 
@@ -14,7 +14,7 @@
 
 **Knows**: that Toby killed the envoy, and that he wears a suit he built; where he lives, and that about thirty people live with him. That Toby beat him alone and fairly on 1 December, and left him alive. That the envoy's truce was in his own maul for two months (1 December).
 
-**Believes about him**: that he knew whom he was hitting.
+**Believes about him**: that he did not know whom he was hitting. "You still did it. I still left." He will not come for Toby while A.T. is living, and has not said what comes after. He wants the truce shown to both armies, and to go in first on A.T.
 
 ## Agency
 

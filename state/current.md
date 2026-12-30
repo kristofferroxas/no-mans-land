@@ -4,9 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-1 December, year nine of the war, a Sunday, **nine at night**, clear, hard frost. **Low Halt, Nan's room.** Toby beat **Halvard Oke** in the road at dusk, alone, by his terms, and knocked him out. When Toby was on his back Halvard would not hit him: "I'll not do it like that." He said that the envoy was a woman, quick, with a gold ward, and that he was ten minutes away that night. Dr. Varga has strapped his knees, ribs and jaw (he will not walk for a week). He is in Nan's bed, in cuffs that Toby and Maud made. He has given **his word: a truce with everybody here, "not under this roof", until he walks out**; after that he would only come from the front. He would not agree to talk about that night, or his ten minutes. He ate the bacon and eggs.
+1 December, year nine of the war, a Sunday, **about ten at night**, clear, hard frost. **Low Halt, Nan's room.** Toby beat **Halvard Oke** in the road at dusk, alone, by his terms, and knocked him out. When Toby was on his back Halvard would not hit him: "I'll not do it like that." He said that the envoy was a woman, quick, with a gold ward, and that he was ten minutes away that night. Dr. Varga has strapped his knees, ribs and jaw (he will not walk for a week). He is in Nan's bed, in cuffs that Toby and Maud made. He has given **his word: a truce with everybody here, "not under this roof", until he walks out**; after that he would only come from the front.
 
-**THE MAUL HELD THE TRUCE.** With Halvard's leave, and with him looking first, Toby undid the brass cap. Inside, in oilskin, was a real, signed end to the war: both seals, Aldmark's and Veshka's; signed for Veshka by General Ilse Maranth, and for Aldmark by the envoy. It takes effect at noon on the day after it is shown to both armies. Halvard had carried it for two months and never known. **Toby has read only the first page of four.** In the room: Toby, Halvard, Maud, Nan, Addy. Nobody else knows. **The envoy's name is on it, and Kris has been asked what it is.**
+**THE MAUL HELD THE TRUCE**: four sheets, two seals, real, signed by General Ilse Maranth for Veshka and by **Constance Avery**, the envoy, for Aldmark (Kris left her name to the DM, and may change it). It takes effect at noon on the day after it is shown to the commanders of both armies. Article Three: prisoners home in thirty days. Article Six: the ground between the lines belongs to whoever is found living on it. **Article Eleven: within ninety days both armies turn their siege guns on Tessaly Weir, break its dam and divide its works.** So Toby sees why somebody there has been paying for him alive, "papers unopened". The fourth sheet is seals and names. In the room, and the only people who know: Toby, Halvard, Maud, Nan, Addy. **Where it is to be kept is not settled.** Halvard wants it whole and dry, never sold, traded or burned, and in the end shown to both armies.
+
+**Toby showed Halvard his orders**: the place to the yard, ten past two, A.T. Halvard left her at two o'clock, because a wounded man was calling for his mother, in an Aldmark voice, out in the shell holes. He looked for ten minutes, and there was nobody. He has never told anybody before. He now believes that Toby did not know her. **He will not come for Toby while A.T. is living**; after that, he leaves it unsaid. He asks to go in first when A.T. is found, and offers what he remembers of Veshka: who was near her, and who handled the maul. Toby has not answered.
 
 Lyle and Bram are living at Low Halt now.
 
@@ -69,7 +71,8 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - The *Punctual*, back at Cray Landing in the first week of December: the people who buy the boilers are the people who want him.
 - Sabeth Crole: she is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
 - Maud, and the roundabout.
-- Who A.T. is, and how he knew the place and the minute.
+- **Who A.T. is**, and how he knew the place and the minute. Somebody called Halvard away at two, so that ten past two would find her alone.
+- **The truce**: to get it in front of both armies.
 - (Kris adds to this.)
 
 ## Due

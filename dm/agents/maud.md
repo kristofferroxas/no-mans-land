@@ -20,7 +20,7 @@
 
 - **They are together, and she has not said what it is**: "I'm not going to say it's something, just because it's midnight."
 - **Aims in the background**: see the boiler go to a good home; draw every inch of Mabel; look after a brother with a cough, back from the line.
-- **Knows that the truce is real**, and was in the maul (1 December).
+- **Knows that the truce is real**, was in the maul, and names Tessaly Weir; and what Halvard said about the voice (1 December).
 - **Knows about the eleven crates** (29 November), and is bad at keeping it from Marn.
 - **Limits**: being pitied; anyone touching the yard.
 - **She does not flatter him**, and tells him when he is wrong. He is often rude by accident, and it still lands.

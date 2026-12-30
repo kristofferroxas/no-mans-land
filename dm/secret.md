@@ -2,7 +2,7 @@
 
 The DM's own notes for consistency. Not for Kris.
 
-**Two blanks are his**: the envoy's name, and what happened in the minute after the helmet came off. Read both in `canon/heat.md`. Nothing below depends on them. If his account has Toby taking a paper from the envoy, that paper is the decoy in the envoy's case (a sealed letter of introduction), not the truce.
+**One blank is his**: what happened in the minute after the helmet came off. (The envoy is Constance Avery, she/her, as named in play; where these notes say "he", read "she".) Read it in `canon/heat.md`. Nothing below depends on them. If his account has Toby taking a paper from the envoy, that paper is the decoy in the envoy's case (a sealed letter of introduction), not the truce.
 
 ## The truth of that night
 
@@ -19,7 +19,7 @@ The DM's own notes for consistency. Not for Kris.
 
 ## Where the truce is now
 
-**Found, 1 December, about half past nine at night, at Low Halt.** Toby has read page one of four; Article Eleven (the siege guns, the dam and the works of Tessaly Weir) is on page three, and he will find it by reading on, with no roll. What follows is how it came there.
+**Found, 1 December, about half past nine at night, at Low Halt.** Toby has read all of it, Article Eleven included. What follows is how it came there.
 
 **In the haft of Halvard Oke's trench maul.** The envoy did not trust a dispatch case. In Veshka they had the haft bored and re-capped, and told Halvard only that a crack had been mended. He has carried it ever since, two months, hunting Toby with it. It is oilskin-wrapped, legible, with both signatures. Veshka's own copy was burned when General Maranth was arrested for treason; Aldmark denies there ever was one.
 
@@ -78,7 +78,7 @@ Ashel, Lucan Brandreth, Sabeth Crole, Nan Cutlow, Emeric Dray, Garrick's Cut, Go
 - **Pim's other two jobs** (30 November; the mill is done). *Number Nine*: a sentry walker, twelve feet, AC 17, HP 75, one repeating gun +6, 2d8+3, 100 feet, two shots; it challenges first, and wants a password, and it can be talked to by an engineer; twenty-odd shells that fit. *Harker*: honest; Sprague's three who ran stop the cart.
 - **Lyle and Bram** are home with him (1 December), honest. Lyle has guesses held back until asked: who in the city the client might be, and who comes after a two-notch crew (`dm/villain/turns.md`, turn 22, part).
 - **The *Punctual*** is back at Cray Landing on 4 December. A slate on the stage says "Back on the 4th. D.P." **If he sets out for Cray Landing, read turn 22, "CRAY LANDING", first.** Lyle has honest guesses held back until asked: who in the city the client might be, and who comes after a two-notch crew (turn 22, part).
-- **Halvard** is in Nan's bed, cuffed, on his word till he walks out. He will not talk about the ten minutes: asked where he was when she died, he puts down the fork and says "No." He will not hear the killing explained. The truce is a thing, not an explanation, and gives him something new to decide: run a decision check when he has taken it in.
+- **Halvard** is in Nan's bed, cuffed, on his word. He has told them about the voice, which he believes was a real man; nobody has said "machine". Shown the cylinder, he would know it. If asked, he remembers a Weir man who came to service Miss Avery's gold ward on the first of September, with a tidy little case, and read over her shoulder; and a Veshkan armourer who had the maul for a night. Do not volunteer it.
 - **Keel** still has 110 gp of the office's money on him, and has not said so. Nobody misses him before about 5 December.
 - **If he sets out for Cray Landing on any day, first read `dm/villain/turns.md`, turn 17, "THE *PUNCTUAL*".** What is there depends on the date. Nobody from there is at the broken bridge.
 

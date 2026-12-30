@@ -66,3 +66,4 @@ One line per named person (and named animal), so that the DM can check a name, p
 (Names already used, so that no second person gets them by accident.)
 
 Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, Cass Hollin, Ines Corvane, Aldous Rook, Maren Rook, Vesna Tarr, Sabine Lisle, Ketch, Emeric Vane, Jory Finch, Old Margit.
+- **Constance Avery**: she/her; dead; the envoy, killed by Toby in early September; round, clear, schoolteacher's handwriting → `canon/heat.md`

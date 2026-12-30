@@ -6,7 +6,7 @@
 
 About two months before the opening, in early September, Toby was sent into the dark in his own suit to stop an enemy officer crossing the line. The person he hit was Aldmark's own envoy, coming back with a signed truce. He was where he had been told to be and did what he had been told to do. The envoy died, the truce failed, the war went on. Both sides want a word.
 
-Bea Marrable opened a gate and he ran. The envoy's name, and the minute after the helmet came off, are Kris's to tell.
+Bea Marrable opened a gate and he ran. The envoy was Constance Avery (named in play on 1 December; Kris may change it). The minute after the helmet came off is Kris's to tell.
 
 ## Hunters
 
@@ -15,13 +15,13 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | Who (pronouns) | Why | Strength | What they know, and how | Heat | Last seen |
 |---|---|---|---|---|---|
 | Somebody very rich (unknown to Toby) | Unknown to Toby | Hired crews, each better than the last | That he killed the envoy; that he wears a homemade suit | 3 | Nan Cutlow, 5 November, the third lot |
-| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog; from Mrs. Cobb, where he lives | 4 | 1 December, beaten by Toby in the road at Low Halt, alive |
+| Halvard Oke (he/him) | The envoy died while he was off his post | Himself, and a trench maul | Toby did it; the suit; that he went from the bridge into the fog; from Mrs. Cobb, where he lives | 4 | 1 December, beaten by Toby in the road at Low Halt; on his word there, and will not come for him while A.T. lives |
 
 **The bounty, as anyone in the strip may have heard it**: far more alive than dead, and the suit undamaged. The money is real, paid exactly, on the day, at a river landing. Nobody who has taken the job can say who the client is.
 
 **What Nan told him (5 November)**: contracts come on blue squared paper in a tidy hand; hers was no. 3: "The engineer T. Wrenn, living. The suit whole. Papers, if he has any, to be delivered unopened. Payment on the day." Notched white counters are handed in for the money. A cheerful halfling pays it out from a barge at Cray Landing, first and third weeks of the month. When a lot fails, a better one is sent.
 
-**From the maul (1 December)**: the truce that the envoy was carrying was real, signed by both sides, and hidden in the haft of Halvard's maul since Veshka. Known only to Toby, Halvard, Maud, Nan and Addy.
+**From the maul (1 December)**: the truce that the envoy was carrying was real, signed by both sides, and hidden in the haft of Halvard's maul since Veshka. Known only to Toby, Halvard, Maud, Nan and Addy. Its Article Eleven would have both armies destroy Tessaly Weir. The envoy was Constance Avery (she/her). Halvard was drawn away for ten minutes by a voice calling out in the shell holes, and found nobody there; Toby's orders give ten past two.
 
 **From Sabeth Crole (1 December)**: Toby's name was struck off the army's books by 3 September. His mam's letters are sent back; nobody watches her house.
 
