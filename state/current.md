@@ -4,9 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-3 December, year nine of the war, a Tuesday, **about seven in the morning**, grey, a thaw. **Low Halt, the far end of the tunnel**, Toby's second workshop. He and Maud slept there. He is half dressed in the dark, with no suit on, and Maud has his shirt. **Halvard is twenty feet off, round the corner**, on a broom, come to say that Pim wants Toby to look at the smoke (Marn's dried coal burns with nearly none).
+3 December, year nine of the war, a Tuesday, **about half past seven in the morning**, grey, a thaw. **Low Halt, the yard**, with Pim, Marn, Maud and Halvard. Marn's dried coal burns with almost no smoke. **The pay-boat *Punctual* is back at Cray Landing tomorrow, the 4th**, and the lady on it thinks that Halvard is still coming for Toby. Halvard said, without meaning anything by it, that she would pay out on the nail if somebody brought him in. **Toby is weighing a plan**, and has settled nothing.
 
-**The Corporal's words are a man's voice on a wax drum**, that can be wound up and left anywhere. Toby has thought of the man whom Halvard heard calling in the shell holes, where there was nobody. He has told no one. He told Maud only that the drum is good and that he can make it better; she knows that it is not all. **Reaching for his shirt, he has just knocked the drum off the bench (Dexterity 7 against 10), and it has begun to speak.** Halvard has heard a voice, and asked who is there. A Flash of Genius (+5) would still have caught it: Toby has not said.
+**The Corporal's words are a man's voice on a wax drum**, that can be wound up and left anywhere. Toby has thought of the man whom Halvard heard calling in the shell holes, where there was nobody. He has told no one. He told Maud only that the drum is good and that he can make it better; she knows that it is not all. He knocked it off the bench this morning, and caught it before it spoke (Flash of Genius). It is in a tin. Halvard was told only, "Our new Corporal. I'll tell you later."
 
 **The Corporal**, the sentry machine from Number Nine, is there, stood down and whole. **Toby has chosen a list of faces and a soft setting on the gun** (`state/workshop.md`): two days on the bench, DC 12, advantage with Maud; not begun. Home from Number Nine as well: nineteen shells (**the Duchess has twenty-four**), two field telephones and a mile of wire, eleven greatcoats, thirty-odd tins of peaches, and a heavy sledge. **Stage two of the coil rifle is done** (extra: it winds in half an hour); the glass and the lock are left.
 
@@ -54,7 +54,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 144 cartridges, and Strake's and Hester's new ones to be sorted. Purse 28 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 144 cartridges, and Strake's and Hester's new ones to be sorted. Purse 28 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 

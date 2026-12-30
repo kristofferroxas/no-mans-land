@@ -154,4 +154,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 ### 9-12-03 (3 December, year nine)
 
-- Toby and Maud woke in the tunnel workshop. Halvard came to fetch Toby to see the smoke, which was nearly gone.
+- Toby and Maud woke in the tunnel workshop. Halvard came to fetch Toby to see the smoke, which was nearly gone. Pim said that the pay-boat was due the next day.

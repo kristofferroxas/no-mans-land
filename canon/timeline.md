@@ -49,4 +49,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **30 November**: wages, three jobs from Pim, and the wire thing (`canon/subjects/cobbs-mill.md`).
 - **1 December**: King catches Sims; news and a letter for his mam; Toby beats Halvard in the road; the truce is found in the maul (`canon/subjects/low-halt.md`).
 - **2 December**: Number Nine (`canon/subjects/number-nine.md`); Halvard a guest at Low Halt (`canon/subjects/low-halt.md`).
-- **3 December**: a voice in the tunnel (`canon/subjects/low-halt.md`).
+- **3 December**: the smoke gone; talk of the pay-boat (`canon/subjects/low-halt.md`).
