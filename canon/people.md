@@ -29,7 +29,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Abel Strake**: he/him; set the trap at the bend; let go, upriver → `canon/subjects/tolleys-reach.md`
 - **Linnet**: she/her; young, pleasant, a mule and a pistol; a guard on the *Punctual* → `canon/subjects/tolleys-reach.md`
 - **Rudge**: he/him; led the four in the ferry house; dead, 12 November → `canon/subjects/tolleys-reach.md`
-- **The tinker on the Brock road**: he/him; about fifty, red nose; sold news to a man at the river → `canon/subjects/brocks-barn.md`
+- **The tinker on the Brock road**: he/him; about fifty, red nose; sold news to the man on the doors; since 7 December tells him what Toby says; used to do voices at fairs → `canon/subjects/brocks-barn.md`
 - **Toby Wrenn**: he/him; human, 31; the player's character → `canon/character.md`
 - **The envoy**: name and pronouns not stated (Kris will say when ready); Aldmark's own peace envoy; dead, killed by Toby → `canon/heat.md`
 - **Nell Wrenn**: she/her; Toby's mam, about sixty, of Carrow, a mill town; stopped writing → `canon/character.md`

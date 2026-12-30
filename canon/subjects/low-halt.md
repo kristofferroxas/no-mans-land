@@ -167,4 +167,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 ### 9-12-07 (7 December, year nine)
 
-- Toby had the six from the crossing taken out to the field behind the signal box. He killed one of them with his fist, let three go, and kept Dell and Ned to work. Maud had asked for Dell's hand, and that he be sent away.
+- Toby had the six from the crossing taken out to the field behind the signal box. He killed one of them with his fist, let three go, and kept Dell and Ned to work. Maud had asked for Dell's hand, and that he be sent away. That evening Toby showed Madam the wax drum, and she told them about Garrick's Cut and Lantern Hill.

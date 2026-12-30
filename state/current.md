@@ -4,9 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-7 December, year nine of the war, a Saturday, **about one in the afternoon**, bright, a hard north wind. **Cray Landing, the cabin of the *Punctual***, with Madam, Linnet, Teague and Perce; Mabel outside.
+7 December, year nine of the war, a Saturday, **about half past six in the evening**. **Low Halt, by Maud's lathe in the engine shed.** Toby has gone to work beside her; she was angry this morning that he asked her what was fair for Dell, and then kept him.
 
-**Fitch came and went at noon.** He missed the awning and turned for home; Toby hid with Mabel, and Madam met him on the road, told him nothing untrue, and got the bag. Linnet shook his hand and paid him his six gold out of the shortbread tin. Madam has her spectacles. **The bag, a week of the strip**: Low Halt has many mouths, pegs out for a big wall, a walker that stands (seen from the hill, Sunday), and no smoke since Tuesday; the Anvil went south with the engine horse on Friday at first light, with one rifle (from **the tinker on the Brock road**, for one gold; Toby had paid him one too); Crole was on the hill road going south on the 3rd; H. Oke went in at Low Halt and has not come out; S. has not come back with his drawing, "Send another?" The man on the doors writes it all down. Fitch comes again on Saturday the 14th. **Toby is choosing what to do with that.**
+**Madam has been shown the wax drum, with Halvard there, and has told them what she knows, for nothing.** She will not name the client. **Threll**: on 19 October a load of coal was paid for, in notes that she had given him herself, "for Mr. Ambrose, and twelve men", to **the blockhouse at Garrick's Cut**, an old railway cutting in the north-west, about thirty miles off (two days with a cart, one hard day on Mabel; Halvard has marched through it). **Also**: twelve barge loads of tower iron are booked for January, for four "weather stations" down the middle of the strip, the first on **Lantern Hill**.
+
+**The tinker on the Brock road** works for Toby now: he is to tell the man on the doors, on Tuesday the 10th, that Halvard has Toby in the lamp room and it is all in hand. He does it well.
+
+**Fitch came and went at noon.** He missed the awning and turned for home; Toby hid with Mabel, and Madam met him on the road, told him nothing untrue, and got the bag. Linnet shook his hand and paid him his six gold out of the shortbread tin. Madam has her spectacles. **The bag, a week of the strip**: Low Halt has many mouths, pegs out for a big wall, a walker that stands (seen from the hill, Sunday), and no smoke since Tuesday; the Anvil went south with the engine horse on Friday at first light, with one rifle (from **the tinker on the Brock road**, for one gold; Toby had paid him one too); Crole was on the hill road going south on the 3rd; H. Oke went in at Low Halt and has not come out; S. has not come back with his drawing, "Send another?" The man on the doors writes it all down. Fitch comes again on Saturday the 14th. The letter has not been answered.
 
 **This morning, in the field behind the signal box**: last night Dell, a river thief, and seven more had taken Maud, Osk and Mabel at the level crossing for the strongbox, and beat Maud nearly to death; one was killed there and one ran. Of the six who were taken, Toby killed one, a big man in a red scarf, with the gauntlet, and badly hurt another. **He asked Maud what was fair for Dell: his right hand, and to be put on the river, and she did not want to see him again.** Toby let the other three go, carrying the hurt man, and **kept Dell and his brother Ned (about eighteen), together, to work**; they buried their friend. The hand has not been taken, and Maud has not said that she is content. Pim says that there are forty-odd mouths, and soup until February for thirty. Maud's hand is mended.
 
@@ -86,6 +90,8 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 ## Next, in Toby's mind
 
+- **Garrick's Cut**, and Colonel Threll. Halvard goes in first.
+- An answer to the man on the doors, by Saturday the 14th, in Madam's hand or Walt's.
 - The Duchess walks. **Now: a regular food supply.** (His two priorities, 20 November.)
 - Coal for the Duchess, about a ton for a day's walking: forty-three tons at home. She has twenty-four shells. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
 - The coil rifle for Sabeth Crole, two stages of four done (she has her tripod); it is the price of news of his mam.
