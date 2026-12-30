@@ -23,6 +23,8 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 
 **From a blue note to Halvard (2 December, waiting at the Pig Market since 30 November)**: they know that Toby is at Low Halt and where he sleeps, and believe that Halvard is still coming for him.
 
+**From the ledger of the *Punctual* (4 December)**: on 2 September, before Toby had done anything, the office was given A.T.'s note of hand "for the loan of one engineer".
+
 **From the maul (1 December)**: the truce that the envoy was carrying was real, signed by both sides, and hidden in the haft of Halvard's maul since Veshka. Since 3 December the maul has held a copy, and the real one is hidden at Low Halt. Known only to Toby, Halvard, Maud, Nan and Addy. Its Article Eleven would have both armies destroy Tessaly Weir. The envoy was Constance Avery (she/her). Halvard was drawn away for ten minutes by a voice calling out in the shell holes, and found nobody there; Toby's orders give ten past two. A man from Tessaly Weir came to service her ward on 1 September, and read over her shoulder. Somebody has been sending Halvard unsigned notes of where Toby was seen, on blue squared paper.
 
 **From Sabeth Crole (1 December)**: Toby's name was struck off the army's books by 3 September. His mam's letters are sent back; nobody watches her house.
