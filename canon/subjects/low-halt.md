@@ -163,4 +163,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-06 (6 December, year nine)
 
 - Toby finished the Corporal, who walks the wall at night. Linnet broke her wire in the lock of her own door.
-- Maud, Osk and Mabel were ambushed at the level crossing on the way home with the lathe, for the strongbox. Toby, Halvard and the Duchess fetched them out.
+- Maud, Osk and Mabel were ambushed at the level crossing on the way home with the lathe, for the strongbox. Toby, Halvard and the Duchess fetched them out. Ned, Dell's brother, came down when Toby sent his darts up into the sky.
+
+### 9-12-07 (7 December, year nine)
+
+- Toby had the six from the crossing taken out to the field behind the signal box.

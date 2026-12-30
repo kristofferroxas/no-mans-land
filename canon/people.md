@@ -74,3 +74,4 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **E. Dray**: pronouns not stated; instrument maker; built the cylinder with the voice (known only from the ledger) → `canon/heat.md`
 - **Fitch**: he/him; little, bad chest; carries the weekly bag from the man on the doors at the Pig Market to Madam → `canon/subjects/cray-landing.md`
 - **Dell**: he/him; river thief of Coldwater, went over the wall on 13 November; led the ambush at the level crossing → `canon/subjects/low-halt.md`
+- **Ned**: he/him; about eighteen; Dell's brother → `canon/subjects/low-halt.md`
