@@ -4,7 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-12 December, year nine of the war, a Thursday, **about ten past ten at night**, snowing, very quiet. **Low Halt, by the line of the new wall. Mid-fight.** A second, bigger sapper's mole (AC 17, HP 120, two drills +8, 3d8+4; it hunts by noise) has come up under the Corporal, whose pacing drew it. It is heading for the shed, where twenty people are asleep; Wen is on the wall with a lantern, and Maud is behind Toby with one boot on. Toby has the jump on it, and is throwing the flash-bang toward the siding, all rail and rock, to draw it off, then going in with his fists and the taser.
+12 December, year nine of the war, a Thursday, **about half past ten at night**, snowing. **Low Halt, in the yard, by the line of the new wall.** The fight is over: a second, bigger sapper's mole came up under the Corporal, drawn by his pacing, and is dead with its good parts whole; five mudlongs followed it up its tunnel, and are dead too. Nobody lost. Thirty-odd people are standing about in the snow, and Pim, in her nightgown, has asked whether the hole is a way in or a way out.
+
+**The mole's tunnel**: six feet across, dead straight, packed as hard as brick, from under the wall to the river. About forty feet of the new footings are dug up. **Toby has decided to keep it, and trap it**: safe for his own people going out, and very bad for anybody coming in. His drawing of it was rolled 12 against 14, and he has not yet said whether to mend that with a Flash of Genius (17).
 
 **Done today**: the coil rifle, finished (Flash of Genius); the first of Halvard's leg irons, the pair due tomorrow evening; the taser punch, wired. Teague left before light, on foot, westward.
 
@@ -104,9 +106,9 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 142 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 48/59.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 3/4, 2nd 3/3. Flash of Genius 4/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 0/2. Taser punch 0/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 140 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
-**Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
+**Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 58/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
 In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
 

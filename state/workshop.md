@@ -5,6 +5,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 ## Parts in hand
 
 - From the mole, his half: the drill head, one whole digging arm, two light armour plates, the lens. (The engine is in the shock-gun.)
+- **From the big mole, all of it (12 December)**: its engine, both drills, most of its plate, pipes. Three times what the first gave.
 - Weapons from Teague's people: five rifles or so and a trench knife, not counted yet.
 - One tin of sleeping smoke (Constitution, DC 13, or out cold for an hour).
 - A tin of screws and some wire.
@@ -29,6 +30,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The spotting scope**: done 10 December, with Maud (27 against 13), from two lenses out of Pim's crates. With a spotter on it, a marksman has +2 to hit and no trouble at long range. Extra: it gathers light, and works at dusk and by the moon.
 - **The taser punch**: rolled 10 December, with Maud (21 against 14); in use since the evening of 12 December. On a hit with a gauntlet: Con DC 16 or stunned until the end of his next turn; two uses, back overnight. **Extra: it can be done in silence**, by taking hold of somebody.
 - **Leg irons for Halvard**: rolled 12 December, with Maud (17 against 14). Spring steel braces, hip to heel; from 25 feet a turn to 40. The left is done; the pair by the evening of 13 December. **The steel is the governor's share of Pim's deal**, never used, since that governor came out of the wire thing at Cobb's Mill.
+- **The river tunnel, trapped** (Toby's idea, 12 December): the mole's tunnel to the river kept as a way out for everybody, and trapped against anybody coming in. DC 14, a day for the door and a day for the traps, with mole plate. Drawing rolled 12.
 - **Ram boots**: kick much harder, leap without a spell. Medium, two days, DC 14. Since 14 November they need only spring steel and copper pipe, on the pattern of Mabel's hip.
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
 - Mend the left shoulder gun.
@@ -46,6 +48,6 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The maul's lock and tube**, 1 December, with Maud (26 against 14). Extra: it no longer sounds hollow. The cuffs are off, and in the shed.
 - **The Corporal**: done, 6 December (21 against 12). His own list of faces; a sandbag gun (Con DC 14 or flat and out for a minute) or the old one, by a lever. Extra: he never needs winding. AC 17, HP 75, +6, 2d8+3, two shots, speed 20. Not taken, for another day: legs (speed 35), a telephone in his chest.
 - **Two field telephones and a mile of wire**, from Number Nine. Unused.
-- **Five smokes and two flash-bangs**, 3 December, with Maud and Marn (24 against 13). Smoke: 20 feet across, a minute. Flash-bang: 10 feet, Con DC 16 or blind and deaf until the end of their next turn.
+- **Five smokes left, and no flash-bangs** (the second went on 12 December), 3 December, with Maud and Marn (24 against 13). Smoke: 20 feet across, a minute. Flash-bang: 10 feet, Con DC 16 or blind and deaf until the end of their next turn.
 - **Sleep smokes, one left of three**, 3 December, with Varga (23 against 15). 15 feet across; Con DC 16 or asleep for a minute, unless hurt or shaken awake; a second save the next turn for anybody still breathing it. In the open, the wind takes it in a turn. Extra: **six pairs of nose plugs**, good for ten minutes, that keep it out. The pin can be drawn by the unseen hand.
 - **The *Obedience***: new firebox, done 8 December (23 against 14, fitted 26). AC 16, HP 75, gun 2d10, 80 ft, every other round; stamp 2d8+4. **Extra: she is quiet** (felt in the joints, a baffle in the chimney).
