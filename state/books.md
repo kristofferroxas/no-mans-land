@@ -49,5 +49,8 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 5 December | Gloves for Marn | | 4 sp | 849 gp 6 sp |
 | 5 December | Boots for Hob, 1 gp; a steam whistle, 3 gp | | 4 gp | 845 gp 6 sp |
 | 5 December | Bandages and physic, Dr. Varga | | 8 gp | 837 gp 6 sp |
+| 5 December | The wall, with a gate and a tower | | 200 gp | 637 gp 6 sp |
+| 5 December | The signal box: door, floor, stove | | 15 gp | 622 gp 6 sp |
+| 5 December | Repairs to the *Punctual* | | 40 gp | 582 gp 6 sp |
 
 Set aside and not yet handed over; none of it is bought.

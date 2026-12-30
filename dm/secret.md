@@ -98,7 +98,7 @@ It is a maker's mark, not a secret one: a firm that sells openly to both armies.
 - **For the coat and a warm place**: her word not to run before a day he names. If nobody asks for it, she does not mention that she has not given it. **For her freedom, coat and case**: a written promise never to take this job from anyone. She keeps her word. She will not work or fight for him, and says that somebody else will take the job.
 - (Over: she signed on 15 November and has her case.) Asked, she says that on the 18th at a minute to midnight she will leave, whether or not he is back, and that she would like her case.
 - More: `dm/villain/turns.md`, turns 6 to 22, for the villain's agent.
-- **Sandy** (5 December, a natural 1): he took the end of his wages far too well, and Toby did not see it (6). He wants his four silver a day, and he knows where the box is and how the lamp room locks. Something comes of it within a few days; whatever it is, let there be signs that Toby can find.
+- **Sandy** (5 December, a natural 1): he took the end of his wages far too well, and Toby did not see it (6). He wants his four silver a day, and he knows where the box is and how the lamp room locks. He took a soap print of the strongbox lock the same morning, and Toby found it at noon (21).
 - **Turn 23, due in play** (surface events; run turn 24 on 18 December, or sooner if Madam goes free or he acts on what she trades):
   - 6 December, evening: two quiet men with carbines cross at Tolley's, going north, paying double. Word by the 7th.
   - 7 December, noon, the *Punctual*: a runner from the man on the doors, with a bag ("Usual for Madam"): a week of names, a bill for 6 gp, and that Sims has not come back. AC 10, HP 5.
