@@ -13,3 +13,7 @@ Files that go with this one: `canon/people.md`, `canon/heat.md`, `canon/subjects
 ### 9-12-04 (4 December, year nine)
 
 - Halvard brought Toby in at dusk, as a prisoner, by their own plan, with Maud driving. He put the cabin to sleep, took the ledger, and came out behind Madam. The ledger's first line about him is dated 2 September: "Recd., of A.T., his note of hand. For the loan of one engineer." Teague and Toby burst the *Obedience*'s firebox between them, and Madam cut the boat adrift. Toby knocked Madam out on the deck. She had seen that he had the book: "Do you know what he'll do?" The boat was stopped short of the ice by Maud, Linnet, Halvard and the Duchess, and brought back to the stage. Osk and Teague stayed with her. At the ford on the way home the Duchess put a leg through an old dugout, and Linnet bolted north on her mule; Toby ran her down on Mabel, and knocked her out.
+
+### 9-12-07 (7 December, year nine)
+
+- Fitch brought the weekly bag at noon. Madam took it from him on the road, with Toby hidden behind a hedge. The tinker on the Brock road sells to both sides.

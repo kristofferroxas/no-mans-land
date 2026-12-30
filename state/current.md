@@ -4,11 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-7 December, year nine of the war, a Saturday, **about noon**, bright, a wind getting up. **On the road down to Cray Landing**, with Madam, Linnet and Mabel's cart; late, for Fitch.
+7 December, year nine of the war, a Saturday, **about one in the afternoon**, bright, a hard north wind. **Cray Landing, the cabin of the *Punctual***, with Madam, Linnet, Teague and Perce; Mabel outside.
+
+**Fitch came and went at noon.** He missed the awning and turned for home; Toby hid with Mabel, and Madam met him on the road, told him nothing untrue, and got the bag. Linnet shook his hand and paid him his six gold out of the shortbread tin. Madam has her spectacles. **The bag, a week of the strip**: Low Halt has many mouths, pegs out for a big wall, a walker that stands (seen from the hill, Sunday), and no smoke since Tuesday; the Anvil went south with the engine horse on Friday at first light, with one rifle (from **the tinker on the Brock road**, for one gold; Toby had paid him one too); Crole was on the hill road going south on the 3rd; H. Oke went in at Low Halt and has not come out; S. has not come back with his drawing, "Send another?" The man on the doors writes it all down. Fitch comes again on Saturday the 14th. **Toby is choosing what to do with that.**
 
 **This morning, in the field behind the signal box**: last night Dell, a river thief, and seven more had taken Maud, Osk and Mabel at the level crossing for the strongbox, and beat Maud nearly to death; one was killed there and one ran. Of the six who were taken, Toby killed one, a big man in a red scarf, with the gauntlet, and badly hurt another. **He asked Maud what was fair for Dell: his right hand, and to be put on the river, and she did not want to see him again.** Toby let the other three go, carrying the hurt man, and **kept Dell and his brother Ned (about eighteen), together, to work**; they buried their friend. The hand has not been taken, and Maud has not said that she is content. Pim says that there are forty-odd mouths, and soup until February for thirty. Maud's hand is mended.
-
-**Today, noon, the *Punctual***, two hours off: Fitch comes with the bag. Madam and Linnet are dressed and ready to go. An awning has to be found.
 
 On the night of the 4th Toby and Halvard read the ledger; then Toby showed him the Corporal's wax drum, and Halvard understood what had called him away. He wept, and thanked him. He means to go in first on Threll, and asked where a frightened man with papers would go; nobody here knows.
 
@@ -16,9 +16,7 @@ On the night of the 4th Toby and Halvard read the ledger; then Toby showed him t
 
 **Sandy** took a soap print of the strongbox lock, and had thought of taking what his wages would have come to. Nothing is missing. Toby frightened him into a faint, and **keeps him: Jem is to watch him, and answers for it** (Toby means Jem no harm, and has not told him so). The strongbox is bolted to the floor, rings a bell in the signal box if the padlock is turned, and opens only to Toby's gauntlet or Maud's.
 
-**Linnet** had thought that Madam was dead. Toby mended her face and took her to see her, with no string. She will not promise to stay, and sleeps in a locked room; she tried the lock on the night of the 5th, and Wen had to get her out with a chisel. Madam is as good as blind without her spectacles, which are in the drawer with the shortbread on the *Punctual*; she has not said so.
-
-**Saturday the 7th, noon, the *Punctual***: **Fitch**, a small man with a bad chest, comes from the man on the doors at the Pig Market with a bag for Madam: a week of who has been seen, where, and by whom. He says, "Usual for Madam"; she gives him a biscuit and six gold. He is harmless, and will bolt from strangers with rifles. **He will not come aboard unless the striped awning is out**, and it was used to stop the hole. Plan: Toby takes Madam and Linnet there to meet him.
+**Linnet** had thought that Madam was dead. Toby mended her face and took her to see her, with no string. She will not promise to stay, and sleeps in a locked room; she tried the lock on the night of the 5th, and Wen had to get her out with a chisel.
 
 **The Corporal walks the pegs of the new wall every night**: he knows every face at Low Halt, and has a sandbag gun (Con DC 14 or out for a minute), and never needs winding. Perce is at the boat with Teague.
 
