@@ -4,7 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-30 November, year nine of the war, a Saturday, **about noon**, fog. **Cobb's Mill, by the race** (`canon/subjects/cobbs-mill.md`), with Maud, Osk and Mabel. The wire thing in the race is dead. Mrs. Cobb has paid the 15 gold, and there is a sack of flour a week from now on, **as soon as the mill can grind**: the sluice is jammed shut with its hand wheel off, and the big wheel is half off its bearing (a small job with Maud, not yet begun). Toby has the thing's brass governor in his hand, which would do for the shock-gun. The suit is in **Infiltrator**.
+1 December, year nine of the war, a Sunday, **ten to one in the morning**, thick fog, snow on the ground. **Low Halt, outside the gap in the east side.** Toby is in his shirt and boots, with a lamp. **Sims is on his knees in front of him, hands behind his head, unarmed.** King caught him slipping off, with a pack, a ham, and a drawing in his hat: the wall and every one of the watch, the Duchess and her five shells, and where Toby sleeps, "with the big woman". Toby has called it treason, and told him to kneel. **He has not said or done what comes next.** Teague is there with their rifle down, and has the drawing in their top pocket; King is a foot away; Noll and Pask are watching from the edge of the light.
+
+Sims says that he was going to the Pig Market, to the man on the doors, who pays a gold for a name and five for a drawing, and sends it up to the lady on the boat; that he has told him nothing yet; that there is only the one drawing; and that he would have come back by Tuesday. Teague had followed him from the pump, and says that he met nobody.
+
+Yesterday Toby and Maud mended Mrs. Cobb's wheel and sluice, and the mill grinds; a sack of flour is home, and one comes every week. **The shock-gun works again**, with the governor from the wire thing, and it has a second setting.
 
 At home: Jem and Sandy are paid up to the 29th. **The first of the coil rifle's four stages is done**; next the big coil in the butt, then the glass, then the lock. He is minded to make the lock so that it will not fire at himself, Maud or his mam (DC 17 instead of 15); Maud says that Sabeth ought to be told, and he has not said. Marn found new copper in Maud's eyebrow at breakfast; Toby said, "Can't say," and she has let it lie. Food is good to February.
 
@@ -12,11 +16,9 @@ At home: Jem and Sandy are paid up to the 29th. **The first of the coil rifle's 
 - **Number Nine dump**, eight miles west, near the old line: army shells of the Duchess's size, left behind in the spring. No pay; what they carry. A machine still stands sentry, and nobody has told it that the army left.
 - **Mr. Harker's cart**, Monday, to the Pig Market and back, past what is left of Sprague's camp: 8 gold.
 
-**The three bounty men** worked their chain loose with a spoon in the night, and got as far as the smokehouse. Toby offered them food and peace if they swore off the bounty, and they swore: **Noll** (the oldest, bad knee), **Pask**, and **Sims** (he swore first, and did not look at him). They are not chained, and are fed with everybody else.
+**Noll** (the oldest, bad knee), **Pask** and Sims were bounty men, sworn off the bounty on the 29th, fed, and not chained.
 
-**The eleven crates marked EGGS** are out of a wrecked Veshkan survey train: lenses and prisms, drawn copper, spring steel, every piece stamped. The army would shoot Pim for them. **He shook on a deal with her tonight** (`canon/promises.md`): he cleans off the stamps and takes what he needs; she gets a lamp, her shock-gun, fur boots and the rest. **Only Toby, Maud and Pim know. To everybody else, Marn included, they are eggs.** 
-
-At supper Sims asked Sandy what day the pay-boat was due, and King lay and watched him. Toby noticed the dog, and thought no more of it.
+**The eleven crates marked EGGS** are out of a wrecked Veshkan survey train: lenses and prisms, drawn copper, spring steel, every piece stamped. The army would shoot Pim for them. **He shook on a deal with her tonight** (`canon/promises.md`): he cleans off the stamps and takes what he needs; she gets a lamp, her shock-gun (done), fur boots and the rest. **Only Toby, Maud and Pim know. To everybody else, Marn included, they are eggs.** 
 
 At Low Halt: the old boar is **Bubba**, in his pen with three young sows. The water tower stands and is filling. **Forty-three tons** of coal. Pim and Tamsin sleep in the shed till the signal box has a door and a floor; the new fence has a hole in it. Keel and his four are still tied up at Tolley's, eating her bread.
 
@@ -38,7 +40,7 @@ Sabeth Crole left on the 21st for Carrow, a mill town on the Aldmark side, to fi
 
 ## In hand
 
-**Level 7. HP 40/52.** AC 17 in the suit, Infiltrator (launcher). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 40/52.** AC 17 in the suit, Guardian (gauntlets); 12 out of it, as now. Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 60/60. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -49,7 +51,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - The Duchess walks. **Now: a regular food supply.** (His two priorities, 20 November.)
 - Coal for the Duchess, about a ton for a day's walking: forty-three tons at home. She has five shells. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
 - The coil rifle for Sabeth Crole, one stage of four done (her tripod is made); it is the price of news of his mam.
-- Pim's side of the deal: the stamps, the lamp on the tower, the governor, her boots. Then spyglasses for the wall.
+- Pim's side of the deal: the stamps, the lamp on the tower, her boots. Then spyglasses for the wall.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
 - **His mam, Nell Wrenn, of Carrow**: she stopped writing. Sabeth Crole has gone to look.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).

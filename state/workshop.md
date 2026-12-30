@@ -18,7 +18,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 
 - A boiler. **Set down in the shed, 15 November (rolled 20 against 14).** Maud's until paid for: 200 gold; the deposit is three days of measuring Mabel, all done on 17 November.
 - **All out of the river, 19 November: the spine plate, both legs, the head and the guns.** At Low Halt since 20 November.
-- The shock-gun wants a governor, since the Duchess has her own back: **the brass one out of the wire thing at Cobb's Mill will do** (30 November). Small, an evening, DC 10.
+- **The shock-gun's new governor**, out of the wire thing: done 30 November (22 against 10). Extra: two settings.
 - Somewhere to work with a wall round it. **Done, 11 November: the engine shed.**
 - And tons of coal, to run. **Four tons, at Low Halt since 20 November.**
 
