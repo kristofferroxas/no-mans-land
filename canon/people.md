@@ -6,7 +6,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 
 ## Hunting him
 
-- **Halvard Oke**: he/him; 45; huge, fights with a trench maul, no machine; the envoy's bodyguard, away from his post for ten minutes that night; wants the death he feels he owes; alive → `canon/heat.md`, `dm/agents/halvard-oke.md`
+- **Halvard Oke**: he/him; 45; huge, fights with a trench maul, no machine; the envoy's bodyguard, away from his post for ten minutes that night; wants the death he feels he owes; found Toby on 1 December, and was beaten by him, alone and fairly; alive → `canon/heat.md`, `dm/agents/halvard-oke.md`
 
 ## Beside him
 

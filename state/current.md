@@ -4,11 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-1 December, year nine of the war, a Sunday, **about twenty to five, dusk**, clear, hard frost. **The road outside the gate at Low Halt, in the middle of a fight with Halvard Oke**, the two of them alone, by his terms: the suit and what Toby can carry, no horse, the walker in the yard. Lyle and Bram are inside, with half a sack of turnips, four hares and a tin of seeds. Maud, Addy and the watch are on the wall, and are keeping out of it, as was promised.
+1 December, year nine of the war, a Sunday, **about a quarter to five, nearly dark**, clear, hard frost. **The road outside the gate at Low Halt.** Toby has beaten **Halvard Oke**, alone, by his terms, and knocked him out. **Halvard is alive**, lying in the road, badly hurt (both knees, ribs, two bullet wounds, frost). He could have hit Toby when Toby was on his back, and would not: "I'll not do it like that." He said that the envoy was a woman, quick, that she had a gold ward, and that he was ten minutes away that night.
 
-**Seven turns gone, and Toby has not been touched.** He shot Halvard, webbed him, froze him, and has now gone in close: two punches and a kick to the knee. **Halvard: HP 45/112**, AC 15, his knee gone (half speed), and Toby is inside the reach of the maul, where its first swing each turn is at a disadvantage. The web is still up, across the road behind Halvard. **It is Toby's turn.** Halvard said that the envoy was a woman, quick, that she had a gold ward, and that he was ten minutes away; and that Toby drops his left shoulder before he uses the unseen hand.
+**The maul is lying next to him.** It is hollow: old iron, with a new brass cap on the end of the haft, held by left-hand screws, which is how they do it in Veshka. Toby noticed in the fight. Nobody else has, and **he has not touched it**. Lyle and Bram are inside, with turnips, four hares and a tin of seeds. Nobody at Low Halt laid a hand on Halvard, as was promised, and they are all coming out of the gate now. **What happens to Halvard is Toby's to say.**
 
-**Toby has noticed that the maul rings hollow**: old iron, but with a new brass cap on the end of the haft, put on with left-hand screws, which is how they do it in Veshka. He does not know why.
+**Level 8 is won** (for Toby, and for Maud, 7 to 8 with him), and takes hold with the next sleep: 7 more hit points, and a feat or two points to choose.
 
 **His mam, Nell Wrenn, is well** (`canon/subjects/sabeth-crole.md`). Her letters come back stamped *No such man on the strength of this regiment*, the first on 3 September: somebody had his name struck off in a hurry. He has written to her, and Sabeth Crole will carry it. She has her tripod; she will be about until the rifle is ready (one stage of four done).
 
@@ -46,7 +46,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 7. HP 52/52.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 7/7. Spell slots: 1st 3/4, 2nd 2/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 4 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7 (8 with the next sleep). HP 28/52.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 7/7. Spell slots: 1st 3/4, 2nd 2/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 1/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 4 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 60/60. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -68,7 +68,6 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - Sabeth Crole: she is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
 - Maud, and the roundabout.
 - Who A.T. is, and how he knew the place and the minute.
-- Halvard, personally, when he comes.
 - (Kris adds to this.)
 
 ## Due

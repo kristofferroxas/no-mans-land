@@ -12,7 +12,7 @@
 
 **Voice**: few words, courteous, tired. Calls him "Wrenn".
 
-**Knows**: that Toby killed the envoy, and that he wears a suit he built. Nothing of where he is beyond the common talk of the strip.
+**Knows**: that Toby killed the envoy, and that he wears a suit he built; where he lives, and that about thirty people live with him. That Toby beat him alone and fairly on 1 December, and left him alive.
 
 **Believes about him**: that he knew whom he was hitting.
 

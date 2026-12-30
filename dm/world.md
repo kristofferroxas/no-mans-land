@@ -8,7 +8,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 |---|---|---|
 | The Duchess | In pieces with Toby; hull in the river | 18 |
 | Sprague's camp | Four taken alive by Toby; three hurt and the coal at the camp | 18 |
-| Halvard Oke | **Here** (heat 4): he reaches Low Halt at dusk on 1 December, by the road from Cobb's Mill, alone, on foot, openly | |
+| Halvard Oke | At Low Halt (heat 4), beaten and unconscious in the road, dusk, 1 December | |
 
 ## Turns
 
