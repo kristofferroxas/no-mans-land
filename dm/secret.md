@@ -46,7 +46,7 @@ Each is reached by hands, not charm. Never require a talking roll. Any three poi
 5. **Threll's dispatch case.** In the blockhouse at Garrick's Cut, in the stove, unlit. The original report, dated a day **before** the sighting it describes, on blue squared paper; and Toby's file with "adequate, loud, no family of consequence" in the margin.
 6. **Pym's ledger.** In the strongbox on her barge, the *Punctual*. "2 Sept, A.T., for the loan of one engineer." The first contract on Toby is dated before the army had given out his name.
 7. **The observer's log.** In a wrecked observation balloon hung in the dead wood at Sallow End, beside a man shot from behind with a three-strokes cartridge. Last lines: "Subject met. No alarm. No alarm. Guns not called. God help us, he is quick."
-8. **Halvard's maul.** As above.
+8. **Halvard's maul.** As above. (Toby has seen the brass cap and the left-hand screws, and heard that it is hollow: 1 December, in the fight. He has not opened it.)
 9. **The signing carriage.** On its siding six miles inside the Veshkan side of the strip, looted. The clerk's blotter was not worth stealing: held to a mirror or lamp it gives most of Article Eleven, with the Weir named. A stranded Veshkan section lives in the next wagon and shoots at noises.
 10. **A tier 3 walker's cab.** A sealed route slate marking four "weather stations", and a boiler with a second valve that no walker needs. An engineer sees that it is meant to open from outside, at a signal.
 11. **A mast.** Once one stands: test it, and the nearest dead machine twitches.
