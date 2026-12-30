@@ -33,3 +33,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The coil rifle**, drawn for her, 15 November: coils down the barrel and the big one in the butt, no powder, no flash, no smoke. It winds for an hour, below hearing, for one shot. Great: a week or more, with spring steel, copper and glass. It would suit one person in the world.
 - **The stopping slug**, for that rifle. Solved on paper, 17 November, with Varga (18 against 17): it feels the heartbeat and waits for the safe moment, then locks every muscle for about a minute. About one in four hundred would die of it.
 - Two old boilers from Keel's sledges: the good one, half the size of the Duchess's; and half of the scrap one (the other half is Mabel's shield).
+- **The cold store**, in the tunnel, 29 November (15 against 13). Medium. Works.

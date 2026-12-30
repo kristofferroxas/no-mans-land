@@ -54,7 +54,7 @@ Heat: **0** cold (gave up, or no trail), **1** asking around, **2** knows the re
 | 17 November | Linnet, a guard from the *Punctual*, on a mule | Only that Tolley says she knows no postman | The *Punctual* | Gone north |
 | 16 November | Stannard, his cook, Big Norris and about seven guards at Harrow Pit | A man in a blue humming suit; the name Toby, shouted by Sandy; Sandy himself | The green side, and anyone who buys coal | At large |
 | 15 November | One river man, wet through, up the towpath; and Colin, sent home with two silver | Toby, Mabel, Maud and the barge at Tolley's Reach | Anyone upriver; Colin's wife | At large |
-| 12 November | Three bounty men from the Pig Market | Low Halt inside the wall, his room | Nobody yet | On the chain |
+| 12 November | Three bounty men from the Pig Market: Noll, Pask and Sims | Low Halt inside the wall, his room, and since 29 November everything there | Nobody yet | At Low Halt, unchained, sworn off the bounty |
 
 ## Names he goes by
 

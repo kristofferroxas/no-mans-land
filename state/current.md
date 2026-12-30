@@ -4,13 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-28 November, year nine of the war, a Thursday, **about ten at night**, moon, hard frost. **Low Halt, by the new pen.** Toby is home from the oak wood behind the last empty farm, with Maud, Osk, Teague, King, Jem and Mabel. **They have three dead sows (about four hundred pounds of pork) and four live swine: the old boar, knocked out and tied, and three young sows that King turned.** The boar (AC 12, HP 42, +5, 2d6+3) is in a pen made of the shield plate and sleepers, and is waking up. Six more ran off into the wood. Jem was up a tree for hours, and is whole.
+29 November, year nine of the war, a Friday, **about five in the evening**, dark, still, very cold. **Low Halt, the tunnel.** **The cold store is built** (15 against 13): river ice in sawdust, a door with a drain flap, hooks along the roof, from the pump to the third arch. The pork is hung, the bacon is in salt and smoke, and the food is good to February.
 
-**Done today**: the water tower stands on a new leg, down to the rock, and is filling; all thirteen tons from the river are home (**forty-three tons**); Voss taught Sandy's lot to knot a net, and they took sixty pounds of pike and eels. Pim and Tamsin sleep in the shed till the signal box has a door and a floor. Half the scrap boiler went through the new fence when Maud tried her gauntlets, and there is a hole. Keel and his four are still tied up at Tolley's, eating her bread.
+**The three bounty men** worked their chain loose with a spoon in the night, and got as far as the smokehouse. Toby offered them food and peace if they swore off the bounty, and they swore: **Noll** (the oldest, bad knee), **Pask**, and **Sims** (he swore first, and did not look at him). They have cut ice all day for their supper. They are not chained.
 
-**Maud has levelled, and has her gauntlets.** Hester is buried behind the middle farm, under a thorn tree with stones on it. **Toby has been asked what the boar is to be called.**
+Moving Pim's crates to the far end, Toby found one, stencilled EGGS, that is far too heavy, and does not sound like eggs. **Pim has sat down on it. He has not asked her.**
 
-Last evening he paid Maud the two hundred for the boiler. She said that she had no call to be here, and then that she was not here for the boiler. The brothers, Lyle and Bram, were let go, with Hester to bury; they may come back, with news and a source of food.
+At Low Halt: the old boar is **Bubba**, in his pen with three young sows. The water tower stands and is filling. **Forty-three tons** of coal. Pim and Tamsin sleep in the shed till the signal box has a door and a floor; the new fence has a hole in it. Keel and his four are still tied up at Tolley's, eating her bread.
+
+On the 27th he paid Maud the two hundred for the boiler. She said that she had no call to be here, and then that she was not here for the boiler. The brothers, Lyle and Bram, were let go, with Hester to bury; they may come back, with news and a source of food.
 
 **What Lyle said**: contract no. 5 was given out by a clerk at a tall desk in a counting house in **Tessaly Weir**, inside the wall, for "the client". They set out on the 22nd. A woman called Crole was to have led them, and never answered. Three hundred gold on delivery, alive, the suit whole, papers unopened, at Cray Landing on the pay-boat, which is **back in the first week of December**. The clerk read out: "He is an army boxer. He beat to death an envoy who was carrying a peace." Hester said that there was a bit gone out of the middle.
 
@@ -34,7 +36,7 @@ Toby has told everybody his two priorities: first, the Duchess walking, at the b
 
 ## In hand
 
-**Level 7. HP 38/52.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 3/4, 2nd 1/3. Flash of Genius 3/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 8 gp 9 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 7. HP 52/52, everything back.** AC 17 in the suit, Guardian (gauntlets). Hit Dice 7/7. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/4. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 8 cartridges, and Strake's and Hester's new ones to be sorted. Purse 8 gp 9 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 60/60. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -50,7 +52,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - **His mam, Nell Wrenn, of Carrow**: she stopped writing. Sabeth Crole has gone to look.
 - Linnet, on the mule, one of the *Punctual*'s guards: asking about the postman (Nan put down her cup).
 - **Tessaly Weir**, the city at the head of the river that makes boilers and cartridges for both sides: the contracts on him are given out there. Somebody there told a clerk about the envoy.
-- For food: the swine; a net; a garden against the south wall of the boiler house, under glass, warmed by waste steam (Corrie was a head gardener); goats' milk; three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
+- Food is good to February: pork, fish, turnips. Then a garden against the south wall of the boiler house, under glass, warmed by waste steam (Corrie was a head gardener); goats' milk; three empty farms on the road to Mr. Brock's, perhaps with turnips; a net from Strake's sister, upriver.
 - Ram boots: they can be made without the Duchess's rams now.
 - The *Punctual*, back at Cray Landing in the first week of December: the people who buy the boilers are the people who want him.
 - Sabeth Crole: she is to be a friend, by his not hurrying it. (His plan; he has told nobody.)

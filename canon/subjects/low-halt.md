@@ -6,12 +6,12 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - A small station at the end of a single-track line, its platform walled with railway sleepers with firing slots. One "barrel" is a length of pipe. The shock-gun is mounted on the wall; one sleeper is splintered. (History: 9-11-04)
 - Holding it: Pim, Osk, old Tamsin (nearly blind), Toby and Hob. Also there: Ilka and Addy, unchained, by the stove; Teague, loose and undecided; Marn; Nan Cutlow, Perce and one more (hers); Wen and two bricklayers (Sprague's). (History: 9-11-09)
-- On the long chain in the tunnel: three bounty men, one with a bad knee. (History: 9-11-12)
+- Noll, Pask and Sims, once bounty men, now off the chain and working. (History: 9-11-29)
 - Defences: the Duchess, by the gate; the shock-gun (dead since 24 November, wanting a governor); the swivel gun over the road gate, Wen on it; the wire pistol at the gate; the gap in the east side left open as a trap (its two tins of sleeping smoke went off on 23 November, and want replacing); a self-cocking carbine on a wire over the yard (2d8, DC 15 Dexterity for half, six rounds); brass speaking pipes from all four corners to the signal box, so that the watch cannot be surprised. (History: 9-11-12)
 - In the engine shed, now cleared by Marn and given over to the rebuilding: the Duchess's two hip rams, one sound and one not. (History: 9-11-09)
 - The swivel gun is on the wall with the shock-gun, which can be swung to face the railway or the road. A pistol and a bell are on a wire at the gate. (History: 9-11-07)
 - Nan's two-ton chain hoist and handcart are there. A wrecked wagon on the rise, half a mile off, looks straight down on the station. (History: 9-11-05)
-- The brick tunnel is full of crates; only EGGS has been read. The pump has a new bronze seat. The dead end is plugged; the mole is out; the roof is nearly done. (History: 9-11-07)
+- **The cold store** takes up the brick tunnel from the pump to the third arch; Pim's crates are at the far end, and only EGGS has been read. The pump has a new bronze seat. The dead end is plugged; the mole is out; the roof is nearly done. (History: 9-11-07)
 - Toby sleeps in the ticket office: cot, stove, a shutter with a heart cut in it, a new bolt on the inside. (History: 9-11-03)
 - The water tower over the signal box steps has a new fourth leg, down to the rock, since 28 November. (History: 9-11-03)
 - **The shell line**: runs up to the road by the broken bridge. Old humming shells line the cutting; a sharp knock sets them off, and unscrewing the brass collar puts one to sleep. Twelve of them went off about halfway up on 4 November. (History: 9-11-04)
@@ -22,7 +22,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **Food**: about 430 pounds of river cat, smoked in the old lamp store; three weeks for twenty, or two with Gedge's people fed as well. (History: 9-11-18)
 - **The Duchess's parts, four tons of coal, seven goats and two kids** came on 20 November; hounds killed two goats on the 23rd, and that leaves the one-horned billy, one nanny in milk, three others and the kids, with Gedge, Dunny, Miller, the boy, Corrie and two more. (History: 9-11-20)
 - **More food**: a clamp of turnips on one of the empty farms, four loads still to fetch, and seed potatoes; about ten days' worth. A fence is going up, and a glasshouse on the south wall. Six coloured flares. (History: 9-11-25)
-- **Swine**: an old boar and three young sows, penned since 28 November; three more made pork. A net, and forty-three tons of coal. (History: 9-11-28)
+- **Swine**: Bubba, the old boar, and three young sows, penned since 28 November; three more made pork. A net, and forty-three tons of coal. (History: 9-11-28)
 - **Three trench hounds**, war dogs, on a chain by the wall: King (he, big, black and grey, tag 14), Paco (he, young, sand coloured with a black face, tag 31) and Ellie (she, thin, grey, half an ear). They were army-trained, and sit, stay and eat when Toby tells them to; not to be trusted near the goats. Teague has handled dogs. (History: 9-11-22)
 
 ## History
@@ -129,3 +129,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - The tower was mended, the coal brought home and a net made, all in a day. Toby and Maud made her a pair of iron gauntlets, the first thing that anybody had made for her.
 - Gedge and Jem met wild swine while looking for turnips. Toby, Maud, Osk, Teague, King and Mabel fetched Jem down from his tree, and brought home pork, and four of them alive to breed.
+
+### 9-11-29 (29 November, year nine)
+
+- Three bounty men got off their chain with a spoon and were found in the smokehouse, eating. Toby talked to them through the door. They swore off the bounty, and helped to cut ice for the cold store.
