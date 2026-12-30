@@ -151,3 +151,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - Halvard woke under the same roof as Toby, for the first time, with his hands free.
 - Halvard told them that he had found them by their smoke, and how to burn it white. Toby took him on. The same morning he sent him out on Mr. Harker's cart, to sit. Halvard brought back another blue note. Toby brought home the Corporal, shells and peaches (`canon/subjects/number-nine.md`), and set up a second bench at the far end of the tunnel.
+
+### 9-12-03 (3 December, year nine)
+
+- Toby and Maud woke in the tunnel workshop. Halvard came to fetch Toby to see the smoke, which was nearly gone.
