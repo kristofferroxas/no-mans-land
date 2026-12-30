@@ -4,7 +4,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-2 December, year nine of the war, a Monday, **about half past ten in the morning**, bright, snow on the ground. **Number Nine dump, at the gate** (`canon/subjects/number-nine.md`), with Maud and Addy in the ditch, and Mabel with an empty sledge a hundred yards back. Toby is on foot in the road, in the suit (Guardian), 40 feet from **the Corporal**, who has challenged him. "Chaffinch" was a cancelled word. **He is counting to five, and has said "One"**: about two turns. Toby has seen the card of birds on the wall of the guard hut, the winding key in the Corporal's back, and three old mounds in the snow by the gate. He has not acted yet.
+2 December, year nine of the war, a Monday, **about noon**, bright, snow on the ground. **Number Nine dump, by the gate** (`canon/subjects/number-nine.md`), with Maud, Addy and Mabel. The word was WREN, and **the Corporal let them in**. **All nineteen shells are loaded on Mabel's sledge.** Toby and Maud have built a second, heavy sledge out of racks and rails, to take the Corporal home; Toby means him for the patrols. The Corporal is standing in the gateway, saying that his relief is late. He will stop only when somebody stands in front of him, salutes, and says "I relieve you, Corporal." **Nobody has done it yet.**
+
+Found and packed: a hundred and forty cartridges for the shoulder guns, two field telephones and a mile of wire, eleven army greatcoats, and a case of forty tins of peaches.
 
 **At home, Halvard Oke is on the staff.** Toby beat him yesterday at dusk, alone and fairly, and spared him. His word: nobody at Low Halt is touched while he is under its roof, and he will not come for Toby while A.T. is living; he goes in first when A.T. is found. He cannot walk for a week. **He is out today with Mr. Harker**, on the box of his cart, to the Pig Market and back, for 8 gold, past the burnt tree where three of Sprague's old people stop carts; home by dark. **His maul is under Toby's bed.** The smoke of Low Halt can be seen for nine miles, and Marn is drying and breaking the coal so that it burns white. Toby would like to make Halvard faster (`state/workshop.md`).
 
@@ -50,7 +52,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 4 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. **Five signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 144 cartridges, and Strake's and Hester's new ones to be sorted. Purse 19 gp 7 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -59,7 +61,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 ## Next, in Toby's mind
 
 - The Duchess walks. **Now: a regular food supply.** (His two priorities, 20 November.)
-- Coal for the Duchess, about a ton for a day's walking: forty-three tons at home. She has five shells. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
+- Coal for the Duchess, about a ton for a day's walking: forty-three tons at home. She has five shells, and nineteen more on the sledge. Two old boilers came home as well: one is scrap, and one is good, half the size of hers.
 - The coil rifle for Sabeth Crole, one stage of four done (her tripod is made); it is the price of news of his mam.
 - Pim's side of the deal: the stamps, the lamp on the tower, her boots. Then spyglasses for the wall.
 - Somebody is buying the strip's boilers *and* its coal, at silly prices, and pays to hear which camps have moved. (His own reckoning.)
