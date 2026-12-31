@@ -13,7 +13,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - Nan's two-ton chain hoist and handcart are there. A wrecked wagon on the rise, half a mile off, looks straight down on the station. (History: 9-11-05)
 - **The cold store** takes up the brick tunnel from the pump to the third arch; Pim's eleven crates, marked EGGS, are at the far end: lenses, copper and spring steel from a wrecked Veshkan survey train. Only Toby and Maud know. The pump has a new bronze seat. The dead end is plugged; the mole is out; the roof is nearly done. (History: 9-11-07)
 - Toby sleeps in the ticket office: cot, stove, a shutter with a heart cut in it, a new bolt on the inside. (History: 9-11-03)
-- The water tower over the signal box steps lost its fourth leg, its valve and its water in the fire of 17 December, and stands on two props. The signal box is three walls and half a floor. (History: 9-12-17)
+- The water tower over the signal box steps has a leg of iron, one of the big mole's drill shafts, and the great lamp on top. Both were burned and mended on 17 December. (History: 9-12-17)
 - **The shell line**: runs up to the road by the broken bridge. Old humming shells line the cutting; a sharp knock sets them off, and unscrewing the brass collar puts one to sleep. Twelve of them went off about halfway up on 4 November. (History: 9-11-04)
 - Pim also has a mule, a cart and three and a half sacks of flour that were not paid for. (History: 9-11-04)
 - **New at Low Halt**: Jem (he/him, big, young, broken nose; lifts), Sandy (he/him, small, sharp, a gunner eleven years on the river boats; steals; "just nicks things"), and Walt with a cat, as a guest. (History: 9-11-15)
@@ -209,3 +209,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-17 (17 December, year nine)
 
 - The signal box burned, at ten past four in the morning. Maud broke in the door and brought out Tamsin; Pim brought out the book. Toby emptied the water tank on the fire; the Duchess and his web held up the tower. Pim called the deal of 29 November square.
+- Later that morning Toby shot the dead Rufe, dressed as Colonel Threll, at the milepost, for Ambler's watcher to see. Threll had begged and fainted when they came for his coat, and all of Low Halt heard it. Ned asked whether Dell was all right, and was told yes.
