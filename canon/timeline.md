@@ -75,4 +75,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **28 December**: General Maranth brought out (`canon/subjects/the-carriage.md`).
 - **29 December**: Lieutenant Krall at the wall; the depot marching.
 - **30 December**: Ostrey sees the truce. **31 December, noon**: it comes in.
-- **31 December, one in the morning**: Toby at the lakes, for General Sturm.
+- **31 December, one in the morning**: Toby at the lakes; General Sturm unloads his guns.

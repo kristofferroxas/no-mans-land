@@ -4,13 +4,14 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-31 December, year nine of the war, a Tuesday, **one in the morning**, starlight, freezing. **The lakes**, in the reeds by the branch halt, with the *Obedience* dark: Toby, Maud, Halvard, Osk and **Sergeant Vlk** (HP 39, AC 15, two attacks, +6, 1d8+3). Toby is rested: HP 66/66, AC 17, every slot, five Flashes, two tasers, Inspiration, eleven shots in the wrist guns; Haste is the 3rd-level spell. One putty charge. The smoke lance is empty. The bird is mended, and is over the lake. Toby carries the clerk's blotter, a pass from Ostrey on a tin label, and a black pawn from Maranth for Sturm.
+31 December, year nine of the war, a Tuesday, **a quarter past two in the morning**. **The lakes**, in General Sturm's boathouse, in his bed, with Maud. Halvard, Osk and **Sergeant Vlk** (HP 39, AC 15, two attacks, +6, 1d8+3) are with them, and the *Obedience* is in the reeds. Toby is rested: HP 66/66, AC 17, every slot, five Flashes, two tasers, Inspiration, eleven shots in the wrist guns; Haste is the 3rd-level spell. One putty charge. The smoke lance is empty. The bird is mended. He has the clerk's blotter.
 
-Toby, Maud and Vlk are walking up to the gate, with the pass. Halvard and Osk are with the *Obedience*.
+**The question open**: does he stop at the lakes for noon, or drive the eight hours home to Low Halt for it. Maud wants to hear it not happen.
 
 **The truce comes in at noon today, 31 December**, the last day of year nine. **General Anton Ostrey** (he/him, about fifty, tall, thin, one empty sleeve), who commands the Veshkan guns from the Ashel to the lakes, has seen it, on the clerk's blotter, in the ink, and swears to it. It runs from noon on the day after both commanders have seen it; Marshal Sele saw it on the 22nd.
 - **Ostrey has rung the others**: North, Hill and the Depot's long guns will stop. Canal will stop when Sturm stops.
-- **General Sturm**, at the lakes, with sixty siege guns, in a boathouse on a jetty. A Weir barrel burst beside him in the fourth year, killed eleven of his old crew, and left him deaf in the left ear; he keeps the breech plate. Toby read him Article Eleven down the wire. He has an order written for sixty rounds at noon, which he will neither send nor tear up until he has the ink in his own hand, brought by Toby. He asked who is to have the command. **Maud has pointed out that forty thousand people live under the Weir's wall.**
+- **General Sturm has seen the ink, burned his order, and unloaded all sixty guns.** Canal said that it would stop when he did. Toby showed him why his Weir barrel burst: a hole in the casting, drilled, plugged with lead and polished over by somebody at the Weir. Sturm gave him the breech plate, to find out who.
+- **The dam**: Toby told him not to break it, and why. He and Maud worked out that it could be **drained first, slowly, through its gates**, in about two months, and broken dry. It wants somebody inside to turn them. Sturm has given his word not to fire on it until Toby tells him that it is dry, and means to be there with his guns.
 - **At the junction** (heard on the wire): three officers get in at six, and mean to go on to the bridge at first light, "to get it done by noon". They have had no word of Brauer. A gang is mending the line.
 - **Maranth and Ostrey** went home to Low Halt on Marn's engine.
 
