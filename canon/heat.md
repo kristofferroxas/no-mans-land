@@ -99,3 +99,7 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 **Brandreth (18 December)** has seen the walls of Low Halt from the south rise, the kitchen, Halvard at the table, Madam well, and the bird. He has been to the milepost, and believes that the colonel is dead.
 
 **Purkiss and his seven (19 December)** know that Toby is at Low Halt, that Threll is alive there, and that Toby was set up on A.T.'s orders. They were hunting Teague as a spy at the second lock.
+
+**Overmere (from Purkiss, 19 December)**: Major Stroud, who has Threll's office, writes on blue squared paper, and sent Purkiss to the second lock because he expected somebody there.
+
+**Linnet (from Osk, 20 December)** went in at the lock and did not come out. She is taken to have told what she knew.

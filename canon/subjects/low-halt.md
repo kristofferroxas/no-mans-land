@@ -219,3 +219,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-19 (19 December, year nine)
 
 - Voss set the last stone of the wall. Dell left, and Ned hung on to him first. Teague was run in by eight provosts, and Toby brought them home over Mabel's neck. Toby told Purkiss, before the whole wall, that he killed the envoy, on orders, and was set up. Threll swore to it, in his cell, unasked for mercy.
+- Purkiss went home at half past two, with Teague's hat. Maud, Jem, Toby and Threll tried the coal cart. Madam said that she wished to go back, and why. Toby and Maud copied the drum, and made her glove, and settled a knock.
+
+### 9-12-20 (20 December, year nine)
+
+- The *Obedience* rolled on the Brock road with Marn singing. At half past six Osk came home without Linnet.

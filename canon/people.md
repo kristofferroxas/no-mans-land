@@ -82,6 +82,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Captain Brandreth**: he/him; of Tessaly Weir; polite; white plate ; about forty, very straight, grey at the sides; served soup at Low Halt, 18 December → `canon/heat.md`
 - **Guardsman Lisle**: he/him; nineteen, pink nose; with Brandreth → `canon/heat.md`
 - **Sergeant Purkiss**: he/him; about fifty, red face, cauliflower ear; Aldmark provost sergeant; has the gate at Overmere on Sundays; eight horse and a dog → `canon/subjects/low-halt.md`
+- **Major Stroud**: he/him; in Threll's old office at Overmere; very civil, clean hands; blue squared paper (known only from Purkiss) → `canon/heat.md`
 - **Mr. Penner**: he/him; sixty-odd; the lock-keeper at the last lock; reads the sign (known only from Crewe) → `canon/heat.md`
 - **Rufe**: he/him; a river thief of Coldwater, let go on 7 December; dead, 15 December → `canon/subjects/low-halt.md`
 - **Davey**: he/him; big, red scarf; the prisoner Toby killed on 7 December; Rufe's friend → `canon/subjects/low-halt.md`

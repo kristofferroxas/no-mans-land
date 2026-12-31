@@ -66,3 +66,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **17 December**: the signal box burns; Linnet sets out for the lock (`canon/subjects/low-halt.md`).
 - **18 December**: Miller, the bird, the letter, and a captain to supper (`canon/subjects/low-halt.md`).
 - **19 December**: the wall; Dell goes; Teague home, with provosts behind; Threll swears (`canon/subjects/low-halt.md`).
+- **20 December**: the *Obedience* on wheels; Osk home without Linnet.

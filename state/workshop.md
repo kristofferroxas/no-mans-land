@@ -46,9 +46,11 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Spyglasses** for the corners of the wall. Small, an evening the pair.
 - **The stamps** on eleven crates: Pim let him off them, 17 December. They ought to come off some day.
 - **The water tower and the signal box**, burnt on 17 December and mended the same afternoon, with Maud (22 and 16): a leg made of a mole's drill shaft, a valve that turns; a floor, a door, most of a wall.
-- **A warm, sprung glove** for Maud's right hand, for cold mornings: thought of, 19 December. Small.
+- **Maud's warm glove**: done 19 December, with Maud (24 against 12). Rabbit fur, a clock spring, hot water; twenty minutes gives her the right hand for the day. Extra: warm for four hours. Not for the ring.
+- **A copy of the Corporal's wax drum**, 19 December (17), for Madam.
+- **A heal for wear**, with Varga: an idea of Toby's, for Maud's hands. Not begun.
 - **The bird**, 18 December, with Maud (24): a mole's clockwork, goose feathers, brass wings, and a spyglass lens. Toby sees through it in his helm. Half a mile, ten minutes to a winding, loud as a sewing machine, calm days only.
-- **The *Obedience*, faster**: begun 18 December, Maud's drawing (26). Wheels in the feet, the mole's engine, two bunks. One foot done (27); a roll on Friday the 20th, with advantage.
+- **The *Obedience*, faster**: done 20 December, with Maud and Marn (27 against 16). Wheels in the feet, by a lever; the big mole's engine on springs behind the cab; two bunks and a kettle. Twelve miles an hour on a road; walks on rough ground as before. **Extra: she can roll and fire in the same turn.**
 - **Pim's boots**, with rabbit fur: done 16 December.
 - **The cuffs**, for Halvard, 1 December, with Maud (26 against 13): half-inch plate, a bar between, sheepskin inside, opened by a stud that answers only to Toby's gauntlet or Maud's. DC 25 to break. Extra: they pull back, and ring all over the station.
 - **The maul's lock and tube**, 1 December, with Maud (26 against 14). Extra: it no longer sounds hollow. The cuffs are off, and in the shed.
