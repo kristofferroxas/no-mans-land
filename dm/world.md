@@ -175,3 +175,7 @@ One row per off-screen thread (not the villain's): its last state and the turn t
 ### Turn 24: to 8 December
 
 Run with the villain agent; see `dm/villain/turns.md`, turn 24, before playing Garrick's Cut, and again before 14 December.
+
+### Turn 25: to 14 December
+
+Run with the villain agent; see `dm/villain/turns.md`, turn 25. The watcher on the rise, the families and the missing flour boat have been told in play. What is due is in `dm/secret.md`.

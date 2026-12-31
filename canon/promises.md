@@ -40,6 +40,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 - *12 November; from Tolley.* Free passage on the ferry for him, Maud and Mabel, for her lifetime.
 - *15 November; from Sabeth Crole, written and signed.* Never to take the job on Toby Wrenn, from anyone, for any money, for her lifetime. In return: her case (given) and the road whenever she wants it.
+- *14 December; to Mr. Ambler.* A door at Low Halt with his name on it, as inspector; soup, and a fifth of any job his news brings in, for him, Fitch, and his twelve when they come with something.
 - *9 November; from Pim.* The engine shed, the hoist, Marn's keep and time to rebuild the Duchess, who will guard Low Halt and is Pim's on Sundays.
 - *5 November; from Pim.* If Halvard comes, nobody at Low Halt touches him unless Toby is on the floor. Then they will. (Kept, 1 December.)
 

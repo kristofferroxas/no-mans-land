@@ -4,19 +4,19 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-12 December, year nine of the war, a Thursday, **about half past ten at night**, snowing. **Low Halt, in the yard, by the line of the new wall.** The fight is over: a second, bigger sapper's mole came up under the Corporal, drawn by his pacing, and is dead with its good parts whole; five mudlongs followed it up its tunnel, and are dead too. Nobody lost. Thirty-odd people are standing about in the snow, and Pim, in her nightgown, has asked whether the hole is a way in or a way out.
+14 December, year nine of the war, a Saturday, **about one in the afternoon**, hard frost, blue sky. **Cray Landing, the cabin of the *Punctual*.** Madam and Linnet are at the table; Halvard is in the hold; Maud and Osk are behind the hedge; Nan and Perce are aboard. **Mr. Septimus Ambler, the man on the doors, has just come over to Toby, and Fitch with him**, for soup and a fifth like everyone, and a door at Low Halt with his name on it. He has the cap on. He has asked two things, and Toby has not answered: **does he go back to the Pig Market tonight and be just as he was, or come home; and what is he to say that Thursday's noise was?** His book of everyone who ever paid him is at the Market, in a hatbox, under a brown hat with a duck on it, with the window left open.
 
-**The mole's tunnel**: six feet across, dead straight, packed as hard as brick, from under the wall to the river. About forty feet of the new footings are dug up. **Toby has decided to keep it, and trap it**: safe for his own people going out, and very bad for anybody coming in. His drawing of it was rolled 12 against 14, and he has not yet said whether to mend that with a Flash of Genius (17).
+**Somebody down the river will know about the boat.** The families at the landing told a bargeman, on the 5th, what they had seen, and he gave them a sovereign. No boat has come up for two days, and the Friday flour boat is missing.
 
-**Done today**: the coil rifle, finished (Flash of Genius); the first of Halvard's leg irons, the pair due tomorrow evening; the taser punch, wired. Teague left before light, on foot, westward.
+**A man with a glass** lay on the rise on the morning of the 13th and watched the mole being cut up. He is one of Ambler's twelve, and told nobody else. The tunnel was under a tarpaulin.
+
+**The river tunnel** (`canon/subjects/low-halt.md`): Toby's drawing is right (Flash of Genius, 17): anyone can run out of it in the dark, and nobody can come up it. Marn and Addy are building it, ready tonight.
+
+**Halvard has both leg irons, and runs**: 40 feet a turn. **The drill gauntlet** is ready tomorrow, the 15th.
 
 **Overmere.** Threll has laid out a way to Marshal Sele: sixty miles west, twelve hours in the *Obedience*, through the Aldmark wire in the dark at a place that he has marked, and under the second lock of the old canal by ten on a Sunday; she comes out of chapel at eleven, with a different orderly each week, picked by whoever has his old desk. He says not to leave it long. Toby could not tell whether he was honest. **Settled: Sunday the 22nd**, leaving on Saturday the 21st. **Teague goes ahead to scout**, on foot, from first light on Thursday the 12th, to see whether she really walks; they ought to be back about the 19th. Nan takes their place at the *Punctual*. Who goes on the 22nd is not settled.
 
-**Linnet's note is dealt with.** On the 7th she had slipped Fitch a scrap: "Boat taken. Wrenn has the book. D.P. alive." Toby found the torn paper and asked, and she told him. She thinks that he was only sad about it; what he thought was that he should have killed her, and if she crosses them again he means to put her out in the cold. She and Madam each wrote a letter (a row about a mule; "The child has been spoken to. H.O. has him. All in hand. D.P."). The tinker carried them in at dusk with his own story, and the man on the doors believed all of it, and burned the scrap.
-
-**Saturday the 14th, noon, the *Punctual***: the man on the doors, **Mr. Septimus Ambler**, is coming himself, with Fitch, to pay his respects to Madam. **Toby means to buy him.** Madam says that six gold a week goes on hats, and that ten would hold him until somebody offered eleven; he was a ticket inspector on that same line, with a cap and a badge, and nobody calls him by his name. Linnet says that he wants somebody to say "Mister". He always asks for a third too much, and thinks a man a fool who pays it. **Toby has something for him**: behind a door painted shut in the station, an old **cap with a brass badge, INSPECTOR OF THE LINE**, and an ivory-handled ticket punch that cuts a star.
-
-**Colonel Threll** is in the lamp room, on the other side of the wall from Sims, with **Halvard on the door**. Linnet has moved in with Madam, with Nan next door. Toby has told him, "**You live if you're useful.**" **Six cells** are being built along the back of the engine shed, paid for (30 gp), ready on the 14th (Marn on the iron, Dell and Ned on the bricks). He wrote four signed sheets on Overmere in the night: the gates, the guard changes, and the canal with its second lock.
+**Colonel Threll** is in the lamp room, on the other side of the wall from Sims, with the Corporal on the door while Halvard is away. Linnet has moved in with Madam, with Nan next door. Toby has told him, "**You live if you're useful.**" **Six cells** are being built along the back of the engine shed, paid for (30 gp), due today (Marn on the iron, Dell and Ned on the bricks). He wrote four signed sheets on Overmere in the night: the gates, the guard changes, and the canal with its second lock.
 
 **Threll knows that Toby has the treaty**: he guessed it, because nobody asked him where it was. He has not been told where it is, and said that he did not want to know. **What he gave for it** (Toby could not tell whether it was true):
 - Papers for Marshal Sele go through Intelligence at Overmere, and somebody new got his desk "very quickly". Handing it in at the gate would put it in that man's hands.
@@ -31,10 +31,6 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 **Toby and Maud are friends again.** She will work beside Dell but not eat with him, and wants to be told when Toby is seeing red. If he asks her a thing, he has to want the answer.
 
 **Madam has been shown the wax drum, with Halvard there, and has told them what she knows, for nothing.** She will not name the client. **Threll**: on 19 October a load of coal was paid for, in notes that she had given him herself, "for Mr. Ambrose, and twelve men", to **the blockhouse at Garrick's Cut**, an old railway cutting in the north-west, about thirty miles off (two days with a cart, one hard day on Mabel; Halvard has marched through it). **Also**: twelve barge loads of tower iron are booked for January, for four "weather stations" down the middle of the strip, the first on **Lantern Hill**.
-
-**The tinker on the Brock road** works for Toby now: he is to tell the man on the doors, on Tuesday the 10th, that Halvard has Toby in the lamp room and it is all in hand. He does it well.
-
-**Fitch came on Saturday the 7th at noon.** He missed the awning and turned for home; Toby hid with Mabel, and Madam met him on the road, told him nothing untrue, and got the bag. Linnet shook his hand and paid him his six gold out of the shortbread tin. Madam has her spectacles. **The bag, a week of the strip**: Low Halt has many mouths, pegs out for a big wall, a walker that stands (seen from the hill, Sunday), and no smoke since Tuesday; the Anvil went south with the engine horse on Friday at first light, with one rifle (from **the tinker on the Brock road**, for one gold; Toby had paid him one too); Crole was on the hill road going south on the 3rd; H. Oke went in at Low Halt and has not come out; S. has not come back with his drawing, "Send another?" The man on the doors writes it all down. Fitch comes again on Saturday the 14th. The letter has not been answered.
 
 **Dell and Ned**, his brother, are kept at Low Halt to work, and dig footings. Toby killed one of Dell's people in the field on the 7th, a prisoner, and let three go. Maud had asked for Dell's right hand, and to be rid of him; the hand has not been taken.
 
@@ -106,9 +102,9 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 48/59.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 3/4, 2nd 3/3. Flash of Genius 4/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 0/2. Taser punch 0/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 140 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 140 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
-**Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 58/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
+**Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
 In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
 
@@ -117,7 +113,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
 - **The truce to Marshal Sele**, on the 22nd; after her, somebody on the Veshkan side. General Maranth may be alive.
-- Mr. Ambler, on Saturday: buy him.
+- Mr. Ambler's door, with his name on it. The tinker on the Brock road works for Toby too, and need not know about Ambler, nor Ambler about him.
 - **Ingrith Quillon, of Tessaly Weir**; and the tower iron for four "weather stations", the first on Lantern Hill, in January.
 - The coil rifle for Sabeth Crole; it is the price of news of his mam. She is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
 - **His mam, Nell Wrenn, of Carrow**: well, and still writing; her letters are sent back.

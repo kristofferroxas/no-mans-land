@@ -59,3 +59,5 @@ One line per day played, in order: the story date, then the main beats, with the
 - **10 December**: Threll at Low Halt; plans for cells (`canon/subjects/low-halt.md`).
 - **11 December**: a wet Wednesday; Mr. Ambler's name (`canon/subjects/pig-market.md`).
 - **12 December**: the coil rifle finished; the second mole (`canon/subjects/low-halt.md`).
+- **13 December**: leg irons, and the drill gauntlet (`canon/subjects/low-halt.md`).
+- **14 December**: Mr. Ambler comes over (`canon/subjects/pig-market.md`).

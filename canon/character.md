@@ -65,6 +65,7 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 
 - **The suit**: close-fitted half plate on a powered frame, coil in each gauntlet. Runs on a spirit core in the back plate. The left knee sticks in the cold (colour only, until something is agreed in play).
 - **The taser punch** (12 December, with Maud): coils in both palms. On a hit with a gauntlet: Constitution, DC 16, or stunned until the end of his next turn. Two uses, back overnight. It can be done in silence, by taking hold. No flaw found.
+- **The drill gauntlet** (13 December, with Maud; ready the 15th): see `state/workshop.md`.
 - **The coil rifle** (12 December, with Maud; for Sabeth Crole): see `state/workshop.md`.
 - **The Overrun** (5 November; the mole's small governor, in the back plate): jab and kick together as one bonus action, twice between short rests. No flaw found.
 - **The shoulder guns** (7 November; the rifle and carbine cut down): they turn with the visor and fold behind the neck. Real cartridges. A bullet hole through the left one.

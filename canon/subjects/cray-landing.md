@@ -17,3 +17,7 @@ Files that go with this one: `canon/people.md`, `canon/heat.md`, `canon/subjects
 ### 9-12-07 (7 December, year nine)
 
 - Fitch brought the weekly bag at noon. Madam took it from him on the road, with Toby hidden behind a hedge. The tinker on the Brock road sells to both sides.
+
+### 9-12-14 (14 December, year nine)
+
+- Mr. Ambler and Fitch came over to Toby, aboard. The landing families owned up to a bargeman, on the 5th, and a sovereign.

@@ -15,7 +15,7 @@ A wreckers' market and boxing ring, and the people met there.
 - **The roundabout**: what she would build if she had no yard. Twenty-four horses, three abreast, a double crank offset by a third, a brass boiler in the middle. Her drawings are in a biscuit tin. The two of them drew it out on the back of the suit's drawings; Mabel is in it, and a small girl by the boiler. He said "We'll build it." (History: 9-11-13)
 - **The deposit, changed**: Mabel three days on Maud's floor at Coldwater before the 17th, measured in pieces and given back whole, instead of the 50 gold. There is a stove in the loft, and pigeons. (History: 9-11-12)
 
-- **The man on the doors is Septimus Ambler**, once a ticket inspector on that tram and railway line. He buys what people see on the roads, and sends it to the *Punctual* every Saturday, for six gold. He spends it on hats, and likes to be called Mister. (History: 9-12-10)
+- **The man on the doors is Mr. Septimus Ambler**, once a ticket inspector on that line. He buys what people see on the roads, with twelve watchers from Coldwater to the ice, and pastes up the bills. **He works for Toby since 14 December**, with Fitch, for soup and a fifth. He knows "the office", and no name. His book is in a hatbox at the Market, under a brown hat with a duck on it. (History: 9-12-14)
 
 ## Boxing, if it comes up again
 
@@ -40,3 +40,7 @@ Bare: AC 13, two punches +5, 1d6+2, jab +5, 1d4. A feint gives up one punch for 
 ### 9-12-10 (10 December, year nine)
 
 - From a slag heap half a mile off, Toby, Maud and Osk watched the tinker deliver two letters to the man on the doors, who believed them.
+
+### 9-12-14 (14 December, year nine)
+
+- Aboard the *Punctual*, Madam introduced Toby to Mr. Ambler from behind a curtain. Toby gave him the cap (it was Gerald Prowse's, who had the district before him) and the punch, offered him a place as inspector at Low Halt with his name on a door, and showed him the page of the ledger with his six gold on it. Ambler asked for twelve a week; Toby offered soup and a fifth, the same as everyone, and he took it.

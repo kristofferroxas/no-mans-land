@@ -16,5 +16,5 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Trench hound | War dog, gone wild | 11 | 13 | Bite +4, 1d6+2 | Speed 40; pulls a man down (Strength, DC 11); never barks |
 | The Duchess | Walker, 40 ft, crew of three | 120 | 17 | Two fists or boots +7, 3d8+5; or two guns +6, 2d10+4, 300 ft (five shells) | Speed 40; kneels, and gets up by herself |
 | The old boar | Wild swine | 42 | 12 | Gore +5, 2d6+3 | After a run of 20 ft, Strength DC 13 or prone |
-| Halvard Oke | The envoy's bodyguard | 112 | 15 | Trench maul, two, +7, 2d6+4, reach 10 ft | Hit: Strength DC 14 or prone, once a turn. Slow (25 ft). The first time a turn that he is shoved, he is only shoved |
+| Halvard Oke | The envoy's bodyguard | 112 | 15 | Trench maul, two, +7, 2d6+4, reach 10 ft | Hit: Strength DC 14 or prone, once a turn. 40 ft, in his leg irons, since 13 December. The first time a turn that he is shoved, he is only shoved |
 | Sergeant Orla Brack | Holds Garrick's Cut | 52 | 16 | Rifle or fists, two, +6, 1d8+3 | Three old soldiers (32, AC 15, +5, 1d10+3) and seven more (16, AC 13, +4, 1d8+2); the big gun: DC 14 Dex, 4d6 |

@@ -23,7 +23,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **The Duchess's parts, four tons of coal, seven goats and two kids** came on 20 November; hounds killed two goats on the 23rd, and that leaves the one-horned billy, one nanny in milk, three others and the kids, with Gedge, Dunny, Miller, the boy, Corrie and two more. (History: 9-11-20)
 - **More food**: a clamp of turnips on one of the empty farms, four loads still to fetch, and seed potatoes; about ten days' worth. A fence is going up, and a glasshouse on the south wall. Six coloured flares. (History: 9-11-25)
 - **Swine**: Bubba, the old boar, and three young sows, penned since 28 November; three more made pork. A net, and forty-three tons of coal. (History: 9-11-28)
-- **The river tunnel**, bored by the big mole: six feet across, from under the new wall straight to the river; Toby means to keep it as a way out, and trap it. (History: 9-12-12)
+- **The river tunnel**, bored by the big mole: six feet across, from under the new wall straight to the river; a way out for everybody, with an iron door, and trapped against anybody coming in, from the night of 14 December. (History: 9-12-12)
 - **Three trench hounds**, war dogs, on a chain by the wall: King (he, big, black and grey, tag 14), Paco (he, young, sand coloured with a black face, tag 31) and Ellie (she, thin, grey, half an ear). They were army-trained, and sit, stay and eat when Toby tells them to; not to be trusted near the goats. Teague has handled dogs. (History: 9-11-22)
 
 ## History
@@ -185,3 +185,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-12 (12 December, year nine)
 
 - Teague left for Overmere. The coil rifle was finished, and the taser punch. At ten at night a second mole came up under the line of the new wall, drawn by the Corporal's pacing. Toby stunned it with the taser, and it was killed with its engine and drills whole; Maud did it in one boot. Five mudlongs came up after it, and one had Maud halfway down the hole by the foot before she killed it.
+
+### 9-12-13 (13 December, year nine)
+
+- Halvard ran, in his leg irons. Toby and Maud made the drill gauntlet. Osk owned up that a man with a glass had been on the rise at ten.
