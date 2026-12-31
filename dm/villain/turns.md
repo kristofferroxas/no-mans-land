@@ -1515,3 +1515,71 @@ A week after turn 24. Quillon hears about the boat on the **12th**, as written. 
 - **13 December**, about ten in the morning, Low Halt: a man lying on the rise with a glass for a quarter of an hour, looking at what is being cut up in the yard (Perception 14). He goes off towards the Pig Market.
 - **13 and 14 December**, Cray Landing: no boats at the edge of the ice. The flour boat, which comes every second Friday, has not come. The families remark on it.
 - **14 December**, ten to twelve, Cray Landing: a grey bowler hat, a stick, a small man with a bag. Nobody behind them.
+
+## Turn 26: 14 December to 19 December (and what hangs on it to the 23rd)
+
+**What her side knows**: as in turn 25, and nothing more until the 19th. Nobody has told them that Ambler has gone over, that Crewe is taken, or anything of the tunnel. The lock-keeper at the last lock is **Josiah Penner**, he/him, human, 60s, exact, a pipe-smoker (name new).
+
+**Rolls** (11 or more is yes, unless stated)
+
+- The day Alfred tries it, 1d4 from the 16th: **2**, so the 17th. He goes to Ambler (6 or more): 1d20 = **13**, yes. How well he tells it: 1d20 = **3**, badly.
+- Penner acts on the same evening if Crewe does not come: 1d20 = **10**, no. He waits for the morning. He tells the captain as well: 1d20 = **19**, yes.
+- Brandreth is in his quarters on the 16th (6 or more): 1d20 = **8**, yes. He goes to look at Low Halt himself: 1d20 = **18**, yes. How well he hides: 1d20+2 = 7+2 = **9**.
+- Dobbs is on time (6 or more): 1d20 = **16**, yes.
+- Crewe's Deception: 1d20+5 = 4+5 = **9**. If he tries to get out: 1d20+5 = 17+5 = **22**.
+
+### 1. Crewe
+
+- *As a prisoner*: stiff, polite, cold, particular about his gloves. He asks after the horse before himself, and means it. He says "I only carry letters", which is nearly true.
+- *What he knows*: the captain is **Brandreth**. He came up with him in the launch, and saw three in white plate, the sledge, and an iron box that two men carried. That the river is shut to all boats without a pass. That a letter for Mr. Wrenn was given to the old postman at the edge of the ice on the 16th. He has not read it. That he takes his orders from the clerk at the tall desk. That the Sovereign's hand is on the warrant: he has seen it often enough.
+- *What he does not know*: the truce, the towers, Threll's importance, what the captain is to do after the 23rd, or that Ambler has a door.
+- *What he would trade*: the captain's name and the strength of the party, for his horse seen to and his gloves back. The letter and the shut river, for a promise that he goes home.
+- *What he hides*: **that there is a sign.** He writes the hour on his fodder warrant at each stop, in figures. If he is under anybody's hand he writes it in words. Penner looks for it. When he is asked whether that is all, he says yes, and **Insight 9 sees that it is not**. The warrant is in the satchel, with four earlier stops on it, all in figures: Investigation 13 sees the habit, and that he has gone pale.
+- *His word*: he gives it easily and does not keep it. He thinks that a promise made in a cell is not one. Insight 9 again.
+- *Getting out*: a button hook in the lining of the left glove (Investigation 14, or anyone who takes the gloves off him and keeps them). On the night of the **18th** he tries the lock, if Halvard is not at the door himself. The guard needs Perception 22. He makes for the horse, and after that the river.
+- AC 13, HP 22, +4, 1d8+2 (pistol, taken).
+
+**If he does not come to the lock**
+
+- *18th, evening*: Penner notes it and waits. The road is bad.
+- *19th, morning*: Penner sends a card down to the Weir (there on the 20th or 21st) and one along to the captain's quarters.
+- **"Ambler will pay for it" is half bluff.** What is really done: on the **21st** another rider comes to the Pig Market with two hired carbines (AC 12, HP 11, +3, 1d6+1), stops his money, asks him where Crewe slept, and takes away his book. Nobody touches him unless he is found out. If he lies well the rider goes off with the book and nothing else. If the book is gone already, the rider knows.
+- *If he comes a day late, with the sign right*: a lame horse is reason enough. Penner grumbles and tells the captain that all is well.
+- *If he comes with a tale of Toby's making and the sign right*: Penner believes it, and so do the others, until Crewe is alone with him. **Then he tells everything**, unless something is held that he wants back. The horse is such a thing. Nothing else that Toby has is.
+- *If a tale comes by letter, or by another man, without the sign*: Penner says thank you, gives the man tea, and sends to the captain that Crewe is taken.
+- *If he is let go with nothing asked*: he is at the lock a day later, and everything he saw goes south with him: Toby free, Halvard with him, Fitch running to him, the lamp. Ambler is then known for Toby's.
+
+### 2. The letter
+
+- Dobbs brings it on **18 December**, about three in the afternoon, **in the same words** as in turn 23. Nothing that Quillon has learned since the 12th changes a line of it.
+- Its promise runs from the time that he has it. The taking of Crewe was before that, and she will not call it a breach. **Harm to him after it would be one.** If he is held on the 23rd, Brandreth counts him in at forty, and he has enough coin in the box for that and no more.
+- Dobbs had it from a tall gentleman with a very straight back, who asked him whether his boots let in water, and gave him a pair. He is wearing them. White, with a black heel.
+
+### 3. Alfred
+
+- On the evening of the **17th** he goes to the doors at the Pig Market and tells Ambler that he has something about Low Halt that the lady on the boat would pay ten for. He tells it so badly, and wants the ten so much, that he gives most of it away before he has been offered any: that Oke is not the captain, the engineer is, and the leg irons are for show.
+- Ambler writes it down, gives him a gold, tells him to come again on Saturday, and tells Toby by Fitch on the **18th**.
+- If Ambler is not there, or does not send, Alfred tries nobody else before Saturday. He comes to the gate on the 21st for his three gold with a perfectly clear face. (Insight 12. It is the face that is wrong.)
+
+### 4. Brandreth, 16 to 23 December
+
+- *16th*: in quarters at the edge of the ice, in a boatman's shed. No fire. He gives Dobbs the letter and his second pair of boots.
+- *17th, first light*: he leaves two of the Guard with the sledge and the box, and goes up to look for himself with the third. They leave the plate off and go in white cloaks. **It thaws.** The hills are brown and grey, and two white cloaks can be seen for a mile.
+- *18th, dusk*: on the rise south of Low Halt, about seven hundred yards out. Perception **9** for anybody who is looking. If the lamp is turned on them they stand still, blinded, and then walk away without running. They do not shoot. They were told to lift no hand, and looking is not that.
+- *What he gets*, if he is left alone for half an hour: the wall and how far on it is, the tower and the lamp, two walkers standing, the sentry machine if it is out, Oke going about freely, about how many people, and that they sing. He writes it down fairly. He begins to think that this is not a brute with a stolen drawing, and he does not like it.
+- *If he is caught or hailed*: he gives his name and rank, says that he is under a letter which Mr. Wrenn will have had today, and that he will answer for his man. He does not draw first. AC 13 without the plate, HP 75, two attacks, +7, 1d8+4; the Guard AC 13, HP 45, +6, 1d8+4. Taking them would be taking them under the promise. **If Toby has read the letter by then, that breaks it.**
+- *20th*: back in quarters. He finds Penner's card about Crewe. He sends word south, and does not change the 23rd.
+- *21st and 22nd*: on the river road with the sledge, in plate, as in turn 23. *23rd, noon*: Cray Landing.
+- After sunrise on the 24th his one counter is still the false red flare. He now knows the lamp as well. He does not come at Low Halt by the open side at night.
+
+**Unchanged**: the bill for Threll is not up. If no bill is seen by the 21st, the second rider posts one himself. Dray, the masts and the Reveille stand.
+
+**Next turn**: 20 December, or before he answers the letter, or once Crewe is settled.
+
+**Surface, usable now**
+
+- **18 December**, morning, by Fitch: Alfred went to the doors last night.
+- **18 December**, about three, Low Halt: Dobbs, the letter, and a new pair of white boots with a black heel.
+- **18 December**, dusk, the rise to the south: two men in white cloaks on brown grass (Perception 9).
+- **18 December**, night, the lamp room: a small scratching, if anybody but Halvard has the door (Perception 22).
+- **21 December**, afternoon, the Pig Market: a second rider in a grey cape, with two carbines, if Crewe has not come to the lock.
