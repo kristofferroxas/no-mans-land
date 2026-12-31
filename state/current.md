@@ -4,13 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-30 December, year nine of the war, a Monday, **ten past four in the afternoon**, getting dark, a wind. **By the broken bridge, up a telegraph pole**, with a home-made telephone hooked to the Veshkan wire: Toby, Maud, Halvard, General Maranth and General Ostrey. Toby is rested: HP 66/66, AC 17, every slot, five Flashes, two tasers, Inspiration, eleven shots in the wrist guns; Haste is the 3rd-level spell. One putty charge. The smoke lance is empty, and the bird is broken.
+31 December, year nine of the war, a Tuesday, **one in the morning**, starlight, freezing. **The lakes**, in the reeds by the branch halt, with the *Obedience* dark: Toby, Maud, Halvard, Osk and **Sergeant Vlk** (HP 39, AC 15, two attacks, +6, 1d8+3). Toby is rested: HP 66/66, AC 17, every slot, five Flashes, two tasers, Inspiration, eleven shots in the wrist guns; Haste is the 3rd-level spell. One putty charge. The smoke lance is empty. The bird is mended, and is over the lake. Toby carries the clerk's blotter, a pass from Ostrey on a tin label, and a black pawn from Maranth for Sturm.
 
-**The truce comes in at noon tomorrow, 31 December**, the last day of year nine. **General Anton Ostrey** (he/him, about fifty, tall, thin, one empty sleeve), who commands the Veshkan guns from the Ashel to the lakes, has seen it, on the clerk's blotter, in the ink, and swears to it. It runs from noon on the day after both commanders have seen it; Marshal Sele saw it on the 22nd.
+Toby, Maud and Vlk are walking up to the gate, with the pass. Halvard and Osk are with the *Obedience*.
+
+**The truce comes in at noon today, 31 December**, the last day of year nine. **General Anton Ostrey** (he/him, about fifty, tall, thin, one empty sleeve), who commands the Veshkan guns from the Ashel to the lakes, has seen it, on the clerk's blotter, in the ink, and swears to it. It runs from noon on the day after both commanders have seen it; Marshal Sele saw it on the 22nd.
 - **Ostrey has rung the others**: North, Hill and the Depot's long guns will stop. Canal will stop when Sturm stops.
-- **General Sturm**, at the lakes, with sixty guns, in a boathouse; he signed for Maranth's trial. An order from Ostrey would make him fire out of spite, and he would not hear Maranth without the paper. He has not been rung. Toby has one go at it. From the junction the lakes are forty miles by a branch line, two hours by engine.
+- **General Sturm**, at the lakes, with sixty siege guns, in a boathouse on a jetty. A Weir barrel burst beside him in the fourth year, killed eleven of his old crew, and left him deaf in the left ear; he keeps the breech plate. Toby read him Article Eleven down the wire. He has an order written for sixty rounds at noon, which he will neither send nor tear up until he has the ink in his own hand, brought by Toby. He asked who is to have the command. **Maud has pointed out that forty thousand people live under the Weir's wall.**
 - **At the junction** (heard on the wire): three officers get in at six, and mean to go on to the bridge at first light, "to get it done by noon". They have had no word of Brauer. A gang is mending the line.
-- The question open: who speaks to Sturm, and what they say first; or whether to go to him.
+- **Maranth and Ostrey** went home to Low Halt on Marn's engine.
 
 **Who is at Low Halt**: the two hundred Veshkans (ninety at the farms, sixty in the tunnel with **its traps off**, fifty by the glasshouse), with **Petra**; **Captain Hallam** and his forty from the ridge, without rifles, who came down at noon; Sergeant Purkiss; Ostrey's twelve riders; Sergeant Vlk, who fetched him; Lieutenant Krall and her twenty-four. **Colonel Brauer** is in the end cell. Hallam brought **eleven hundred tins of beef**, biscuit, peas, flour, tea and jam: food for everybody for about a week.
 
