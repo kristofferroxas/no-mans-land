@@ -1906,3 +1906,90 @@ A week after turn 24. Quillon hears about the boat on the **12th**, as written. 
 **Next turn**: 3 January, or at once if Sturm fires, if Toby goes up the river, or if he answers the Table.
 
 **Surface, usable now**: see the dates above. 31st, noon. 1st, dusk, a man with a white cloth. 3rd, morning, the boy and the card; the same day, tower legs on the river road, under two walkers. 4th, nothing to see. 5th, ten past two, the river. From the 4th, by night, something heavy and regular a long way south (Perception 14).
+
+## Turn 31: 1 January, evening, to 7 January
+
+**Who knows what.** *Penner*: his boy saw a party and several hundred soldiers at Low Halt on the 31st. He watched the freight go by on the road, and expects to hear nothing more of it before the 6th. *Quillon*: noon, from the evening of the 1st; the party, from the 2nd; nothing about the willow until the dates below. *Toby* knows what Ginger Bob told him, and not that it is she who is coming.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- Penner misses that the iron has stopped: 1d20 = **16**, yes, he misses it. A man from the Weir is due to look at the mast on the 3rd (6 or more): 1d20 = **12**, yes. His Perception: 1d20+4 = 6+4 = **10**. The farms by the hill heard the fight: 1d20 = **18**, yes, and they talk. Days for his word to reach her, 1d2: **1**.
+- She reckons that it was Toby (8 or more): 1d20+5 = 13+5 = **18**, yes. She goes to Lantern Hill although the iron is lost (8 or more): 1d20+3 = 2+3 = **5**, **no**. Dray can make a short mast on a barge instead (8 or more): 1d20+6 = 5+6 = **11**, yes.
+- She has heard about draining the lake first (from talk among Sturm's gunners): 1d20 = **14**, yes, on the 3rd. She changes the card: 1d20 = **16**, yes.
+- The Proof keeps its time (8 or more): 1d20 = **8**, only just. The new officer of the Guard is a good one: 1d20 = **5**, no. The Guards side with Brandreth against her: 1d20 = **10**, no.
+- Dray owns up aloud, before the note: 1d20 = **20**, yes, whoever is listening.
+
+### 1. When she learns, and what she does
+
+**Everything turns on noon on 3 January.** Mr. Tolland (he/him, 50, a works inspector, on skates, with a glass and a notebook; AC 11, HP 11) stops on the far bank opposite the willow, to see whether the footings are in. He does not cross unless he is waved over. He sees what a 10 sees.
+
+- **(a) He sees a mast going up** (men on the hill, two legs or more on the track or standing). The hole in the road is "blasting for the footings". He asks why there is one walker and not two, and any rigger's answer will do. He writes "in hand", and goes. **She comes to the hill on the 6th, as in turn 30.** Things that would give it away even to him: the *Obedience* in plain sight, army greatcoats on the hill, a field gun on the crest, or nobody at work.
+- **(b) He sees no mast.** He asks at the nearest farm, and is told of three bangs and a brass man. He skates back that night. She knows on the **evening of the 4th**, after the gate is open. She says "Mr. Wrenn", and puts a pin in the map. She will not stand on ground that he has had for three days. **The test is moved to the last lock, the same night, at the same hour**, on Dray's short mast, twenty feet, bolted to a barge.
+- **(c) He is taken.** He was due back on the 4th. When he does not come, it is (b), half a day later. He is not brave and not disloyal, and knows about the 6th only that "the Sovereign's own barge is being painted".
+
+**She does not send anybody after the iron.** She has three more masts of it. In case (b) or (c) she writes to Toby about it, once (it comes with the boy, on the 6th): "Mr. Wrenn. You have eleven tons of mine. Kindly keep it dry. The bolts are left-handed."
+
+### 2. The card, and the water
+
+- **The gate opens at noon on the 4th in any case.** It is a promise in print. The crest comes to the last lock at a quarter past six that evening; to Cray Landing on the 5th about ten past nine in the morning; to the willow about a quarter to eleven; to Low Halt at ten past two, as printed.
+- *At Cray Landing*: **the *Punctual* must be warped into the net-shed basin or hauled up before nine on the 5th**, with Brandreth, if he is still aboard. Otherwise the ice takes her off her ropes (Athletics or boat work 16, three tries, to hold her).
+- *At the willow*: anything left on the ice or below the road goes. The sunk walker rolls over and lies on its side a hundred yards down, with its hatch out of the water. It can be salvaged after the 6th.
+- **The second card (dated 4 January)**. She had left a figure out, somebody has noticed, and she cannot have a fault in a table with her name on it. It reaches Cray Landing on the 5th and Low Halt on the 6th:
+
+> "A correction. It has been put to me that the lake might be let down first. It might. Through twenty gates it is sixty-one days, and nobody is drowned. I ought to have said so. The pumps stop on the nineteenth day, and with them the heat, the light, the ovens and the water in every house: forty thousand people, in February. If anybody has an answer to that, I should be glad to see his working. I. Quillon."
+
+- **It is true, and it is an honest question.** It is also bait: she thinks that there is no answer. *There is one*: heat and pumps by steam, for a few weeks. About sixty good boilers would do it, and the strip is full of dead machines with Weir boilers in them. That is a thing for Toby to think of, or Maud, or Marn. Do not tell him.
+- The drain gates are worked from the gallery under her office, by a hand wheel to each. Her deputy holds the key when she is away.
+
+### 3. What waits, by what Toby does
+
+- **The mast goes up, as a lure**: section 4, on the hill. Posts, rings and concrete are already on the sledge. If one leg is weakened, a bolt is left out, or the box is wired wrongly, Dray finds it on a 15 or more (1d20+7), unless it is hidden behind something that only a climber sees. **A half mast that falls does not need to hit her. She will stand there and hold it up.**
+- **He keeps the iron or takes it home**: nothing on the hill. The river, from the 5th: barges tied up at the last lock. The road is empty.
+- **He sinks it**: the same, and she is offended by the waste.
+- **He goes to the lock**: section 4, with less room. Penner's house, two gates, a basin sixty yards by twenty, one road along the bank, the boatman's shed an hour off. Dead machines inside the short mast's reach of two miles: **three** (a coal walker in the reeds, and two gun tractors under a barn roof).
+- **He does nothing**: the test goes on at the lock at eleven on the 6th, without him. The DM rolls 1d20 then, in the open: 11 or more, they stop when they are told. Otherwise see section 5, "if they do not stop", and by dawn on the 7th two of them are walking north down the river road.
+
+### 4. Her party on the 6th
+
+**Order of arrival** (hill; at the lock, the same hours, and the Proof is there first, by noon)
+
+| When | Who | What they do |
+|---|---|---|
+| 6th, about noon | Barge one: **Emeric Dray** (they/them; AC 12, HP 22), the box, four riggers, two Guards | Dray goes up at once, with the box on a hand cart, and will not let anybody touch it. An hour and a half to fit |
+| about two | Barge two: **Quillon**, **Lieutenant Cass Orme** (she/her, 27; AC 18, HP 60, two attacks, +6, 1d10+3), four Guards (AC 17, HP 45, +6, 2d6+4, DC 13 Con), a chained dead walker, the wages box | A slow walk up the track. Quillon inspects every bolt |
+| dusk, about half past four | **The Proof** and its two spotters (stats: the card) | It stops at the willow, and stands. **It is late, and was driven hard: HP 110 of 140**, and it squeals in the left hind leg |
+| eleven at night | One note | |
+
+- *Barges three and four*, with iron, stay at the lock.
+- **Never all at once.** Quillon alone is a full fight at his level, and so is the Proof. From noon until two there is only Dray with two Guards. From two until dusk there is no Proof. After dark it is the whole lot, and that is a thing to run from or to drop a hill on.
+- *Orme* has never been outside the wall. She does it by the book: a ring of Guards at thirty yards, facing outwards, changed on the hour, all at the same moment (Perception 11: for a minute nobody is looking). She thinks that Brandreth is disgraced. His voice, giving an order, still makes them all stand up straight for one round.
+
+**Weak points**: no buried main here, so the Regalia runs from a **tender**, a white box cart behind her, with **ten rounds** in it, one hose, AC 13, HP 20. Without it she has no field collapse and no servitors. (She has two with her and not four.) The track is steep, frozen, and undercut by the water at the bottom. The Proof is blind past thirty feet without its spotters, who stand on barge one's cabin roof. The box has a brass key, and it is round Dray's neck.
+
+**Ways that are not talk**: take Dray, or the key, between noon and two; cut the hose; cast off the barges, so that nobody goes home; hide a strong man in the dead walker; let the note be blown, and be standing there with whatever will stop a machine when nothing else does. **The wages box** has Mrs. Garrow's eighty gold in it, and the riggers' pay, in named envelopes. Quillon pays them to anybody who comes up and asks, on either side, even in the middle of things.
+
+**Signs**: her barge is white (from two miles, no roll); the Proof, felt in the ground a mile off (10), a squeal every fourth step (13); two Guards sweeping snow off the hill where she is to stand (12).
+
+### 5. Quillon and Toby, face to face
+
+- **She does not strike first**, unless he is touching the mast or the box. She looks at the suit for a long time, and not at him. She says, "Which hand?" She means the ward. She has its twin in her pocket, and holds it out for him to look at. If he shows her how it was done, she is silent, and says, "I see. It was mine, then." It is the one lesson that she will take from him, and after it she calls him Mr. Wrenn and never "the engineer".
+- **She offers**: a bench, a hundred men, his name on the work. The Weir spared, and Low Halt with a lamp in every window. She means it. If he refuses, she takes it for an error, and explains it again, once.
+- **She owns up if she is asked.** The crossing, Avery, the voice in the hole, him: "Yes. I costed it. One envoy, one engineer, forty thousand people. I should do it again, and do it better." She is not sorry, and will not pretend to be.
+- *In a fight*: as the card. She holds her ground, does not go back one pace, and wants him alive. She does not touch anyone who has put a weapon down.
+
+**What truly moves her** (none of it is a kind word)
+
+1. **A machine that will not stop.** When Dray says aloud, "I don't know that it will. I've never known," she blows the note all the same, because it is a test. If the thing in the chains does not stop, she gives everything that she has to stopping it, with whoever is standing there, Toby included. Afterwards she breaks the box herself. **She does not surrender. But there is no Reveille**, and she has an enemy whom she has worked beside.
+2. **The breech plate.** She has never seen it. The hole was plugged, painted and stamped with her mark, and eleven men died of it. She goes white. It was **Gervase Holroyd** (he/him, 63), then the master of the gun foundry, and **now her deputy, who is holding the city, and the key of the gates, while she is out.** She does not know that. She can read his plug at a glance, as a man knows handwriting. Sturm's nine letters are in Holroyd's desk.
+3. **An answer to the second card, with the working.** Sums, on paper: so many boilers, so much coal, so many days. She will check it on her knee, in the snow. If it is right, she says so. She will not open the gates for it that night. She takes the paper away with her.
+4. **Madam**, in person. Not to persuade her. Quillon says, "Miss Pym. Your desk has not been moved." Then she has nothing else to say, and everybody sees it.
+
+- *What does not move her*: the dead, threats, the armies, begging, Brandreth's shame.
+- *Beaten*, out of the armour, she is short, stout and very cold, and asks for her spectacles. **Holroyd does not give up the city for her.** He shuts the gates, and is a worse man than she is.
+- **If they do not stop**: on the hill, up to fifty within ten miles, slow, blind, going towards the nearest noise. At the lock, three. A dead walker: AC 14, HP 60, +5, 2d8+3, speed 20; it stops if its firebox door is torn off (AC 12, 15 damage).
+
+**Unchanged**: Sabeth Crole's errand; Threll and Stroud; the Reveille on 21 March, unless the test fails before her eyes.
+
+**Next turn**: the evening of the 3rd, when it is known what Tolland saw; or at once if Toby goes up the river before then.
+
+**Surface, usable now**: 3rd, morning, the first card; noon, a man on skates on the far bank, with a glass (Perception 10). 4th, night, a groaning in the ice up the river. 5th, the crest, by place and hour as above. 6th, morning, the boy, with the second card, and, unless she still thinks that the mast is going up, three lines to Toby about bolts. 6th, by day, a white barge, if she comes to the hill. 6th, eleven at night: one low note, felt in the teeth, if he is within ten miles of the hill or two of the lock. 7th, dawn, whatever comes of it.
