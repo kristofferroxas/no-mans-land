@@ -1655,3 +1655,69 @@ A week after turn 24. Quillon hears about the boat on the **12th**, as written. 
 - **20 December**, evening: Osk comes home by himself, with what he saw.
 - **21 December**, noon, the milepost: one man in a white cloak, waiting for an hour. Afternoon, the Pig Market: a rider in a grey cape with two carbines, very civil.
 - **23 December**, noon, Cray Landing: Linnet, beside the sledge.
+
+## Turn 28: 20 December to 24 December
+
+**Rolls** (11 or more is yes, unless stated). Kept from play: Purkiss **4**, his men **13**.
+
+- Stroud against Purkiss: 1d20+6 = 12+6 = **18**, against 1d20+1 = 19+1 = **20**. With the 4: Stroud sees *that* he is hiding something, and does not get *what*.
+- Stroud knows to look at a coal cart: 1d20 = **3**, no. Extra men that he finds for Sunday, 1d4+2: **5**.
+- Sele already suspects him: 1d20 = **6**, no. Her Insight on Sunday: 1d20+5 = 15+5 = **20**.
+- His warning gets to Brandreth by noon on the 23rd (16 or more): 1d20 = **16**, yes, only just.
+- The talk about the colonel's new boots is carried by the 22nd: 1d20 = **16**, yes, **to Brandreth on the river road**. Not to Overmere, which is sixty miles the wrong way.
+- Brandreth can answer Pym about the cylinder: 1d20 = **7**, no. He asks her about Sunday: 1d20 = **20**, yes, at once. Quillon changes her orders for the 24th: 1d20 = **3**, no.
+
+### 1. Major Stroud
+
+- *Wants*: to be on the winning side of a quiet war. Quillon bought him in October, when Threll ran, with a pension and a works directorship. He calls it liaison. **He dislikes blood, noise and anything in writing that is not his.**
+- *Knows of the truce*: that Avery had one signed, and that the paper was never found. He was told that it would "break up the Weir". He has not read it and does not know that Halvard carried it. If he gets it, he burns it himself, that minute, in the chapel stove.
+- *From Purkiss*: a wet hat and a man who answered too fast. He concludes that the spy is alive, that somebody is coming, and that it will be on Sunday, because that is her only hour out. He guesses wrongly **that they will come to the canal**.
+- *Fights*: does not. He gives orders in a low voice, stands behind somebody, and leaves by the vestry. AC 13, HP 38, pistol +6, 1d10+3. A Weir ward in his watch takes the first **20** damage. It hums, and Toby knows the note.
+- *The two in the pew*, Cope and Dorrit (he/him, both): AC 15, HP 45, two attacks, +6, 1d8+3. They stand close to her. Orders: **take her out by the vestry to a closed carriage**, arms if need be, "for her safety". Not to hurt her.
+- *The five*: AC 14, HP 27, +5, 1d8+3 (pistols). Two at the canal lock, **two on the west door, one in the organ gallery** with a carbine. *The clerk*, Lathom (he/him), AC 12, HP 18: at the first shout he runs to the office to burn the files, ten minutes' work. In them are Stroud's letters from the Weir, and Toby's name struck off on 3 September.
+- *Purkiss* has been told that his men stay in the yard and that "nobody comes in but by my word". He comes when there is shouting, or when Sele calls. Once she gives an order he is hers entirely.
+
+**Signs**
+
+- *At the gate* (Perception or Insight **13**): Purkiss looks at the horse, and pats it on the **wrong** side, twice, towards a clean young man in new boots who is writing down who goes in, on blue squares. He is not one of Purkiss's. He does not look under coal. He does count two on the box.
+- *In the chapel, from behind the organ* (Perception **14**): boots over their heads, in the gallery, that do not keep time with the hymn. If the vestry is looked at (12): the door is wedged open with a hymn book, and horses are stamping outside.
+
+**Ways that are not talk**
+
+- She opens the hymn book in her place at the first hymn, and there is an hour before that when it lies there alone. The plate comes round to her first. The paper can be in either.
+- The vestry door can be shut and jammed, or the carriage horses loosed. Then there is nowhere to take her. The gallery has one ladder. The cellar holds the stove, and smoke goes where the pipes go. The organ is loud enough to cover a fight on the ladder.
+- The bell brings Purkiss and every honest man in the town within three minutes.
+- **Threll himself, alive, standing up.** She knows his face, and has his letter saying that Avery died unsigned.
+
+**If it goes wrong**: she is in the carriage in two rounds and in the citadel in ten minutes, and nobody sees her for a month. Stroud's five and then forty of the garrison are after the visitors. The gate shuts in five minutes. The *Obedience* is the way out.
+
+### 2. Marshal Sele, struck out of the blue in chapel
+
+- She does not start or cry out. Without turning her head: "You are in the wrong pew. Go on."
+- She believes paper, dates and faces, in that order, and not feelings. She knows Avery's hand. She reads all four sheets, standing up, while everybody waits.
+- **She then asks one thing: "Who killed her?"** On 20, she sees a lie, and a half of the truth. A lie loses her for as long as it takes to put right. The plain truth does not turn her against him. She is silent for some time, and says, "That is for afterwards. You will come when I send." She will send. It is not an arrest.
+- If Threll speaks, she lets him finish, and does not look at him again.
+- Convinced, she gives three orders: Stroud's watch and keys, Purkiss to her side, the west door shut. She does not thank anybody.
+- **What she cannot do**: finish it by herself. It takes effect at noon on the day after *both* commanders have seen it. She will hold her own guns, quietly, and wants somebody on the Veshkan side to show it to: Maranth, if she lives.
+- If she is taken hold of by anyone, his men or Toby, she hits him with her stick.
+
+### 3. Cray Landing, noon on the 23rd
+
+- Brandreth, three Guards in plate, the sledge, the box, and Linnet. He is correct, and less easy than at supper. On the road he has heard about new boots for a dead man, and an hour ago Stroud's word came by skates: *visitors expected Sunday, be careful of her*.
+- He asks Toby one thing: "Is the colonel alive, Mr. Wrenn?" He asks Pym another: "Was he at Overmere yesterday, ma'am?" **She does not lie.** She says yes, or that he had better ask him. She knows nothing of the truce, and cannot give it away.
+- She asks him who the wounded man was, in the cylinder. He does not know. He goes rather white, and says that he will carry the question to the Sovereign in those words. He does.
+- **Pym says that she is not going home.** He may not lay a hand on her, and does not. He says that then there is no six hundred, and she says, "Certainly not. I should have had to enter it." Those who wish to go are counted, at forty each, in coin.
+- **Linnet** sold them all to get Madam home, and Madam is not coming. She stands there. If Madam holds out a hand she comes. If nobody says anything, she goes with the sledge.
+- If Toby is late, Brandreth waits until dusk. If he does not come, whoever brings Madam is treated in the same way.
+- At parting he says, "Sunrise, Mr. Wrenn. I should keep the old ladies indoors."
+
+### 4. The 24th
+
+- Nothing is changed. If Overmere went well, neither he nor Quillon knows how well before the **25th**.
+- *Sunrise*: the second rider and his two go to the Pig Market for Mr. Ambler. If he has moved, they find a hatbox with no book in it.
+- *Dusk*: a **red flare over the Market road**, a mile and a half out, by the milepost, where Low Halt will think of Ambler. Perception 13: too white at the edge. Brandreth and one Guard are in the ditch on the near side, two on the far, thirty yards apart. They let the first past, close the road, and go for Toby with pikes. Numbers as in turn 23. They fire on nobody who runs, and they do not go near the wall.
+- If nobody comes out, they do it again on the 26th from another side. He will not try the same thing three times.
+
+**Next turn**: 22 December, night, or as soon as the chapel is settled.
+
+**Surface, usable now**: the two signs above, by day and place; the 23rd at noon; the flare on the 24th at dusk.
