@@ -4,13 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-30 December, year nine of the war, a Monday, **half past one in the afternoon**, bright, dead still. **Low Halt**, by the ticket office. Toby is rested: HP 66/66, AC 17, every slot, five Flashes, two tasers, Inspiration, eleven shots in the wrist guns; Haste is the 3rd-level spell. One putty charge. The smoke lance is empty, and the bird is broken.
+30 December, year nine of the war, a Monday, **ten past four in the afternoon**, getting dark, a wind. **By the broken bridge, up a telegraph pole**, with a home-made telephone hooked to the Veshkan wire: Toby, Maud, Halvard, General Maranth and General Ostrey. Toby is rested: HP 66/66, AC 17, every slot, five Flashes, two tasers, Inspiration, eleven shots in the wrist guns; Haste is the 3rd-level spell. One putty charge. The smoke lance is empty, and the bird is broken.
 
 **The truce comes in at noon tomorrow, 31 December**, the last day of year nine. **General Anton Ostrey** (he/him, about fifty, tall, thin, one empty sleeve), who commands the Veshkan guns from the Ashel to the lakes, has seen it, on the clerk's blotter, in the ink, and swears to it. It runs from noon on the day after both commanders have seen it; Marshal Sele saw it on the 22nd.
-- **He wants a telephone**, and the nearest is at the junction, past the broken bridge. There are five others to tell. Four will do as he says.
-- **The fifth is General Sturm**, at the lakes, with sixty guns, who has the staff behind him and signed for Maranth's trial. He will say that it is forged. If he fires after noon, it is no truce.
-- **Three officers were due at the junction tonight**, for the trial. They will have found the siding empty.
-- The question open: does Toby go with Ostrey, who else, and what about Sturm.
+- **Ostrey has rung the others**: North, Hill and the Depot's long guns will stop. Canal will stop when Sturm stops.
+- **General Sturm**, at the lakes, with sixty guns, in a boathouse; he signed for Maranth's trial. An order from Ostrey would make him fire out of spite, and he would not hear Maranth without the paper. He has not been rung. Toby has one go at it. From the junction the lakes are forty miles by a branch line, two hours by engine.
+- **At the junction** (heard on the wire): three officers get in at six, and mean to go on to the bridge at first light, "to get it done by noon". They have had no word of Brauer. A gang is mending the line.
+- The question open: who speaks to Sturm, and what they say first; or whether to go to him.
 
 **Who is at Low Halt**: the two hundred Veshkans (ninety at the farms, sixty in the tunnel with **its traps off**, fifty by the glasshouse), with **Petra**; **Captain Hallam** and his forty from the ridge, without rifles, who came down at noon; Sergeant Purkiss; Ostrey's twelve riders; Sergeant Vlk, who fetched him; Lieutenant Krall and her twenty-four. **Colonel Brauer** is in the end cell. Hallam brought **eleven hundred tins of beef**, biscuit, peas, flour, tea and jam: food for everybody for about a week.
 

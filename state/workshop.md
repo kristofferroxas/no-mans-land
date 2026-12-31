@@ -49,6 +49,8 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Maud's warm glove**: done 19 December, with Maud (24 against 12). Rabbit fur, a clock spring, hot water; twenty minutes gives her the right hand for the day. Extra: warm for four hours. Not for the ring.
 - **A copy of the Corporal's wax drum**, 19 December (17), for Madam.
 - **A heal for wear**, with Varga: an idea of Toby's, for Maud's hands. Not begun.
+- **The field telephone**, 30 December, with Maud (25 against 14): a bully tin, a magnet, a hatpin. Hooks to any wire. Extra: listens without being heard.
+- **Marn's platters**, 30 December: six feet long, hinged, from a walker's shin guards. They shut by themselves.
 - **The Thunderhead**, on the *Duchess*'s left shoulder, 29 December, with Maud, Marn and Krall's farrier (28 against 16): a 90-foot cone, 6d6 lightning, Con DC 16 for half; a minute to wind up. Lever down: no harm, but flat on the back for a round. Extra: a third notch, only the noise.
 - **The loudhailer**, 29 December: roof lead. The General has it.
 - **The ward watch**, Stroud's, mended 26 December (23 against 12): the first 20 damage. Extra: silent, and winds itself again in an hour's rest. Maud has it.
