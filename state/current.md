@@ -4,11 +4,17 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-16 December, year nine of the war, a Monday, **about half past ten at night**, grey and thawing. **Low Halt, the lamp room.** A rider from the office, **Crewe**, sits there with Halvard in the doorway. He had followed Fitch, who ran the four miles from the Market with Mr. Ambler's news; Wen caught him in the great lamp, and Toby and Maud ran him down on Mabel, alive, with his horse. He says that he only carries letters, that he is expected at the last lock on **Wednesday the 18th**, and that if he does not come, it will be Mr. Ambler who is sorry for it. **Toby has not decided what to do with him, nor what Ambler is to do with the bill.**
+17 December, year nine of the war, a Tuesday, **first light**, a warm wet wind, thawing. **Low Halt, the yard, by what is left of the signal box.** At ten past four the new stove's pipe set the signal box alight (Addy had packed it with felt). Toby pulled the valve off the water tank and put it out; the tower's burnt leg went; Hob and the Duchess caught it, and Toby's web held it and the great lamp. Everybody is out and alive; Tamsin has a cough. **The signal box is three walls, half a floor and a stove. The tank is empty, with a hole in it, and the tower is on two props and wants a leg.** The lamp is down, and whole. **Pim has called the deal square**: the stamps are let off.
 
-**From Ambler**: a bill, "Ambrose Threll, late a colonel. Five hundred gold, living. His papers with him, unopened", not posted; and a note: the boat is lost, do not go to it; write to **the lock-keeper at the last lock, below the ice**; fifteen a week from today. Ambler told the rider the story without looking at his hat, and would "sooner have the door".
+**By the gate, about to leave**: **Linnet**, in Crewe's cape, on his black horse, with Osk to ride as far as the last hill. She goes to the last lock as Crewe's relief, there on Wednesday at dusk, home on Friday. She is to say that **Oke still has Toby, and it is all in hand**. **Not yet settled: whether she says that the bill for Threll has gone up**; and Ambler is still waiting for instructions about it. Fitch is asleep in Ambler's doorway.
 
-**From Crewe's satchel** (sealed, locked, not trapped): three more of the bill; 55 gp; and a warrant: "**Quarters at the edge of the ice, from the 16th. For a captain, and three. They will want no fires, and nobody is to speak to them. Shed room for one closed sledge.**" Madam says that they are not hired; they live there, and wear white.
+**Crewe** is in a cell of his own, the button hook taken from his glove, and told everything he knew, to a drill and a pencil:
+- The captain is **Brandreth**, with three more in white plate, a sledge with a lid, and an iron box that two men lift. He is polite. He came to have a letter given to Mr. Wrenn, by an old postman, who had it on the 16th. The river is shut above the last lock without *her* pass.
+- **The sign**: he writes the hour on the back of his fodder warrant at every stop, in figures if he is his own man, in words if he is not. It goes on the desk first, face down.
+- **The words**: ask for "Mr. Penner", never "the lock-keeper"; he says "You've had it wet", and the answer is "Wetter above". Do not sit till his pipe is lit; do not speak of the captain. Penner is sixty-odd and knows Crewe's face, but nobody of the *Punctual*'s.
+- He would give his word easily, and not keep it. What he cares about is the horse ("he gets a chill in the off hind").
+
+**From Ambler, 16 December**: a bill, "Ambrose Threll, late a colonel. Five hundred gold, living. His papers with him, unopened", not posted, and three more from the satchel; a note that the boat is lost, and that he gets fifteen a week. **A warrant**: quarters at the edge of the ice from the 16th for a captain and three, no fires, shed room for one closed sledge.
 
 **On Sunday, before dawn,** seven river thieves, friends of Dell's, came up the river tunnel; three died, and four were taken and sent off at first light without their weapons. Dell had drawn the tunnel for them. **Dell is in Sims's cell till the wall is done, about the 19th, and then he goes, alone; Ned decided it, and Ned stays**, to do Dell's half. Dell is to say goodbye to him properly.
 
@@ -16,7 +22,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **The tunnel** is mended, and better: two shells, hidden planks, and a bell wire from the river end to the signal box. The thieves' boat (four oars) is kept, with a pencil chart of the river from Coldwater to past Cray Landing.
 
-**On Sunday** Mr. Ambler's door was hung, a real one, mahogany and frosted glass, INSPECTOR, with "S. Ambler" under it. **A platelayer's trolley** was found on the rise: carries eight, or half a ton, on the eight miles of rail to the broken bridge. Three flash-bangs made. **On Monday**: the great lamp up on the water tower, Wen on it; the signal box has its door, floor and stove; eleven panes up on the glasshouse; four sleep smokes; Pim's fur boots; the first day of the ram boots.
+**On Sunday** Mr. Ambler's door was hung, a real one, mahogany and frosted glass, INSPECTOR, with "S. Ambler" under it. **A platelayer's trolley** was found on the rise: carries eight, or half a ton, on the eight miles of rail to the broken bridge. Three flash-bangs made. **On Monday**: the great lamp went up on the water tower; eleven panes up on the glasshouse; four sleep smokes; Pim's fur boots; the first day of the ram boots.
 
 **Mr. Ambler is Toby's**, with Fitch, and went back to the Pig Market on Saturday to be just as he was. The noise on Thursday was "a machine blew up, and they ran about like idiots, and mended it", which he can say without looking at his hat. His cap is on the hook inside his door. His book is at the Market, in a hatbox, under a brown hat with a duck on it.
 
@@ -110,7 +116,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything else back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 136 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, the rest as listed.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 2/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 0. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 136 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -125,7 +131,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - **Ingrith Quillon, of Tessaly Weir**; and the tower iron for four "weather stations", the first on Lantern Hill, in January.
 - The coil rifle for Sabeth Crole; it is the price of news of his mam. She is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
 - **His mam, Nell Wrenn, of Carrow**: well, and still writing; her letters are sent back.
-- Pim's side of the deal: the stamps are left; the lamp and the boots are done.
+- The deal with Pim is square. Next for her: a signal box that does not burn, and a tank with a leg under it.
 - Food is good to February. Then the glasshouse (eleven panes up), goats' milk, three empty farms, a net from Strake's sister.
 - Hallam Voss, as master of the *Punctual*.
 - Maud, and the roundabout.

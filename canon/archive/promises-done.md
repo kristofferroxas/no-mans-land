@@ -18,3 +18,7 @@ Done by 11 December: the wages ended on 5 December, paid up; Halvard went in fir
 
 - *15 November; to Jem and Sandy.* Pay every **Saturday**, paid up to 29 November: Jem two silver a day and his dinners, Sandy four, with powder found and a small share of anything taken. In return, they do not steal from him and his. It lasts as long as it is useful.
 - *1 December; to Halvard Oke.* When A.T. is found, Halvard goes in first.
+
+Done, 17 December: Pim let him off the stamps, and called it square.
+
+- *29 November; to Pim, shaken on.* He cleans the stamps off everything in the eleven crates. She gets a great lamp on the water tower (**done 16 December**), the shock-gun mended for the wall (**done 30 November**), a pair of proper boots with fur in (**done 16 December**), and whatever is left over, to sell for herself. He takes what he needs for the coil rifle, the governor and the ram boots. **Nobody but Maud is to hear of it**, not even Marn or Walt; if it gets out, he stands in front of Pim, in the suit.

@@ -91,3 +91,5 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 **From the river tunnel (15 December)**: four were let go, that morning. Three of them will say that Captain Oke runs Low Halt and that Toby is his engineer; Alfred knows better, and has been paid to say the same. The tunnel has been changed since. The friends of Rufe's at Coldwater know that seven went, and that Dell sent for them; the four taken know about the tunnel, the door, the guns and the sleep smoke.
 
 **From Crewe and Mr. Ambler (16 December)**: the office knows that the *Punctual* is lost, and wants Threll for five hundred, living. It writes to the lock-keeper at the last lock, below the ice. **A captain and three, in white, with a closed sledge, have quarters at the edge of the ice from the 16th.** Crewe saw Fitch run to Low Halt, saw Toby free and giving orders, and is expected at the lock on the 18th.
+
+**From Crewe, under questioning (17 December)**: Captain Brandreth, three in white plate, a sledge and an iron box; a letter for Toby is on its way by the old postman; the river is shut. The sign and the words for the lock are in `state/current.md`.

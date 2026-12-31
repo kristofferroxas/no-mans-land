@@ -63,3 +63,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **14 December**: Mr. Ambler comes over (`canon/subjects/pig-market.md`).
 - **15 December**: thieves in the river tunnel (`canon/subjects/low-halt.md`).
 - **16 December**: the lamp, and the rider Crewe (`canon/subjects/low-halt.md`).
+- **17 December**: the signal box burns; Linnet sets out for the lock (`canon/subjects/low-halt.md`).

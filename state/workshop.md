@@ -42,9 +42,10 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - Two old boilers from Keel's sledges: the good one, half the size of the Duchess's; and half of the scrap one (the other half is Mabel's shield).
 - **The cold store**, in the tunnel, 29 November (15 against 13). Medium. Works.
 - **In Pim's eleven crates** (found 29 November; his to use by the deal, `canon/promises.md`): ground lenses and prisms, coils of drawn copper, spring steel. Enough for the coil rifle, a new governor (not needed; that share is in Halvard's leg irons) and ram boots.
-- **The great lamp**: rolled 15 December, with Maud (17 against 14, by Flash of Genius), from the dinner plate lens and the Duchess's spare burner. Finds a man at half a mile, and blinds him. On the water tower since 16 December, Wen on it. First used that night, on a rider.
+- **The great lamp**: rolled 15 December, with Maud (17 against 14, by Flash of Genius), from the dinner plate lens and the Duchess's spare burner. Finds a man at half a mile, and blinds him. On the water tower from 16 December; first used that night, on a rider. Down again since the fire on the 17th, whole.
 - **Spyglasses** for the corners of the wall. Small, an evening the pair.
-- **The stamps**: grind, melt or polish them off, an evening a crate; eleven crates.
+- **The stamps** on eleven crates: Pim let him off them, 17 December. They ought to come off some day.
+- **The water tower and the signal box**, burnt on 17 December: a new leg, a patch and a valve for the tank; a door, a floor and half a wall, and a stovepipe that is not packed with felt.
 - **Pim's boots**, with rabbit fur: done 16 December.
 - **The cuffs**, for Halvard, 1 December, with Maud (26 against 13): half-inch plate, a bar between, sheepskin inside, opened by a stud that answers only to Toby's gauntlet or Maud's. DC 25 to break. Extra: they pull back, and ring all over the station.
 - **The maul's lock and tube**, 1 December, with Maud (26 against 14). Extra: it no longer sounds hollow. The cuffs are off, and in the shed.
