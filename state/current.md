@@ -4,7 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-28 December, year nine of the war, a Saturday, **eight in the evening**, very cold. **Low Halt**, everybody home. Toby and Maud are off to bed, hat on the door. Toby: HP 66/66, AC 17, slots 1st 4/4, **2nd 2/3, 3rd 1/2**, **Flash 4/5**, taser 1/2, Inspiration, eleven shots in the wrist guns. **One putty charge left.** The smoke lance is empty.
+29 December, year nine of the war, a Sunday, **seven in the morning**, hard frost. **Low Halt, the kitchen**, very full. Toby, in the suit: HP 66/66, AC 17, slots **1st 0/4**, 2nd 3/3, 3rd 2/2, Flash 5/5, two tasers, Inspiration, eleven shots in the wrist guns. One putty charge. Halvard's Governor and Maud's Haymakers are fresh. The smoke lance is empty.
+
+**Two hundred Veshkans and four field guns are coming**, from the depot at the junction, on foot from the break in the line: at the broken bridge by about **noon**, and at Low Halt by dark. There is no ice at the bridge, but there are boats. They believe that General Maranth is a traitor, or a hostage.
+
+**Lieutenant Dagny Krall** (she/her, not thirty) told them of it. She came before dawn with twenty-five staff police, on the tracks of the engine, to bring the General back. The helm woke Toby. There was one round of shooting; then he called a ceasefire, and the General shouted at them from the wall. They have stopped, and are in the kitchen, being patched and fed. One, Emil, is dead, shot by Osk, and is being buried by both sides. She has read the copy of the truce; her brother died in October, after it was signed. She has a uniform, horses, and an order.
+
+**Hask and one of his** were badly hurt, and will live. Lyle has a shoulder wound (10).
+
+**The question open**: what to do about the two hundred. To hand: Krall, the General, the engine (half an hour to the bridge), the *Duchess*, the *Obedience*, and the river.
 
 **General Ilse Maranth is at Low Halt**: sixty-one, short, broad, blunt, a bad ankle and a cough. She has had her bath and her soup, sits between Madam and Halvard, and has said that she liked Miss Avery, is warm in Toby's kitchen, and cannot make it add up. **She has sent for Ostrey**, once her aide, who has the Veshkan guns from here to the lakes and was told in October that she had been shot. Sergeant Vlk took the letter, with a cork, by bicycle; look for him about **Monday**, under a flag. He will stop them if he sees her.
 

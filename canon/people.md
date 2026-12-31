@@ -89,6 +89,8 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Kolar**: he/him, about eighteen; one of her guards → `canon/subjects/the-carriage.md`
 - **Corporal Milos Hask**: he/him, about forty, thin, teeth gone at the side; five more like him → `canon/subjects/the-carriage.md`
 - **Ostrey**: he/him; Veshkan, once Maranth's aide; has the guns from here to the lakes; not yet met → `canon/subjects/the-carriage.md`
+- **Lieutenant Dagny Krall**: she/her, not thirty, tall; Veshkan staff police; once served the General at the lakes → `canon/subjects/low-halt.md`
+- **Emil**: he/him; one of her men; **dead**, 29 December
 - **Corbin Tace**: he/him, 26, big, fair, broken nose; Enamel Guard; went and sat down when he had heard the drum → `canon/subjects/low-halt.md`
 - **Moffat**: he/him; Enamel Guard; badly knocked about on 24 December → `canon/subjects/low-halt.md`
 - **Mr. Tuck**: he/him; the old verger at Overmere; took Toby for an angel → `canon/subjects/overmere.md`
