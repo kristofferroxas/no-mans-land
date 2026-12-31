@@ -88,7 +88,8 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Sergeant Jarmila Vlk**: she/her, 54; Veshkan staff police; Maranth's jailer, and once her soldier at Harrow Ford → `canon/subjects/the-carriage.md`
 - **Kolar**: he/him, about eighteen; one of her guards → `canon/subjects/the-carriage.md`
 - **Corporal Milos Hask**: he/him, about forty, thin, teeth gone at the side; five more like him → `canon/subjects/the-carriage.md`
-- **Ostrey**: he/him; Veshkan, once Maranth's aide; has the guns from here to the lakes; not yet met → `canon/subjects/the-carriage.md`
+- **General Anton Ostrey**: he/him, about fifty; Veshkan guns, once Maranth's aide; one arm → `canon/subjects/low-halt.md`
+- **General Sturm**: he/him; Veshkan, sixty guns, at the lakes; signed for the trial; not yet met
 - **Lieutenant Dagny Krall**: she/her, not thirty, tall; Veshkan staff police; once served the General at the lakes → `canon/subjects/low-halt.md`
 - **Emil**: he/him; one of her men; **dead**, 29 December
 - **Colonel Brauer**: he/him; Veshkan, from the depot at the junction; fur collar, a bay horse → `canon/subjects/broken-bridge.md`

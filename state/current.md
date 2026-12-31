@@ -4,19 +4,17 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-29 December, year nine of the war, a Sunday, **a quarter to ten at night**, clear, bitter cold. **The ridge**, four miles west of Low Halt, among Captain Hallam's six Aldmark guns: Toby, Maud, Osk, Mabel and a horse. Toby: HP 66/66, AC 17, slots **1st 0/4**, 2nd 3/3, 3rd 2/2, Flash 5/5, two tasers, Inspiration, eleven shots in the wrist guns. One putty charge.
+30 December, year nine of the war, a Monday, **half past one in the afternoon**, bright, dead still. **Low Halt**, by the ticket office. Toby is rested: HP 66/66, AC 17, every slot, five Flashes, two tasers, Inspiration, eleven shots in the wrist guns; Haste is the 3rd-level spell. One putty charge. The smoke lance is empty, and the bird is broken.
 
-**Captain Hallam** (he/him, about forty-five, nine years on the ridge) took Low Halt's bonfires for a Veshkan night attack, and was four minutes from firing. Toby showed him the Marshal's paper, and he has stood down. Sergeant Purkiss had been tied to a gun for standing in front of it. Hallam asked whether it was over, and Toby said, "It's over. There's no fighting today, not between us." **The bird is broken**: a wing, and the officers' latrine.
+**The truce comes in at noon tomorrow, 31 December**, the last day of year nine. **General Anton Ostrey** (he/him, about fifty, tall, thin, one empty sleeve), who commands the Veshkan guns from the Ashel to the lakes, has seen it, on the clerk's blotter, in the ink, and swears to it. It runs from noon on the day after both commanders have seen it; Marshal Sele saw it on the 22nd.
+- **He wants a telephone**, and the nearest is at the junction, past the broken bridge. There are five others to tell. Four will do as he says.
+- **The fifth is General Sturm**, at the lakes, with sixty guns, who has the staff behind him and signed for Maranth's trial. He will say that it is forged. If he fires after noon, it is no truce.
+- **Three officers were due at the junction tonight**, for the trial. They will have found the siding empty.
+- The question open: does Toby go with Ostrey, who else, and what about Sturm.
 
-**Two hundred Veshkans are at Low Halt**, fed, by their own choice, after the bridge: ninety in the three empty farms (Lyle and Bram), sixty in the tunnel (**its traps are switched off**), fifty by the glasshouse, round six bonfires. There is food for tonight and most of tomorrow; after that it comes out of February. **Petra**, the gunner corporal who sat down first, is with them. Three guns and their field kitchen have gone off with the mules.
+**Who is at Low Halt**: the two hundred Veshkans (ninety at the farms, sixty in the tunnel with **its traps off**, fifty by the glasshouse), with **Petra**; **Captain Hallam** and his forty from the ridge, without rifles, who came down at noon; Sergeant Purkiss; Ostrey's twelve riders; Sergeant Vlk, who fetched him; Lieutenant Krall and her twenty-four. **Colonel Brauer** is in the end cell. Hallam brought **eleven hundred tins of beef**, biscuit, peas, flour, tea and jam: food for everybody for about a week.
 
-**Colonel Brauer** is in the end cell, caught by **Lieutenant Dagny Krall** (she/her) before he reached the telephone. She has twenty-four of her own at Low Halt; Emil is dead. Hask and one of his are mending; Lyle has a shoulder wound.
-
-**General Ilse Maranth is at Low Halt**: sixty-one, short, broad, blunt, a bad ankle and a cough. She has had her bath and her soup, sits between Madam and Halvard, and has said that she liked Miss Avery, is warm in Toby's kitchen, and cannot make it add up. **She has sent for Ostrey**, once her aide, who has the Veshkan guns from here to the lakes and was told in October that she had been shot. Sergeant Vlk took the letter, with a cork, by bicycle; look for him about **Monday**, under a flag. He will stop them if he sees her.
-
-**Low Halt has an engine**: a little tank engine of eighteen tons, got over the river ice at the bridge, and Marn's joy. She has eight miles of line. The green carriage, a goods wagon and the coal cart are on the far side of the bridge, and the ice there has gone. **The *Sallet***, a Veshkan armoured rail car, chased them, and was blown off the line, crew alive; the line is cut five miles past the bridge.
-
-**New at Low Halt**: Kolar, Corporal Hask and his five, the engine's two crew. Tace, Lisle and Moffat still.
+**General Ilse Maranth** is outside with her chessboard. Hask and one of his are mending; Lyle has a shoulder wound. Marn's engine can be at the bridge in twenty-five minutes; the line is cut five miles beyond it.
 
 **The clerk's blotter**, out from under the table leg, is in Toby's chest plate: both signatures, and the date, back to front, in the real ink. The forty gold was picked up again.
 
@@ -151,7 +149,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- **Ostrey**, on Monday: the truce, for the Veshkan side. The mortar and the cylinder, at the crossing.
+- **Noon on the 31st**, and General Sturm. The mortar and the cylinder, at the crossing.
 - Mr. Ambler's door, with his name on it. The tinker on the Brock road works for Toby too, and need not know about Ambler, nor Ambler about him.
 - **Ingrith Quillon, of Tessaly Weir**; and the tower iron for four "weather stations", the first on Lantern Hill, in January.
 - The coil rifle for Sabeth Crole; it is the price of news of his mam. She is to be a friend, by his not hurrying it. (His plan; he has told nobody.)

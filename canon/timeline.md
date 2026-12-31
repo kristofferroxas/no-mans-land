@@ -74,3 +74,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **25 December**: fireworks; one shell, and no answer. **26 December**: the coal cart rigged; everybody on the road says that the Aldmark guns have stopped.
 - **28 December**: General Maranth brought out (`canon/subjects/the-carriage.md`).
 - **29 December**: Lieutenant Krall at the wall; the depot marching.
+- **30 December**: Ostrey sees the truce. **31 December, noon**: it comes in.

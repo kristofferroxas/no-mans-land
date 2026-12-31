@@ -230,3 +230,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - On the 25th there were peaches and a roundabout on the bench for Maud, and fireworks for everybody, off the wall. A Veshkan gun fired one shell short, and nobody answered it.
 - **29 December**: Lieutenant Krall and twenty-five came for the General at twenty to six in the morning. Lamp, shock-gun, rifles; a ceasefire; the General on the wall in Toby's trousers. Toby healed Hask and three of Krall's worst. Krall had already telephoned the depot.
 - The two hundred came home by train, in three trips, and ate out of helmets and a hubcap. At nine at night Captain Hallam's battery had its guns laid on the bonfires. Toby, Maud and Osk rode to the ridge, and he drew his charges.
+- **30 December**: the ridge came to dinner. Ostrey came at a quarter past twelve, wept, and would not take a copy to the others; Toby showed him the blotter in Madam's hand mirror. Both sides have now seen the truce.
