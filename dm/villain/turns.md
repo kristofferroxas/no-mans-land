@@ -1813,3 +1813,96 @@ A week after turn 24. Quillon hears about the boat on the **12th**, as written. 
 **Next turn**: 26 December, or as soon as the 24th is settled, if Brandreth is taken or makes terms. Otherwise before the 28th.
 
 **Surface, usable now**: the 24th, half past four, a red flare by the milepost, too white at the edge; the 25th and 26th, everybody on the road is saying that the Aldmark guns have stopped; about 2 January, not before, tower iron on the river road, going north.
+
+## Turn 30: 24 December to 3 January (and on to the 6th)
+
+**Who knows what.** *Sturm*: that there is talk of a truce, from tonight; not what Article Eleven says. *The junction*: the siding is empty, the *Sallet* is off the rails, Krall rang on the 28th, and Brauer's two hundred have not rung. *Brandreth*: all that he saw at Low Halt up to the 24th, and nothing after it. *Quillon*: as dated in section 4.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- Quillon has a hold on Sturm: 1d20 = **1**, no; he hates the Weir. He suspects that his trial was bought: 1d20 = **7**, no. He hears before Ostrey can ring him: 1d20 = **18**, yes. If nothing is done, he fires at noon (8 or more): 1d20 = **20**, all sixty. His battery officers are uneasy: 1d20 = **16**, yes. His Insight, with the real ink in front of him: 1d20+3 = 11+3 = **14**.
+- Junction: the line to the lakes works (6 or more): 1d20 = **18**, yes. The three are there by six (8 or more): 1d20 = **9**, yes. They know that Brauer's men sat down: 1d20 = **7**, no. The men have heard about the quiet guns (6 or more): 1d20 = **12**, yes. The president is honest: 1d20 = **3**, no. The second officer has doubts: 1d20 = **16**, yes. The operator listens in, and minds (8 or more): 1d20 = **3**, no; he passes on whatever he is told.
+- Sele has word of noon in time (8 or more): 1d20 = **14**, yes. She holds, even if sixty shells fall: 1d20+3 = 12+3 = **15**, yes, once.
+- Brandreth tells Quillon about the observer: 1d20+3 = 18+3 = **21**, yes. He tells her that the Reveille has never been tested for stopping: 1d20+3 = 9+3 = **12**, yes. She takes it seriously (8 or more): 1d20+3 = 8+3 = **11**, yes. He stays hers: 1d20 = **13**, yes. Days to get back, 1d3: **3**.
+- She hears about Maranth 1+1 = **2** days after the 28th, so the 30th. She hears about Ostrey and noon 1+1 = **2** days after the 30th, so 1 January.
+- Her sluice forecast is right (8 or more): 1d20+6 = 18+6 = **24**, to the inch. The ice breaks as far as Low Halt (8 or more): 1d20 = **12**, yes. Dray is ready by the 6th (8 or more): 1d20 = **16**, yes. Penner keeps quiet as he was told (6 or more): 1d20 = **5**, no.
+
+### 1. General Sturm
+
+**General Viktor Sturm**, 58, wide, slow, a grey brush of a moustache, deaf in the left ear. AC 13, HP 32, pistol +5, 1d10+2. Six guards: AC 14, HP 22, +5, 1d10+3. Four battery majors and some four hundred gunners, who do not fight anybody hand to hand for him.
+
+- *Where*: the lakes, about forty miles up the branch from the junction, two hours by engine. Sixty guns in four batteries of fifteen, along a frozen shore. He commands from **a boathouse on a jetty**, with one door, a stove, a telephone table and a glass floor hatch over the ice. A narrow line runs from the branch halt to the guns.
+- *Wants*: to be Chief of Staff, and to have been right. He honestly believes that Maranth sold Veshkan ground. If the truce is real, he has signed to shoot a general for telling the truth, and he can feel that coming.
+- *Not bought.* **In the fourth year a Weir barrel burst beside him and killed eleven of his crew.** That is the deaf ear. He has the breech plate on his wall, with the stamp on it, and he has written to the Weir nine times. Nobody has told him what Article Eleven says. The staff told him only "she gave away the ground between".
+- *What he does if nothing is done*: at ten the junction rings him. He orders **all sixty, one round each, at noon exactly**, at the Aldmark line across from him, "to show that nobody's paper gives me orders". Then he waits for the answer. Sele will not answer the first time. She will the second, and his second is at one o'clock.
+
+**What stops him** (any one of these)
+
+- **Article Eleven, read out, with the Weir named.** It is a job for siege guns, and he has sixty, and it is the only thing he has wanted for five years. He says nothing for a while, and asks who commands it. By telephone this gets him to hold until he has seen the paper. He says, "Bring it."
+- **The ink itself, in his hand.** He knows Maranth's signature. He goes quiet, says that it proves nothing, and gives the order to unload.
+- **A way to have been deceived.** Stroud's confession, or his pad and seal, showing that the guards on Maranth were paid by the Weir. Then he is a man who was lied to, and not a man who was wrong. He takes that with both hands, and is unpleasant about it.
+- *What makes him fire*: Ostrey giving him an order; being called a liar before his majors; Maranth on the telephone without the paper; any shot from the Aldmark side.
+
+**Ways that are not talk**: the order goes to the batteries by **four wires from one box on the boathouse wall**, and no major fires without it (they are uneasy, and they will wait for a runner, which takes twenty minutes). The firing lanyards are kept in one locker, by the stove, out of the wet. The ammunition comes along the narrow line, and there are only four rounds a gun at the shore. The clock in the boathouse is the one that everybody goes by.
+
+**Signs**: from the branch halt, barrels already up and uncovered (Perception 10). In the batteries, men sitting on the shell boxes, and not laughing (Insight 11). A major who looks at his watch and then at the telephone, as if he hoped it would not ring (Insight 13). On the wall, the breech plate, with three strokes over a bar (seen at once).
+
+### 2. The junction, evening of the 30th
+
+**Where**: thirty-one miles up the line from the broken bridge, twenty beyond the siding. The line is cut five miles past the bridge, and the *Sallet*'s wreck is close by. A line gang of eight with a lamp is working from the far side, and expects to be through by **four in the morning**. By road it is about three hours in the *Obedience*.
+
+**The place**: two platforms, a brick station, an engine shed, a coal stage, a water crane, and four long huts for the two hundred who are not in them. **One street lamp in three is lit.** An engine in steam stands at the up platform with the court's train: one coach, one goods wagon. The branch to the lakes goes off north beside the shed. The points are worked from a box at the west end, with one man in it.
+
+**The telephone** is upstairs in the station, in a room with a switchboard: Private Benda (he/him, 19), and one guard on the stair. Six pegs with labels: *Lakes, Staff, North, Hill, Canal, Depot*. He connects whoever tells him to as if he had a right to. **He writes every call on a slate**, and the slate can be read (Investigation 8). At six: "Staff, twice. Lakes, once."
+
+**Who is there**
+
+- *The court*, in the waiting room, with a supper going cold. **Colonel Zeman** (he/him, 60, president, Sturm's man): AC 11, HP 22. The sentence is in his case, typed, signed and dated the 31st, **before the trial**. **Major Irena Sedlak** (she/her, 45, thin, a stammer): she has asked twice to see the evidence. **Captain Havel** (he/him, 30, clerk of the court) wants to go home. Neither of these will fight.
+- *The twenty*: a firing party, picked at a camp the day before, and not told what for until the train. AC 13, HP 11, +4, 1d8+2. Two on the stair and door, four on the engine, the rest asleep in the coach. **They do not want it.** Sergeant Ruzek (he/him), AC 14, HP 22, will obey an officer, any officer.
+- *The depot*: about thirty left. Clerks, cooks, drivers. AC 11, HP 9, +2, 1d6. They ask only about their two hundred.
+
+**What they believe**: that Aldmark raiders took the General by train, and that Brauer has her by now. Zeman means to go on to the bridge at first light, try her in the coach, and be done by noon. At ten tonight, if nobody stops him, he rings Sturm: "Ostrey has gone over the river with twelve men. There is some talk of a paper."
+
+**What works without talk**: Ostrey in his own coat, whom everybody there salutes, Ruzek too. The case with the sentence in it, taken or read: shown to Sedlak, it brings her over, and she will say so by telephone to the staff. The pegs, pulled or changed over: *Lakes* cannot be told anything, and cannot be asked to stop either. The court's train: with the points set for the branch, it is the quickest way to Sturm.
+
+**Signs**: supper laid for three and nobody eating (10); a rope and a new post in the goods wagon (12); two of the twenty being sick behind the shed (11). If they are seen coming in the *Obedience* by the road, a hand bell rings, and it takes Zeman five minutes to get to the telephone. By rail they are taken for Brauer until they are under the lamp.
+
+### 3. Captain Brandreth (corrects turn 29, section 2: no card, and no written answer)
+
+- He was let go, and carried the question himself. The lock on the 26th, the Weir on the **28th**, at night. Quillon saw him at once, at her table, at six in the morning on the **29th**.
+- He asked it in Madam's words. She took off her spectacles. **"Yes. I examined it. I passed it because it did what it was for. I did not ask what that was, and I ought to be asked why not."**
+- Then he told her two things that nobody had asked for: that he had shot her observer, and that Dray's machines have never been tested for stopping. She was silent for a minute by the clock. "You have kept two faults from me, Captain. The second is the worse." She has taken his command, and not his plate. He is to carry the answer, because he gave his word, and then to come back and be judged. **He means to.**
+- He reaches Low Halt on **1 January, towards dusk**, on foot, alone, with a white cloth on a stick. **A day late.** Until then his three will think the worst: Tace will not eat on the 31st.
+- He gives the answer to Madam, standing up, and asks for his men. He is still loyal to the city, and thinks less of the woman, and is ashamed of both. **He will not fight Toby again unless Toby comes over the Weir's wall.** Asked straight out, he says that he told her "about a fault in some work". Pressed as to which (Insight 13): "In spring. All of it, at once. I cannot say more than that, and I have said more than that."
+- He left before she heard of noon. He knows nothing about section 4.
+
+### 4. Quillon's worst week
+
+- *30th*: she hears that Maranth is out. She writes under her accepted risk: "Wrong. Mine." *1 January, evening*: she hears that both commanders have seen it, and that it is in force. If Sturm has fired, she hears of that on the 2nd.
+- **She does not fight the truce.** The article gives them until the 31st of March, she reckons eight weeks at the least to haul siege guns so far, and she knows what pulls them. Every tractor in both armies has a Weir boiler. **She wants them to bring the guns.** All of them, close under her wall, by the 21st of March.
+- Until then she wants Article Eleven to be the thing that everybody hates.
+
+**The Table (dated 1 January, printed in the night, and posted down the whole river)**. White card, black type, signed with her full name:
+
+> "I have read that the war is over, and I am glad. Article Eleven requires that my dam be broken. I have been asked by nobody what will follow, so I have worked it out. Tanner's Row, four minutes. The last lock, five hours. Cray Landing, seventeen. Low Halt, twenty-one hours, eleven feet over the rails. In all, sixty-one thousand people. I ask that whoever is to give the order sign this table by name, in the space below. So that my figures may be tested, I shall open one gate of twenty, by one foot, at noon on the 4th. At Low Halt the river will rise three feet two inches at ten minutes past two on the afternoon of the 5th. Please move your boats. I. Quillon."
+
+- **All of it is true**, and it comes true to the inch.
+- **What she leaves out**: a dam may be broken empty. Drawn down through the twenty gates, slowly, over about sixty days, the lake drowns nobody. She knows that figure too. *Toby may find it*: tinker's tools or Investigation **17**, or no roll if he asks himself why one gate did no harm. Madam has seen the drawdown book, and remembers it if she is asked about the gates.
+- **What the water is for**: it breaks the ice. From the 5th the river is open, and her barges come down behind the crest, four of them, with tower iron. The walkers that left on the 30th carry only the legs of the first mast (corrects turn 29).
+- *Harm*: nobody, if they are warned. At Low Halt the river end of the tunnel fills to the roof for six hours. **Anybody sleeping there must be out by two on the 5th.** Ice comes down in slabs as big as carts, and takes any boat that is still in the river, the *Punctual* included.
+
+**The test (night of 6 January, Lantern Hill)**. She does not take Dray's word, or Brandreth's. She will see it stop.
+
+- She comes **herself**, in the Regalia, by the second barge. It is the first time in twenty-two years that she has been so far from her wall. With her are Dray, six Enamel Guards (as tier 4), and **the Proof**, which walks down the bank and leaves the Weir on the **2nd**.
+- One mast, half height, reaching about ten miles. One note, at eleven at night. A burned-out walker is chained to four posts in front of her. **It gets up. So does every other dead thing with a Weir boiler within ten miles.** Whether they stop is to be rolled when it comes, in the open, and not before.
+- Low Halt is outside the reach. Cray Landing is inside it. If the *Obedience*, the Duchess or the Corporal is within ten miles that night, it hears the note too (DC 15 on the governor, or it turns towards the hill).
+- *If they do not stop*, she sees it with her own eyes. That is the crack in the card ("Show her a fault"), and it comes with fifty dead machines loose in the dark.
+- *Chances to act*: 2 to 6 January. The barges at the lock, the mast half built, the legs on the road, or her, on a hill, away from the buried main, with ten rounds in the tender.
+
+**Penner** has it by skates on the evening of the 2nd, with orders to keep it in his drawer until the 4th. He reads it, looks at the river, and sends the boy down with it that night. So it reaches Low Halt on the **morning of the 3rd**, two days ahead of the water and not one.
+
+**Unchanged**: the Reveille on 21 March; Sabeth Crole's errand; Threll and Stroud at Overmere. The march of 10 February is given up: she wants the crossings open for the guns.
+
+**Next turn**: 3 January, or at once if Sturm fires, if Toby goes up the river, or if he answers the Table.
+
+**Surface, usable now**: see the dates above. 31st, noon. 1st, dusk, a man with a white cloth. 3rd, morning, the boy and the card; the same day, tower legs on the river road, under two walkers. 4th, nothing to see. 5th, ten past two, the river. From the 4th, by night, something heavy and regular a long way south (Perception 14).
