@@ -4,13 +4,13 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-1 January, **year ten**, a Wednesday, **ten past one in the afternoon**, bright, very cold, a wind. **The river road, nineteen miles south of Low Halt**, past Cray Landing, by a dead willow at a bend: Toby, Maud, Osk, Lisle, and the *Obedience*. They have just taken **Captain Brandreth** and **Corbin Tace** off a dozen unpaid road thieves.
+1 January, **year ten**, a Wednesday, **half past five in the evening**, dark. **The dead willow, nineteen miles south of Low Halt**, at the foot of **Lantern Hill** (`canon/subjects/lantern-hill.md`): Toby, Maud, Osk, Lisle, the *Obedience*, and about thirty others, round a field kitchen.
 
-- **Brandreth** came back on foot with a white cloth and Quillon's answer; he has not given it yet. HP 23/75, no coat, both hands white and without feeling from hanging. **Tace** ran out at four in the morning to find him, with a loaf; HP 13/45, half his plate gone.
-- **Taken**: the thieves' leader, in a top hat, out cold; a girl who had the gun's lanyard; three men coming round. Two are dead, and four ran over the ice. They wanted a captain's price, having had no pay since the shooting stopped.
-- **Found**: Brauer's three field guns, the field kitchen, some mules, and a sledge of stolen clocks.
-- **Two walkers, side by side, ten miles or more to the south, are coming up the river road**, without hurry. Toby saw their smoke.
-- The question open: what he does now.
+- **Taken this afternoon**: the iron for Quillon's first tower, four legs, eleven tons, on a sledge, whole. One of its two walkers is at the bottom of the river. The other belongs to **Mrs. Garrow**, who is owed eighty gold by the Weir, will not work for soup, and is not hostile.
+- **What the riggers were told** (Ginger Bob): half the mast up by dark on the **6th**; a box to go on top, coming by river with its own people; four posts with rings, sunk in concrete, in front; somebody important is coming to look.
+- **Also here**: twelve riggers; six day-rate guards, who put their rifles down; Percy, sixteen, driver of the lost walker, who will not let go of Maud's coat; the sergeant, in a ditch; the top hat, awake and tied up; three road thieves; **Dot**, who used to make hats, and lays a gun well. Brauer's three field guns and kitchen, and mules.
+- **Captain Brandreth and Tace** are healed and warm in the *Punctual* at Cray Landing, with Teague and Perce. Brandreth still has Quillon's answer for Madam, and has given it to nobody.
+- **The question open**: what becomes of the iron (hauled home, sunk, or put up), Mrs. Garrow's eighty gold, the prisoners, and whether he means to be on the hill on the 6th.
 - Somebody on skates came up the river to the bend below Low Halt during the party on the 31st, looked, and went back south.
 
 - **Pim** read out Article Six from a barrow: Low Halt belongs to the sixty-one who sleep there regularly, by name, in alphabetical order.
@@ -22,7 +22,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 - **Ostrey, Sturm, Canal, North, Hill and the Depot** have all stopped, and so has Marshal Sele. Article Three: prisoners home in thirty days. **Article Six: the ground between the lines belongs to whoever is found living on it.** So Low Halt is Pim's.
 - **Article Eleven**: within ninety days both armies bring their siege guns to Tessaly Weir, a walled town of forty thousand under a dam, break the dam and divide the works. **General Sturm** (`canon/subjects/the-lakes.md`) will not fire on it until Toby tells him that it is dry. Toby and Maud's idea: **drain the lake through its gates first**, about two months. It wants somebody inside.
-- **Ingrith Quillon, Sovereign of the Weir**, set the crossing to kill the envoy. She has offered Toby a shop with a hundred men. She means four "weather stations" down the strip, the first on Lantern Hill, in January. **Captain Brandreth** has asked her Madam's question, and has the answer. Lisle and Tace are with Toby; Moffat is at Low Halt.
+- **Ingrith Quillon, Sovereign of the Weir**, set the crossing to kill the envoy. She has offered Toby a shop with a hundred men. She means four "weather stations" down the strip, the first on Lantern Hill; Toby has its iron. **Captain Brandreth** has asked her Madam's question, and has the answer. Lisle and Tace are with Toby; Moffat is at Low Halt.
 - **Marshal Sele** has cleared Toby's name, and will send for him about Constance Avery. Threll and Stroud are at Overmere for trial.
 - **The breech plate** is Toby's, to find who at the Weir plugged the bad casting.
 - The mortar, thirty-one shells, and the real cylinder are at the crossing.
@@ -39,11 +39,11 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 10. HP 67/73.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 10/10. Slots 1st 4/4, 2nd 3/3, 3rd 1/2. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. A fourth item can be running (the Goggles of Night are in a drawer).
+**Level 10. HP 73/73.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 9/10. Slots 1st 2/4, 2nd 2/3, 3rd 1/2. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. A fourth item can be running (the Goggles of Night are in a drawer).
 
-Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, three sleep smokes, three grenades, one putty charge, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
+Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, three sleep smokes, three grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
-**Mabel** 60/60, at Low Halt. **Maud** 76/76, both Haymakers spent, the ward watch nearly spent. **Halvard** 126/126, Governor not used. **Osk** 38/38. **Vlk** 39/39.
+**Mabel** 60/60, at Low Halt. **Maud** 76/76, both Haymakers, the ward watch full. Brandreth has her warm glove. **Halvard** 126/126, Governor not used. **Osk** 38/38. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 

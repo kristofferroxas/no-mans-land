@@ -9,6 +9,7 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Pim Adair | Trader | 22 | 12 | Shotgun +4, 2d6+2 | Close range; gives orders well when pushed |
 | Nan Cutlow | Finder, ex-railway police | 22 | 14 | Leaded lamp +4, 1d8+2 | At Low Halt on sufferance |
 | Jarmila Vlk | Sergeant, Veshkan staff police | 39 | 15 | Two attacks, +6, 1d8+3, rifle or baton | With him to the lakes |
+| Mrs. Garrow's walker | Hired, grey | 75 | 16 | Stamp +7, 3d8+5 | Hers, not his |
 | Teague | Captain | 22 | 14 | Rifle +5, 1d8+3 | Undecided about him |
 | Purkiss | Provost sergeant | 45 | 15 | Lance +6, 1d10+4 | His troopers: AC 14, +5, 1d10+3 |
 | Mabel | Cavalry engine | 60 | 16 | Two kicks +7, 2d6+4 | His word is a bonus action |

@@ -113,3 +113,4 @@ The crew of the *Sallet* saw which way the train went. Anybody at the bridge can
 **The depot at the junction (29 December)**: told by Krall's rider that the General is at Low Halt. Two hundred, and four guns, on the way.
 **Colonel Brauer** never reached the telephone. The junction has had no word from him, or from the two hundred, since noon on the 29th.
 **Four road thieves (1 January)** ran over the ice from the dead willow. They saw a white walker, a woman who hits, and coloured lights.
+**The Lantern Hill freight (1 January)** is overdue as soon as nobody at the river sees it on the hill. Nobody got away from it.

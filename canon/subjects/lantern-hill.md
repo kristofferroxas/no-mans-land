@@ -1,0 +1,13 @@
+# Lantern Hill
+
+A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with the stump of an old beacon on the top. The cart track up it starts from a dead willow at a bend in the river road.
+
+## As it stands
+
+- Quillon of Tessaly Weir meant the first of four "weather stations" for it: half a mast by dark on 6 January, a box for the top, coming by river, four posts with rings in front, and somebody important to look on. The iron never got up the hill. Toby has it, at the willow.
+- There is a hole in the road by the willow big enough for a cow, and a hired walker at the bottom of the river.
+
+## History
+
+- **1 January, year ten**: road thieves had Captain Brandreth hung in the willow, and Tace in a net. Toby, Maud, Osk and Lisle took them off in the *Obedience*.
+- That afternoon they waited for the freight with three field guns and a charge under the road. Mrs. Garrow opened her walker's hands. The sergeant ordered the other to step on Toby; he blew the road, and pulled the driver, Percy, out through the hatch, and Maud caught him. The walker went through the ice, and its chain began to take the sledge and twelve riggers in after it; a web and a drawn pin stopped it, and Maud lifted half a ton off Ginger Bob.
