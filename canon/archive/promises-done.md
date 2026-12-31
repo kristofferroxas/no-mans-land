@@ -26,3 +26,7 @@ Done, 17 December: Pim let him off the stamps, and called it square.
 Void, 21 December: he had tried to sell them.
 
 - *15 December; to Alfred, by Pim.* Three gold at the gate on Saturday the 21st, if he has kept to the story.
+
+Kept, 23 December; she chose to come home again, and Linnet with her:
+
+- *19 December; to Madam.* She goes back at Cray Landing on the 23rd, with a copy of the drum; and Linnet is to be told that she said to stay.

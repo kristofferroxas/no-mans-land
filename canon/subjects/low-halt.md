@@ -225,3 +225,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - The *Obedience* rolled on the Brock road with Marn singing. At half past six Osk came home without Linnet.
 - Toby made flares, grenades and door putty. Pim fetched Mr. Ambler home, with Fitch and four watchers. On the 21st she dealt with Alfred, and kept the three gold.
+- On the 23rd Madam came home for good, and Linnet with her, who owned up to all that she had told at the lock, and to Brandreth's red flare. Nan has the minding of her.

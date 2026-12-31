@@ -4,7 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-23 December, year nine of the war, a Monday, **half past seven in the morning**, red sky, hard frost. **Low Halt, the yard**, about to leave for **Cray Landing, noon**. Going: Toby, Maud, Halvard, Osk, Mabel and Madam, in the *Obedience*. **Toby is level 9, and has still to pick one 3rd-level spell**: Haste, Fly, Revivify or Dispel Magic were offered.
+23 December, year nine of the war, a Monday, **half past four in the afternoon**, dark coming, snowing. **Low Halt, the kitchen**, round the table with a map: Toby, Maud, Osk, Marn, Pim, Nan, Linnet and others. Halvard is out by the wall without a coat, and Madam has taken him tea. **Toby's spell for today is Haste** (he may swap it after a long rest).
+
+**The question open**: how to play tomorrow. Quillon's letter ends at **sunrise on the 24th**, and Captain Brandreth and three in plate come after Toby. **Linnet has told them his plan**: he means to put up a **red flare** (he has three), and lie in a ditch by the road for whoever comes out, which will be Toby. Offered: get to the ditch first; send Mabel with a dummy; stay in; or find them tonight, which would break the letter.
+
+**Madam has not gone back.** At the landing, at noon, she heard the drum with Brandreth and his three, told him what the cylinder was, and gave him the question for Quillon: "Did she know, when she put her initials on it?" He has said that he will ask it in those words. Then she said that she was going home, to Low Halt. No six hundred. Toby told him that Threll is alive; he was relieved. He knows from Madam that they were away over Sunday, and guesses at Overmere.
+
+**Linnet came back too**, and owned up at the table: at the lock she told Penner everything, but for Threll being alive. She got soup and bacon, and Toby is still cross. **She is not locked up; Nan watches her, day and night; she is not to go out at night, and the Corporal no longer knows her** (he challenges her).
 
 **Marshal Sele has read the truce, and holds it.** Her guns stopped last night, unannounced. She believes Toby, and does not forgive him ("That's for afterwards. You'll come when I send"). It is no use until a Veshkan commander has seen it too. **She has cleared his name**: a white paper in his chest plate, "restored from the 3rd of September... acts under my own hand", to be read out today at every post on the Aldmark line. **Threll and Major Stroud** are Purkiss's prisoners at Overmere, for trial, with Stroud's seven men. All of Stroud's files are saved.
 
@@ -15,17 +21,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **What Quillon knows**: Stroud wrote on the 21st that somebody was expected at Overmere, "be careful of her", and it reached Captain Brandreth. She has not been told that Sele has the paper, nor that Stroud is taken.
 
-**Pim has been told everything**, Article Six too (the station would be hers), and is moved more than cross: "You get that General out. You can have anything I've got." Madam is packed, with the copied drum.
+**Pim has been told everything**, Article Six too (the station would be hers), and is moved more than cross: "You get that General out. You can have anything I've got."
 
 **Brought home**: Stroud's closed carriage and two good horses, and Mrs. Beech and the coal cart. **Stroud's ward watch**, cracked, which Toby could mend, and put in somebody's coat (it took twenty damage).
 
-**At Low Halt: Mr. Ambler is home** since Friday night, with Fitch, four of his twelve (Barnaby among them) and his book; the other eight have gone to ground till Tuesday, so Toby is deaf at the Pig Market. **Alfred** came for his three gold on Saturday, and Pim kept it: he had tried to sell them to Ambler. **Linnet** has been left be, at the lock; Pim takes it that she has told what she knew. **Teague** is home, arm in a sling.
+**At Low Halt: Mr. Ambler is home** since Friday night, with Fitch, four of his twelve (Barnaby among them) and his book; the other eight have gone to ground till Tuesday, so Toby is deaf at the Pig Market. **Alfred** came for his three gold on Saturday, and Pim kept it: he had tried to sell them to Ambler. **Teague** is home, arm in a sling.
 
 **The wrist guns are done**, one under each forearm: twelve shots in all, loaded.
 
 **The new flares**, eight, which whistle, each colour with its own note: three blue, three yellow, two violet. Suggested, and not settled by Toby: blue, trouble, come now; yellow, come here; violet, all's well. **Red, white and green are no good any more; Linnet knew them.** Halvard, in the *Obedience*, pulls "go" at any flare.
-
-**Madam goes back to Cray Landing on Monday**, by her own wish, with a copy of the Corporal's wax drum, to ask Quillon whether she read the line about the cylinder before she signed it off. She will not lie if she is asked about Sunday, or about Threll, but will not bring it up. She had asked that Linnet be told to stay at Low Halt. Who takes her down there is not settled.
 
 **The real cylinder**, with the voice that called Halvard away, was never fetched back: the ledger pays two gold for placing it and nothing for getting it. It should still be in a shell hole by the crossing. Halvard knows which. The Corporal's drum ("Relief is late") only shows how it was done.
 
@@ -127,7 +131,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- Cray Landing at noon on the 23rd, with Madam. **The truce to the Veshkan commander**: somebody on the Veshkan side. General Maranth may be alive.
+- **The truce to the Veshkan commander**: somebody on the Veshkan side. General Maranth may be alive.
 - Mr. Ambler's door, with his name on it. The tinker on the Brock road works for Toby too, and need not know about Ambler, nor Ambler about him.
 - **Ingrith Quillon, of Tessaly Weir**; and the tower iron for four "weather stations", the first on Lantern Hill, in January.
 - The coil rifle for Sabeth Crole; it is the price of news of his mam. She is to be a friend, by his not hurrying it. (His plan; he has told nobody.)

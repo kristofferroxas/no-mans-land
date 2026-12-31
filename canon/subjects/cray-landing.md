@@ -21,3 +21,7 @@ Files that go with this one: `canon/people.md`, `canon/heat.md`, `canon/subjects
 ### 9-12-14 (14 December, year nine)
 
 - Mr. Ambler and Fitch came over to Toby, aboard. The landing families owned up to a bargeman, on the 5th, and a sovereign.
+
+### 9-12-23 (23 December, year nine)
+
+- Noon, on the ice: Captain Brandreth, three Guards, a sledge, the money, and Linnet. He asked whether the colonel was alive, and Toby said so. Madam played them the drum, told them about the shell hole, and gave him her question for Quillon. Then she would not go back. Linnet stood out on the ice by herself until Toby nodded to Madam.
