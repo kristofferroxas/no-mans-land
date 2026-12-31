@@ -1721,3 +1721,95 @@ A week after turn 24. Quillon hears about the boat on the **12th**, as written. 
 **Next turn**: 22 December, night, or as soon as the chapel is settled.
 
 **Surface, usable now**: the two signs above, by day and place; the 23rd at noon; the flare on the 24th at dusk.
+
+## Turn 29: 22 December to 25 December (and on to the 31st)
+
+**Who knows what.** *Brandreth*: Threll is alive (from Toby); they were away on Sunday (from Madam); Stroud's note of the 21st; the drum and the question; Linnet has gone back to them. Not that Sele has read anything, nor that Stroud is taken. *Quillon*: nothing after the 21st until the date below. *The carriage*: nothing at all.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- Brandreth reckons that Linnet gave the red flare away (6 or more): 1d20+3 = 12+3 = **15**, yes.
+- The question has shaken him: 1d20 = **12**, yes. The big Guard is steady (10 or more): 1d20 = **9**, no.
+- He sends the question ahead by card before the 24th (8 or more): 1d20 = **6**, no. When he does, it takes 1d2 = **2** days.
+- Quillon hears about Overmere, 1d4+2 days after the 22nd: 2+2 = **4**, so the 26th. Stroud had a second line to her: 1d20 = **1**, no.
+- She guesses that Stroud talked (14 or more): 1d20+5 = 10+5 = **15**, yes. She sends to the carriage: 1d20 = **9**, no. Days before she acts, 1d3: **2**, so the 28th.
+- She answers the question plainly in writing (6 or more): 1d20 = **4**, no. The Veshkan staff believe her note: 1d20 = **10**, no.
+- The guards have been warned (16 or more): 1d20 = **5**, no. They doubt their orders: 1d20 = **19**, yes. The coal man is a known face: 1d20 = **2**, no. The engine crew is awake at night (8 or more): 1d20 = **12**, yes.
+- The stranded section is still there (8 or more): 1d20 = **16**, yes. It is fond of Maranth: 1d20 = **20**, very. Maranth's health (8 or more): 1d20 = **9**, fair.
+- The four hide in the snow: 1d20+2 = 12+2 = **14**. This is the DC to see them.
+
+### 1. Brandreth and the 24th (corrects turn 28, section 4)
+
+**He changes the plan.** He asks himself what Linnet saw, and the answer is three red flares. He told her nothing else. So he now expects Toby to come early to the milepost and lie in the ditch himself. **He uses the flare as the bait for that, and waits on the way home from it.**
+
+- *Night of the 23rd*: a roofless sheepfold by the river road, about ten miles from Low Halt. Four men, the sledge and its horse. One on watch, no fire. Tracks of one sledge and four pairs of heavy boots (DC 10 in this snow, 15 after midnight). The letter still holds. If Toby comes, Brandreth stands up without a weapon and says so.
+- *Sunrise*: he burns his copy of the letter, and sets off. The second rider goes to the Pig Market for Ambler, as in turn 28, and finds nothing.
+- *About noon*: he is a mile and a half out, at the milepost. The sledge is left half a mile further off, in a stand of dead trees, with the horse rugged. One Guard sets a red flare in a tin on a slow match, and walks about in both ditches, so that it looks used.
+- *From two o'clock to nine at night*: all four are **three quarters of a mile from the wall, where the Market road dips to a culvert**. Brandreth and Lisle are on the near side, the big Guard and the fourth on the far side, thirty yards apart, under white sheets. **Nobody is at the milepost.**
+- *Half past four*: the flare goes up by itself. They let people go **out** past them, and take Toby on the way **back**, cold, when he has found an empty ditch. If he comes with a crowd, they let him go by.
+- *Nine o'clock*: they get up, stiff, and go back to the sledge. By midnight they are gone from the road.
+
+**Signs**
+
+- *At the milepost*: the trampled ditches have boots going in and out, and nobody lay down (Investigation 12). The tin and the slow match (Perception 13; it burns with a smell of saltpetre). It can be pinched out, moved or used.
+- *At the dip*: four humps in the snow with no drift against them (Perception **14**; 10 from above, from the *Obedience*, or with the bird). From two until four in the afternoon there is breath (12). After dark, a creak of plate (13). Mabel or a dog has it at once.
+- *From the wall*: a line of tracks that comes to the dip and does not leave it (Perception 15, daylight only).
+
+**The fight**: Brandreth AC 18, HP 75, two attacks, +7, 1d10+4. Guards AC 17, HP 45, +6, 2d6+4, DC 13 Con or no reactions for a round. After three hours in the snow they have **disadvantage on initiative**. They want him alive, and fire on nobody who runs.
+
+- The **left-hand man** is the big one, Guardsman Corbin Tace (he/him, 26). He is the hinge that Threll described, and he is the one who is shaken. He loses his first turn if Madam's question is said aloud, or if Madam is there. Dropped below half, he sits down in the road and will not get up. The turn then falls in a heap: no more swaps, and no pinning with pikes.
+- Lisle (19) will not strike anyone who gave him supper, unless Toby is hitting Brandreth.
+
+**How far he goes.** One honest try. He gave his word to the Sovereign that he would make it, and he means it.
+
+- *He withdraws* if the *Obedience* or more than six people come down the road together, if two of his three are down, if a child or Madam is in the way, or if the great lamp finds them. He goes in order and carries his hurt.
+- *He talks* if he is hailed by name before the first blow. He stands up, and gives one minute. He will not change sides, and will not say where Quillon's works are. Asked what he thinks the answer is, he says, "I think that she reads everything she signs." If Toby offers to let him go and ask it, he takes that, on terms: **no hand on Toby or his until he has the answer**, and he keeps them.
+- *Beaten*, he gives up his sword, and asks for his men first. Held, he is a decent prisoner, and says nothing about the observer unless he is asked straight out who shot him. Then he is silent, and it can be read (Insight 12, or Pim).
+- *If nobody comes*: **no second try on the 26th** (corrects turn 28). He goes back to the boatman's shed, and writes the question down when he gets there, on the 26th.
+
+### 2. Quillon
+
+- *26th*: Brandreth is back at the shed (a day and a half on foot), and the question goes from Penner by skates, in Madam's words. It reaches her on the **28th**. If he has not come back by the evening of the 26th, Penner sends "no word", and she knows on the 28th that he failed.
+- *26th*: she hears about Overmere from barge talk and a cartridge traveller. Wrenn's name is cleared, by the Marshal's hand; Stroud is not at his desk; the guns have stopped; something happened in chapel, with an angel in it. **She reckons rightly that Sele has read the truce, and that Stroud has talked.** She does not know that Toby carried it, though she would put money on it.
+- *The carriage*: she thinks of it, and does nothing. Nobody of hers can be there before the 1st, and on the 1st it is finished in any case. **She writes that down as a risk accepted.** It is her mistake.
+- *28th*: she does two things. (a) She sends a note to the Veshkan ordnance staff: "Aldmark has not fired since the 22nd. I have not sold them less shell." Both true. It arrives on the evening of the 31st. **They do not believe it**, take it for a trick to draw them out, and stay where they are. It will read otherwise if the guns are still quiet in a week. (b) She orders the first mast to go up on Lantern Hill at once: freight leaves the Weir on the **30th**, under guard of two rented walkers.
+- *Her answer to Madam* is written on the 28th, and reaches the lock, and Brandreth if he is there, on the **30th**: "The initials are mine. I initial what I have examined. Tell Miss Pym that her desk has not been moved." It does not say yes, and **anybody who knows her can see that it does not say no**. Brandreth can see it. If he is free, he carries it to Low Halt himself, under a white cloth, about the **1st**.
+- *If Brandreth has failed*, the Proof is made ready. It does not leave the Weir before the **2nd**.
+
+### 3. Maranth's carriage
+
+**Where.** Eleven miles up the old line from the broken bridge, and six miles inside the Veshkan side. This is the same carriage as in `dm/secret.md`, clue 9. It was looted, then swept out for her in September. The clerk's blotter is still there, under the short leg of the table.
+
+**The place**
+
+- A dead siding in a shallow cutting, open to the south. Birch scrub on the north bank, forty yards off, is the only cover. The buffers are at the west end; the live line and the points are at the east.
+- From the buffers: a goods wagon with **the stranded section**; twenty yards of snow; then **the carriage**, dark green, curtains nailed; then a brake van coupled to it, where the guards sleep.
+- *The carriage*: a door at each end, both locked from outside, and one key, on the sergeant. A corridor, a small room with a guard, and the saloon with the table, the stove and Maranth. Her chain is four feet, from her left ankle to the stove leg. The stove is bolted to the floor (four bolts, a wrench and two minutes; Thieves' Tools or Athletics **15** for the chain).
+- *The engine*: half a mile east, in steam, two crew, awake. **The signal is a cord to a bell in the brake van, and a green lamp on its roof.** It backs down in **four minutes**, couples in one, and is away. It cannot do that if the points are jammed or frozen (Investigation 10 to see how), if the coupling pin is gone, or if the lamp is out and nobody runs.
+
+**The guards**: eight, staff police, black collars. AC 14, HP 22, +5, 1d10+3 rifle, 1d6+3 baton. Four on and four asleep, changing at six and at midnight: one in the corridor, one on each side outside, one at the points. **Sergeant Jarmila Vlk** (she/her, 50s, AC 15, HP 39, two attacks, +6, 1d8+3) has the key.
+
+- *They know*: she is a traitor, by order. Somebody pays them extra, in gold, monthly, "from the welfare fund". They do not know who, and they do not like it. Vlk served under Maranth once, and has never said so to the others.
+- *Orders if there is trouble*: the engine. **They have no order to shoot her**, and Vlk would not give it.
+- *The coal man*: a different man each time. **They look at the paper and not at the face.** Blue square, Stroud's initial, forty gold. They count the gold in the brake van, and it takes three of them ten minutes. He tips his coal at the step, and one of them carries it in. A man who offers to carry it himself is let in as far as the stove (DC 10, no Persuasion wanted; it is cold and they are lazy). He is expected about noon.
+- *The day*: up to the **30th**, eight. On the evening of the 30th, a train brings three officers and twenty men for the trial. After that it is a different job.
+
+**The stranded section**: six, under **Corporal Milos Hask** (he/him, 40). AC 13, HP 11, +4, 1d8+2. Forgotten since the summer, and they shoot at noises, **high**. They were hers. They pass her tobacco through a hole in the floor on a wire. They would not start anything against eight. **If somebody else does, they shoot at the guards, or at the lamp.** Shown the truce, or her handwriting, they come home with her.
+
+**General Maranth** (she/her, 61): short, broad, cropped white hair, a cough, and a sore ankle. AC 10, HP 27. She walks a mile, and not three. She is blunt, dry, vain about her chess, and plays it against the stove.
+
+- *Wants*: the truce shown, more than she wants out. She is ready to be shot if it helps. Told that Sele has read it, she sits down, and then asks for her boots.
+- *Does not want* to be a woman who ran away. She comes at once if she is shown the paper or a true copy of it. Without that, she asks, "On whose word?", and Halvard's face will do: **she had the maul bored, and remembers him.**
+- *Afterwards*: two Veshkan commanders would believe her in person. She names one, once she is safe, and not in the cutting. The DM may choose who.
+
+**Signs on the way in**: the engine's smoke, seen from four miles by day; the green lamp, unlit, on the van roof (Perception 12); tobacco smoke coming from *under* the carriage (14); fresh sawdust and a stack of new planks by the buffers, for a post in the snow (10).
+
+**Ways that are not talk**: the coal cart and the pad; the hole in the floor; the points and the pin; sleep smoke down the stovepipe (it takes her too); drawing the engine off with its own lamp, and driving the carriage away behind something else.
+
+**If it goes wrong**: the carriage goes twenty miles east to a depot with two hundred men, and she is shot on the 1st all the same.
+
+**Unchanged**: the march, the Reveille, Sabeth Crole's errand, Penner, Dray.
+
+**Next turn**: 26 December, or as soon as the 24th is settled, if Brandreth is taken or makes terms. Otherwise before the 28th.
+
+**Surface, usable now**: the 24th, half past four, a red flare by the milepost, too white at the edge; the 25th and 26th, everybody on the road is saying that the Aldmark guns have stopped; about 2 January, not before, tower iron on the river road, going north.
