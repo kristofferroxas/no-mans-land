@@ -232,3 +232,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - The two hundred came home by train, in three trips, and ate out of helmets and a hubcap. At nine at night Captain Hallam's battery had its guns laid on the bonfires. Toby, Maud and Osk rode to the ridge, and he drew his charges.
 - **30 December**: the ridge came to dinner. Ostrey came at a quarter past twelve, wept, and would not take a copy to the others; Toby showed him the blotter in Madam's hand mirror. Both sides have now seen the truce.
 - That afternoon Toby tapped the Veshkan wire at the bridge, and Ostrey rang four of the five. Three said yes.
+- **New Year's Eve**: three hundred people, and a plumber's barrel. Pim shared out the station among the sixty-one who live there. Nobody fired anything at midnight.

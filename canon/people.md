@@ -86,7 +86,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **General Ilse Maranth**: she/her; signed the truce for Veshka; 61, short, broad, cropped white hair, a cough; brought out on 28 December → `canon/subjects/the-carriage.md`
 - **Major Stroud**: he/him; slim, grey moustache, spotless gloves, lavender; Quillon's man at Overmere; in irons → `canon/subjects/overmere.md`
 - **Sergeant Jarmila Vlk**: she/her, 54; Veshkan staff police; Maranth's jailer, and once her soldier at Harrow Ford → `canon/subjects/the-carriage.md`
-- **Kolar**: he/him, about eighteen; one of her guards → `canon/subjects/the-carriage.md`
+- **Kolar**: he/him, seventeen; one of her guards → `canon/subjects/the-carriage.md`
 - **Corporal Milos Hask**: he/him, about forty, thin, teeth gone at the side; five more like him → `canon/subjects/the-carriage.md`
 - **General Anton Ostrey**: he/him, about fifty; Veshkan guns, once Maranth's aide; one arm → `canon/subjects/low-halt.md`
 - **General Sturm**: he/him; Veshkan, sixty guns, at the lakes; signed for the trial; deaf in the left ear → `canon/subjects/the-lakes.md`
