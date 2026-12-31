@@ -83,8 +83,11 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Guardsman Lisle**: he/him; nineteen, pink nose; with Brandreth → `canon/heat.md`
 - **Sergeant Purkiss**: he/him; about fifty, red face, cauliflower ear; Aldmark provost sergeant; has the gate at Overmere on Sundays; eight horse and a dog → `canon/subjects/low-halt.md`
 - **Major Stroud**: he/him; in Threll's old office at Overmere; very civil, clean hands; blue squared paper (known only from Purkiss) → `canon/heat.md`
-- **General Ilse Maranth**: she/her; signed the truce for Veshka; held in the carriage where it was signed, to be shot on 1 January → `canon/subjects/overmere.md`
+- **General Ilse Maranth**: she/her; signed the truce for Veshka; 61, short, broad, cropped white hair, a cough; brought out on 28 December → `canon/subjects/the-carriage.md`
 - **Major Stroud**: he/him; slim, grey moustache, spotless gloves, lavender; Quillon's man at Overmere; in irons → `canon/subjects/overmere.md`
+- **Sergeant Jarmila Vlk**: she/her, 54; Veshkan staff police; Maranth's jailer, and once her soldier at Harrow Ford → `canon/subjects/the-carriage.md`
+- **Kolar**: he/him, about eighteen; one of her guards → `canon/subjects/the-carriage.md`
+- **Corporal Milos Hask**: he/him, about forty, thin, teeth gone at the side; five more like him → `canon/subjects/the-carriage.md`
 - **Corbin Tace**: he/him, 26, big, fair, broken nose; Enamel Guard; went and sat down when he had heard the drum → `canon/subjects/low-halt.md`
 - **Moffat**: he/him; Enamel Guard; badly knocked about on 24 December → `canon/subjects/low-halt.md`
 - **Mr. Tuck**: he/him; the old verger at Overmere; took Toby for an angel → `canon/subjects/overmere.md`

@@ -4,12 +4,15 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-26 December, year nine of the war, a Thursday, **noon**, blue sky, hard frost. **Low Halt, the yard**, by the coal cart. Toby is rested: HP 66/66, every slot, five Flashes, two tasers, Inspiration, eleven shots in the wrist guns; Haste is the 3rd-level spell. Halvard is whole.
+28 December, year nine of the war, a Saturday, **about a quarter to one**, very cold. **On the old line, on the footplate of a stolen engine**, six miles from the siding and five short of the broken bridge, going home with the green carriage and a goods wagon behind. Toby: HP 66/66, AC 17, slots 1st 4/4, 2nd 3/3, **3rd 1/2**, Flash 5/5, taser 1/2, Inspiration, eleven shots in the wrist guns. The smoke lance is empty; three putty charges.
 
-**The plan: Saturday the 28th, about noon, as the coal man, for General Maranth.** Away by dark on Friday. Still to be settled: who does what, and who wears Stroud's ward watch (cracked; Toby could mend it tonight). Suggested: Maud on the box with Jem; Toby and one more under the floor (Halvard does not fit); Osk and Lyle in the birches; Marn or Teague at the points with the wedges; the *Obedience* or Mabel a mile off.
-- **The cart is rigged**: cart wheels, and flanged ones for the rails; a false floor for two, or three close, that opens downwards between the wheels; a place for the General; a tool roll with a bolt cutter, a long wrench, and two iron wedges for the points.
-- **The sheet is written**, by Linnet, on Stroud's paper, with his seal: "Coal, one load. W.F., 40 gp. S." It wants forty gold with it.
-- **Halvard knows the siding**: a shallow cutting, buffers at one end, points and the main line at the other; birch scrub on the north bank, forty yards off, the only cover; a door at each end of the carriage; the stove held down by four bolts. The General knows his face, and will want somebody's word.
+**General Ilse Maranth is out**, and believes them: she has seen the copy, and the Marshal's paper. She is sixty-one, short, broad, blunt, has a bad ankle, and wants to see the real one. **What is wanted next is for the Veshkan side to know it**; she has not said how.
+
+**Aboard**: Toby, Maud (with the ward watch), Nan, Jem, Osk, Lyle, Teague; the General; **Sergeant Jarmila Vlk** and the boy **Kolar**, of her guards, who came of their own will; **Corporal Hask** and five more ragged Veshkans who had been forgotten on the siding since the summer; the engine's two crew, tied up. The other guards were left tied, in the brake van. **At the bridge**: Marn with the *Obedience*, Halvard, Mabel and Lisle, a mile off, and the coal cart left at the siding.
+
+**The clerk's blotter**, out from under the table leg, is in Toby's chest plate: both signatures, and the date, back to front, in the real ink. The forty gold was picked up again.
+
+**The mortar**: Madam remembers that one was never fetched: with thirty-one shells, in a turfed pit a mile and a half south of the crossing where Miss Avery died. The real cylinder is there too. **Tessaly Weir is a walled town of forty thousand, under a dam**, not only a works; Quillon's office is on top of the dam, by itself, reached by a lift. Madam worked there for nineteen years, and has drawn her own corridor. Tace's mother lives there, in Tanner's Row. Ideas for later: a mortar on the *Duchess*, a long gun for the *Obedience*, rockets, "the Big Egg", a flying machine.
 
 **Captain Brandreth** went off on the 24th, alone, to ask Quillon Madam's question to her face: "I'll be a week. If I'm longer, you'll know what she said." No hand on Toby or his until he has the answer. **His three are at Low Halt**, fed: Lisle, Corbin Tace (who sits by Madam) and Moffat (strapped up).
 
@@ -32,7 +35,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **Pim has been told everything**, Article Six too (the station would be hers), and is moved more than cross: "You get that General out. You can have anything I've got."
 
-**Brought home**: Stroud's closed carriage and two good horses, and Mrs. Beech and the coal cart. **Stroud's ward watch**, cracked, which Toby could mend, and put in somebody's coat (it took twenty damage).
+**Brought home**: Stroud's closed carriage and two good horses, and Mrs. Beech and the coal cart. **Stroud's ward watch**, mended, is Maud's.
 
 **At Low Halt: Mr. Ambler is home** since Friday night, with Fitch, four of his twelve (Barnaby among them) and his book; the other eight have gone to ground till Tuesday, so Toby is deaf at the Pig Market. **Alfred** came for his three gold on Saturday, and Pim kept it: he had tried to sell them to Ambler. **Teague** is home, arm in a sling.
 
@@ -140,7 +143,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- **The truce to the Veshkan commander**: somebody on the Veshkan side. General Maranth may be alive.
+- **The truce to the Veshkan side**, by General Maranth. The mortar and the cylinder, at the crossing.
 - Mr. Ambler's door, with his name on it. The tinker on the Brock road works for Toby too, and need not know about Ambler, nor Ambler about him.
 - **Ingrith Quillon, of Tessaly Weir**; and the tower iron for four "weather stations", the first on Lantern Hill, in January.
 - The coil rifle for Sabeth Crole; it is the price of news of his mam. She is to be a friend, by his not hurrying it. (His plan; he has told nobody.)

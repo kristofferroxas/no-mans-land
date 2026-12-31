@@ -107,3 +107,5 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 **Overmere (22 December)**: about a hundred people in the chapel saw Toby, in the suit, come out of the gallery, and heard him tell the Marshal that he killed the envoy on orders. Major Stroud was caught the same hour. His letter of the 21st told Quillon's captain only that somebody was expected at Overmere. **Aldmark no longer hunts Toby**: the Marshal's order is read out on the 23rd.
 
 **The Enamel Guard (24 December)**: beaten, nobody dead. Brandreth is on his word; his three are at Low Halt.
+
+**The Veshkan staff police (28 December)**: guards left tied up on the siding saw a coal man and a brass suit, and will say that the General was taken off by train, west, with Sergeant Vlk.

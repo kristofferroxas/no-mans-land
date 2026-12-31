@@ -49,6 +49,9 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Maud's warm glove**: done 19 December, with Maud (24 against 12). Rabbit fur, a clock spring, hot water; twenty minutes gives her the right hand for the day. Extra: warm for four hours. Not for the ring.
 - **A copy of the Corporal's wax drum**, 19 December (17), for Madam.
 - **A heal for wear**, with Varga: an idea of Toby's, for Maud's hands. Not begun.
+- **The ward watch**, Stroud's, mended 26 December (23 against 12): the first 20 damage. Extra: silent, and winds itself again in an hour's rest. Maud has it.
+- **The smoke lance**, 26 December (25 against 10): sleep smoke through a hole, a room at a time, Con DC 17. Extra: two goes. Used up on the 28th; can be filled again.
+- **The glasshouse**: the south side up, half the roof on, a stove in; onions, and a lettuce (26 December).
 - **The coal cart, rigged**, 26 December, with Maud (27 against 14): two sets of wheels, a false floor that opens downwards. Extra: the tool roll (bolt cutter, wrench, two wedges; no roll to use, given a minute).
 - **Twelve fireworks** (29) and **a brass roundabout for Maud** (17, by Flash), 25 December.
 - **Plate for Halvard** (21 against 15) and **for Maud** (26 against 14), 23 December, from the moles, with Marn. Halvard: AC 18, and cannot be knocked over. Maud: AC 17, and the first hit in a fight does half.
