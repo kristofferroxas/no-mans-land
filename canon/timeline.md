@@ -64,3 +64,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **15 December**: thieves in the river tunnel (`canon/subjects/low-halt.md`).
 - **16 December**: the lamp, and the rider Crewe (`canon/subjects/low-halt.md`).
 - **17 December**: the signal box burns; Linnet sets out for the lock (`canon/subjects/low-halt.md`).
+- **18 December**: Miller, the bird, the letter, and a captain to supper (`canon/subjects/low-halt.md`).

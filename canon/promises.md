@@ -39,6 +39,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 - *12 November; from Tolley.* Free passage on the ferry for him, Maud and Mabel, for her lifetime.
 - *15 November; from Sabeth Crole, written and signed.* Never to take the job on Toby Wrenn, from anyone, for any money, for her lifetime. In return: her case (given) and the road whenever she wants it.
+- *18 December; to the Sovereign's letter, by Dobbs.* To be at Cray Landing at noon on Monday the 23rd. Nothing was said of whom he brings. Her side: nobody lifts a hand to him or his until sunrise on the 24th.
 - *15 December; to Alfred, by Pim.* Three gold at the gate on Saturday the 21st, if he has kept to the story.
 - *15 December; to Ned.* What happens to Dell is his to say: locked up till the wall is done, then gone, alone.
 - *14 December; to Mr. Ambler.* A door at Low Halt with his name on it, as inspector (hung, 15 December); soup, and a fifth of any job his news brings in, for him, Fitch, and his twelve when they come with something.

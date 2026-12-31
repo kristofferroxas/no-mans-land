@@ -95,3 +95,5 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 **From Crewe, under questioning (17 December)**: Captain Brandreth, three in white plate, a sledge and an iron box; a letter for Toby is on its way by the old postman; the river is shut. The sign and the words for the lock are in `state/current.md`.
 
 **The colonel (17 December)**: what the strip will hear, from the watcher Barnaby and from Linnet, is that Captain Oke had Colonel Threll shot and burned his papers, and that Toby, his engineer, did the shooting. Threll is alive at Low Halt; seven people know it.
+
+**Brandreth (18 December)** has seen the walls of Low Halt from the south rise, the kitchen, Halvard at the table, Madam well, and the bird. He has been to the milepost, and believes that the colonel is dead.

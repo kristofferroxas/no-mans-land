@@ -210,3 +210,7 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 
 - The signal box burned, at ten past four in the morning. Maud broke in the door and brought out Tamsin; Pim brought out the book. Toby emptied the water tank on the fire; the Duchess and his web held up the tower. Pim called the deal of 29 November square.
 - Later that morning Toby shot the dead Rufe, dressed as Colonel Threll, at the milepost, for Ambler's watcher to see. Threll had begged and fainted when they came for his coat, and all of Low Halt heard it. Ned asked whether Dell was all right, and was told yes.
+
+### 9-12-18 (18 December, year nine)
+
+- Miller ran, was brought back off the ice, had soup, and went to his sister's with Toby's hat. Voss took his hands to rivet the *Punctual*; the south side of the glasshouse is glazed. Toby and Maud made the bird. Dobbs brought the letter. Toby asked Captain Brandreth and Guardsman Lisle in for soup.
