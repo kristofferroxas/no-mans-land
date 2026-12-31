@@ -111,4 +111,4 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 **The Veshkan staff police (28 December)**: guards left tied up on the siding saw a coal man and a brass suit, and will say that the General was taken off by train, west, with Sergeant Vlk.
 The crew of the *Sallet* saw which way the train went. Anybody at the bridge can see where the rails and the tracks go on the near side: to Low Halt.
 **The depot at the junction (29 December)**: told by Krall's rider that the General is at Low Halt. Two hundred, and four guns, on the way.
-**Colonel Brauer** is loose, on foot, and means to telephone that his men have mutinied for Maranth.
+**Colonel Brauer** never reached the telephone. The junction has had no word from him, or from the two hundred, since noon on the 29th.
