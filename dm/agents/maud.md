@@ -18,10 +18,10 @@
 
 ## Agency
 
-- **They are together, and she has not said what it is**: "I'm not going to say it's something, just because it's midnight."
+- **They are together, and she has said that she loves him**, aloud, 25 December ("You're not to go on about it"). She asked whether he would want it without a war, and he said yes. He has the key to the yard gate.
 - **Aims in the background**: see the boiler go to a good home; draw every inch of Mabel; look after a brother with a cough, back from the line.
 - **Knows that the truce is real**, was in the maul, and names Tessaly Weir; and what Halvard said about the voice (1 December).
 - **Knows about the eleven crates** (29 November), and is bad at keeping it from Marn.
 - **Limits**: being pitied; anyone touching the yard.
 - **She does not flatter him**, and tells him when he is wrong. He is often rude by accident, and it still lands.
-- **In a fight**: AC 14, HP 60, two punches +7, 1d8+5 thunder; the Haymaker once a fight, 3d8+5.
+- **In a fight**: see `canon/stats.md`.

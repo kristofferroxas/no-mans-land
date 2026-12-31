@@ -60,6 +60,8 @@ Spells, plans, skills and feats were filled in by the DM at session zero; Kris m
 
 ## Gear and ammunition
 
+- **The key to Tolley's yard**, from Maud, 25 December: her father's, iron, worn thin. The gate sticks; lift it.
+
 The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a grey army coat with the badges cut off. **Behind the back plate, in oilskin, and secret**: his orders for the night of the killing (an army form, place and hour in block capitals, two initials, **A.T.**; he never found out whose), and the drawings of the suit. **In the chest plate**: contract no. 3 on blue squared paper, and three white enamel counters with one notch each. Purse: `state/books.md`.
 
 ## Inventions

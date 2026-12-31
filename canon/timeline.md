@@ -71,3 +71,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **22 December**: Stroud taken; Toby's name cleared; Maranth found, on paper. **31 December**, her trial; **1 January**, to be shot.
 - **23 December**: Cray Landing; Madam and Linnet come home; the red flare known of.
 - **24 December**: Captain Brandreth beaten at the culvert, and let go with a question.
+- **25 December**: fireworks; one shell, and no answer. **26 December**: the coal cart rigged; everybody on the road says that the Aldmark guns have stopped.

@@ -4,11 +4,18 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-24 December, year nine of the war, a Tuesday, **about three in the afternoon**, snowing properly. **The Market road, at the dip with the culvert**, three-quarters of a mile from the wall. Toby has just beaten **Captain Brandreth** and his three, with Maud, Halvard and Osk; Marn has come up with the *Obedience*, Mabel, Lyle and two more rifles. Toby has slots 1st 4/4, 2nd 3/3, **3rd 1/2**, Flash 4/5, no Inspiration, eleven shots in the wrist guns; Halvard 108/126, and spent.
+26 December, year nine of the war, a Thursday, **noon**, blue sky, hard frost. **Low Halt, the yard**, by the coal cart. Toby is rested: HP 66/66, every slot, five Flashes, two tasers, Inspiration, eleven shots in the wrist guns; Haste is the 3rd-level spell. Halvard is whole.
 
-**Brandreth yielded, and Toby is letting him go**, to ask Quillon Madam's question to her face. His word: no hand on Toby or his until he has the answer. He has a cut brow, and one eye shut. **His three stop at Low Halt for soup** until he is back: **Lisle** (19, who stood in front of the maul for him), **Corbin Tace** (the big one, shaken by the drum; sat down in the road) and **Moffat** (hurt, stove-in plate). The sledge and its horse are in some dead trees half a mile beyond the milepost.
+**The plan: Saturday the 28th, about noon, as the coal man, for General Maranth.** Away by dark on Friday. Still to be settled: who does what, and who wears Stroud's ward watch (cracked; Toby could mend it tonight). Suggested: Maud on the box with Jem; Toby and one more under the floor (Halvard does not fit); Osk and Lyle in the birches; Marn or Teague at the points with the wedges; the *Obedience* or Mabel a mile off.
+- **The cart is rigged**: cart wheels, and flanged ones for the rails; a false floor for two, or three close, that opens downwards between the wheels; a place for the General; a tool roll with a bolt cutter, a long wrench, and two iron wedges for the points.
+- **The sheet is written**, by Linnet, on Stroud's paper, with his seal: "Coal, one load. W.F., 40 gp. S." It wants forty gold with it.
+- **Halvard knows the siding**: a shallow cutting, buffers at one end, points and the main line at the other; birch scrub on the north bank, forty yards off, the only cover; a door at each end of the carriage; the stove held down by four bolts. The General knows his face, and will want somebody's word.
 
-**The red flare** is still to go up by itself at the milepost, on a slow match, at about half past four.
+**Captain Brandreth** went off on the 24th, alone, to ask Quillon Madam's question to her face: "I'll be a week. If I'm longer, you'll know what she said." No hand on Toby or his until he has the answer. **His three are at Low Halt**, fed: Lisle, Corbin Tace (who sits by Madam) and Moffat (strapped up).
+
+**The guns.** On the night of the 25th a Veshkan gun fired one shell, and Aldmark did not answer, for the first time in nine years. The road is full of it.
+
+**Maud** has said aloud that she loves him, and has given him the key to her father's yard. He made her a brass roundabout, twenty-four horses. Eleven fireworks went up, and then a roundabout in lights. A flitch and some tea have gone to Threll at Overmere.
 
 **Madam has not gone back.** At the landing, at noon, she heard the drum with Brandreth and his three, told him what the cylinder was, and gave him the question for Quillon: "Did she know, when she put her initials on it?" He has said that he will ask it in those words. Then she said that she was going home, to Low Halt. No six hundred. Toby told him that Threll is alive; he was relieved. He knows from Madam that they were away over Sunday, and guesses at Overmere.
 
