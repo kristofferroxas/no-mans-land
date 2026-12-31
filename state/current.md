@@ -4,19 +4,29 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-18 December, year nine of the war, a Wednesday, **just after half past four, dusk**. **Low Halt, the kitchen.** **Captain Brandreth** and **Guardsman Lisle** (nineteen, blue hands), without their plate, are at the table with soup. Toby found them on the south rise, writing down his walls, and walked up and asked them in. Madam told Brandreth that she is well, and winning at whist; he believed her. She hid that Linnet is away. Brandreth has pocketed half his bacon for the two he left with the sledge. **He has asked two things, and Toby has not answered**: what sort of man shoots a colonel in a chair, and **whether Toby has his rider, Crewe**, as well. Threll was heard humming in the end cell, and Pim banged pots.
+19 December, year nine of the war, a Thursday, **about half past one in the afternoon**, white frost. **Low Halt, the kitchen.** **Purkiss**, an Aldmark provost sergeant (about fifty, cauliflower ear, once had ten bob on Toby at Marrow Camp), is having soup, standing up, with his seven troopers and a dog at the end of the table. He believes that Toby was set up: he has read the orders and the slip, and heard Threll own to all of it, and he wants Threll to hang, properly, with a clerk; so he will not touch him. **He has offered this**: his troop has the gate at Overmere on Sundays, and if a coal cart came for the chapel at ten he would only be looking at the horse. **He has asked what it is that Toby is taking to the Marshal, and Toby has not answered.** The truce is known only to Toby, Maud, Nan, Addy and Halvard.
 
-**The letter** came at three, by Dobbs, who had it from Brandreth, with a pair of white boots:
+**Teague is home**, shot in the arm on the 15th and chased by Purkiss; mended by Toby, and with Varga. **Marshal Sele no longer walks.** The new man in Threll's office has told her that it is not safe, and gives out that she has a chill. She comes out only for chapel, at eleven on Sunday, between two of his men, who sit by her pew. The chapel has no coal, and the coal woman says that anybody with a load would be let in by the cellar. So Threll's plan of the canal is dead, and the coal is the new one.
+
+**All of Low Halt, and Purkiss's troop, now know that Threll is alive**: Halvard blurted it, and Toby took Purkiss to the cell. People were hurt at being lied to, Corrie most of all; Pim has talked them down to being cross. Purkiss drew on Threll, and Toby pulled the pistol away. Outside, the strip still thinks that Threll is dead.
+
+**The proper wall is done.** **Dell has gone**, alone, down the river road, after saying a real goodbye to Ned, who is staying.
+
+**Captain Brandreth came to supper on the 18th**, with Guardsman Lisle, saw Madam well and Crewe whole (ten fingers), and left on good terms. He was told that Captain Oke gave the order, and that the colonel burned his own papers. Crewe told him that he minded about the horse being ridden "by somebody that doesn't know him". Brandreth said that Quillon is not angry with Toby, and would give him a shop with a hundred men; Toby, joking, told him two hundred, and his old life back. **From the 24th**, says Threll, who saw them on a lawn in June: they fight as four, two pin with pikes that deaden the arms, a hurt one steps back and is replaced, and **they turn on the left-hand man; bring that one down and it falls in a heap**. Maud has picked that one.
+
+**Maud** has said that it is something. Her right hand will not shut on cold mornings: wear, not damage; Toby eased it, and thinks of a warm sprung glove, and Varga. **She will box again on 10 January**, with Toby in her corner.
+
+**The letter** came on the 18th, by Dobbs, who had it from Brandreth, with a pair of white boots:
 
 > "Mr. Wrenn. You have in your keeping a servant of mine and eleven others. I will pay six hundred gold for the lady, unhurt, and forty for each of the rest who wishes to come. My officer will be at Cray Landing at noon on the 23rd, with the money. Nobody of mine will lift a hand to you or yours from the time you have this until sunrise on the 24th. After that I shall go on as before. I should be sorry not to meet you. The walker was well stood down. You will find the firebox easier to patch from the inside."
 
 **Toby answered yes, he will be there**, and nothing about whom he brings. Brandreth says that they are both under the letter, and will not draw.
 
-**Miller** ran in the night, out of fear of the shooting. Toby and Gedge fetched him back off the river ice. He worked out from "new boots" that Threll is alive, and promised to say nothing about them; Gedge did not work it out. He had his soup, and has gone to his sister's, past the Market, in Toby's intimidation hat.
+**Miller** ran in the night of the 17th, out of fear of the shooting. Toby and Gedge fetched him back off the river ice. He worked out from "new boots" that Threll is alive, and promised to say nothing about them; Gedge did not work it out. He had his soup, and has gone to his sister's, past the Market, in Toby's intimidation hat.
 
-**The *Obedience* is being made faster**, by Maud, for Saturday: wheels that drop out of her feet, the big mole's engine, two bunks; twelve hours to Overmere would be about seven. She wants two days; the roll is on Friday night. **The bird** is done, and has no name yet.
+**The *Obedience* is being made faster**, by Maud, for Saturday: wheels that drop out of her feet, the big mole's engine, two bunks; twelve hours to Overmere would be about seven. One foot is done already; the roll is on Friday night, with advantage. **The bird** is done, and has no name yet.
 
-**Everybody outside is to think that Colonel Threll is dead.** At half past ten, at the milepost on the Market road, "Captain Oke" had his engineer shoot him, with a bag on his head, after he would not talk. It was Rufe's frozen body in Threll's coat and boots, with a squib. One of Ambler's watchers, Barnaby, saw it from a hedge and ran. **Only Maud, Marn, Osk, Linnet, Halvard, Pim, Toby, and now Miller know the truth**; Fitch does not, nor does the rest of Low Halt, who heard Threll screaming when they came for his coat, and are now afraid of Toby. **Threll is alive, in the end cell**, in one of Halvard's shirts. Fitch took Ambler a note: "Don't post it. He's dead. You'll have heard."
+**Everybody outside is to think that Colonel Threll is dead**: shot at the milepost on the 17th, on Captain Oke's order, seen by Barnaby, one of Ambler's watchers. It was Rufe's frozen body, and a squib.
 
 **Linnet** left at eleven on the 17th for the last lock, in Crewe's cape, on his horse, as his relief; Osk rides as far as the last hill. There on Wednesday at dusk, home on Friday. Her story: Oke still has Toby, and it is all in hand; Oke had Threll shot, and burned the papers on the kitchen range, with his socks.
 
@@ -30,7 +40,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **From Ambler, 16 December**: a bill (now void), "Ambrose Threll, late a colonel. Five hundred gold, living. His papers with him, unopened", not posted, and three more from the satchel; a note that the boat is lost, and that he gets fifteen a week. **A warrant**: quarters at the edge of the ice from the 16th for a captain and three, no fires, shed room for one closed sledge.
 
-**On Sunday, before dawn,** seven river thieves, friends of Dell's, came up the river tunnel; three died, and four were taken and sent off at first light without their weapons. Dell had drawn the tunnel for them. **Dell is in Sims's cell till the wall is done, about the 19th, and then he goes, alone; Ned decided it, and Ned stays**, to do Dell's half. Dell is to say goodbye to him properly.
+**On Sunday, before dawn,** seven river thieves, friends of Dell's, came up the river tunnel; three died, and four were taken and sent off at first light without their weapons. Dell had drawn the tunnel for them. Ned decided what became of him.
 
 **The four think that "Captain Oke" runs Low Halt**, and that Toby is his engineer and gets shouted at. **Alfred** saw through it, by the leg irons' rivets. Pim, as paymaster, bought him: 2 gp in hand, and **3 more on Saturday the 21st, at the gate**, if he has kept to the story. He asked whether there was work.
 
@@ -44,7 +54,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **Halvard has both leg irons, and runs**: 40 feet a turn. **The drill gauntlet** is ready, and in use.
 
-**Overmere.** Threll has laid out a way to Marshal Sele: sixty miles west, twelve hours in the *Obedience*, through the Aldmark wire in the dark at a place that he has marked, and under the second lock of the old canal by ten on a Sunday; she comes out of chapel at eleven, with a different orderly each week, picked by whoever has his old desk. He says not to leave it long. Toby could not tell whether he was honest. **Settled: Sunday the 22nd**, leaving on Saturday the 21st. **Teague goes ahead to scout**, on foot, from first light on Thursday the 12th, to see whether she really walks; they ought to be back about the 19th. Nan takes their place at the *Punctual*. Who goes on the 22nd is not settled.
+**Overmere** is sixty miles west: twelve hours in the *Obedience*, or about seven if the wheels work. **Settled: Sunday the 22nd**, leaving on Saturday the 21st, through the wire in the dark at a place that Threll has marked. Threll has asked to come and swear to it. Who else goes is not settled.
 
 **Colonel Threll** is in a cell at the end ("warmer than the lamp room"). Linnet has moved in with Madam, with Nan next door when she is home. Toby has told him, "**You live if you're useful.**" He wrote four signed sheets on Overmere: the gates, the guard changes, and the canal with its second lock.
 
@@ -108,7 +118,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, the rest as listed.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 2/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 135 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 45/59, the rest as listed.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 3/4, 2nd 2/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 1/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 135 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 

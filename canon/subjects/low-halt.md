@@ -214,3 +214,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-18 (18 December, year nine)
 
 - Miller ran, was brought back off the ice, had soup, and went to his sister's with Toby's hat. Voss took his hands to rivet the *Punctual*; the south side of the glasshouse is glazed. Toby and Maud made the bird. Dobbs brought the letter. Toby asked Captain Brandreth and Guardsman Lisle in for soup.
+- Brandreth was shown Madam, and Crewe. Threll lay still under a blanket.
+
+### 9-12-19 (19 December, year nine)
+
+- Voss set the last stone of the wall. Dell left, and Ned hung on to him first. Teague was run in by eight provosts, and Toby brought them home over Mabel's neck. Toby told Purkiss, before the whole wall, that he killed the envoy, on orders, and was set up. Threll swore to it, in his cell, unasked for mercy.

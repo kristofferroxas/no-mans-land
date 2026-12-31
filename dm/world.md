@@ -181,3 +181,4 @@ Run with the villain agent; see `dm/villain/turns.md`, turn 24, before playing G
 Run with the villain agent; see `dm/villain/turns.md`, turn 25. The watcher on the rise, the families and the missing flour boat have been told in play. What is due is in `dm/secret.md`.
 - **15 December**: Dell's nature is now settled by play: he sent for friends, and left Ned out. If he is let go or runs, his people at Coldwater will want to know where the seven are.
 - **16 December**: see `dm/secret.md` for what the rider changes. A villain turn is wanted before the 18th.
+- **19 December, for the next villain turn (before the 21st)**: Purkiss's eight and all of Low Halt know that Threll is alive. Sele is kept indoors by the new man in Threll's office, with two of his men by her pew (whose man he is: open). Brandreth saw Crewe held, and heard his hint about the horse, on the 18th. Dell is loose since the 19th, and knows nothing of Threll.

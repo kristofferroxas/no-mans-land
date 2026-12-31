@@ -97,3 +97,5 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 **The colonel (17 December)**: what the strip will hear, from the watcher Barnaby and from Linnet, is that Captain Oke had Colonel Threll shot and burned his papers, and that Toby, his engineer, did the shooting. Threll is alive at Low Halt; seven people know it.
 
 **Brandreth (18 December)** has seen the walls of Low Halt from the south rise, the kitchen, Halvard at the table, Madam well, and the bird. He has been to the milepost, and believes that the colonel is dead.
+
+**Purkiss and his seven (19 December)** know that Toby is at Low Halt, that Threll is alive there, and that Toby was set up on A.T.'s orders. They were hunting Teague as a spy at the second lock.
