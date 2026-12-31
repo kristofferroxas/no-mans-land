@@ -1583,3 +1583,75 @@ A week after turn 24. Quillon hears about the boat on the **12th**, as written. 
 - **18 December**, dusk, the rise to the south: two men in white cloaks on brown grass (Perception 9).
 - **18 December**, night, the lamp room: a small scratching, if anybody but Halvard has the door (Perception 22).
 - **21 December**, afternoon, the Pig Market: a second rider in a grey cape, with two carbines, if Crewe has not come to the lock.
+
+## Turn 27: 17 December to 20 December (and what it does to the 21st, 23rd and 24th)
+
+**Rolls** (11 or more is yes, unless stated). Already rolled in play and kept: Linnet's road **20**; her Deception **13** against Penner's Insight **19**; her loyalty **2**.
+
+- How much she tells, once she is telling (1 to 5 all, 6 to 12 most, 13 or more little): 1d20 = **10**, most.
+- What Osk makes out from the last hill: 1d20+7 = 7+7 = **14**. Whether he is seen (11 or more): 1d20 = **4**, no.
+- Penner's word is waiting for Brandreth at his quarters (6 or more): 1d20 = **6**, yes, only just.
+- Brandreth hears of the execution on the road (8 or more): 1d20 = **18**, yes. He believes it: 1d20 = **13**, yes.
+- Quillon believes that Threll is dead: 1d20 = **18**, yes. Days for Penner's card, 1d2: **1**, so she has it on the **19th**.
+- (Rolled without a purpose worth the name, and set aside: **11**.)
+
+### 1. Linnet at the lock
+
+- *18th, dusk.* The sign is right and the words are right. Penner lights his pipe, gives her a chair, and asks after Crewe's horse by the wrong name. She does not correct him. After that he knows. He does not call anybody. He says, "You're Madam's girl. I've had your writing on receipts for four years. Has he hurt you?"
+- That does it. Nobody has held a pistol to her. She has wanted to go home since the ford, and here is an old man with soup, and it is the office.
+- **What she tells him**: that Toby runs Low Halt, and Oke is with him of his own will. That Crewe is in a cell and gave up the sign and the words. **That Ambler has gone over.** That Madam is alive, well and decently kept. The wall, the lamp, two walkers standing, the sentry machine, about how many can fight, and what the three colours of flare mean.
+- **What she keeps back**, and Penner can see that there is something:
+  1. **That Threll is alive.** Penner asks. She says that Toby shot him, with his own hand, at the milepost, and she looks at the floor. It is the one lie that she has carried all the way. She keeps it because Toby and six others are all who know, and Madam would be living among them when it came out. Penner takes her face for horror.
+  2. That Madam told Toby anything. She says that Madam would not.
+  3. Garrick's Cut. He does not ask, and she does not say.
+- *What she does not know*: the truce, Overmere, or where Teague has gone. She says only that Teague is away.
+- She did not do it for money, and has asked for none. She has asked for one thing, that Madam is fetched home, and Penner has told her about the 23rd. She cried then.
+
+**Where she is**
+
+- *Night of the 18th and all of the 19th*: at the lock-keeper's house, in the back bedroom, door not locked, with one hired carbine about the place (AC 12, HP 11, +3, 1d6+1). Penner has no other force. Crewe's horse is in the stable.
+- *20th, morning*: she rides along the ice with the carbine to the captain's quarters, an hour away.
+- *21st to 23rd*: with Brandreth's party. **On the 23rd at noon she is standing beside the sledge at Cray Landing**, in her own coat, and not tied. She will look at Toby if he looks at her.
+- **She can still be reached.** At the lock on the 18th and 19th there are an old man and one carbine. She would not scream, and she would not come willingly either. She would come for Madam, if Madam wrote. And if anyone puts it to her that Toby sent her there alone with a lie to tell and she sold him by supper time, she has no answer.
+
+**What Osk sees** (14, in the last of the light and at dawn)
+
+- She went in at dusk, by herself, and the horse was led round by a man with a carbine. Nobody raised a voice. Within half an hour a boy on skates went away south down the ice with a lantern, very fast. A little after that a man on foot went along the bank towards the edge of the ice.
+- She did not come out that night, although she had meant to be off again within the hour. At first light on the 19th she came out to the pump **without the cape**, in her own scarf, and stood there for a while. She was not tied. She did not look up at the hill, where she knew that he was. She went in again and shut the door herself.
+- He is a fair man, and does not know what to call that. He waits until noon on the 19th, and is home on the evening of **Friday the 20th**, or sooner if he is hurried.
+
+### 2. Brandreth, 18 December
+
+- He and one Guard are on the road when the story passes them on the evening of the 17th: a colonel shot at a milepost with a bag on his head, by the engineer, on the word of a captain called Oke. He is told it by a carter who had it from Barnaby. He believes it.
+- On the way in, on the 18th, he stops at the milepost. There is blood in the slush. He takes off his hat for as long as a man decently would. **He does not go looking for the body.** If he did he would find boots that fit nobody.
+- He is on the rise at dusk as in turn 26, seen on Perception **9**. What he sees there does not agree with the carter: Oke breaks coal and is given orders by a small woman with a ledger. He thinks that the engineer shot a prisoner because he chose to.
+- **It changes one thing.** He has a lady to bring home from people who shoot prisoners. If he is hailed, he says so, stiffly, and asks to be shown her, at a window, that same minute. If nobody hails him he leaves a note under a stone at the milepost, where the patrol finds it on the morning of the 19th:
+
+  "Mr. Wrenn. I should be obliged for sight of the lady before the 23rd, at any distance you like. I shall have a man at this stone at noon on the 21st. I have heard about the other one. L. Brandreth, Captain."
+
+- If he is shown her, or gets a line in her own hand, he is satisfied. If he gets neither, he comes to the landing on the 23rd expecting the worst, and has her brought to him before he lets anybody touch the box.
+- He is back in quarters late on the 20th, and has everything that Linnet told Penner.
+
+### 3. Threll
+
+- Brandreth believes that he is dead from the 17th, the Pig Market from the 17th or 18th, and Quillon from the **19th**. She has it from the carter's story and from Linnet, and they agree. She is relieved, and does not care for it. She takes his name off the wall. **There is no second bill.**
+- She reasons that his papers were burned or are in Toby's hands, and that Toby has had her name out of him first. She does not count on being "the client" to him any longer. **She supposes, rightly, that he knows who she is.**
+- What could undo it: anybody at Low Halt who sees him alive, Linnet, or a colonel who is measured for new boots.
+
+### 4. The letter, and what the 19th changes
+
+- **The letter stands, in the same words**, on the afternoon of the 18th. Quillon has Penner's card on the 19th and does not take back a syllable. The money is still in the box.
+- **It covers Ambler.** "You or yours": he is Toby's now, and she knows it. So nobody lays a hand on him before sunrise on the 24th. On the **21st** the second rider comes with his two carbines, as in turn 26, but only to pay him to the day, ask for the book, and wish him good afternoon. If the book is not to be had he makes a note of that. **At sunrise on the 24th** the same three come back for him, if he is still there.
+- The sign is changed from the 19th: hours are now written in words by honest men. Crewe's old warrants are good for nothing.
+- Brandreth's counter for the 24th is still the false red flare. Linnet has told them what red, white and green mean, so it goes up at a time when it will be believed. The wrong edge to the colour is still there (Perception 13).
+- If Crewe is alive and whole on the 23rd, he is counted with the rest.
+
+**Next turn**: 21 December, or before he answers the letter or the note, or if anybody goes to the lock.
+
+**Surface, usable now**
+
+- **18 December**, afternoon and dusk: Dobbs and the letter; two white cloaks on the rise (Perception 9).
+- **19 December**, morning: a note under a stone at the milepost, and good boot prints beside it, if nobody spoke to him.
+- **20 December**, evening: Osk comes home by himself, with what he saw.
+- **21 December**, noon, the milepost: one man in a white cloak, waiting for an hour. Afternoon, the Pig Market: a rider in a grey cape with two carbines, very civil.
+- **23 December**, noon, Cray Landing: Linnet, beside the sledge.
