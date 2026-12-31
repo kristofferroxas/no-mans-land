@@ -224,3 +224,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-20 (20 December, year nine)
 
 - The *Obedience* rolled on the Brock road with Marn singing. At half past six Osk came home without Linnet.
+- Toby made flares, grenades and door putty. Pim fetched Mr. Ambler home, with Fitch and four watchers. On the 21st she dealt with Alfred, and kept the three gold.

@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 8. Last milestone: Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 8, **and 9 after his next night's sleep** (the truce in Marshal Sele's hands, 22 December; Maud goes up as well). Last milestone: Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 

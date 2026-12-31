@@ -67,7 +67,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 
 Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, Cass Hollin, Ines Corvane, Aldous Rook, Maren Rook, Vesna Tarr, Sabine Lisle, Ketch, Emeric Vane, Jory Finch, Old Margit.
 - **Constance Avery**: she/her; dead; the envoy, killed by Toby in early September; round, clear, schoolteacher's handwriting → `canon/heat.md`
-- **Marshal Winifred Sele**: she/her; commands the Aldmark line, from Overmere, sixty miles west; sent Constance Avery (known only from Halvard) → `canon/heat.md`
+- **Marshal Winifred Sele**: she/her; about sixty, white hair cut short, a stick, odd boots; commands the Aldmark line, from Overmere, sixty miles west; sent Constance Avery; has read the truce → `canon/subjects/overmere.md`
 - **Madam** ("D.P." on her slate): she/her; halfling, about sixty, cheerful; keeps the ledger of the *Punctual* and pays out the contracts → `canon/subjects/cray-landing.md`
 - **Mr. Tidy**: he/him; drove the *Obedience*; fond of his tea → `canon/subjects/cray-landing.md`
 - **Colonel Ambrose Threll** (A.T.): he/him; Aldmark intelligence staff; gave the order; taken at Garrick's Cut, 9 December → `canon/subjects/garricks-cut.md`
@@ -83,6 +83,9 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Guardsman Lisle**: he/him; nineteen, pink nose; with Brandreth → `canon/heat.md`
 - **Sergeant Purkiss**: he/him; about fifty, red face, cauliflower ear; Aldmark provost sergeant; has the gate at Overmere on Sundays; eight horse and a dog → `canon/subjects/low-halt.md`
 - **Major Stroud**: he/him; in Threll's old office at Overmere; very civil, clean hands; blue squared paper (known only from Purkiss) → `canon/heat.md`
+- **Mr. Tuck**: he/him; the old verger at Overmere; took Toby for an angel → `canon/subjects/overmere.md`
+- **Cope and Dorrit**, **Hobley**, **Dobson and Crail**: he/him, all; Stroud's men → `canon/subjects/overmere.md`
+- **Alby and Bert**: he/him, both; privates of the Aldmark garrison at the wire; had soup → `canon/subjects/overmere.md`
 - **Mr. Penner**: he/him; sixty-odd; the lock-keeper at the last lock; reads the sign (known only from Crewe) → `canon/heat.md`
 - **Rufe**: he/him; a river thief of Coldwater, let go on 7 December; dead, 15 December → `canon/subjects/low-halt.md`
 - **Davey**: he/him; big, red scarf; the prisoner Toby killed on 7 December; Rufe's friend → `canon/subjects/low-halt.md`

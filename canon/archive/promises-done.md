@@ -22,3 +22,7 @@ Done by 11 December: the wages ended on 5 December, paid up; Halvard went in fir
 Done, 17 December: Pim let him off the stamps, and called it square.
 
 - *29 November; to Pim, shaken on.* He cleans the stamps off everything in the eleven crates. She gets a great lamp on the water tower (**done 16 December**), the shock-gun mended for the wall (**done 30 November**), a pair of proper boots with fur in (**done 16 December**), and whatever is left over, to sell for herself. He takes what he needs for the coil rifle, the governor and the ram boots. **Nobody but Maud is to hear of it**, not even Marn or Walt; if it gets out, he stands in front of Pim, in the suit.
+
+Void, 21 December: he had tried to sell them.
+
+- *15 December; to Alfred, by Pim.* Three gold at the gate on Saturday the 21st, if he has kept to the story.

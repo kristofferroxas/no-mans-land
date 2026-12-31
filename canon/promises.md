@@ -15,7 +15,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *13 November, past one in the morning; to Maud.* The roundabout: "We'll build it." No date.
 
 - *5 December; to everybody at Low Halt.* Soup and a bed, the same for all. A fifth of any job that pays goes to those who went, split evenly; he approves what it is spent on, and it is to be of use to the camp.
-- *1 December; to Halvard, and to what Constance Avery was carrying.* The truce is to be put in front of the people whom she was taking it to: Marshal Sele at Overmere first, and in the end both armies. Not sold, traded or burned.
+- *1 December; to Halvard, and to what Constance Avery was carrying.* The truce is to be put in front of the people whom she was taking it to: Marshal Sele at Overmere first, and in the end both armies. Not sold, traded or burned. **Marshal Sele has it, 22 December; the Veshkan commander is still to see it.**
 - *1 December; to Sabeth Crole.* A dozen of Corrie's eggs in vinegar, for carrying the letter to his mam.
 - *30 November; to Mrs. Cobb.* A window.
 - *29 November; with Maud, both ways, shaken on.* Shouting is allowed; never being mean. If either is ever going, they say so to the other's face.
@@ -39,10 +39,10 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 - *12 November; from Tolley.* Free passage on the ferry for him, Maud and Mabel, for her lifetime.
 - *15 November; from Sabeth Crole, written and signed.* Never to take the job on Toby Wrenn, from anyone, for any money, for her lifetime. In return: her case (given) and the road whenever she wants it.
+- *22 December; to Marshal Sele, by her word.* He is to come when she sends for him, about Constance Avery.
 - *19 December; to Madam.* She goes back at Cray Landing on the 23rd, with a copy of the drum; and Linnet is to be told that she said to stay.
 - *19 December, one in the morning; to Maud.* He is in her corner at the Pig Market on 10 January, and will tell her if her hand is not fit.
 - *18 December; to the Sovereign's letter, by Dobbs.* To be at Cray Landing at noon on Monday the 23rd. Nothing was said of whom he brings. Her side: nobody lifts a hand to him or his until sunrise on the 24th.
-- *15 December; to Alfred, by Pim.* Three gold at the gate on Saturday the 21st, if he has kept to the story.
 - *15 December; to Ned.* What happens to Dell is his to say: locked up till the wall is done, then gone, alone.
 - *14 December; to Mr. Ambler.* A door at Low Halt with his name on it, as inspector (hung, 15 December); soup, and a fifth of any job his news brings in, for him, Fitch, and his twelve when they come with something.
 - *9 November; from Pim.* The engine shed, the hoist, Marn's keep and time to rebuild the Duchess, who will guard Low Halt and is Pim's on Sundays.

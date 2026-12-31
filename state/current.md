@@ -4,23 +4,19 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-20 December, year nine of the war, a Friday, **about half past six in the evening**. Grey, still, feels like snow. **Low Halt, the kitchen.** Osk has just come home on the mule, **without Linnet**, and told them all, Madam included: she went in at the lock at dusk on Wednesday, nobody raised a voice; within half an hour a boy on skates went south with a lantern, and a man on foot went towards the edge of the ice; at first light on Thursday she came to the pump in her own scarf, untied, did not look up at the tree where she knew he was, went in, and shut the door herself. He waited till noon. **Pim takes it that she has told them everything.** What she knew: that Toby is loose and Halvard with him; that **Mr. Ambler is Toby's**; the three flares; that Threll is alive. She did not know of Overmere, the coal or the truce. **Not settled: what to do about Linnet, and about Mr. Ambler.**
+22 December, year nine of the war, a Sunday, **about a quarter past eleven in the morning**, clear and bitter cold. **Overmere, the chapel, by the front pew.** **Marshal Winifred Sele has read the truce**, all four sheets, standing up, and knows Constance Avery's hand. Toby told her the plain truth: he killed Miss Avery, on orders, and was set up. **Threll stood up, black with coal, and swore to it.** She believes both. "That is for afterwards. You will come when I send."
 
-**Overmere, Sunday the 22nd.** Leave tomorrow, Saturday; six hours in the *Obedience*. **Sergeant Purkiss** has the gate, and will be looking at the horse:
-- **Ten o'clock**, the north gate: a coal cart for the chapel, two on the box, black. **Maud and Jem** (Jem is to be deaf). **Toby and Threll** under a false floor beneath the coal, with the truce.
-- The coal hole is round the back of the chapel; a stair from the cellar comes up behind the organ.
-- **Eleven**: Marshal Sele comes in by the west door and sits in the front pew on the left, with two of Stroud's men behind her, who do not sing. Purkiss's lads are in the yard; if there is shouting he must come, and will come slowly.
-- **The *Obedience*** hidden outside the wire, with steam up: Marn driving, Halvard with the maul, Osk with the good rifle. (Offered; Toby has not said yes in words.)
-- **Major Stroud**, in Threll's old office: very civil, clean hands, his own clerk and his own locks. His warrants are on **blue squared paper**, so he is Quillon's. Purkiss knows it now. He knows that they bring "something Miss Avery was carrying", and has worked out that it is a truce; he asked not to be told more. He is to say that Teague went under the ice, and has the hat to show.
-- **The knock** from under the coal: one, four, three (and one back). To anybody who asks, it is a gauge.
+**She has the chapel**: her two keepers (Cope, stunned; Dorrit, who put his cosh down) and the two at the west door are Purkiss's prisoners, with Hobley, tied up in the organ gallery. **Major Stroud has got away**, on a horse, south. His clerk was caught before he had lit a match, so **all of Stroud's files are saved**, his letters from the Weir among them. She holds the truce; she has said that she will keep her own guns quiet, and that it is no use until the commander on the Veshkan side has seen it as well. **She has asked Toby what he wants**, and he has not answered.
 
-**Marshal Sele no longer walks**; she is given out to have a chill, and comes out only for chapel. **Teague is home**, arm mended, in a sling.
+**Where the others are**: Maud and Jem are with Toby, blacked as coalmen, with the cart and Mrs. Beech (the horse). **Marn and Osk** took the closed carriage from the vestry yard, in the coats of Dobson and Crail, and drove it to the old brickworks, two miles out, where the *Obedience* is, with Halvard; Dobson and Crail are tied up there in a drying oven. **Alby and Bert**, two of the garrison, let them through the wire, and had soup. The wire has a trip lamp on it now: step over.
+
+**At Low Halt: Mr. Ambler is home** since Friday night, with Fitch, four of his twelve (Barnaby among them) and his book; the other eight have gone to ground till Tuesday, so Toby is deaf at the Pig Market. **Alfred** came for his three gold on Saturday, and Pim kept it: he had tried to sell them to Ambler. **Linnet** has been left be, at the lock; Pim takes it that she has told what she knew. **Teague** is home, arm in a sling.
+
+**The new flares**, eight, which whistle, each colour with its own note: three blue, three yellow, two violet. Suggested, and not settled by Toby: blue, trouble, come now; yellow, come here; violet, all's well. **Red, white and green are no good any more; Linnet knew them.** Halvard, in the *Obedience*, pulls "go" at any flare.
 
 **Madam goes back to Cray Landing on Monday**, by her own wish, with a copy of the Corporal's wax drum, to ask Quillon whether she read the line about the cylinder before she signed it off. She will not lie if she is asked about Sunday, or about Threll, but will not bring it up. She had asked that Linnet be told to stay at Low Halt. Who takes her down there is not settled.
 
 **The real cylinder**, with the voice that called Halvard away, was never fetched back: the ledger pays two gold for placing it and nothing for getting it. It should still be in a shell hole by the crossing. Halvard knows which. The Corporal's drum ("Relief is late") only shows how it was done.
-
-**All of Low Halt, and Purkiss's troop, now know that Threll is alive**: Halvard blurted it, and Toby took Purkiss to the cell. People were hurt at being lied to, Corrie most of all; Pim has talked them down to being cross. Purkiss drew on Threll, and Toby pulled the pistol away. Outside, the strip still thinks that Threll is dead.
 
 **The proper wall is done.** **Dell has gone**, alone, down the river road, after saying a real goodbye to Ned, who is staying.
 
@@ -34,15 +30,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **Toby answered yes, he will be there**, and nothing about whom he brings. Brandreth says that they are both under the letter, and will not draw.
 
-**Miller** ran in the night of the 17th, out of fear of the shooting. Toby and Gedge fetched him back off the river ice. He worked out from "new boots" that Threll is alive, and promised to say nothing about them; Gedge did not work it out. He had his soup, and has gone to his sister's, past the Market, in Toby's intimidation hat.
-
 **The *Obedience* is fast**: twelve miles an hour on a road, on wheels that drop from her feet; two bunks and a kettle; she can roll and fire at once. The bird is done, and has no name yet.
 
 **Everybody outside is to think that Colonel Threll is dead**: shot at the milepost on the 17th, on Captain Oke's order, seen by Barnaby, one of Ambler's watchers. It was Rufe's frozen body, and a squib.
-
-**Linnet** left on the 17th for the last lock, in Crewe's cape, on his horse. Her story was that Halvard still had Toby, and had had Threll shot, and burned the papers.
-
-**The ram boots are done, and quiet.** The tower has a new leg, a drill shaft down to the rock, and a new valve; the lamp is up again; the signal box has a floor, a door and most of a wall. All on the 17th, since the fire that morning (`canon/subjects/low-halt.md`), after which **Pim called the deal square**.
 
 **Crewe** is in a cell of his own, the button hook taken from his glove, and told everything he knew, to a drill and a pencil:
 - The captain is **Brandreth**, with three more in white plate, a sledge with a lid, and an iron box that two men lift. He is polite. He came to have a letter given to Mr. Wrenn, by an old postman, who had it on the 16th. The river is shut above the last lock without *her* pass.
@@ -52,21 +42,9 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **From Ambler, 16 December**: a bill (now void), "Ambrose Threll, late a colonel. Five hundred gold, living. His papers with him, unopened", not posted, and three more from the satchel; a note that the boat is lost, and that he gets fifteen a week. **A warrant**: quarters at the edge of the ice from the 16th for a captain and three, no fires, shed room for one closed sledge.
 
-**On Sunday, before dawn,** seven river thieves, friends of Dell's, came up the river tunnel; three died, and four were taken and sent off at first light without their weapons. Dell had drawn the tunnel for them. Ned decided what became of him.
-
-**The four think that "Captain Oke" runs Low Halt**, and that Toby is his engineer and gets shouted at. **Alfred** saw through it, by the leg irons' rivets. Pim, as paymaster, bought him: 2 gp in hand, and **3 more on Saturday the 21st, at the gate**, if he has kept to the story. He asked whether there was work.
-
 **The tunnel** is mended, and better: two shells, hidden planks, and a bell wire from the river end to the signal box. The thieves' boat (four oars) is kept, with a pencil chart of the river from Coldwater to past Cray Landing.
 
-**On Sunday** Mr. Ambler's door was hung, a real one, mahogany and frosted glass, INSPECTOR, with "S. Ambler" under it. **A platelayer's trolley** was found on the rise: carries eight, or half a ton, on the eight miles of rail to the broken bridge. Three flash-bangs made. **On Monday**: the great lamp went up on the water tower; eleven panes up on the glasshouse; four sleep smokes; Pim's fur boots; the first day of the ram boots.
-
-**Mr. Ambler is Toby's**, with Fitch, and went back to the Pig Market on Saturday to be just as he was. The noise on Thursday was "a machine blew up, and they ran about like idiots, and mended it", which he can say without looking at his hat. His cap is on the hook inside his door. His book is at the Market, in a hatbox, under a brown hat with a duck on it.
-
-**Somebody down the river will know about the boat.** The families at the landing told a bargeman, on the 5th, what they had seen, and he gave them a sovereign. No boat has come up since Thursday, and the Friday flour boat is missing.
-
 **Halvard has both leg irons, and runs**: 40 feet a turn. **The drill gauntlet** is ready, and in use.
-
-**Colonel Threll** is in a cell at the end ("warmer than the lamp room"). Linnet has moved in with Madam, with Nan next door when she is home. Toby has told him, "**You live if you're useful.**" He wrote four signed sheets on Overmere: the gates, the guard changes, and the canal with its second lock.
 
 **Threll knows that Toby has the treaty**: he guessed it, because nobody asked him where it was. He has not been told where it is, and said that he did not want to know. **What he gave for it** (Toby could not tell whether it was true):
 - Papers for Marshal Sele go through Intelligence at Overmere, and somebody new got his desk "very quickly". Handing it in at the gate would put it in that man's hands.
@@ -100,7 +78,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Perce and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (mended, and quiet; away with Toby), the Duchess (left leg went into an old dugout at the ford; she limps), **614 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and Linnet, who bolted north at the ford and was run down. What happens to them is not settled.
 
-**In hand**: five smokes (20 feet across, a minute), one flash-bang (10 feet, Con DC 16 or blind and deaf until the end of their next turn), and **one sleep smoke** (`state/workshop.md`). **The real truce is in a soldered iron box behind a loose brick at the far end of the tunnel**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
+**In hand**: five smokes, three flash-bangs, **three sleep smokes**, three grenades (15 feet across, 5d6, Dex DC 16 for half), **three putty charges** (open any ordinary door, lock or bars; 6d10 to a wall or a walker), eight new flares, six pairs of nose plugs. **The real truce is in Marshal Sele's hands**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
 
 **Halvard Oke is on the staff**, back from Mr. Harker's cart: the burnt-tree three took one look at him and gave the wife's parcel back. His word: nobody at Low Halt is touched while he is under its roof, and he will not come for Toby while A.T. is living; he goes in first when A.T. is found. He breaks coal.  **At the Pig Market the man on the doors gave him another blue note**, waiting since Saturday: "Low Halt. He sleeps by the ticket window. He has a large woman and a small wall. The client would think it a kindness if you were quick." **So they know where Toby is, and think that Halvard is still hunting him.** Toby: "Good. Then they're slow."
 
@@ -128,7 +106,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, the rest as listed.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 135 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, the rest as listed.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 1/2. Taser punch 0/2. Flares as above. Shoulder guns: 135 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -138,7 +116,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- **The truce to Marshal Sele**, on the 22nd; then Cray Landing on the 23rd; after her, somebody on the Veshkan side. General Maranth may be alive.
+- Cray Landing at noon on the 23rd, with Madam. **The truce to the Veshkan commander**: somebody on the Veshkan side. General Maranth may be alive.
 - Mr. Ambler's door, with his name on it. The tinker on the Brock road works for Toby too, and need not know about Ambler, nor Ambler about him.
 - **Ingrith Quillon, of Tessaly Weir**; and the tower iron for four "weather stations", the first on Lantern Hill, in January.
 - The coil rifle for Sabeth Crole; it is the price of news of his mam. She is to be a friend, by his not hurrying it. (His plan; he has told nobody.)

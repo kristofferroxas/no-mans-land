@@ -103,3 +103,5 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 **Overmere (from Purkiss, 19 December)**: Major Stroud, who has Threll's office, writes on blue squared paper, and sent Purkiss to the second lock because he expected somebody there.
 
 **Linnet (from Osk, 20 December)** went in at the lock and did not come out. She is taken to have told what she knew.
+
+**Overmere (22 December)**: about a hundred people in the chapel saw Toby, in the suit, come out of the gallery, and heard him tell the Marshal that he killed the envoy on orders. **Major Stroud got away south**, and can tell Quillon that Toby was there, and that the Marshal was given a paper with a red seal. He does not know that she has declared herself.
