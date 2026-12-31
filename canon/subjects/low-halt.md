@@ -226,3 +226,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - The *Obedience* rolled on the Brock road with Marn singing. At half past six Osk came home without Linnet.
 - Toby made flares, grenades and door putty. Pim fetched Mr. Ambler home, with Fitch and four watchers. On the 21st she dealt with Alfred, and kept the three gold.
 - On the 23rd Madam came home for good, and Linnet with her, who owned up to all that she had told at the lock, and to Brandreth's red flare. Nan has the minding of her.
+- On the 24th Toby sent up the bird from the river end of the tunnel, and saw Brandreth's four in the snow by the culvert, waiting for him to come home from the false flare. They went round behind. Halvard would have killed Brandreth after he had yielded; Lisle stood in front, and Toby shouted, and Maud tapped him off. Brandreth was let go to ask his question.

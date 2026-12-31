@@ -4,9 +4,11 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-23 December, year nine of the war, a Monday, **half past four in the afternoon**, dark coming, snowing. **Low Halt, the kitchen**, round the table with a map: Toby, Maud, Osk, Marn, Pim, Nan, Linnet and others. Halvard is out by the wall without a coat, and Madam has taken him tea. **Toby's spell for today is Haste** (he may swap it after a long rest).
+24 December, year nine of the war, a Tuesday, **about three in the afternoon**, snowing properly. **The Market road, at the dip with the culvert**, three-quarters of a mile from the wall. Toby has just beaten **Captain Brandreth** and his three, with Maud, Halvard and Osk; Marn has come up with the *Obedience*, Mabel, Lyle and two more rifles. Toby has slots 1st 4/4, 2nd 3/3, **3rd 1/2**, Flash 4/5, no Inspiration, eleven shots in the wrist guns; Halvard 108/126, and spent.
 
-**The question open**: how to play tomorrow. Quillon's letter ends at **sunrise on the 24th**, and Captain Brandreth and three in plate come after Toby. **Linnet has told them his plan**: he means to put up a **red flare** (he has three), and lie in a ditch by the road for whoever comes out, which will be Toby. Offered: get to the ditch first; send Mabel with a dummy; stay in; or find them tonight, which would break the letter.
+**Brandreth yielded, and Toby is letting him go**, to ask Quillon Madam's question to her face. His word: no hand on Toby or his until he has the answer. He has a cut brow, and one eye shut. **His three stop at Low Halt for soup** until he is back: **Lisle** (19, who stood in front of the maul for him), **Corbin Tace** (the big one, shaken by the drum; sat down in the road) and **Moffat** (hurt, stove-in plate). The sledge and its horse are in some dead trees half a mile beyond the milepost.
+
+**The red flare** is still to go up by itself at the milepost, on a slow match, at about half past four.
 
 **Madam has not gone back.** At the landing, at noon, she heard the drum with Brandreth and his three, told him what the cylinder was, and gave him the question for Quillon: "Did she know, when she put her initials on it?" He has said that he will ask it in those words. Then she said that she was going home, to Low Halt. No six hundred. Toby told him that Threll is alive; he was relieved. He knows from Madam that they were away over Sunday, and guesses at Overmere.
 
@@ -105,7 +107,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 Lyle and Bram are living at Low Halt now.
 
-**Level 9** has taken hold, for Toby and for Maud (HP 76, +8, the Haymaker 4d8+5).
+**Level 9** has taken hold, and Halvard (126 HP) and Osk (38 HP) have gone up too, for Toby and for Maud (HP 76, +8, the Haymaker 4d8+5).
 
 **His mam, Nell Wrenn, is well** (`canon/subjects/sabeth-crole.md`). Her letters come back stamped *No such man on the strength of this regiment*, the first on 3 September: somebody had his name struck off in a hurry. He has written to her, and Sabeth Crole will carry it. She has her tripod; she will be about until the rifle is ready (two stages of four done).
 

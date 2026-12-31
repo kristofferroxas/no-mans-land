@@ -70,3 +70,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **21 and 22 December**: Alfred; the road to Overmere; the truce in the Marshal's hands (`canon/subjects/overmere.md`).
 - **22 December**: Stroud taken; Toby's name cleared; Maranth found, on paper. **31 December**, her trial; **1 January**, to be shot.
 - **23 December**: Cray Landing; Madam and Linnet come home; the red flare known of.
+- **24 December**: Captain Brandreth beaten at the culvert, and let go with a question.

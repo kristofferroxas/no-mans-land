@@ -39,6 +39,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 
 - *12 November; from Tolley.* Free passage on the ferry for him, Maud and Mabel, for her lifetime.
 - *15 November; from Sabeth Crole, written and signed.* Never to take the job on Toby Wrenn, from anyone, for any money, for her lifetime. In return: her case (given) and the road whenever she wants it.
+- *24 December; from Captain Brandreth, by his word.* He goes to ask Quillon the question himself, and raises no hand to Toby or his until he has the answer. Toby keeps his three, fed, until then.
 - *22 December; to Marshal Sele, by her word.* He is to come when she sends for him, about Constance Avery.
 - *19 December, one in the morning; to Maud.* He is in her corner at the Pig Market on 10 January, and will tell her if her hand is not fit.
 - *18 December; to the Sovereign's letter, by Dobbs.* To be at Cray Landing at noon on Monday the 23rd. Nothing was said of whom he brings. Her side: nobody lifts a hand to him or his until sunrise on the 24th.

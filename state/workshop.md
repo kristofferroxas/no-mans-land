@@ -49,6 +49,8 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Maud's warm glove**: done 19 December, with Maud (24 against 12). Rabbit fur, a clock spring, hot water; twenty minutes gives her the right hand for the day. Extra: warm for four hours. Not for the ring.
 - **A copy of the Corporal's wax drum**, 19 December (17), for Madam.
 - **A heal for wear**, with Varga: an idea of Toby's, for Maud's hands. Not begun.
+- **Plate for Halvard** (21 against 15) and **for Maud** (26 against 14), 23 December, from the moles, with Marn. Halvard: AC 18, and cannot be knocked over. Maud: AC 17, and the first hit in a fight does half.
+- **The Governor**, 23 December (17 against 17, by Flash): in Halvard's back plate, with an "off" (`canon/stats.md`).
 - **The wrist guns**, 22 December, with Maud (20 against 16): Strake's pistol and the carbine, cut down, one under each forearm, six shots in each; a prism from the crates makes a red line to aim by. Extra: +1 to hit, and it ignores half cover.
 - **Eight new flares**, 20 December (26 against 12): blue three, yellow three, violet two. Extra: they whistle, each colour with its own note.
 - **Three grenades**, 20 December (17 against 13): 60 feet, 15 across, 5d6, Dex DC 16 for half.
