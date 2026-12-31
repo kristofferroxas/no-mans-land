@@ -88,6 +88,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Sergeant Jarmila Vlk**: she/her, 54; Veshkan staff police; Maranth's jailer, and once her soldier at Harrow Ford → `canon/subjects/the-carriage.md`
 - **Kolar**: he/him, about eighteen; one of her guards → `canon/subjects/the-carriage.md`
 - **Corporal Milos Hask**: he/him, about forty, thin, teeth gone at the side; five more like him → `canon/subjects/the-carriage.md`
+- **Ostrey**: he/him; Veshkan, once Maranth's aide; has the guns from here to the lakes; not yet met → `canon/subjects/the-carriage.md`
 - **Corbin Tace**: he/him, 26, big, fair, broken nose; Enamel Guard; went and sat down when he had heard the drum → `canon/subjects/low-halt.md`
 - **Moffat**: he/him; Enamel Guard; badly knocked about on 24 December → `canon/subjects/low-halt.md`
 - **Mr. Tuck**: he/him; the old verger at Overmere; took Toby for an angel → `canon/subjects/overmere.md`

@@ -59,7 +59,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The wrist guns**, 22 December, with Maud (20 against 16): Strake's pistol and the carbine, cut down, one under each forearm, six shots in each; a prism from the crates makes a red line to aim by. Extra: +1 to hit, and it ignores half cover.
 - **Eight new flares**, 20 December (26 against 12): blue three, yellow three, violet two. Extra: they whistle, each colour with its own note.
 - **Three grenades**, 20 December (17 against 13): 60 feet, 15 across, 5d6, Dex DC 16 for half.
-- **Three putty charges**, 20 December, with Varga (20 against 15, on Inspiration): press on, set a cap, a turn; opens any ordinary door, lock or bars without a roll; 6d10 to a wall or walker, half to anybody within ten feet, Dex DC 16. Extra: minds nothing but the cap.
+- **Three putty charges** (two used, 28 December), 20 December, with Varga (20 against 15, on Inspiration): press on, set a cap, a turn; opens any ordinary door, lock or bars without a roll; 6d10 to a wall or walker, half to anybody within ten feet, Dex DC 16. Extra: minds nothing but the cap.
 - **The bird**, 18 December, with Maud (24): a mole's clockwork, goose feathers, brass wings, and a spyglass lens. Toby sees through it in his helm. Half a mile, ten minutes to a winding, loud as a sewing machine, calm days only.
 - **The *Obedience*, faster**: done 20 December, with Maud and Marn (27 against 16). Wheels in the feet, by a lever; the big mole's engine on springs behind the cab; two bunks and a kettle. Twelve miles an hour on a road; walks on rough ground as before. **Extra: she can roll and fire in the same turn.**
 - **Pim's boots**, with rabbit fur: done 16 December.

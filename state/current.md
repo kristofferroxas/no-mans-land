@@ -4,11 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-28 December, year nine of the war, a Saturday, **about a quarter to one**, very cold. **On the old line, on the footplate of a stolen engine**, six miles from the siding and five short of the broken bridge, going home with the green carriage and a goods wagon behind. Toby: HP 66/66, AC 17, slots 1st 4/4, 2nd 3/3, **3rd 1/2**, Flash 5/5, taser 1/2, Inspiration, eleven shots in the wrist guns. The smoke lance is empty; three putty charges.
+28 December, year nine of the war, a Saturday, **eight in the evening**, very cold. **Low Halt**, everybody home. Toby and Maud are off to bed, hat on the door. Toby: HP 66/66, AC 17, slots 1st 4/4, **2nd 2/3, 3rd 1/2**, **Flash 4/5**, taser 1/2, Inspiration, eleven shots in the wrist guns. **One putty charge left.** The smoke lance is empty.
 
-**General Ilse Maranth is out**, and believes them: she has seen the copy, and the Marshal's paper. She is sixty-one, short, broad, blunt, has a bad ankle, and wants to see the real one. **What is wanted next is for the Veshkan side to know it**; she has not said how.
+**General Ilse Maranth is at Low Halt**: sixty-one, short, broad, blunt, a bad ankle and a cough. She has had her bath and her soup, sits between Madam and Halvard, and has said that she liked Miss Avery, is warm in Toby's kitchen, and cannot make it add up. **She has sent for Ostrey**, once her aide, who has the Veshkan guns from here to the lakes and was told in October that she had been shot. Sergeant Vlk took the letter, with a cork, by bicycle; look for him about **Monday**, under a flag. He will stop them if he sees her.
 
-**Aboard**: Toby, Maud (with the ward watch), Nan, Jem, Osk, Lyle, Teague; the General; **Sergeant Jarmila Vlk** and the boy **Kolar**, of her guards, who came of their own will; **Corporal Hask** and five more ragged Veshkans who had been forgotten on the siding since the summer; the engine's two crew, tied up. The other guards were left tied, in the brake van. **At the bridge**: Marn with the *Obedience*, Halvard, Mabel and Lisle, a mile off, and the coal cart left at the siding.
+**Low Halt has an engine**: a little tank engine of eighteen tons, got over the river ice at the bridge, and Marn's joy. She has eight miles of line. The green carriage, a goods wagon and the coal cart are on the far side of the bridge, and the ice there has gone. **The *Sallet***, a Veshkan armoured rail car, chased them, and was blown off the line, crew alive; the line is cut five miles past the bridge.
+
+**New at Low Halt**: Kolar, Corporal Hask and his five, the engine's two crew. Tace, Lisle and Moffat still.
 
 **The clerk's blotter**, out from under the table leg, is in Toby's chest plate: both signatures, and the date, back to front, in the real ink. The forty gold was picked up again.
 
@@ -105,7 +107,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 **The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Perce and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (mended, and quiet; away with Toby), the Duchess (left leg went into an old dugout at the ford; she limps), **614 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and Linnet, who bolted north at the ford and was run down. What happens to them is not settled.
 
-**In hand**: five smokes, three flash-bangs, **three sleep smokes**, three grenades (15 feet across, 5d6, Dex DC 16 for half), **three putty charges** (open any ordinary door, lock or bars; 6d10 to a wall or a walker), eight new flares, six pairs of nose plugs. **The real truce is in Marshal Sele's hands**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
+**In hand**: five smokes, three flash-bangs, **three sleep smokes**, three grenades (15 feet across, 5d6, Dex DC 16 for half), **one putty charge** (opens any ordinary door, lock or bars; 6d10 to a wall or a walker), eight new flares, six pairs of nose plugs. **The real truce is in Marshal Sele's hands**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
 
 **Halvard Oke is on the staff**, back from Mr. Harker's cart: the burnt-tree three took one look at him and gave the wife's parcel back. His word: nobody at Low Halt is touched while he is under its roof, and he will not come for Toby while A.T. is living; he goes in first when A.T. is found. He breaks coal.  **At the Pig Market the man on the doors gave him another blue note**, waiting since Saturday: "Low Halt. He sleeps by the ticket window. He has a large woman and a small wall. The client would think it a kindness if you were quick." **So they know where Toby is, and think that Halvard is still hunting him.** Toby: "Good. Then they're slow."
 
@@ -143,7 +145,7 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- **The truce to the Veshkan side**, by General Maranth. The mortar and the cylinder, at the crossing.
+- **Ostrey**, on Monday: the truce, for the Veshkan side. The mortar and the cylinder, at the crossing.
 - Mr. Ambler's door, with his name on it. The tinker on the Brock road works for Toby too, and need not know about Ambler, nor Ambler about him.
 - **Ingrith Quillon, of Tessaly Weir**; and the tower iron for four "weather stations", the first on Lantern Hill, in January.
 - The coil rifle for Sabeth Crole; it is the price of news of his mam. She is to be a friend, by his not hurrying it. (His plan; he has told nobody.)

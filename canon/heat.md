@@ -109,3 +109,4 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 **The Enamel Guard (24 December)**: beaten, nobody dead. Brandreth is on his word; his three are at Low Halt.
 
 **The Veshkan staff police (28 December)**: guards left tied up on the siding saw a coal man and a brass suit, and will say that the General was taken off by train, west, with Sergeant Vlk.
+The crew of the *Sallet* saw which way the train went. Anybody at the bridge can see where the rails and the tracks go on the near side: to Low Halt.
