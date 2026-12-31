@@ -52,3 +52,7 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 ### 9-12-29 (29 December, year nine)
 
 - Two hundred from the depot came to the far bank at noon, with four guns. General Maranth told them who she was, from behind Mabel's shield, with Halvard in front of her in the river. Colonel Brauer shouted that it was a trick, and drew on a gunner who would not fire. Osk shot his pistol away, Marn let off the Thunderhead's third notch, and his horse and most of the mules bolted. The gunner sat down and took her boots off, and so did all the rest.
+
+### 9-12-31 (31 December, year nine)
+
+- Colonel Zeman brought the court down the mended line, tied Kolar to a post, and called General Maranth over the river to be shot in his place before noon. She rowed. Toby came up behind through the fog with Maud, Halvard, Osk and Vlk: a pattern of lights on Zeman and seven of the front rank, and an invisible finger under the hammer of the pistol as Zeman's thumb slipped. Vlk shouted down thirteen rifles; one went off, and hit Toby. Maud took the coach, with Major Sedlak gagged in it. At noon nothing fired. A robin sat on the post.

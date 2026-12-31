@@ -48,3 +48,4 @@ One row per fight, oldest first, added at each update. The DM checks the last ro
 | 28 December, one o'clock | The old line, on a stolen engine | The *Sallet*, an armoured rail car | Two putty charges on the rails | none | none; off the line, crew alive | Nobody |
 | 29 December, before dawn | Low Halt, the wall | Lieutenant Krall and twenty-five Veshkan staff police | The great lamp; the shock-gun on their ladder; Osk; a ceasefire; the General's voice | one, Emil | none; twenty-four stopped, and came in for soup | Hask and one of his, badly; Lyle, 10 |
 | 29 December, noon | The broken bridge | Colonel Brauer and two hundred, with four guns | The loudhailer; Osk on a pistol, at 150 yards; a very loud noise | none | none | Nobody |
+| 31 December, ten to noon | The broken bridge | Colonel Zeman, Sergeant Ruzek and twenty | Fog; Hypnotic Pattern; Mage Hand in the pistol; Vlk's voice; Maud on the step of the coach | none | none; all disarmed | Toby, 7 |

@@ -95,6 +95,9 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Colonel Brauer**: he/him; Veshkan, from the depot at the junction; fur collar, a bay horse → `canon/subjects/broken-bridge.md`
 - **Petra**: she/her; Veshkan gunner, a corporal; would not fire on the General → `canon/subjects/broken-bridge.md`
 - **Captain Hallam**: he/him, about forty-five; Aldmark battery on the ridge, four miles west → `canon/subjects/low-halt.md`
+- **Colonel Zeman**: he/him, 60, thin, a good overcoat; president of the court that was to try Maranth → `canon/subjects/broken-bridge.md`
+- **Major Irena Sedlak**: she/her, 45, a stammer; the same court; asked twice for the evidence → `canon/subjects/broken-bridge.md`
+- **Captain Havel**: he/him, 30; its clerk; and **Sergeant Ruzek**: he/him; its firing party
 - **Corbin Tace**: he/him, 26, big, fair, broken nose; Enamel Guard; went and sat down when he had heard the drum → `canon/subjects/low-halt.md`
 - **Moffat**: he/him; Enamel Guard; badly knocked about on 24 December → `canon/subjects/low-halt.md`
 - **Mr. Tuck**: he/him; the old verger at Overmere; took Toby for an angel → `canon/subjects/overmere.md`

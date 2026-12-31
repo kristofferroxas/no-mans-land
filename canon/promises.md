@@ -15,7 +15,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *13 November, past one in the morning; to Maud.* The roundabout: "We'll build it." No date.
 
 - *5 December; to everybody at Low Halt.* Soup and a bed, the same for all. A fifth of any job that pays goes to those who went, split evenly; he approves what it is spent on, and it is to be of use to the camp.
-- *1 December; to Halvard, and to what Constance Avery was carrying.* The truce is to be put in front of the people whom she was taking it to: Marshal Sele at Overmere first, and in the end both armies. Not sold, traded or burned. **Marshal Sele has it, 22 December; General Ostrey saw it on the 30th. It comes in at noon on the 31st.**
+- *1 December; to Halvard, and to what Constance Avery was carrying.* The truce is to be put in front of the people whom she was taking it to: Marshal Sele at Overmere first, and in the end both armies. Not sold, traded or burned. **Marshal Sele has it, 22 December; General Ostrey saw it on the 30th. It came in at noon on the 31st. Kept.**
 - *1 December; to Sabeth Crole.* A dozen of Corrie's eggs in vinegar, for carrying the letter to his mam.
 - *30 November; to Mrs. Cobb.* A window.
 - *29 November; with Maud, both ways, shaken on.* Shouting is allowed; never being mean. If either is ever going, they say so to the other's face.
