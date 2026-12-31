@@ -4,15 +4,21 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-15 December, year nine of the war, a Sunday, **about half past three in the morning**. **Low Halt, the yard, by the tunnel door.** Seven river thieves, friends of Dell's, came up the river tunnel by boat. Three are dead: Rufe, whom Toby had let go on the 7th, another at the door, and one by the river, killed by the shell. **Four are prisoners**, sitting on a plank; nobody got away. They came for the strongbox, and Rufe for Toby, on account of Davey, the prisoner Toby killed on the 7th.
+15 December, year nine of the war, a Sunday, **about eight at night**. **Low Halt, the workshop**, with Maud and the great lamp, which works (Flash of Genius).
 
-**Dell told them.** On Friday night (the 13th) Rufe whistled at the wall, and Dell threw him a slate with the tunnel drawn on it: run at the planks, and don't stop. He did not know about the door or the shell. He was to have "out", for himself and Ned, and a fifth. **Ned did not know.** Dell is sitting on his bed in the bunkhouse with his boots on; Osk and Addy are at the door. Maud has said nothing. **Toby has not decided what to do with Dell, or with the four.** The six cells are finished, and full: Threll in the first, Sims in the last, the two guards and the contract men between.
+**Last night** seven river thieves, friends of Dell's, came up the river tunnel; three died, and four were taken and sent off at first light without their weapons. Dell had drawn the tunnel for them. **Dell is in Sims's cell till the wall is done, about the 19th, and then he goes, alone; Ned decided it, and Ned stays**, to do Dell's half. Dell is to say goodbye to him properly.
 
-**Mr. Ambler is Toby's**, with Fitch, and went back to the Pig Market on Saturday to be just as he was. The noise on Thursday was "a machine blew up, and they ran about like idiots, and mended it", which he can say without looking at his hat. He left the inspector's cap with Toby, for his door. His book is at the Market, in a hatbox, under a brown hat with a duck on it.
+**The four think that "Captain Oke" runs Low Halt**, and that Toby is his engineer and gets shouted at. **Alfred** saw through it, by the leg irons' rivets. Pim, as paymaster, bought him: 2 gp in hand, and **3 more on Saturday the 21st, at the gate**, if he has kept to the story. He asked whether there was work.
+
+**The tunnel** is mended, and better: two shells, hidden planks, and a bell wire from the river end to the signal box. The thieves' boat (four oars) is kept, with a pencil chart of the river from Coldwater to past Cray Landing.
+
+**Today**: Mr. Ambler's door is hung, a real one, mahogany and frosted glass, INSPECTOR, with "S. Ambler" under it. **A platelayer's trolley** was found on the rise: carries eight, or half a ton, on the eight miles of rail to the broken bridge. Three flash-bangs made; Varga's sleep smoke failed, and she will try again. Teague ought to be at the canal today.
+
+**Mr. Ambler is Toby's**, with Fitch, and went back to the Pig Market on Saturday to be just as he was. The noise on Thursday was "a machine blew up, and they ran about like idiots, and mended it", which he can say without looking at his hat. His cap is on the hook inside his door. His book is at the Market, in a hatbox, under a brown hat with a duck on it.
 
 **Somebody down the river will know about the boat.** The families at the landing told a bargeman, on the 5th, what they had seen, and he gave them a sovereign. No boat has come up since Thursday, and the Friday flour boat is missing.
 
-**Halvard has both leg irons, and runs**: 40 feet a turn. **The drill gauntlet** is ready today.
+**Halvard has both leg irons, and runs**: 40 feet a turn. **The drill gauntlet** is ready, and in use.
 
 **Overmere.** Threll has laid out a way to Marshal Sele: sixty miles west, twelve hours in the *Obedience*, through the Aldmark wire in the dark at a place that he has marked, and under the second lock of the old canal by ten on a Sunday; she comes out of chapel at eleven, with a different orderly each week, picked by whoever has his old desk. He says not to leave it long. Toby could not tell whether he was honest. **Settled: Sunday the 22nd**, leaving on Saturday the 21st. **Teague goes ahead to scout**, on foot, from first light on Thursday the 12th, to see whether she really walks; they ought to be back about the 19th. Nan takes their place at the *Punctual*. Who goes on the 22nd is not settled.
 
@@ -50,7 +56,7 @@ On the night of the 4th Toby and Halvard read the ledger; then Toby showed him t
 - H. Oke, sightings, five notes, no charge.
 - 12 Oct: Threll "gone from his office. Papers with him. Looked for." No address.
 
-**The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Perce and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (mended, and quiet; away with Toby), the Duchess (left leg went into an old dugout at the ford; she limps), **552 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and Linnet, who bolted north at the ford and was run down. What happens to them is not settled.
+**The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Perce and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (mended, and quiet; away with Toby), the Duchess (left leg went into an old dugout at the ford; she limps), **559 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and Linnet, who bolted north at the ford and was run down. What happens to them is not settled.
 
 **In hand**: five smokes (20 feet across, a minute), one flash-bang (10 feet, Con DC 16 or blind and deaf until the end of their next turn), and **one sleep smoke** (`state/workshop.md`). **The real truce is in a soldered iron box behind a loose brick at the far end of the tunnel**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
 
@@ -100,7 +106,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 56/59, everything else back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 136 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything else back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 136 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 

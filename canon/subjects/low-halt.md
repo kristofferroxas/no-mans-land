@@ -197,3 +197,5 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-15 (15 December, year nine)
 
 - At three in the morning Rufe, one of the three let go on the 7th, and six more came up the tunnel for the strongbox and for Toby. Toby had the door opened on them and a line of guns behind the bricks. Three died, and four were taken. Dell had drawn the tunnel for them on a slate.
+- Dell blamed Ned, and Ned had not known. Toby gave Ned the say: Dell is locked up till the wall is done, and then goes by himself. The four went off at first light, after Toby saluted Halvard as "Captain Oke" in front of them.
+- Toby, Halvard, Osk and Ned dug an inspector's door and a rail trolley out of the rise. The great lamp was made to work.
