@@ -4,15 +4,13 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-29 December, year nine of the war, a Sunday, **seven in the morning**, hard frost. **Low Halt, the kitchen**, very full. Toby, in the suit: HP 66/66, AC 17, slots **1st 0/4**, 2nd 3/3, 3rd 2/2, Flash 5/5, two tasers, Inspiration, eleven shots in the wrist guns. One putty charge. Halvard's Governor and Maud's Haymakers are fresh. The smoke lance is empty.
+29 December, year nine of the war, a Sunday, **just after noon**, bright, eight below. **The broken bridge**, on the near bank, with the *Duchess*, the *Obedience*, Marn's engine and Mabel. Toby: HP 66/66, AC 17, slots **1st 0/4**, 2nd 3/3, 3rd 2/2, Flash 5/5, two tasers, Inspiration, eleven shots in the wrist guns. One putty charge.
 
-**Two hundred Veshkans and four field guns are coming**, from the depot at the junction, on foot from the break in the line: at the broken bridge by about **noon**, and at Low Halt by dark. There is no ice at the bridge, but there are boats. They believe that General Maranth is a traitor, or a hostage.
+**The two hundred have stopped.** They are across the river, sitting in the snow with their boots off, having been told to by General Maranth, through a loudhailer. Nobody was hurt. **Toby has said that there is soup for them at Low Halt**, and does not know where he will put them.
 
-**Lieutenant Dagny Krall** (she/her, not thirty) told them of it. She came before dawn with twenty-five staff police, on the tracks of the engine, to bring the General back. The helm woke Toby. There was one round of shooting; then he called a ceasefire, and the General shouted at them from the wall. They have stopped, and are in the kitchen, being patched and fed. One, Emil, is dead, shot by Osk, and is being buried by both sides. She has read the copy of the truce; her brother died in October, after it was signed. She has a uniform, horses, and an order.
+**Colonel Brauer** (he/him), who brought them, and was to have been president at the General's trial, ordered the guns to fire on her. Osk shot the pistol out of his hand, and his horse ran away with him. He is on foot, a mile off, making for the only telephone, at the junction, to say that they have mutinied. **Lieutenant Dagny Krall** can be there before him, if she goes now, with her horses. Toby has not said.
 
-**Hask and one of his** were badly hurt, and will live. Lyle has a shoulder wound (10).
-
-**The question open**: what to do about the two hundred. To hand: Krall, the General, the engine (half an hour to the bridge), the *Duchess*, the *Obedience*, and the river.
+**Krall** (she/her, not thirty) came to the wall before dawn with twenty-five staff police, for the General; after one round of shooting, and a ceasefire, they came in for soup. One, Emil, is dead. Hask and one of his were badly hurt, and will live; Lyle has a shoulder wound.
 
 **General Ilse Maranth is at Low Halt**: sixty-one, short, broad, blunt, a bad ankle and a cough. She has had her bath and her soup, sits between Madam and Halvard, and has said that she liked Miss Avery, is warm in Toby's kitchen, and cannot make it add up. **She has sent for Ostrey**, once her aide, who has the Veshkan guns from here to the lakes and was told in October that she had been shot. Sergeant Vlk took the letter, with a cork, by bicycle; look for him about **Monday**, under a flag. He will stop them if he sees her.
 

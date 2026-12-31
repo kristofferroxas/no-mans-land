@@ -48,3 +48,7 @@ The bridge, the company that held it, and Sprague's raiders who came for it.
 - Toby fed them and offered them work. Gedge asked whether the Duchess was to walk or be cut up for plate; he gave them all his two priorities: the Duchess walking, at the base, and a regular food supply. He also kissed Maud on the cheek, very fast.
 - They went up for the coal: four tons, on a wagon that was put on runners. Gedge drove the hoist beautifully, and looked to see whether Marn was watching. Corrie was dying of a splinter of the Duchess in her thigh; Toby took it out and healed her. Seven goats lived on a ledge there. Toby leapt for it, missed, hung by his fingers with the billy standing on them, got up, and roped him; the rest followed.
 - They were home at Low Halt by nine that evening, with all of it.
+
+### 9-12-29 (29 December, year nine)
+
+- Two hundred from the depot came to the far bank at noon, with four guns. General Maranth told them who she was, from behind Mabel's shield, with Halvard in front of her in the river. Colonel Brauer shouted that it was a trick, and drew on a gunner who would not fire. Osk shot his pistol away, Marn let off the Thunderhead's third notch, and his horse and most of the mules bolted. The gunner sat down and took her boots off, and so did all the rest.
