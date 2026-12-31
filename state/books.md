@@ -64,5 +64,6 @@ By the rule of 5 December, a fifth of what a job pays is for those who went: Mau
 | 10 December | Six cells, along the back of the engine shed | | 30 gp | 552 gp 6 sp |
 | 15 December | The river thieves' sock | 9 gp | | 561 gp 6 sp |
 | 15 December | Alfred, on trial, by Pim | | 2 gp | 559 gp 6 sp |
+| 16 December | Crewe's purse, from his satchel | 55 gp | | 614 gp 6 sp |
 
 Set aside and not yet handed over; none of it is bought.

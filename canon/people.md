@@ -78,6 +78,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Wilf and Tull**: he/him, both; two of the garrison at Garrick's Cut, unpaid → `canon/subjects/garricks-cut.md`
 - **Ingrith Quillon**: she/her; the Sovereign of Tessaly Weir; "the client" → `canon/heat.md`
 - **Sergeant Orla Brack**: she/her; about fifty; holds the blockhouse at Garrick's Cut for Toby → `canon/subjects/garricks-cut.md`
+- **Crewe**: he/him; about thirty-five, clipped beard, good gloves, dove-grey cape; a rider who carries the office's letters; taken 16 December → `canon/subjects/low-halt.md`
 - **Rufe**: he/him; a river thief of Coldwater, let go on 7 December; dead, 15 December → `canon/subjects/low-halt.md`
 - **Davey**: he/him; big, red scarf; the prisoner Toby killed on 7 December; Rufe's friend → `canon/subjects/low-halt.md`
 - **Alfred**: he/him; one of the four thieves taken on 15 December; sharp; bought small by Pim, on trial → `canon/subjects/low-halt.md`

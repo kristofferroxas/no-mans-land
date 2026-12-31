@@ -33,7 +33,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Leg irons for Halvard**: done 13 December, with Maud (17 against 14). Spring steel braces, hip to heel; 40 feet a turn, from 25. The steel is the governor's share of Pim's deal.
 - **The drill gauntlet** (13 December, with Maud, 21 against 14; ready 15 December): a small cone off the big mole, folded along the right forearm. Once on each of his turns, on a hit with that hand, 1d8 more, or 2d8 against doors, walls, machines and walkers. Very loud. **Extra: it peels**: whatever is drilled has 2 less AC, for everybody, until his next turn.
 - **The river tunnel, trapped** (12 December; 17 against 14, by Flash of Genius): an iron door of mole plate, a plank floor over a pit that locks under anyone going down to the river and tips under anyone coming up, wire at the knee, a humming shell in a niche. Marn and Addy; done 14 December. It worked once, on the 15th, and was mended the same morning, with Marn (28 against 13). Extra: two shells, hidden planks, and a bell wire to the signal box.
-- **Ram boots**: kick much harder, leap without a spell. Medium, two days, DC 14. Since 14 November they need only spring steel and copper pipe, on the pattern of Mabel's hip.
+- **Ram boots**: rolled 16 December, with Maud (20 against 14); ready on the evening of the 17th. Kick much harder, and leap without a spell. An extra to choose: silent, or catch him off any height, or shove ten feet further.
 - Repair the suit: a snapped strap, the left elbow. (The chest seam was redone on 11 November.)
 - Mend the left shoulder gun.
 - **The tripod**, drawn for Sabeth Crole, 15 November (rolled 27): a slow screw, a spirit level, a sheepskin cradle, a long back leg for shooting off a slope. Small. Ten gold, paid. **Made, 23 November (12 against 10); waiting for her.**
@@ -42,14 +42,14 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - Two old boilers from Keel's sledges: the good one, half the size of the Duchess's; and half of the scrap one (the other half is Mabel's shield).
 - **The cold store**, in the tunnel, 29 November (15 against 13). Medium. Works.
 - **In Pim's eleven crates** (found 29 November; his to use by the deal, `canon/promises.md`): ground lenses and prisms, coils of drawn copper, spring steel. Enough for the coil rifle, a new governor (not needed; that share is in Halvard's leg irons) and ram boots.
-- **The great lamp**: rolled 15 December, with Maud (17 against 14, by Flash of Genius), from the dinner plate lens and the Duchess's spare burner. Finds a man at half a mile, and blinds him. To go up on the water tower on 16 December. Promised to Pim.
+- **The great lamp**: rolled 15 December, with Maud (17 against 14, by Flash of Genius), from the dinner plate lens and the Duchess's spare burner. Finds a man at half a mile, and blinds him. On the water tower since 16 December, Wen on it. First used that night, on a rider.
 - **Spyglasses** for the corners of the wall. Small, an evening the pair.
 - **The stamps**: grind, melt or polish them off, an evening a crate; eleven crates.
-- **Pim's boots**, with fur in. Small.
+- **Pim's boots**, with rabbit fur: done 16 December.
 - **The cuffs**, for Halvard, 1 December, with Maud (26 against 13): half-inch plate, a bar between, sheepskin inside, opened by a stud that answers only to Toby's gauntlet or Maud's. DC 25 to break. Extra: they pull back, and ring all over the station.
 - **The maul's lock and tube**, 1 December, with Maud (26 against 14). Extra: it no longer sounds hollow. The cuffs are off, and in the shed.
 - **The Corporal**: done, 6 December (21 against 12). His own list of faces; a sandbag gun (Con DC 14 or flat and out for a minute) or the old one, by a lever. Extra: he never needs winding. AC 17, HP 75, +6, 2d8+3, two shots, speed 20. Not taken, for another day: legs (speed 35), a telephone in his chest.
 - **Two field telephones and a mile of wire**, from Number Nine. Unused.
 - **Five smokes left, and three flash-bangs** (made by Marn, 15 December), 3 December, with Maud and Marn (24 against 13). Smoke: 20 feet across, a minute. Flash-bang: 10 feet, Con DC 16 or blind and deaf until the end of their next turn.
-- **Sleep smokes, none left of three** (the last on 15 December), 3 December, with Varga (23 against 15). 15 feet across; Con DC 16 or asleep for a minute, unless hurt or shaken awake; a second save the next turn for anybody still breathing it. In the open, the wind takes it in a turn. Extra: **six pairs of nose plugs**, good for ten minutes, that keep it out. The pin can be drawn by the unseen hand.
+- **Four sleep smokes** (a second batch, Varga, 16 December, 16 against 15; the first three are used), 3 December, with Varga (23 against 15). 15 feet across; Con DC 16 or asleep for a minute, unless hurt or shaken awake; a second save the next turn for anybody still breathing it. In the open, the wind takes it in a turn. Extra: **six pairs of nose plugs**, good for ten minutes, that keep it out. The pin can be drawn by the unseen hand.
 - **The *Obedience***: new firebox, done 8 December (23 against 14, fitted 26). AC 16, HP 75, gun 2d10, 80 ft, every other round; stamp 2d8+4. **Extra: she is quiet** (felt in the joints, a baffle in the chimney).

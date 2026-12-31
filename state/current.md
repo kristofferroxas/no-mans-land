@@ -4,15 +4,19 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-15 December, year nine of the war, a Sunday, **about eight at night**. **Low Halt, the workshop**, with Maud and the great lamp, which works (Flash of Genius).
+16 December, year nine of the war, a Monday, **about half past ten at night**, grey and thawing. **Low Halt, the lamp room.** A rider from the office, **Crewe**, sits there with Halvard in the doorway. He had followed Fitch, who ran the four miles from the Market with Mr. Ambler's news; Wen caught him in the great lamp, and Toby and Maud ran him down on Mabel, alive, with his horse. He says that he only carries letters, that he is expected at the last lock on **Wednesday the 18th**, and that if he does not come, it will be Mr. Ambler who is sorry for it. **Toby has not decided what to do with him, nor what Ambler is to do with the bill.**
 
-**Last night** seven river thieves, friends of Dell's, came up the river tunnel; three died, and four were taken and sent off at first light without their weapons. Dell had drawn the tunnel for them. **Dell is in Sims's cell till the wall is done, about the 19th, and then he goes, alone; Ned decided it, and Ned stays**, to do Dell's half. Dell is to say goodbye to him properly.
+**From Ambler**: a bill, "Ambrose Threll, late a colonel. Five hundred gold, living. His papers with him, unopened", not posted; and a note: the boat is lost, do not go to it; write to **the lock-keeper at the last lock, below the ice**; fifteen a week from today. Ambler told the rider the story without looking at his hat, and would "sooner have the door".
+
+**From Crewe's satchel** (sealed, locked, not trapped): three more of the bill; 55 gp; and a warrant: "**Quarters at the edge of the ice, from the 16th. For a captain, and three. They will want no fires, and nobody is to speak to them. Shed room for one closed sledge.**" Madam says that they are not hired; they live there, and wear white.
+
+**On Sunday, before dawn,** seven river thieves, friends of Dell's, came up the river tunnel; three died, and four were taken and sent off at first light without their weapons. Dell had drawn the tunnel for them. **Dell is in Sims's cell till the wall is done, about the 19th, and then he goes, alone; Ned decided it, and Ned stays**, to do Dell's half. Dell is to say goodbye to him properly.
 
 **The four think that "Captain Oke" runs Low Halt**, and that Toby is his engineer and gets shouted at. **Alfred** saw through it, by the leg irons' rivets. Pim, as paymaster, bought him: 2 gp in hand, and **3 more on Saturday the 21st, at the gate**, if he has kept to the story. He asked whether there was work.
 
 **The tunnel** is mended, and better: two shells, hidden planks, and a bell wire from the river end to the signal box. The thieves' boat (four oars) is kept, with a pencil chart of the river from Coldwater to past Cray Landing.
 
-**Today**: Mr. Ambler's door is hung, a real one, mahogany and frosted glass, INSPECTOR, with "S. Ambler" under it. **A platelayer's trolley** was found on the rise: carries eight, or half a ton, on the eight miles of rail to the broken bridge. Three flash-bangs made; Varga's sleep smoke failed, and she will try again. Teague ought to be at the canal today.
+**On Sunday** Mr. Ambler's door was hung, a real one, mahogany and frosted glass, INSPECTOR, with "S. Ambler" under it. **A platelayer's trolley** was found on the rise: carries eight, or half a ton, on the eight miles of rail to the broken bridge. Three flash-bangs made. **On Monday**: the great lamp up on the water tower, Wen on it; the signal box has its door, floor and stove; eleven panes up on the glasshouse; four sleep smokes; Pim's fur boots; the first day of the ram boots.
 
 **Mr. Ambler is Toby's**, with Fitch, and went back to the Pig Market on Saturday to be just as he was. The noise on Thursday was "a machine blew up, and they ran about like idiots, and mended it", which he can say without looking at his hat. His cap is on the hook inside his door. His book is at the Market, in a hatbox, under a brown hat with a duck on it.
 
@@ -56,7 +60,7 @@ On the night of the 4th Toby and Halvard read the ledger; then Toby showed him t
 - H. Oke, sightings, five notes, no charge.
 - 12 Oct: Threll "gone from his office. Papers with him. Looked for." No address.
 
-**The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Perce and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (mended, and quiet; away with Toby), the Duchess (left leg went into an old dugout at the ford; she limps), **559 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and Linnet, who bolted north at the ford and was run down. What happens to them is not settled.
+**The *Punctual*** is Toby's, tied up at Cray Landing (`canon/subjects/cray-landing.md`), with Perce and Teague minding her and the guard who was shot. **At Low Halt since midnight**: the *Obedience* (mended, and quiet; away with Toby), the Duchess (left leg went into an old dugout at the ford; she limps), **614 gp 6 sp in the strongbox**, four long rifles, two carbines, three pistols. **Held, and all fed**: Madam; two guards; four contract soldiers, who are glad of it; Mr. Tidy; and Linnet, who bolted north at the ford and was run down. What happens to them is not settled.
 
 **In hand**: five smokes (20 feet across, a minute), one flash-bang (10 feet, Con DC 16 or blind and deaf until the end of their next turn), and **one sleep smoke** (`state/workshop.md`). **The real truce is in a soldered iron box behind a loose brick at the far end of the tunnel**; a copy that Halvard himself could hardly tell from it is in the maul. Only Toby, Maud, Nan, Addy and Halvard know. If the maul is ever opened, they will know that Toby has read it. **Halvard's knees**: Toby's Cure Wounds has him walking, stiffly, 15 feet a turn.
 
@@ -106,7 +110,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything else back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 4/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 136 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 59/59, everything else back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 136 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
@@ -121,8 +125,8 @@ In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on t
 - **Ingrith Quillon, of Tessaly Weir**; and the tower iron for four "weather stations", the first on Lantern Hill, in January.
 - The coil rifle for Sabeth Crole; it is the price of news of his mam. She is to be a friend, by his not hurrying it. (His plan; he has told nobody.)
 - **His mam, Nell Wrenn, of Carrow**: well, and still writing; her letters are sent back.
-- Pim's side of the deal: the stamps, the lamp on the tower, her boots.
-- Food is good to February. Then the glasshouse, goats' milk, three empty farms, a net from Strake's sister.
+- Pim's side of the deal: the stamps are left; the lamp and the boots are done.
+- Food is good to February. Then the glasshouse (eleven panes up), goats' milk, three empty farms, a net from Strake's sister.
 - Hallam Voss, as master of the *Punctual*.
 - Maud, and the roundabout.
 - (Kris adds to this.)

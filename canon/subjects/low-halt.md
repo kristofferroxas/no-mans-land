@@ -199,3 +199,8 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - At three in the morning Rufe, one of the three let go on the 7th, and six more came up the tunnel for the strongbox and for Toby. Toby had the door opened on them and a line of guns behind the bricks. Three died, and four were taken. Dell had drawn the tunnel for them on a slate.
 - Dell blamed Ned, and Ned had not known. Toby gave Ned the say: Dell is locked up till the wall is done, and then goes by himself. The four went off at first light, after Toby saluted Halvard as "Captain Oke" in front of them.
 - Toby, Halvard, Osk and Ned dug an inspector's door and a rail trolley out of the rise. The great lamp was made to work.
+
+### 9-12-16 (16 December, year nine)
+
+- Toby drew Maud on the evening of the 15th; she has pinned it over the bench. The lamp went up, the signal box was finished, and Pim has her boots.
+- At ten past nine at night Fitch came in, and a rider in dove grey behind him. The lamp blinded the rider; Osk shot a gatepost; Toby took him off his horse, and Maud kept the horse, a black gelding.
