@@ -87,3 +87,5 @@ False names and cover stories, and who has heard each. (He is a poor liar; these
 |---|---|---|---|---|
 | "Toby", his own name | Pim, at Low Halt | It is true | Nothing to expose | Known there |
 | "The Gravedigger" | The Pig Market | Toby | About forty people heard his real name in the lane on 10 November | A nickname now, not a cover |
+
+**From the river tunnel (15 December)**: nobody got away. The friends of Rufe's at Coldwater know that seven went, and that Dell sent for them; the four taken know about the tunnel, the door, the guns and the sleep smoke.

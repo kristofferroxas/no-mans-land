@@ -189,3 +189,11 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 ### 9-12-13 (13 December, year nine)
 
 - Halvard ran, in his leg irons. Toby and Maud made the drill gauntlet. Osk owned up that a man with a glass had been on the rise at ten.
+
+### 9-12-14 (14 December, year nine)
+
+- The six cells were finished and filled, and Marn's tunnel was tried, with Marn on a rope.
+
+### 9-12-15 (15 December, year nine)
+
+- At three in the morning Rufe, one of the three let go on the 7th, and six more came up the tunnel for the strongbox and for Toby. Toby had the door opened on them and a line of guns behind the bricks. Three died, and four were taken. Dell had drawn the tunnel for them on a slate.

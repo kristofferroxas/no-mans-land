@@ -4,19 +4,19 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-14 December, year nine of the war, a Saturday, **about one in the afternoon**, hard frost, blue sky. **Cray Landing, the cabin of the *Punctual*.** Madam and Linnet are at the table; Halvard is in the hold; Maud and Osk are behind the hedge; Nan and Perce are aboard. **Mr. Septimus Ambler, the man on the doors, has just come over to Toby, and Fitch with him**, for soup and a fifth like everyone, and a door at Low Halt with his name on it. He has the cap on. He has asked two things, and Toby has not answered: **does he go back to the Pig Market tonight and be just as he was, or come home; and what is he to say that Thursday's noise was?** His book of everyone who ever paid him is at the Market, in a hatbox, under a brown hat with a duck on it, with the window left open.
+15 December, year nine of the war, a Sunday, **about half past three in the morning**. **Low Halt, the yard, by the tunnel door.** Seven river thieves, friends of Dell's, came up the river tunnel by boat. Three are dead: Rufe, whom Toby had let go on the 7th, another at the door, and one by the river, killed by the shell. **Four are prisoners**, sitting on a plank; nobody got away. They came for the strongbox, and Rufe for Toby, on account of Davey, the prisoner Toby killed on the 7th.
 
-**Somebody down the river will know about the boat.** The families at the landing told a bargeman, on the 5th, what they had seen, and he gave them a sovereign. No boat has come up for two days, and the Friday flour boat is missing.
+**Dell told them.** On Friday night (the 13th) Rufe whistled at the wall, and Dell threw him a slate with the tunnel drawn on it: run at the planks, and don't stop. He did not know about the door or the shell. He was to have "out", for himself and Ned, and a fifth. **Ned did not know.** Dell is sitting on his bed in the bunkhouse with his boots on; Osk and Addy are at the door. Maud has said nothing. **Toby has not decided what to do with Dell, or with the four.** The six cells are finished, and full: Threll in the first, Sims in the last, the two guards and the contract men between.
 
-**A man with a glass** lay on the rise on the morning of the 13th and watched the mole being cut up. He is one of Ambler's twelve, and told nobody else. The tunnel was under a tarpaulin.
+**Mr. Ambler is Toby's**, with Fitch, and went back to the Pig Market on Saturday to be just as he was. The noise on Thursday was "a machine blew up, and they ran about like idiots, and mended it", which he can say without looking at his hat. He left the inspector's cap with Toby, for his door. His book is at the Market, in a hatbox, under a brown hat with a duck on it.
 
-**The river tunnel** (`canon/subjects/low-halt.md`): Toby's drawing is right (Flash of Genius, 17): anyone can run out of it in the dark, and nobody can come up it. Marn and Addy are building it, ready tonight.
+**Somebody down the river will know about the boat.** The families at the landing told a bargeman, on the 5th, what they had seen, and he gave them a sovereign. No boat has come up since Thursday, and the Friday flour boat is missing.
 
-**Halvard has both leg irons, and runs**: 40 feet a turn. **The drill gauntlet** is ready tomorrow, the 15th.
+**Halvard has both leg irons, and runs**: 40 feet a turn. **The drill gauntlet** is ready today.
 
 **Overmere.** Threll has laid out a way to Marshal Sele: sixty miles west, twelve hours in the *Obedience*, through the Aldmark wire in the dark at a place that he has marked, and under the second lock of the old canal by ten on a Sunday; she comes out of chapel at eleven, with a different orderly each week, picked by whoever has his old desk. He says not to leave it long. Toby could not tell whether he was honest. **Settled: Sunday the 22nd**, leaving on Saturday the 21st. **Teague goes ahead to scout**, on foot, from first light on Thursday the 12th, to see whether she really walks; they ought to be back about the 19th. Nan takes their place at the *Punctual*. Who goes on the 22nd is not settled.
 
-**Colonel Threll** is in the lamp room, on the other side of the wall from Sims, with the Corporal on the door while Halvard is away. Linnet has moved in with Madam, with Nan next door. Toby has told him, "**You live if you're useful.**" **Six cells** are being built along the back of the engine shed, paid for (30 gp), due today (Marn on the iron, Dell and Ned on the bricks). He wrote four signed sheets on Overmere in the night: the gates, the guard changes, and the canal with its second lock.
+**Colonel Threll** is in the first cell ("warmer than the lamp room"). Linnet has moved in with Madam, with Nan next door when she is home. Toby has told him, "**You live if you're useful.**" He wrote four signed sheets on Overmere: the gates, the guard changes, and the canal with its second lock.
 
 **Threll knows that Toby has the treaty**: he guessed it, because nobody asked him where it was. He has not been told where it is, and said that he did not want to know. **What he gave for it** (Toby could not tell whether it was true):
 - Papers for Marshal Sele go through Intelligence at Overmere, and somebody new got his desk "very quickly". Handing it in at the gate would put it in that man's hands.
@@ -31,8 +31,6 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 **Toby and Maud are friends again.** She will work beside Dell but not eat with him, and wants to be told when Toby is seeing red. If he asks her a thing, he has to want the answer.
 
 **Madam has been shown the wax drum, with Halvard there, and has told them what she knows, for nothing.** She will not name the client. **Threll**: on 19 October a load of coal was paid for, in notes that she had given him herself, "for Mr. Ambrose, and twelve men", to **the blockhouse at Garrick's Cut**, an old railway cutting in the north-west, about thirty miles off (two days with a cart, one hard day on Mabel; Halvard has marched through it). **Also**: twelve barge loads of tower iron are booked for January, for four "weather stations" down the middle of the strip, the first on **Lantern Hill**.
-
-**Dell and Ned**, his brother, are kept at Low Halt to work, and dig footings. Toby killed one of Dell's people in the field on the 7th, a prisoner, and let three go. Maud had asked for Dell's right hand, and to be rid of him; the hand has not been taken.
 
 On the night of the 4th Toby and Halvard read the ledger; then Toby showed him the Corporal's wax drum, and Halvard understood what had called him away. He wept, and thanked him. He means to go in first on Threll, and asked where a frightened man with papers would go; nobody here knows.
 
@@ -102,7 +100,7 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 140 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 8. HP 56/59, everything else back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. **Two signal flares** (red trouble, white come here, green all's well; they burn in water). Shoulder guns: 136 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
 **Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
