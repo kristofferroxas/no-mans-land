@@ -4,13 +4,24 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 ## Now
 
-22 December, year nine of the war, a Sunday, **about a quarter past eleven in the morning**, clear and bitter cold. **Overmere, the chapel, by the front pew.** **Marshal Winifred Sele has read the truce**, all four sheets, standing up, and knows Constance Avery's hand. Toby told her the plain truth: he killed Miss Avery, on orders, and was set up. **Threll stood up, black with coal, and swore to it.** She believes both. "That is for afterwards. You will come when I send."
+23 December, year nine of the war, a Monday, **half past seven in the morning**, red sky, hard frost. **Low Halt, the yard**, about to leave for **Cray Landing, noon**. Going: Toby, Maud, Halvard, Osk, Mabel and Madam, in the *Obedience*. **Toby is level 9, and has still to pick one 3rd-level spell**: Haste, Fly, Revivify or Dispel Magic were offered.
 
-**She has the chapel**: her two keepers (Cope, stunned; Dorrit, who put his cosh down) and the two at the west door are Purkiss's prisoners, with Hobley, tied up in the organ gallery. **Major Stroud has got away**, on a horse, south. His clerk was caught before he had lit a match, so **all of Stroud's files are saved**, his letters from the Weir among them. She holds the truce; she has said that she will keep her own guns quiet, and that it is no use until the commander on the Veshkan side has seen it as well. **She has asked Toby what he wants**, and he has not answered.
+**Marshal Sele has read the truce, and holds it.** Her guns stopped last night, unannounced. She believes Toby, and does not forgive him ("That's for afterwards. You'll come when I send"). It is no use until a Veshkan commander has seen it too. **She has cleared his name**: a white paper in his chest plate, "restored from the 3rd of September... acts under my own hand", to be read out today at every post on the Aldmark line. **Threll and Major Stroud** are Purkiss's prisoners at Overmere, for trial, with Stroud's seven men. All of Stroud's files are saved.
 
-**Where the others are**: Maud and Jem are with Toby, blacked as coalmen, with the cart and Mrs. Beech (the horse). **Marn and Osk** took the closed carriage from the vestry yard, in the coats of Dobson and Crail, and drove it to the old brickworks, two miles out, where the *Obedience* is, with Halvard; Dobson and Crail are tied up there in a drying oven. **Alby and Bert**, two of the garrison, let them through the wire, and had soup. The wire has a trip lamp on it now: step over.
+**General Ilse Maranth is alive**, held in the very railway carriage where the truce was signed, on a dead siding **eleven miles up the old line from the broken bridge**. To be tried on the last day of the year and shot on the first. From Stroud, who told it all in fear, and Maud thinks that is the bottom of him:
+- Eight guards, Veshkan staff police, paid by him, who do not know that it is Quillon's money. Locked from the outside; she is chained to the stove.
+- An engine always in steam, half a mile up the line, takes the carriage away if there is trouble.
+- **A coal man goes monthly**, with forty gold and a sheet with Stroud's initial, on blue squared paper, and is let up to the step. **Due on the 28th.** Toby has the pad, the ink and the seal.
+
+**What Quillon knows**: Stroud wrote on the 21st that somebody was expected at Overmere, "be careful of her", and it reached Captain Brandreth. She has not been told that Sele has the paper, nor that Stroud is taken.
+
+**Pim has been told everything**, Article Six too (the station would be hers), and is moved more than cross: "You get that General out. You can have anything I've got." Madam is packed, with the copied drum.
+
+**Brought home**: Stroud's closed carriage and two good horses, and Mrs. Beech and the coal cart. **Stroud's ward watch**, cracked, which Toby could mend, and put in somebody's coat (it took twenty damage).
 
 **At Low Halt: Mr. Ambler is home** since Friday night, with Fitch, four of his twelve (Barnaby among them) and his book; the other eight have gone to ground till Tuesday, so Toby is deaf at the Pig Market. **Alfred** came for his three gold on Saturday, and Pim kept it: he had tried to sell them to Ambler. **Linnet** has been left be, at the lock; Pim takes it that she has told what she knew. **Teague** is home, arm in a sling.
+
+**The wrist guns are done**, one under each forearm: twelve shots in all, loaded.
 
 **The new flares**, eight, which whistle, each colour with its own note: three blue, three yellow, two violet. Suggested, and not settled by Toby: blue, trouble, come now; yellow, come here; violet, all's well. **Red, white and green are no good any more; Linnet knew them.** Halvard, in the *Obedience*, pulls "go" at any flare.
 
@@ -90,7 +101,7 @@ Session zero and the first session were played on 28 and 29 December 2026 (the s
 
 Lyle and Bram are living at Low Halt now.
 
-**Level 8** has taken hold, for Toby (Intelligence 20) and for Maud (a second Haymaker in a fight).
+**Level 9** has taken hold, for Toby and for Maud (HP 76, +8, the Haymaker 4d8+5).
 
 **His mam, Nell Wrenn, is well** (`canon/subjects/sabeth-crole.md`). Her letters come back stamped *No such man on the strength of this regiment*, the first on 3 September: somebody had his name struck off in a hurry. He has written to her, and Sabeth Crole will carry it. She has her tripod; she will be about until the rifle is ready (two stages of four done).
 
@@ -106,9 +117,9 @@ Eddin Crabbe, charcoal burner, has given his word to say nothing; his tally is i
 
 ## In hand
 
-**Level 8. HP 59/59, the rest as listed.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 8/8. Spell slots: 1st 4/4, 2nd 3/3. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 1/2. Taser punch 0/2. Flares as above. Shoulder guns: 135 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
+**Level 9. HP 66/66, everything back.** AC 17 in the suit, Guardian (gauntlets); 12 out of it. Hit Dice 9/9. Spell slots: 1st 4/4, 2nd 3/3, 3rd 2/2. Flash of Genius 5/5. Tinker's Magic 4/4. Heroic Inspiration: 1. Overrun 2/2. Taser punch 2/2. Flares as above. Shoulder guns: 135 cartridges, and Strake's and Hester's new ones to be sorted. Purse 25 gp 1 sp. Three good long rifles, and a carbine. An elephant gun (empty) and a little silver pistol (empty).
 
-**Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 68/68. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
+**Mabel**: HP 60/60, AC 21 from in front with the shield. **Maud**: HP 76/76. The Bag of Holding is empty, and with him. In the chest plate, with contract no. 3 and the counters: **Keel's two real letters** (`canon/subjects/coldwater.md`).
 
 In his room: one smoke tin, a handcart, rope, a sack. Her signed promise is on the back of a drawing of a kettle.
 

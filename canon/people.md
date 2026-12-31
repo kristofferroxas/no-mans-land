@@ -83,6 +83,8 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Guardsman Lisle**: he/him; nineteen, pink nose; with Brandreth → `canon/heat.md`
 - **Sergeant Purkiss**: he/him; about fifty, red face, cauliflower ear; Aldmark provost sergeant; has the gate at Overmere on Sundays; eight horse and a dog → `canon/subjects/low-halt.md`
 - **Major Stroud**: he/him; in Threll's old office at Overmere; very civil, clean hands; blue squared paper (known only from Purkiss) → `canon/heat.md`
+- **General Ilse Maranth**: she/her; signed the truce for Veshka; held in the carriage where it was signed, to be shot on 1 January → `canon/subjects/overmere.md`
+- **Major Stroud**: he/him; slim, grey moustache, spotless gloves, lavender; Quillon's man at Overmere; in irons → `canon/subjects/overmere.md`
 - **Mr. Tuck**: he/him; the old verger at Overmere; took Toby for an angel → `canon/subjects/overmere.md`
 - **Cope and Dorrit**, **Hobley**, **Dobson and Crail**: he/him, all; Stroud's men → `canon/subjects/overmere.md`
 - **Alby and Bert**: he/him, both; privates of the Aldmark garrison at the wire; had soup → `canon/subjects/overmere.md`

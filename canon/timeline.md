@@ -68,3 +68,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **19 December**: the wall; Dell goes; Teague home, with provosts behind; Threll swears (`canon/subjects/low-halt.md`).
 - **20 December**: the *Obedience* on wheels; Osk home without Linnet.
 - **21 and 22 December**: Alfred; the road to Overmere; the truce in the Marshal's hands (`canon/subjects/overmere.md`).
+- **22 December**: Stroud taken; Toby's name cleared; Maranth found, on paper. **31 December**, her trial; **1 January**, to be shot.

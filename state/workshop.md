@@ -49,6 +49,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Maud's warm glove**: done 19 December, with Maud (24 against 12). Rabbit fur, a clock spring, hot water; twenty minutes gives her the right hand for the day. Extra: warm for four hours. Not for the ring.
 - **A copy of the Corporal's wax drum**, 19 December (17), for Madam.
 - **A heal for wear**, with Varga: an idea of Toby's, for Maud's hands. Not begun.
+- **The wrist guns**, 22 December, with Maud (20 against 16): Strake's pistol and the carbine, cut down, one under each forearm, six shots in each; a prism from the crates makes a red line to aim by. Extra: +1 to hit, and it ignores half cover.
 - **Eight new flares**, 20 December (26 against 12): blue three, yellow three, violet two. Extra: they whistle, each colour with its own note.
 - **Three grenades**, 20 December (17 against 13): 60 feet, 15 across, 5d6, Dex DC 16 for half.
 - **Three putty charges**, 20 December, with Varga (20 against 15, on Inspiration): press on, set a cap, a turn; opens any ordinary door, lock or bars without a roll; 6d10 to a wall or walker, half to anybody within ten feet, Dex DC 16. Extra: minds nothing but the cap.
