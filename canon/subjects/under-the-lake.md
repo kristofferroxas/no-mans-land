@@ -9,3 +9,4 @@ What is known, and who said it. **For a second season; nothing here is pressing 
 - **The key** that goes with the office: iron, worn thin, warm. Toby has it.
 - **From the shore** (25 January): the lake is down by about a man's height, and a weathercock is showing, a long way out.
 - Maud's thought: whoever mended her claw acted like somebody who has visitors.
+- **From Captain Greatorex** (27 January): Quillon had hired her to go in front, on the bottom, in the dark, and asked whether she could hear a thing breathing through a door. She asked for double.

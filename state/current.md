@@ -4,10 +4,11 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-27 January, **year ten**, a Monday, **about two in the afternoon**, bright and hard frost. **Maud's yard, Coldwater**: Toby and Maud, Halvard, Osk, Bess, Sabeth Crole, Norman, the *Obedience*, Mabel, and about four hundred and eighty guests.
+27 January, **year ten**, a Monday, **about eight in the evening**, black dark, hard frost. **The old mill at the end of the mill cut, nine miles from Coldwater**: Toby and Maud, Halvard, Osk, Bess and the *Obedience*, with the food barge, her crew of seven, and Captain Greatorex's river pioneers, all about to go home. At the yard: Sabeth Crole, Norman, Mabel, and about four hundred and eighty guests.
 
 - **The wedding is on Saturday, 1 February, five days off, here.** The plan for the roof, agreed: the old barge upside down over the middle (**up, on eight posts, today**); a pegged frame out over the yard, 50 ft by 40, cut with his father's chisels and by four hundred hands; Corrie's glass in the river end. About 6,400 square feet, for 700 on benches. Mr. Tull, an old shipwright, is in charge of the timber.
-- **Food**: four tons, rung for on the 26th, are coming down by barge from the Weir, due on **Tuesday the 28th by dark**. Soup till then.
+- **Food**: four tons, less a quarter of a ton, taken back at the mill from twenty-eight starving soldiers (`canon/subjects/coldwater.md`). It goes home tonight.
+- **Captain Augusta Greatorex** and her river pioneers, twenty-eight in all, are offered the boat: the Weir, Coldwater, Low Halt and back; soup and a fifth. **They have taken it.**
 - **Beds**: the town, the church with no top (canvas and a stove), the barge, the shed. Low Halt's two hundred have gone home till Friday, all but thirty for building and the watch. Thirty privies.
 - **Mrs. Hester Bunce**, baker, runs the town. Fifty gold for everybody till Sunday, and her oven does the bread; she wants a regular boat put in writing. Toby has sent to Low Halt for that, and for thirty for his purse; it should come on the 28th.
 - **The bell**: the bronze case of a shell that Toby stopped with four minutes on its clock. For the church, or the wedding. A hundredweight of old powder is drying.
@@ -56,9 +57,9 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## In hand
 
-**Level 13. HP 94/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 0/1 (the posts, 27 January). **Maud's Lift is spent today.** Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 13. HP 70/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 2/4, 2nd 3/3, 3rd 2/3, 4th 0/1 (the posts, 27 January). **Maud's Lift is spent today.** Five pairs of night goggles (60 ft), for Toby, Maud, Halvard, Osk and Bess; the *Obedience*'s tyres are quiet. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 0/2. High guard 1/3. The wings are in the fourth slot.
 
-The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (DC 16; **cold**: no spark or flame), eight grenades, one charge of putty with a clock (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. **His watch holds Haste, ten goes a day**: whoever presses it keeps the concentration. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
+The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, four sleep smokes (DC 16; **cold**: no spark or flame), eight grenades, one charge of putty with a clock (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. **His watch holds Haste, ten goes a day**: whoever presses it keeps the concentration. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, with them. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
@@ -68,7 +69,7 @@ The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes,
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The frame, and the glass. The barge with the food. A frock. The wedding.
+- Home with the barge. The frame, and the glass. A frock. The wedding.
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)

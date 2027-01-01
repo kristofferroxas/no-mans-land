@@ -37,6 +37,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Mr. J. Pargeter**: he/him; about seventy, silk hat, humbugs; held since 17 January; and **Wilfred**, his lad with the lantern (he/him) → `canon/subjects/gasworks.md`
 - **Private Albert Rowe** (he/him, dead two winters) and **Jinny Rowe**, his mam (she/her), of Kettle Street, the Weir: → `canon/subjects/boiler-road.md`
 - **Mrs. Hester Bunce** (she/her, baker, runs Coldwater) and **Mr. Tull** (he/him, old shipwright, of the Weir's ropes): → `canon/subjects/coldwater.md`
+- **Captain Augusta Greatorex**: she/her, about fifty, thin, pleasant, a sword with a red thread; river pioneers; runs the boat → `canon/subjects/coldwater.md`
 - **Mrs. Philippa Crane**: she/her, about eighty, black bonnet, stick; judge at the Weir → `canon/subjects/lantern-hill.md`
 - **Corporal Tasker** (he/him, old, 4116) and **the joiner, Rudge** (he/him, red beard; his cousin is a girl of Thackray's with a bandaged head): → `canon/subjects/carrow.md`
 - **Major Agnes Thackray**: she/her; big, tired, grey-haired, specs on a string; discharged Aldmark officer, fifty-five people left of four hundred → `canon/subjects/carrow.md`
