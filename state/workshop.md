@@ -94,3 +94,5 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Enlarge** works: Maud, twelve feet tall, caught the *Obedience*.
 - **Quiet boots for Maud**, 11 January (17, with a Flash): billiard felt over the studs and claws.
 - **The hot tank**, planned for Coldwater, 12 January (27): a separate boiler, heated off the forge, lagged, up in the loft, with a float and a coil. A day's work.
+- **The missile**, 14 January, on the road, with Maud (20 against 20, with a Flash): as big as a cigar, above the coil on his left forearm; a hollow charge of putty behind a copper cone with a lucky dint in it. **One shot, 120 feet, 8d6, and double to anything that is built** (Dexterity DC 17 for half, for people near it).
+- **The coil rifle** was sighted for Sabeth and handed over, 13 January (26).

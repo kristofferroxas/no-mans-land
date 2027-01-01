@@ -4,7 +4,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-13 January, **year ten**, a Monday, **half past ten in the morning**, sun. **Quillon's room at the top of the dam, the Weir**: Toby and Maud, getting ready to go home in a hurry. A wire came from Pim: Sabeth Crole has been at Low Halt since seven, will not sit down, and will tell only Toby. He is telephoning her, and then they set off: nine hours by the *Obedience*.
+14 January, **year ten**, a Tuesday, **half past midnight**, snow. **On the road north to Carrow**, in the *Obedience*: Toby, Maud, Halvard (driving), Osk, Bess and **Sabeth Crole**, with Mabel on a flat sledge behind. They ought to be there by ten in the morning.
+- **Carrow is held.** Sabeth told him on Monday evening. On Wednesday the 8th **Captain Lockyer** and **thirty-five** discharged, unpaid Aldmark men crossed the bridge and took the village for the winter: forty houses, in a bowl in the hills. They are eating the sheep, and there is a gun on the bridge. **Nell Wrenn is made to cook for them**, with a rifleman in her kitchen. She had a black eye, two days old ("the oven door"). Sabeth, as a pedlar, put his letter in her hand; she sent word that he should stop where he is, and that she is fine.
+- **Left behind**: Madam, Nan and Brandreth bring the white boat to Low Halt with four tons of Weir coal. Quillon has sent a list of who should sit on her trial; Quist has that in hand. Pim has lent her shotgun, and wants it back.
 - **Carrow, and his mam.** He has asked Maud to come with him to see her. Nell Wrenn is stubborn and kind, suffers no fools, and makes a brilliant treacle tart. Carrow is **120 miles north of Low Halt**, past Coldwater: about two days by the *Obedience* or Mabel, three by river, one by train if it runs. His father died before the war: a wood crafter, not a big man, very good with his hands, who felled trees so that they came down like a lever, and made houses, cribs, and birds that flapped when a handle was turned. Toby is the only child. **Number Twenty-four of the roundabout is to be for him**: in wood, with wings and a handle. The other twenty-three are tin.
 - **Quillon is locked up at the Weir**, in the front gatehouse, and is to be tried there, in her own street, by the people it happened to. Captain Quist has the key. The Guards and the city would not let her be taken back to Low Halt, and Toby gave way. *Not settled: who sits on it, and which day.*
 - **The lake**: nineteen gates were opened at noon. The water broke the river ice and nearly drowned Bert Cobley and five others, whom Toby and Maud had left tied up at the last bend. Bess got three, and Maud the rest. Holroyd shut the gates again. They open again tomorrow, two of them, then four the next day, to let the ice off first.
@@ -64,14 +66,14 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 - Soup for everybody and a fifth of any job; no wages. Sandy is kept, with Jem to watch him. The eleven crates marked EGGS are known only to Toby, Maud and Pim. The wall is done; the glasshouse has eleven panes up.
 - Three hounds, King, Paco and Ellie, on Toby's word only. Bubba, the boar, and three sows. The *Punctual*'s master is Hallam Voss.
 - **Maud**: they love each other, and have said so. Pim put her on the list as Wrenn, on purpose; Toby said that it suits her. They are engaged. The Haymaker 4d8+5. He has the key to her father's yard, and has asked her for a home and a shop, just for them; she said that it is there already, at Coldwater, and wants a new floor.
-- **Sabeth Crole** carries his letter to his mam, due about the 15th. Her coil rifle has been finished since 12 December, and wants only sighting to her eye.
+- **Sabeth Crole** has her coil rifle, sighted (26), and has come along to see what it does. They are square.
 - Purse and box: `state/books.md`.
 
 ## In hand
 
-**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
-Wrist guns: six shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (three of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
+**The missile**: one. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (three of them strong: DC 18), eight grenades, three charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 

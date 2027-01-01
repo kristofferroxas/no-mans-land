@@ -89,3 +89,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **11 January, year ten**: wreckers, in the fog, at three in the morning. By noon everybody is at Mr. Penner's. By eleven at night they are at the last bend.
 - **12 January, year ten**: in by the wings, at midnight. Out again by half past one, with Arthur, and the letters. At nine the Sovereign walks home, and there is a fight in the gallery. Gate fourteen is shut, and Holroyd gives up his keys. At ten Sturm comes over the hill. The lake begins to go down. The ice goes out, and six men are got off it.
 - **13 January, year ten**: breakfast at the top of the dam. Sabeth Crole is back, and will not sit down.
+- **14 January, year ten**: on the road to Carrow, all night.

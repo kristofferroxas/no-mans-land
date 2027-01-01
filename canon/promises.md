@@ -21,7 +21,6 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *29 November; with Maud, both ways, shaken on.* Shouting is allowed; never being mean. If either is ever going, they say so to the other's face.
 - *29 November; to Noll, Pask and Sims.* Not to be hurt, and to be fed, so long as they come in peace and are sworn off the bounty.
 - *27 November; to Lyle and Bram.* They may come and stay at Low Halt later, if they bring news and find a source of food. (They, for their part, are to forget the contract.)
-- *21 November; with Sabeth Crole.* She finds out whether his mam is safe, alone, writing nothing down, and tells only him; if she is well she is left be; if somebody is watching the door Sabeth will know it. In return, the coil rifle, when it is built: that is all of its price, and settles the favour.
 - *20 November; from Eddin Crabbe.* He will tell nobody what he saw at the bridge or at Low Halt. He keeps his word.
 - *20 November; to Gedge, Dunny, Miller and the boy.* Food, and work with him, beginning with hauling the coal. (The Duchess walks: that part is done.)
 - *Early September, before the story; to Sergeant Bea Marrable.* She opened the gate the night he ran, and it cost her her rank. He owes her for it. No due date; he does not know where she is.
@@ -34,7 +33,6 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 (What others have promised or owe him.)
 
 - *1 December; from Halvard Oke.* He will not come at Toby, or touch anybody at Low Halt, "under this roof", until he has walked out from under it. After that he promises only to come from the front. Later that night: not at all, while A.T. is living.
-- *1 December; from Sabeth Crole.* His letter, put into his mam's hand by the middle of January.
 - *30 November; from Mrs. Cobb.* A sack of flour every week, for as long as she grinds.
 
 - *12 November; from Tolley.* Free passage on the ferry for him, Maud and Mabel, for her lifetime.
