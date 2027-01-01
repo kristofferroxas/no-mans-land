@@ -4,42 +4,22 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-5 January, **year ten**, a Sunday, **a quarter past two in the afternoon**, grey, no wind. **Low Halt**: Toby and Maud, at the door of the shed. The party leaves for the hill at four.
+6 January, **year ten**, a Monday, **one in the afternoon**, bright, blue, bitter. **The top of Lantern Hill.** Toby, Maud, Halvard, Osk, Nan and Madam are there as riggers, in flat caps; Toby has a broom, his suit under his coat. The *Obedience* and two field guns are at the willow; the *Duchess* (Marn, Hob) is hidden in the trees to the north.
 
-- **The working**, in chalk on the shed wall: turn the pumps by steam while the lake is down. Maud's figures (26): sixty big boilers, walker size, fourteen hundred tons of coal, which the Weir has; forty-two days, and four to spare. **The hole in it: where sixty boilers come from.** Toby has it on the tip of his tongue (16 against 20; a Flash would make it 21). An old walker from the second year has just floated past on its back.
-- **The river rose at Low Halt at ten past two, to the inch.** The end of the tunnel is flooded.
-
+- **The tower is up**: sixty feet, four legs, rigged. The river had taken the fourth leg; they hauled it out on Sunday night (Maud's fire, Halvard's shoulder, Mrs. Garrow's walker) and worked until ten to twelve. Pull the brass pin, forty feet up, and it falls on the four posts. Maud pulls it.
+- **The first barge came at noon**: Dray, a box, four men (still on the barge), two Guards in plate, with their helmets off. **Dray** is up the tower, and has found the pin and the filed bolts; they whispered down a brass horn, "Please say that it's yours." Toby said that it was, and asked for help. A Guard had grown suspicious. **Dray is on his side** (a Flash, 15), and has talked the Guard round (19 against 11).
+- **Still to come**: Quillon at two, in white, with more Guards; the Proof, by about dark. **Toby means to meet her at two, with his face showing.**
+- **The answer to the second card** is in his chest plate, on one sheet, signed by them both (M. Wrenn): pumps turned by steam for the forty-two days, on sixty boilers **out of the dead Weir walkers that lie all over the strip**, dug out by the families and the armies; the Weir's own fourteen hundred tons of coal.
 - **The second card**, read down the telephone by Teague; Kit brought it, and she wrote it out herself: "A correction. It has been put to me that the lake might be let down first. It might. Through twenty gates it is sixty-one days, and nobody is drowned. I ought to have said so. The pumps stop on the nineteenth day, and with them the heat, the light, the ovens, and the water in every house: forty thousand people, in February. If anybody has an answer to that, I should be glad to see his working. I. Quillon."
-- **The water came to Cray Landing at ten past nine, to the minute**, three feet five on the wall, with a shed on it. The *Punctual* was safe in her basin. It reaches Low Halt at ten past two.
-- **The *Duchess* left at six**, with Marn, Hob and a crew, for the trees north of the hill. She took a corner off the new fence.
 - **What makes the sound**: a white four-legged walking machine as big as a coal wagon, with nobody inside, on the river road about twenty miles beyond Lantern Hill, behind two people on foot with lanterns. It goes through what is in its way (a barn). It does not stop. **Toby reckons that it will be at the hill by about dark on Monday.** Brandreth would not say a word; his face, and Tace, did: it is called **the Proof**; it is blind without its two lanterns; whatever it has been hit with, it is ready for that the next time, so the blows have to be of different kinds. He has seen it used, and is ashamed of it.
-
-- **The plan for Monday the 6th**, Toby's:
-  - *Sunday morning*, before the river rises: the *Duchess* walks to the trees on the north side of Lantern Hill, by the high road. *Sunday night*: Toby, Maud, Halvard, Osk, Nan and Madam go in as riggers, in flat caps.
-  - *Noon*: the box comes, with its maker and few others. That is the best time to nick it, break it, or ask.
-  - *Two o'clock*: **Toby meets Quillon, with his face showing.** Madam is to be there.
-  - *Dark*: whatever the four posts are for. Eight hooks, sixteen people, behind the beacon. **The tower is set to fall on the posts**, when Maud pulls the pin. Two field guns are at the willow. If it goes wrong, run for the *Obedience*.
 - **What Madam says of her**: she comes by water, in white, by two; the box first; six of the Guard; she will look at every bolt, and likes to work after supper. She has a suit of her own, a good deal bigger than his, made when she was twenty-six, fed from under the city, so she must bring something with her to feed it: look for a cart.
 - **Captain Brandreth is locked up at his own asking** until it is over: if he heard the plan he would be bound to tell her. Tace took it hard.
-
-- **Quillon's card** came at nine, by Penner's boy, on skates (twelve, a blue nose; his tracks were the ones from the 31st); it is nailed to every post on the river. She has read Article Eleven, and gives the times and heights if her dam is broken full: Tanner's Row four minutes, the last lock five hours, Cray Landing seventeen, Low Halt twenty-one, eleven feet over the rails, sixty-one thousand people in all. Whoever gives the order is to sign it by name. **To prove it, she opens one gate of twenty, by one foot, at noon on the 4th. The river rises three feet two inches at Low Halt at ten past two on the 5th.** Toby makes that just after nine in the morning at Cray Landing, with the ice coming in front of it.
 - **Kit**, Penner's boy, has gone back to the lock with an answer: Toby and Maud's sum, on paper, for letting the lake down through the gates, slowly, so that nobody is drowned. So Quillon will know that they have thought of it.
 - **The *Punctual* is safe**, in the walled basin behind the net sheds. **Hallam Voss is her master**, in writing, signed by Toby; he takes supper, not soup. Teague and Perce are there.
-- **The hill**: a man in a bowler hat looked through a glass at noon on the 3rd, wrote something, waved, and went home (Osk's note, by Dot). Two legs are up. So far as anybody there knows, all is in order.
-- **The tunnel is empty.** A stick marked in feet is in the river bank.
-- **The two hundred have gone home**, with General Ostrey. General Maranth, Petra and her eleven stopped. Forty-one families are being placed by Pim. **Madam comes to the hill on the 6th.**
-- **Done for Monday**: eight door hooks; Petra's field gun on the engine's flat truck. Twenty satchels (a smoke, a flash-bang, nose plugs, a flare).
-- **The wings are done.** Sunday evening is free, or for the road.
-- **Seen on the 2nd**: the river had dropped an inch.
-- **The mast at Lantern Hill is going up, on purpose** (`canon/subjects/lantern-hill.md`). Toby and Maud filed four bolts out of two hundred and twelve, and one brass pin, forty feet up, holds it all: pull it, and it falls whichever way Toby has chosen (not chosen yet). Mrs. Garrow, Ginger Bob and the riggers build it, and are paid by the Weir. **Sergeant Pipe** will write in his book that the hole was blasting for the footings. **Osk is there, with Dot and Little Percy**, keeping them to it; the three field guns are to be hidden. It is wanted by dark on **the 6th**, when somebody important comes to look, with a box.
 - **Captain Brandreth gave Madam the answer**: "Yes. I examined it. I passed it because it did what it was for. I did not ask what that was, and I ought to be asked why not." He also told her of a fault in some work, which he may not name: it can be started, and nobody has found out whether it can be stopped; "in the spring, all of it, all at once". She has taken his command, and "she'll want to see it stop". **So Toby and Pim think that the somebody important on the 6th is Quillon herself.**
-- **Brought home**: Brandreth, Tace and Lisle; the top hat, and her three, in a net.
-- Somebody on skates came up the river to the bend below Low Halt during the party on the 31st, looked, and went back south.
-
-- **Pim** read out Article Six from a barrow: Low Halt belongs to the sixty-one who sleep there regularly, by name, in alphabetical order.
 - **Madam** used to spend New Year's with Quillon, on top of the dam.
 - **From the bridge**: Colonel Zeman, who has given up, Major Irena Sedlak, who has the case with the sentence in it, Captain Havel, Sergeant Ruzek and twenty men, disarmed; the court's train is at the bridge. Kolar is with Vlk.
-- **General Maranth**, General Ostrey and his twelve, Captain Hallam and his forty, Lieutenant Krall and her twenty-four, Petra and the two hundred, and Purkiss are all at Low Halt.
+- General Maranth and Pim have charge at Low Halt. The river stands three feet two up, and the end of the tunnel is flooded.
 
 ## The peace
 
@@ -62,13 +42,13 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 10. HP 73/73.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 10/10. Slots 1st 4/4, 2nd 3/3, 3rd 2/2. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. The wings are in the fourth slot.
+**Level 10. HP 73/73.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 10/10. Slots 1st 4/4, 2nd 3/3, 3rd 2/2. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. The wings are in the fourth slot.
 
 Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, three sleep smokes, three grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 84/84, both Haymakers, the ward watch full. Brandreth has her warm glove. **Osk** is at Lantern Hill. **Halvard** 136/136, Governor not used. **Osk** 46/46. **Vlk** 39/39.
+**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 84/84, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: three goes left of four. **Halvard** 136/136, Governor not used. **Osk** 46/46. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
