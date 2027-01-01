@@ -4,13 +4,15 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-7 January, **year ten**, a Tuesday, **half past one in the afternoon**, bright, freezing. **A boathouse on the river, sixteen miles south of Lantern Hill**: Toby and Maud, with the *Obedience* behind a hedge, a woman, her small boy, and the two lantern men, Cecil and Stanley, by the stove.
+8 January, **year ten**, a Wednesday, **about ten in the morning**, snowing. **Low Halt, the cells**: Toby, rested, in front of Quillon's bars. Maud and Pim are in the yard.
 
-- **Cecil** (big, bald) was webbed on the ice and gave up; **Stanley**, who had gone in the river, had stopped breathing, and Toby brought him back. Both are glad to be his; they only do the lanterns.
-- **Cecil told the postman at ten this morning that the mast had come down on the Sovereign, and that she is dead.** The postman is **Arthur**, on skates, bound for the Weir and Mr. Holroyd. He stops for his tea at Mr. Penner's, at the last lock; the *Obedience* could be there about dark. So two stories are going to the Weir: the bird's "Home Sunday", and this. **Toby has not said what he will do about it.**
+- **The card**: sewn in the flap of the postman's bag, typed: "BY ORDER. All letters for the Sovereign from either army's GUNNERS to be given to me, and not to her. G. Holroyd." It has been there for four years. Arthur said that one General sent nine. **Quillon has just read it.** She knows his typewriter; she has never had a letter from a gunner in her life, and thought that it was because nothing was wrong. She has asked, "Which gunner? What did he want?" **Toby has not answered.** He knows that it must be General Sturm; the breech plate is under his bench, in a sack.
+- **What the Weir has been told**: by bird, "Home Sunday"; by Mr. Penner's letter, which Arthur carries, due at nine tonight, that the mast came down in a wind, and that she is quite well, had tea, and will be longer than she said. Arthur told nobody else that she was dead.
 - **Gervase Holroyd changed all the locks on the gallery** the day that Quillon left. He said that it was for the damp.
-- **Gone home, this morning, down the river**: the white boat, with the *Duchess* holding her by a rope; Quillon and the lieutenant (for cells), seven Guards and the boat's six (to be split up among the soldiers), Halvard, Osk, Nan, Madam, Dray and Ivy. The lieutenant had sawn her ropes with the lid of a soup tin, and came for the drawing in bare feet; Toby knocked her out. She is in a chain.
-- **The boilers**: Marn has charge, with as many people as she can get. **One of sixty** (the dead walker under the tower).
+- **Prisoners**: Quillon (second cell on the left), Captain Brandreth next to her, by his own wish; the lieutenant, in a chain; seven Guards and the white boat's six, split up among the soldiers; and seven taken last night at the last lock, six riflemen and a sergeant, a big woman with a red scarf, just arrived. Pim has no beds. Cecil and Stanley, the lantern men, are with Toby by choice.
+- **At the last lock** (about fifty-six miles south of Lantern Hill): Mr. Penner, now convinced; Kit; and two barges, with about forty tons of iron for her masts.
+- The white boat is tied up by the bridge; the *Duchess* is home.
+- **The boilers**: Marn has charge, with as many people as she can get. **Three of sixty**, by the coal heap.
 
 - **Toby and Maud are to be married.** He asked her last night on the boat, and she said yes. She wears a ring of spring steel with a small ruby, a bearing out of the Proof's hock. No day, place or parson fixed. The sign over the shop is to be **Wrenn & Wrenn**, hers first. "Like a sod, with good intentions" is to go on the cake.
 
@@ -53,13 +55,13 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 3/4, 2nd 2/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 Wrist guns: six shots. Shoulder guns: 134. Five smokes, three flash-bangs, three sleep smokes, two grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 92/92, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: two goes left of four. **Halvard** 146/146, Governor not used. **Osk** 54/54. **Vlk** 39/39.
+**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 92/92, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 146/146, Governor not used. **Osk** 54/54. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 

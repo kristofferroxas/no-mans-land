@@ -82,4 +82,5 @@ One line per day played, in order: the story date, then the main beats, with the
 - **4 January, year ten**: she opens a gate, at noon. That night Toby flies.
 - **5 January, year ten**: the river rises. Quillon's second card asks for an answer. Toby's answer: the boilers of the dead walkers.
 - **6 January, year ten**: the tower on Lantern Hill is finished. Dray comes with the box. Quillon is beaten, under the tower, and dug out alive. The Proof is broken. That night, on the white boat, Toby asks Maud to marry him.
-- **7 January, year ten**: level 11.
+- **7 January, year ten**: level 11. The lantern men and the post are caught.
+- **8 January, year ten**: Quillon, in a cell at Low Halt, reads Holroyd's card.

@@ -114,7 +114,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Mr. Tuck**: he/him; the old verger at Overmere; took Toby for an angel → `canon/subjects/overmere.md`
 - **Cope and Dorrit**, **Hobley**, **Dobson and Crail**: he/him, all; Stroud's men → `canon/subjects/overmere.md`
 - **Alby and Bert**: he/him, both; privates of the Aldmark garrison at the wire; had soup → `canon/subjects/overmere.md`
-- **Mr. Penner**: he/him; sixty-odd; the lock-keeper at the last lock; reads the sign (known only from Crewe) → `canon/heat.md`
+- **Mr. Penner**: he/him; Josiah; sixty-odd, a pipe, slippers, geraniums; the lock-keeper at the last lock; will not tell a lie; on good terms with Toby since 7 January → `canon/heat.md`
 - **Rufe**: he/him; a river thief of Coldwater, let go on 7 December; dead, 15 December → `canon/subjects/low-halt.md`
 - **Davey**: he/him; big, red scarf; the prisoner Toby killed on 7 December; Rufe's friend → `canon/subjects/low-halt.md`
 - **Alfred**: he/him; one of the four thieves taken on 15 December; sharp; bought small by Pim, on trial → `canon/subjects/low-halt.md`

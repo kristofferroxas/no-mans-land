@@ -237,3 +237,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **2 January**: a queue from the ticket office to the water tower, of people who have heard about Article Six.
 - **3 January**: Ostrey took the two hundred home at eight, singing. At nine a boy on skates brought Quillon's card (wording in short in `state/current.md`).
 - **4 January**: Captain Brandreth asked to be locked up, so as not to hear the plan for the hill.
+- **7 and 8 January**: the white boat came home with Quillon and the prisoners; then Toby and Maud, with seven more. Pim saw the ring.

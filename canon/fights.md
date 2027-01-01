@@ -56,3 +56,4 @@ One row per fight, oldest first, added at each update. The DM checks the last ro
 | 6 January, about six | The river, two miles above the hill | The white boat: six aboard, one rifle | The *Obedience* without lamps; a ten-second count by Message; three shots into the engine; the bird caught in the air | none | none | Nobody |
 | 7 January, six in the morning | The deck of the white boat | The lieutenant of the Guard, barefoot, with a bread knife | A door, two fists and a knee | none | none | Nobody |
 | 7 January, one o'clock | The ice behind a boathouse, sixteen miles south of the hill | Cecil, a lantern man, with a pistol | Wings, Web, Mage Hand | none | none | Nobody; Stanley nearly died, of the river |
+| 7 January, five in the evening | The last lock | A sergeant and six riflemen; Arthur, the post | Haste on Maud, claws on the ice; talk of socks; Hypnotic Pattern over all seven | none | none | Nobody; a hat |
