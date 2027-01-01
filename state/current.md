@@ -4,9 +4,11 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-2 January, **year ten**, a Thursday, **nine in the morning**, grey, a thaw. **Low Halt**, the yard: Toby, rested, not yet suited; Maud about.
+2 January, **year ten**, a Thursday, **half past eight in the evening**. **Low Halt**: Toby and Maud, at the bench, over her boots.
 
-- **The question open: where he starts.** A queue of families wants to know where to stand, now that the strip belongs to whoever lives on it. Ostrey and Maranth can send the two hundred home today; **Petra** and about a dozen have asked to stay. Marn is not speaking to him, over a walker that got sunk. The wings want a day, with Maud. Madam wants a word, and has her outdoor boots on.
+- **Settled at supper**: **Petra and eleven more stay** (three gunners, a baker). General Ostrey takes the rest of the two hundred home in the morning. Pim has found places for forty-one families. **Madam comes to the hill on the 6th**: she wants Quillon to have to look at her, and says that she may cry, or do something very silly.
+- **Under way, by others, from tonight**: eight door hooks for stopping walkers (Marn); twenty satchels, each a smoke, a flash-bang, plugs and a flare (Addy and ten); a field gun on a flat truck behind the engine (Petra); the glasshouse; the *Punctual*.
+- **Toby's evenings**: tonight, Maud's boots; Friday and Saturday, the wings; Sunday, "the Anvil" for Maud, or the high guard again, or bed.
 - **The river has dropped an inch** at the edges overnight. Toby noticed; nobody has said why.
 - **The mast at Lantern Hill is going up, on purpose** (`canon/subjects/lantern-hill.md`). Toby and Maud filed four bolts out of two hundred and twelve, and one brass pin, forty feet up, holds it all: pull it, and it falls whichever way Toby has chosen (not chosen yet). Mrs. Garrow, Ginger Bob and the riggers build it, and are paid by the Weir. **Sergeant Pipe** will write in his book that the hole was blasting for the footings. **Osk is there, with Dot and Little Percy**, keeping them to it; the three field guns are to be hidden. It is wanted by dark on **the 6th**, when somebody important comes to look, with a box.
 - **Captain Brandreth gave Madam the answer**: "Yes. I examined it. I passed it because it did what it was for. I did not ask what that was, and I ought to be asked why not." He also told her of a fault in some work, which he may not name: it can be started, and nobody has found out whether it can be stopped; "in the spring, all of it, all at once". She has taken his command, and "she'll want to see it stop". **So Toby and Pim think that the somebody important on the 6th is Quillon herself.**
@@ -43,7 +45,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, three sleep smokes, three grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
-**Mabel** 60/60, at Low Halt. **Maud** 76/76, both Haymakers, the ward watch full. Brandreth has her warm glove. **Osk** is at Lantern Hill. **Halvard** 126/126, Governor not used. **Osk** 38/38. **Vlk** 39/39.
+**Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
+
+**Maud** 84/84, both Haymakers, the ward watch full. Brandreth has her warm glove. **Osk** is at Lantern Hill. **Halvard** 136/136, Governor not used. **Osk** 46/46. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 

@@ -93,7 +93,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Lieutenant Dagny Krall**: she/her, not thirty, tall; Veshkan staff police; once served the General at the lakes → `canon/subjects/low-halt.md`
 - **Emil**: he/him; one of her men; **dead**, 29 December
 - **Colonel Brauer**: he/him; Veshkan, from the depot at the junction; fur collar, a bay horse → `canon/subjects/broken-bridge.md`
-- **Petra**: she/her; Veshkan gunner, a corporal; would not fire on the General → `canon/subjects/broken-bridge.md`
+- **Petra**: she/her; Veshkan gunner, a corporal; stayed at Low Halt with eleven more; would not fire on the General → `canon/subjects/broken-bridge.md`
 - **Captain Hallam**: he/him, about forty-five; Aldmark battery on the ridge, four miles west → `canon/subjects/low-halt.md`
 - **Colonel Zeman**: he/him, 60, thin, a good overcoat; president of the court that was to try Maranth → `canon/subjects/broken-bridge.md`
 - **Major Irena Sedlak**: she/her, 45, a stammer; the same court; asked twice for the evidence → `canon/subjects/broken-bridge.md`

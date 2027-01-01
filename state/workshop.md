@@ -50,6 +50,9 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **A copy of the Corporal's wax drum**, 19 December (17), for Madam.
 - **A heal for wear**, with Varga: an idea of Toby's, for Maud's hands. Not begun.
 - **The mast at Lantern Hill, rigged**, 1 January, with Maud (29 against 17): four filed bolts and a pin; Toby chooses which way it falls.
+- **The high guard**, 2 January, with Maud (17 against 17): the forearm plates come up by themselves. When he is hit, a reaction takes 1d10+5 off it, three times a short rest. No extra; another evening and a 22 would give one ("cover her", "bounce" or "once more"). The slip coil and the pivot were drawn and not built; one of the three fitted at a time.
+- **For the 6th, by others, begun 2 January**: eight door hooks (two people pull a walker's firebox door off), twenty satchels, a field gun on a flat truck. Drawn, not begun: plate shields, squad telephones, skirts for the *Obedience*, a grapple for the *Duchess*.
+- **The Anvil** (an idea, for Maud): a belt coil that stores half of what hits her, for her next punch, once a fight.
 - **Wings** (planned, 31 December): the frame, then the lift; tinker's DC 17 each, an evening apiece. Spring steel and drawn copper from the eggs; the bird to copy.
 - **The field telephone**, 30 December, with Maud (25 against 14): a bully tin, a magnet, a hatpin. Hooks to any wire. Extra: listens without being heard.
 - **Marn's platters**, 30 December: six feet long, hinged, from a walker's shin guards. They shut by themselves.
