@@ -4,20 +4,20 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-8 January, **year ten**, a Wednesday, **nearly ten at night**, snow. **Low Halt**: Toby and Maud, in the packing room, with General Sturm on the telephone.
+9 January, **year ten**, a Thursday, **about half past eleven in the morning**, blue, still, very cold. **Coldwater, Maud's yard**: Toby and Maud by themselves, with the *Obedience*. The floor of the loft has just given way under them, and Feather Fall let them down. He wants to begin Wrenn & Wrenn: a light that cuts, or the roundabout.
 
 - **The plan: take Quillon home by Sunday the 12th.**
-  - *Thursday, first light*: the white boat (mended) goes south with Quillon, Madam, Halvard, Brandreth, Osk and Nan; Cecil and Stanley know the river. The lieutenant and the seven Guards stay with Pim.
+  - *Gone this morning, an hour late*: the white boat, south, with Quillon, Madam, Halvard, Brandreth, Osk and Nan; Cecil and Stanley know the river. The lieutenant and the seven Guards stay with Pim.
   - *Friday night*: Maud boxes at the Pig Market, Toby in her corner. *Midnight*: the two of them go south in the *Obedience*, ten hours by road. *Saturday, dinner time*: everybody meets at Mr. Penner's lock. Arthur will be back with news.
   - *Sunday, ten in the morning*: the front gate. Quillon gets off first; Toby is a step behind, in the suit.
-- **Her guarantees**, to be written and sealed before they go: a letter to the wall, that they are her guests; the order to open the twenty gates as Toby's paper says; her resignation, undated, which Toby may date if she does one thing that is not on the list. She will come back to her cell afterwards.
+- **Her guarantees**, written, sealed and left with Toby: a letter to the wall, that they are her guests; the order to open the twenty gates as Toby's paper says; her resignation, undated, which Toby may date if she does one thing that is not on the list (**in his chest plate**). She will come back to her cell afterwards.
 - **Holroyd** did it. The card in the postman's bag kept nine letters of Sturm's from Quillon for four years. Casting 212 was condemned; Madam paid for it to be melted, on a docket that he signed; he plugged it and sold it. Quillon broke down over her own mark. Her only way in is the front gate; its men would open for her and nobody else.
-- **General Sturm has been told**, badly, and means to bring all sixty guns on Sunday, and not one. He promised before not to fire until Toby says that the dam is dry. **General Maranth is being fetched to the telephone to calm him.**
+- **General Sturm** knows. General Maranth talked him down from sixty guns (27): **four, unloaded, on the hill, at ten on Sunday**, where Holroyd can see them.
 - **What the Weir has been told**: by bird, "Home Sunday"; by Mr. Penner's letter, which Arthur carries, due at nine tonight, that the mast came down in a wind, and that she is quite well, had tea, and will be longer than she said. Arthur told nobody else that she was dead.
 - **Gervase Holroyd changed all the locks on the gallery** the day that Quillon left. He said that it was for the damp.
 - **Prisoners**: Quillon (second cell on the left), Captain Brandreth next to her, by his own wish; the lieutenant, in a chain; seven Guards and the white boat's six, split up among the soldiers; and seven taken last night at the last lock, six riflemen and a sergeant, a big woman with a red scarf, just arrived. Pim has no beds. Cecil and Stanley, the lantern men, are with Toby by choice.
 - **At the last lock** (about fifty-six miles south of Lantern Hill): Mr. Penner, now convinced; Kit; and two barges, with about forty tons of iron for her masts.
-- The white boat is mended, and tied up by the bridge; the *Duchess* is home.
+- The *Duchess* is home, and so is Mabel.
 - **The boilers**: Marn has charge, with as many people as she can get. **Three of sixty**, by the coal heap.
 
 - **Toby and Maud are to be married.** He asked her last night on the boat, and she said yes. She wears a ring of spring steel with a small ruby, a bearing out of the Proof's hock. No day, place or parson fixed. The sign over the shop is to be **Wrenn & Wrenn**, hers first. "Like a sod, with good intentions" is to go on the cake.
@@ -29,7 +29,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 - **Ingrith Quillon is beaten, and alive**: short, stout, about sixty, in a cardigan, with a broken wrist, a cut head, and cracked spectacles that Madam put on her. The white armour, the cart that fed it, the brass lily and the dead walker are scrap under four tons of iron. **With no lily there is no March**, unless somebody makes another; Dray says that they do not know how to stop the machines.
 - **Her lieutenant**, about twenty-seven, is very good and very stubborn. The box marked WAGES is unopened.
-- **Level 11.** Toby: Spell-Storing Item, Cure Wounds (2d8+5), ten a day, not yet put into anything; Enlarge/Reduce prepared. Maud: a third punch. Halvard: Nobody Passes. Osk: three Called Shots a fight.
+- **Level 11.** Toby: Spell-Storing Item, Cure Wounds (2d8+5), ten a day, **in Halvard's belt**; Enlarge/Reduce prepared. Maud: a third punch. Halvard: Nobody Passes. Osk: three Called Shots a fight.
 - **The answer to the second card**: pumps turned by steam for forty-two days, on sixty boilers out of dead Weir walkers, and the Weir's own fourteen hundred tons of coal. She would say forty-four days.
 - **The second card**, read down the telephone by Teague; Kit brought it, and she wrote it out herself: "A correction. It has been put to me that the lake might be let down first. It might. Through twenty gates it is sixty-one days, and nobody is drowned. I ought to have said so. The pumps stop on the nineteenth day, and with them the heat, the light, the ovens, and the water in every house: forty thousand people, in February. If anybody has an answer to that, I should be glad to see his working. I. Quillon."
 - **Captain Brandreth is locked up at his own asking** until it is over: if he heard the plan he would be bound to tell her. Tace took it hard.
@@ -61,7 +61,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 3/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, eight sleep smokes (five of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 

@@ -85,3 +85,5 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The limpet**, 6 January, with Maud and Marn (22 against 15): a field gun shell and a grenade on a magnet; 6d6, and the leg goes; three kinds of damage at once. Used on the Proof. He could build another with a shell.
 - **Supplies**, 8 January, with a roomful: five sleep smokes (27; DC 18), five flash-bangs (16), six grenades (13), four charges of putty (21; each has a clock).
 - **The white boat's engine**, 8 January: mended (19).
+- **The belt**, 9 January: Halvard's; Cure Wounds (2d8+5), ten a day, from the Spell-Storing Item.
+- **Ideas for Wrenn & Wrenn**: a light that cuts; the first pony of the roundabout.

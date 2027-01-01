@@ -23,3 +23,7 @@
 - They loaded the boiler in an hour. At eleven Toby stopped a skiff with no lamp and got the letter, and sent the oarsman home to his mother. They took the barge down the cut by the weir in the dark.
 - He told Maud that she was easy to talk to. Both their hearts were going like donkey engines.
 - By day Mabel towed the barge, and the two of them measured her on the walk. Her hip is a spring that steam only has to cock.
+
+### 9 January, year ten
+
+- Toby and Maud came by themselves, in the *Obedience*, to look at the floor. The gate fell off. Her room is at the top of the stair, with a round window on the river and a hat-sized fireplace. The floor fell in, with both of them on it.
