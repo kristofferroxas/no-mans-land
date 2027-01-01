@@ -90,6 +90,7 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 
 (Small, specific things earned in play, dated.)
 
+- 6 January, year ten: two cuts under the arm, from a lieutenant of the Enamel Guard, and the first Lightning Bolt he ever let go of.
 - 3 November: a hatchet cut at the ribs, and Osk's bullet, both sewn with sail thread by Pim.
 - 4 November: Sprague's sabre, under the arm.
 - 8 November: a ring of small white scratches on the shin plate, and backward tooth marks all down the left side, from the mudlongs.

@@ -4,7 +4,7 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 
 ## As it stands
 
-- Quillon of Tessaly Weir meant the first of four "weather stations" for it: half a mast by dark on 6 January, a box for the top, coming by river, four posts with rings in front, and somebody important to look on. Toby took the iron, and is letting it go up, rigged: four filed bolts (left-handed, like all of them), and a brass pin forty feet up that lets it all down, on to the four posts. Osk and Dot are there.
+- **The tower is down**, on the four posts, and Quillon's armour, the box and a dead walker are under it (6 January).
 - There is a hole in the road by the willow big enough for a cow, and a hired walker at the bottom of the river.
 - **The Proof** is walking there, from the Weir, due about dark on the 6th: white, four legs, as big as a coal wagon, nobody in it (`state/current.md`).
 
@@ -14,3 +14,4 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 - That afternoon they waited for the freight with three field guns and a charge under the road. Mrs. Garrow opened her walker's hands. The sergeant ordered the other to step on Toby; he blew the road, and pulled the driver, Percy, out through the hatch, and Maud caught him. The walker went through the ice, and its chain began to take the sledge and twelve riggers in after it; a web and a drawn pin stopped it, and Maud lifted half a ton off Ginger Bob.
 - That night he and Maud rigged the bolts by lantern. Sergeant Pipe agreed to have been blasting.
 - **5 and 6 January**: the rise in the river carried off the fourth leg, left by the road; Toby, Maud, Halvard and the riggers hauled it out in the dark. The tower was finished at ten to twelve. At noon E. Dray came with the box, found the rigging at once, and took Toby's side.
+- **6 January**: Quillon came at two, and read the working on her knee. She knew the tower was rigged, and stood under it. It fell; she held it on her hands because Dray was beneath, and asked if they were out. Toby dragged Dray clear, Maud hit her, and it came down. Toby had her dug out. Madam put her spectacles on her.

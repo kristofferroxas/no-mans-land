@@ -76,7 +76,8 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Dell**: he/him; river thief of Coldwater, went over the wall on 13 November; led the ambush at the level crossing → `canon/subjects/low-halt.md`
 - **Ned**: he/him; about eighteen; Dell's brother → `canon/subjects/low-halt.md`
 - **Wilf and Tull**: he/him, both; two of the garrison at Garrick's Cut, unpaid → `canon/subjects/garricks-cut.md`
-- **Ingrith Quillon**: she/her; the Sovereign of Tessaly Weir; "the client" → `canon/heat.md`
+- **Ingrith Quillon**: she/her; about sixty, small and stout, cropped grey hair, spectacles; the Sovereign of Tessaly Weir; "the client"; Toby's prisoner since 6 January → `canon/subjects/lantern-hill.md`
+- **The lieutenant of the Guard**: she/her, about twenty-seven; name not given yet; prisoner → `canon/subjects/lantern-hill.md`
 - **Sergeant Orla Brack**: she/her; about fifty; holds the blockhouse at Garrick's Cut for Toby → `canon/subjects/garricks-cut.md`
 - **Crewe**: he/him; about thirty-five, clipped beard, good gloves, dove-grey cape; a rider who carries the office's letters; taken 16 December → `canon/subjects/low-halt.md`
 - **Captain Brandreth**: he/him; of Tessaly Weir; polite; white plate ; about forty, very straight, grey at the sides; served soup at Low Halt, 18 December → `canon/heat.md`
