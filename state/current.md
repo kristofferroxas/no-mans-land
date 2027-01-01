@@ -4,10 +4,12 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-11 January, **year ten**, a Saturday, **noon**, thin sun. **Mr. Penner's kitchen, the last lock**, over sausages: Toby, Maud, Bess, Quillon, Madam, Halvard, Brandreth, Osk, Nan, Cecil, Stanley and Mr. Penner. The *Obedience* and the white boat are both here. *Next: together to the Weir tonight, and the front gate at ten on Sunday morning.*
-- **Holroyd is suspicious.** On Thursday a brass bird came to the boat with a note in his hand: "My dear lady, glad of it. Shall I have No. 1 gate greased for Sunday, or leave it? And how is the chest? G.H." Quillon has nothing wrong with her chest: it is a test, to learn whether she is free to speak. **They did not answer.** They have his bird, under a colander.
-- **Arthur has not come.** Dora Tabor, seventeen, came on his skates, with his bag: Mr. Holroyd is "giving him buns". Her printed notice: "The Sovereign comes home on Sunday at ten. She has been unwell. A quiet street, please. G. Holroyd, for her." She had heard that Quillon was dead.
-- **In the flap of the bag**, sewn in red, was a note from Arthur: "He knows she's took. Grating, on the bell. Not the lift. 3 and 8 has their hats on. A."
+11 January, **year ten**, a Saturday, **eleven at night**, hard frost, no moon. **The last bend of the river before the Weir**, everybody. Holroyd has put a chain across, with an ice boat and six foundrymen in leather aprons, and they are holding **Dora** there, her hands tied; she never got home. They have a **rocket** to warn the wall. Hypnotic Pattern has just caught four of the six, and Dora; two are still up; and the man with the string round his finger fell over and pulled it. **The fuse is lit.** Toby is on the ice, 120 feet off.
+- **The plan.** *Midnight*: Toby and Maud go in by the wings, Invisible, for the winch of the grating, then the bell, then Arthur. *Nine on Sunday*: Quillon at the front gate, an hour early and no band, with Halvard, Brandreth (free), Madam and Bess; she tells the gunners on the wall about the two covered guns. Osk and Nan are on the hill with a glass. *Ten*: Sturm, with four guns, who still thinks that it is ten.
+- **What Holroyd has been told**: his bird went back on Saturday with a true note in Quillon's hand: wreckers on the south road, the engine over a quarry, nobody hurt, do not expect her at ten on Sunday. She said nothing of her chest. Nobody knows whether he believes it.
+- **What Dora told them**: he keeps Arthur in the sorting office; he has told the Guards that folk have taken the lady and will make them open the door; he has sent for a doctor and had the lift greased; Mr. Mossop's men have carried their beds up to the gallery.
+- **The notice at the Weir**: "The Sovereign comes home on Sunday at ten. She has been unwell. A quiet street, please." Half the city thinks that she is dead. (His note to the boat had asked after her chest, as a test.)
+- **In the flap of the bag**, sewn in red, was a note from Arthur: "He knows she's took. Grating, on the bell. Not the lift. 3 and 8 has their hats on. A." *The grating is over the inner arch of the yard, behind the front gate. The hats are covers on two guns of the twelve on the wall: cast in the same winter as casting 212, and as bad.*
 - **Maud won** on Friday night, in the fourth. **Bess Tarrow**, whom she beat, has been hired: soup and a fifth. She drives, and has the Hook.
 
 - **Coldwater**: five river thieves are at work on the yard, for soup and a fifth, by their own choice. The gate is up, upside down. Nose, whose name is **Norman**, was a baker, and has proved it with a hazelnut marzipan: he is to make the wedding cake. Toby likes cheesecake, and Maud treacle tart.
@@ -68,7 +70,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 2/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, eight sleep smokes (five of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 

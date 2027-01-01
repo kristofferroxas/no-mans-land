@@ -92,3 +92,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The Hook**, 11 January, for Bess (24 against 17, built on the road at night): a claw on thirty feet of lift wire, on a spring, with a drum at the elbow. It fetches them in, or takes her to a wall.
 - **Boilers**: three in hand, of sixty; four more, from traction engines, lie in the quarry on the south road, and Winifred Gull is getting them out.
 - **Enlarge** works: Maud, twelve feet tall, caught the *Obedience*.
+- **Quiet boots for Maud**, 11 January (17, with a Flash): billiard felt over the studs and claws.

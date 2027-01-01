@@ -86,4 +86,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **8 January, year ten**: Quillon, in a cell at Low Halt, reads Holroyd's card. The plug in Sturm's gun is Holroyd's. Sturm is told.
 - **9 January, year ten**: the white boat goes south. Toby and Maud go to look at a floor. The first pony is made.
 - **10 January, year ten**: the return of the Anvil. She wins, in the fourth. Bess Tarrow is hired.
-- **11 January, year ten**: wreckers, in the fog, at three in the morning. By noon everybody is at Mr. Penner's.
+- **11 January, year ten**: wreckers, in the fog, at three in the morning. By noon everybody is at Mr. Penner's. By eleven at night they are at the last bend.
