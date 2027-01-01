@@ -4,7 +4,8 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-12 January, **year ten**, a Sunday, **ten in the morning**, bright and bitter. **The hill above the Weir**: General Sturm has come over the top with four guns (unloaded), on a grey horse. Toby and Quillon are walking **Gervase Holroyd** up to him, in borrowed boots, with the casting book. He has confessed before the whole city, and means to say the names of the eleven. Halvard told the crowd that they should hear the names, and then see.
+12 January, **year ten**, a Sunday, **about noon**, bright and bitter. **The gallery of the dam, the Weir**: General Sturm and Gervase Holroyd have turned the first wheel together, and **the lake is going down**, by nineteen gates (fourteen stays shut and boarded). About two months to dry, and some days over.
+- **General Sturm is satisfied.** On the hill he put a pistol to Holroyd, who could not get past the second name. Quillon read ten from the letters; the eleventh had worn through at the fold. Toby took the pistol up with his thumb under the hammer, and sang the Ave, badly, and Sturm finished it, and said the name: **Anton Lipa**, nineteen. Holroyd is to write to all eleven mothers, take every letter himself, and say on the step what he did. After that he is to make bells. Sturm wants no more guns.
 
 - **The gallery is settled.** Mr. Mossop found lead in his own machine, and stopped. The plug in gate fourteen blew; Toby froze the jet, and Maud, Holroyd, Mossop and the four of the night shift let the stop-boards down in one go. **Fourteen is shut and boarded, its frame cracked across.** Nobody was hurt but Maud and Toby. Holroyd then sat down and told it: a winter with no coal, a cold pour, two hundred men's work. He knows all the names of Sturm's eleven.
 - **Gate fourteen must be left out of the draining**, whatever Toby's paper says: nineteen gates, and about three days longer.
@@ -66,7 +67,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 62/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 2/4, 2nd 3/3, 3rd 0/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 62/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 2/4, 2nd 3/3, 3rd 0/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 0. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 Wrist guns: six shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (three of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 

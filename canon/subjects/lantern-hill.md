@@ -34,3 +34,5 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 - At nine she walked up to the front gate without a band, after Toby had talked to her like a corner man, and the city knew her. Toby and Maud went in by the drain under the spillway.
 - In the gallery the fight stopped when Maud's fist found lead in the Charger's arm. Toby showed Mr. Mossop the book. The plug in gate fourteen blew; the ice and the stop-boards held it, with everybody helping, Holroyd among them. He gave up his keys and told it all.
 - In the street Holroyd confessed aloud, Madam hit him with her handbag, and Halvard put his coat on him. The Guards broke out and charged, till Quillon got to speak. At three minutes to ten Sturm came over the hill.
+- **The hill, ten o'clock**: Sturm, the pistol, the eleven names, and the Ave. The wall and the street joined in, with other words. Holroyd owes eleven letters, by hand, and then bells.
+- **The draining began** before noon: Sturm and Holroyd turned the first wheel together.
