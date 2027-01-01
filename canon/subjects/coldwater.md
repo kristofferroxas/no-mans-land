@@ -30,3 +30,8 @@
 - They put in a new one, of oak, by dark, and danced on it. Under the old boards was a carved leg, marked "No. 1, near fore" in her father's hand: he had begun her roundabout when she was nine. That night they made the rest. **Number One is called Duke**: oak and brass, as big as a cat, and it gallops when the pole turns.
 - Near midnight five river thieves came for the *Obedience*, and got the two of them instead.
 - The five stopped on, to mend the gate and mind the yard. Norman, the one with the nose, turned out to be a baker.
+
+### 13 January, year ten (said at the Weir)
+
+- Maud told Toby about her family. Her mam sang the sums. Her dad never said a word; he moved your hammer to where it was easier to reach. Walt is younger than she is, and will walk her up. Two of her father's old men could still be written to.
+- The ponies are to be tin, because the two of them are metal, all but **Number Twenty-four**, which is wood, with wings and a handle, for Toby's father.

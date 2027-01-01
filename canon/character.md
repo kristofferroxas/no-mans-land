@@ -41,6 +41,10 @@ Saves: Con +6, Int +9, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +9,
 | Wrist guns (22 December) | +10 | 1d8+5 piercing | 60 ft | One on each forearm, six shots in each. In place of a punch, or one as a bonus action. No disadvantage with an enemy close. A red line of light: +1 to hit (counted), and it ignores half cover |
 | Shoulder guns | +9 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or in the action: one shot in place of each of his two attacks, or four shots with the whole action. Belt-fed, no reloading; 144 cartridges |
 
+## His family
+
+His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood crafter, not a large man, very good with his hands. He cut a notch so that a tree came down like a lever, and made houses, cribs, and birds with mechanical bits that looked as if they were flapping. Toby liked that bit, and had built his own brass bird before he saw where it came from. Only child. (Told to Maud, 13 January, year ten.)
+
 ## Features and resources
 
 - **Extra Attack**: two attacks with the action. Jab, kick or Overrun on top, as the bonus action.
