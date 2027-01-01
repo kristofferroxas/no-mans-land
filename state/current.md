@@ -4,13 +4,13 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-17 January, **year ten**, a Friday, **half past ten at night**, black dark, a bit of wind. **The gasworks, four miles below Coldwater** (`canon/subjects/gasworks.md`), taken without a shot landing: Toby, Maud, Halvard, Osk, Bess, Sabeth Crole, Mabel, Major Thackray and about fifty-five, and the Dunnages with Edie's one-armed walker and the *Obedience*.
+20 January, **year ten**, a Monday, **half past six in the evening**, a blizzard, black dark. **The top of Long Meg**, a hill of a mile at one in six, on the road from the gasworks to the Weir, about half way: Toby and Maud, with two mugs of tea, and Major Thackray with her list.
 
-- **SIXTY BOILERS.** All of them are found: thirty-one here, polished and whole; twenty-two in the yard (the Dunnages' six, five from the shell road, five from the ford and the pool, and the Hanger Wood three, which count as six); three at Low Halt; and four with Winifred Gull, due there today. **They are fifty-six miles from the Weir, or near it, and are wanted by about the 31st.**
-- **Open: Mr. Pargeter**, seventy or so, sorry for nothing, in a blanket, with a bag of humbugs. He shut the gas off himself, sooner than see young Wilfred hurt. Put to Kris: take him to the Weir, to be heard by the streets.
-- **Open: his men**, about thirty-one, unhurt, half of them asleep. Put to Kris: soup.
-- **Open: how to haul sixty boilers.** The river is ice. There is the railway, the *Punctual*, sledges, and a hill. The bird went to Low Halt on the evening of the 16th to ask for two hundred to pull; no answer yet.
-- **The Dunnages are in**, for soup.
+- **Open, and urgent: eleven are missing.** The snow plough went over the top before the rope went, with no coal: nine Aldmark engineers, and **Peg** and **Edie Dunnage**, who had cadged a ride. Toby has seen a red lamp swinging, a long way down the far side, and getting slower.
+- **The boiler train**: sixty boilers on forty sledges, about twelve hundred people. Seventy-five of ours, Pargeter and his thirty-one, 210 from Low Halt with the *Duchess* (Marn, Pim), 200 of Marshal Sele's engineers with sixty heavy horse and the plough, and the first of a thousand from the Weir, who came to meet them. Forty teams are promised by Sturm. Eight miles on the 18th, eleven on the 19th. Wanted by about the 31st; they had hoped for the 25th.
+- **The Weir is ready**: Captain Quist has had nine hundred people in the pump house since the 13th, and has laid sixty beds of brick, with the pipes.
+- **The Long Meg Houses**: thirty rooms of boilers, rails and tarpaulin, forty people in each, all warm. Nobody else is in danger tonight.
+- **Mr. Pargeter** hauls with the third team, and is to tell every street in the Weir what he was going to charge it.
 
 - **Where the story is going (agreed with Kris): season one ends at the wedding, 1 February.** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
 - **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **All sixty are found.**
@@ -56,19 +56,19 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## In hand
 
-**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 0 (back with a long rest). Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 12. HP 79/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 2/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (DC 16; **cold**: no spark or flame), eight grenades, one charge of putty with a clock (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
-**Mabel** 60/60, at the gasworks. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
+**Mabel** 60/60, on Long Meg. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 158/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
+**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 102/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- Sixty boilers, to the Weir. Somebody to tell the Old One, in March, when it is dry. Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
+- The plough. Then the boilers, to the Weir. **When he next wakes: Haste goes into the Spell-Storing Item, kept on him, and Cure Wounds comes out of Halvard's belt** (Kris, 20 January; confirm in the morning). Somebody to tell the Old One, in March, when it is dry. Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)

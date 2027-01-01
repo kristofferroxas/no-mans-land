@@ -70,3 +70,4 @@ By the rule of 5 December, a fifth of what a job pays is for those who went: Mau
 
 Set aside and not yet handed over; none of it is bought.
 - **15 January, year ten**: all of the purse (27 gp, and the odd silver) given to Dan Hebden for Carrow's flour and oats. **Purse: 0.** The box at Low Halt is unchanged (702 gp 6 sp).
+- **17 January, year ten**: Mr. Pargeter's safe, 2,500 gp. All of it paid out: Major Thackray's fifty-five first, then one gold a day each for about three hundred people for seven days. Nothing kept.
