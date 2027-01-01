@@ -26,7 +26,7 @@ Tobias "Toby" Wrenn, he/him, 31, human. Goes by Toby. Artificer (Armorer), 2024 
 |---|---|---|---|---|---|
 | 10 (+0) | 14 (+2) | 14 (+2) | 20 (+5) | 12 (+1) | 8 (-1) |
 
-HP: 73. Hit Dice: 10d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +6 (Alert). Proficiency: +4.
+HP: 80. Hit Dice: 11d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +6 (Alert). Proficiency: +4.
 
 Saves: Con +6, Int +9, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +9, Acrobatics +6, Perception +5, Survival +5, Athletics +4. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
 
@@ -48,9 +48,10 @@ Saves: Con +6, Int +9, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +9,
 - **Armour model**: changed at a short or long rest with smith's tools. Now: Guardian.
 - **Defensive Field** (Guardian): bonus action while at half HP or less, 5 temporary HP.
 - **Infiltrator**: +5 ft speed, advantage on Stealth (cancels the half plate's disadvantage).
-- **Spell slots**: four 1st-level, three 2nd-level and two 3rd-level, back on a long rest. Save DC 17, attack +9.
+- **Spell-Storing Item** (level 11, 7 January): after a long rest, one spell of levels 1 to 3, at its lowest level, goes into a weapon or a tool; whoever holds it can use it, ten times a day. First choice, Cure Wounds.
+- **Spell slots**: four 1st-level, three 2nd-level and three 3rd-level, back on a long rest. Save DC 17, attack +9.
 - **Cantrips**: Mending, Mage Hand, Ray of Frost, **Message** (120 ft; its first use, on New Year's Eve, was to tell Maud that he loves her).
-- **Prepared**: Cure Wounds, False Life, Grease, Jump, Feather Fall, Blur, **Web** (chosen at level 7) (Feather Fall and Blur pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter, **Lightning Bolt, Hypnotic Pattern**. One more, of 3rd level, still to be chosen; he may swap it after any long rest.
+- **Prepared**: **Enlarge/Reduce** (level 11), Cure Wounds, False Life, Grease, Jump, Feather Fall, Blur, **Web** (chosen at level 7) (Feather Fall and Blur pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter, **Lightning Bolt, Hypnotic Pattern**. One more, of 3rd level, still to be chosen; he may swap it after any long rest.
 - **Magic Item Adept** (level 10): may be attuned to four items at once; four replicated items at once. The new plan is **wings** (built 4 January, `state/workshop.md`; the fourth item).
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
 - **Replicated items** (3 at once since 19 November): **Helm of Awareness** (made 19 November: a hair of copper inside the brow; it hums when somebody means him harm; advantage on initiative, and while awake he is not surprised), Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.

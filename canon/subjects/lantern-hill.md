@@ -17,3 +17,4 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 - **6 January**: Quillon came at two, and read the working on her knee. She knew the tower was rigged, and stood under it. It fell; she held it on her hands because Dray was beneath, and asked if they were out. Toby dragged Dray clear, Maud hit her, and it came down. Toby had her dug out. Madam put her spectacles on her.
 - At a quarter past four the Proof came up the hill, blinded, and they broke it at the left hock, where somebody had bodged a pin with a bolt.
 - At five the white boat slipped away; by eight Toby had towed her back, with her crew.
+- **That night**, on the white boat, Toby and Maud were engaged.
