@@ -4,7 +4,8 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-12 January, **year ten**, a Sunday, **one in the afternoon**, bright and bitter. **The river bank at the last bend, below the Weir**: Toby, Maud and Bess, in blankets, with the General's grey horse and six rescued foundrymen. Nothing is pressing. Maud has asked whether they stop the night at the Weir, or go home (they would be in by ten).
+13 January, **year ten**, a Monday, **morning**, sun. **Quillon's own room, at the top of the dam, the Weir**, lent by her: Toby and Maud in her narrow bed, with a breakfast tray from Arthur, and a pigeon. Nothing is pressing. They are talking about the wedding, and about their families. *They told Pim by bird that they are home today; she has asked for coal.*
+- **Carrow, and his mam.** He has asked Maud to come with him to see her. Nell Wrenn is stubborn and kind, suffers no fools, and makes a brilliant treacle tart. Carrow is **120 miles north of Low Halt**, past Coldwater: about two days by the *Obedience* or Mabel, three by river, one by train if it runs. His father died before the war; Toby is the only child.
 - **Quillon is locked up at the Weir**, in the front gatehouse, and is to be tried there, in her own street, by the people it happened to. Captain Quist has the key. The Guards and the city would not let her be taken back to Low Halt, and Toby gave way. *Not settled: who sits on it, and which day.*
 - **The lake**: nineteen gates were opened at noon. The water broke the river ice and nearly drowned Bert Cobley and five others, whom Toby and Maud had left tied up at the last bend. Bess got three, and Maud the rest. Holroyd shut the gates again. They open again tomorrow, two of them, then four the next day, to let the ice off first.
 - **General Sturm is satisfied.** On the hill he put a pistol to Holroyd, who could not get past the second name. Quillon read ten from the letters; the eleventh had worn through at the fold. Toby took the pistol up with his thumb under the hammer, and sang the Ave, badly, and Sturm finished it, and said the name: **Anton Lipa**, nineteen. Holroyd is to write to all eleven mothers, take every letter himself, and say on the step what he did. After that he is to make bells. Sturm wants no more guns.
@@ -36,7 +37,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 - **Ingrith Quillon is beaten, and alive**: short, stout, about sixty, in a cardigan, with a broken wrist, a cut head, and cracked spectacles that Madam put on her. The white armour, the cart that fed it, the brass lily and the dead walker are scrap under four tons of iron. **With no lily there is no March**, unless somebody makes another; Dray says that they do not know how to stop the machines.
 - **Her lieutenant**, about twenty-seven, is very good and very stubborn. The box marked WAGES is unopened.
-- **Level 11.** Toby: Spell-Storing Item, Cure Wounds (2d8+5), ten a day, **in Halvard's belt**; Enlarge/Reduce prepared. Maud: a third punch. Halvard: Nobody Passes. Osk: three Called Shots a fight.
+- **Level 12** since this morning: Toby, War Caster; Maud, Roll With It; Halvard, Catch; Osk, Cold Breath (`canon/character.md`, `canon/stats.md`). **Level 11** was: Toby: Spell-Storing Item, Cure Wounds (2d8+5), ten a day, **in Halvard's belt**; Enlarge/Reduce prepared. Maud: a third punch. Halvard: Nobody Passes. Osk: three Called Shots a fight.
 - **The answer to the second card**: pumps turned by steam for forty-two days, on sixty boilers out of dead Weir walkers, and the Weir's own fourteen hundred tons of coal. She would say forty-four days.
 - **The second card**, read down the telephone by Teague; Kit brought it, and she wrote it out herself: "A correction. It has been put to me that the lake might be let down first. It might. Through twenty gates it is sixty-one days, and nobody is drowned. I ought to have said so. The pumps stop on the nineteenth day, and with them the heat, the light, the ovens, and the water in every house: forty thousand people, in February. If anybody has an answer to that, I should be glad to see his working. I. Quillon."
 - **Captain Brandreth is locked up at his own asking** until it is over: if he heard the plan he would be bound to tell her. Tace took it hard.
@@ -62,27 +63,27 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 - **Madam** came home by choice. **Linnet** too: Nan watches her, she is not to go out at night, and the Corporal challenges her. Mr. Ambler and Fitch are home. Brack and ten hold the blockhouse.
 - Soup for everybody and a fifth of any job; no wages. Sandy is kept, with Jem to watch him. The eleven crates marked EGGS are known only to Toby, Maud and Pim. The wall is done; the glasshouse has eleven panes up.
 - Three hounds, King, Paco and Ellie, on Toby's word only. Bubba, the boar, and three sows. The *Punctual*'s master is Hallam Voss.
-- **Maud**: they love each other, and have said so. Pim put her on the list as Wrenn, on purpose; Toby said that it suits her. They are engaged. She boxes on 10 January, with Toby in her corner. The Haymaker 4d8+5. He has the key to her father's yard, and has asked her for a home and a shop, just for them; she said that it is there already, at Coldwater, and wants a new floor.
-- **His mam, Nell Wrenn, of Carrow**, is well; Sabeth Crole carries his letters, for a coil rifle (two stages of four done).
+- **Maud**: they love each other, and have said so. Pim put her on the list as Wrenn, on purpose; Toby said that it suits her. They are engaged. The Haymaker 4d8+5. He has the key to her father's yard, and has asked her for a home and a shop, just for them; she said that it is there already, at Coldwater, and wants a new floor.
+- **Sabeth Crole** carries his letter to his mam, due about the 15th. Her coil rifle has been finished since 12 December, and wants only sighting to her eye.
 - Purse and box: `state/books.md`.
 
 ## In hand
 
-**Level 11. HP 62/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 2/4, 2nd 2/3, 3rd 0/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 0. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 Wrist guns: six shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (three of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 92/92, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 146/146, Governor not used. **Osk** 54/54. **Vlk** 39/39.
+**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 158/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- Soup. Where three hundred people go next.
-- Quillon, the dam, Lantern Hill. Brandreth's answer.
-- The wings, in two stages, tinker's DC 17 each. The mortar and the cylinder. The coil rifle. The yard at Coldwater. The roundabout.
+- Who sits on Quillon's trial, and when. Home with coal. The boilers (three of sixty, and four in the quarry).
+- Carrow. The wedding. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
+- The mortar and the cylinder at the crossing. Sighting Sabeth's rifle.
 - (Kris adds to this.)
 
 ## Read first
