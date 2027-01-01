@@ -4,14 +4,15 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-24 January, **year ten**, a Friday, **morning**, sun. **Quillon's room at the top of the dam, the Weir**: Toby and Maud, in bed with an egg each, after sleeping round the clock. Everybody is rested.
+24 January, **year ten**, a Friday, **seven in the evening**. **The steps of the pump house, the Weir**: everybody is there, every window is lit, and people are having baths. Toby has just called Ingrith Quillon back, as she was being led in, to ask about a door.
 
-- **All sixty boilers are in the pump house**, bedded, piped and coaled, a week early (the pumps stop on about the 31st). Captain Quist has asked Toby to be the one to light them. The whole hill has been waiting outside since five, with chairs and grandmothers, and Sturm's gunners have put a ribbon on a gun. **Open: whether he goes now, and who else has a hand on the match.**
-- **Private Albert Rowe is home**, in Kettle Street, with his mam, Jinny (`canon/subjects/boiler-road.md`).
-- **Mr. Pargeter** has begun to scrub every doorstep in the city: two hundred and six streets. Nobody told him to. Peg has the list.
-- **Here**: Halvard, Osk, Bess, Sabeth Crole, Mabel, Major Thackray's people, the Dunnages, Pim, Marn and the *Duchess*, Low Halt's two hundred, and Marshal Sele's engineers.
-- **Still to do before the wedding** (1 February, Coldwater): Quillon's trial; Walt, who has not been told; a roof on the far end of the shed; a dress.
-- **The old road under Long Meg** is for March.
+- **The boilers are lit**, by Toby, Maud and Jinny Rowe with their hands on the one rod (29 against 15, a natural 20). The pumps took it, and there is heat to spare: hot water in every house in the Weir, which it has never had. The lake can go.
+- **Quillon has been tried**, and found guilty of all of it. **Life**: no office, vote or key; her name off everything; a room locked from the outside; and every morning, with a bag of tools, to mend whatever is broken in nine thousand houses, one after another, knocking first. She is to stand in front of Miss Avery's sister. The first house is Jinny Rowe's (`canon/subjects/lantern-hill.md`).
+- **She said to Toby**: when it is dry, there is a door. She was told to leave it shut, by somebody who was frightened, and never went to look.
+- **Level 13**, for Toby, Maud, Halvard and Osk: **the picks are not made yet.** Sheets still show level 12.
+- **Here**: Halvard, Osk, Bess, Sabeth Crole, Mabel, the *Obedience*, Major Thackray's people, the Dunnages, Pim, Marn and the *Duchess*, Low Halt's two hundred, and Marshal Sele's engineers. Mr. Pargeter is scrubbing steps.
+- **Before the wedding** (1 February, Coldwater, two days off by the *Obedience*): Walt, who has not been told; a roof on the far end of the shed; a dress; word to Nell, a week ahead.
+- **For March**: the old road under Long Meg, the Old One, and the door.
 
 - **Where the story is going (agreed with Kris): season one ends at the wedding, 1 February.** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
 - **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **All sixty are found.**
@@ -28,7 +29,6 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## The Weir and the rest
 
-- **Quillon is locked up in the front gatehouse at the Weir**, to be tried in her own street. Captain Quist has the key, and a list from Quillon of who should sit, all people who cannot stand her. No day yet.
 - **The gates**: two opened on the 13th, four on the 14th; fourteen stays shut, its frame cracked. About three days longer than sixty-one.
 - **Holroyd** has confessed, and owes eleven letters to eleven mothers, by hand, in person, then bells. **General Sturm** is satisfied.
 - **Madam, Nan and Brandreth** bring the white boat to Low Halt with four tons of coal.
@@ -69,7 +69,7 @@ The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes,
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- Lighting the boilers. Then the trial, Walt, and the shed roof.
+- The door. Level 13. Walt, and the shed roof.
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)

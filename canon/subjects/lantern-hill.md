@@ -39,3 +39,9 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 - Quillon was ready to go back to her cell at Low Halt, and the Guards and the street stood in the road. Toby said that she should be tried here. She went into the gatehouse by herself, and asked for a pencil.
 - The opened gates lifted the river ice. Six foundrymen were still tied up at the last bend. Bess rode the General's grey and cut three loose; Toby and Maud took an ice boat, broke the picket's chain with Shatter, and Maud went out over the floes with a rope. All six lived. The ice ought to have been let off first, and nobody had thought of it.
 - That night they danced in the street. Quillon lent Toby and Maud her own room at the top of the dam, with a bath that runs hot off the turbine.
+
+### 24 January, year ten: the boilers, and the trial
+
+- Toby asked Jinny Rowe to help light the boilers ("He had the bridge. It's the same road"). All sixty lit, one after another; a valve stuck, and he tapped it. The street lamps came on in daylight, and somebody's tap ran hot. Sturm's gun fired ribbon.
+- **The trial** was held the same afternoon on the pump-house steps, before twelve on kitchen chairs, whom the city had chosen, Jinny among them. Quillon made no defence. Arthur read out nine names. Halvard spoke of Miss Avery: small, a blue hat, sick on trains, half an egg sandwich. Maud said that Quillon could mend things, and could have been doing it for nine years; it was the only thing that reached her. Toby lost his place, and asked for a proper judge. The crowd dropped its ice and took it up.
+- **Mrs. Philippa Crane**, about eighty, judge here for twenty-two years until Quillon did away with her, sat with Major Sedlak for Veshka and Major Thackray for Aldmark. Guilty, by all twelve. She would not have the lake. For life, and the nine thousand houses.
