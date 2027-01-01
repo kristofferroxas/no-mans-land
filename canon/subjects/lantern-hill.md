@@ -19,3 +19,7 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 - At five the white boat slipped away; by eight Toby had towed her back, with her crew.
 - **That night**, on the white boat, Toby and Maud were engaged.
 - **7 January**: the lieutenant got loose and was knocked down with a door. Everybody went home down the river.
+
+### 9 to 11 January, year ten
+
+- Holroyd sent a bird to the white boat, with a question meant to show whether Quillon was free. It was kept and not answered. On the 11th Dora came with the post instead of Arthur, and a notice that the Sovereign would come home on Sunday at ten. Arthur had sewn a warning into the flap of his bag.

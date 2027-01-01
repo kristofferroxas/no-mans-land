@@ -46,6 +46,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *14 December; to Mr. Ambler.* A door at Low Halt with his name on it, as inspector (hung, 15 December); soup, and a fifth of any job his news brings in, for him, Fitch, and his twelve when they come with something.
 - *6 January; to Maud.* To marry her; to love and cherish her, and keep showing up. No day fixed.
 - *6 January; to Maud.* A home and a shop, just for the two of them, when it is all done: Tolley's yard, Coldwater. It wants a new floor.
+- *11 January; to Winifred Gull and nine others.* Soup and a fifth. *From them*: four boilers out of the quarry, home to Marn by about the 17th, and no more lamps.
 - *10 January; to Bess Tarrow.* Soup and a fifth. (She has not been told what it means.)
 - *10 January; to Norman and four others.* Soup and a fifth, to mind the yard at Coldwater and mend the gate. Norman makes the cake.
 - *8 January; to Quillon.* To take her home by Sunday the 12th.
