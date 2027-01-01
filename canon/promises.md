@@ -50,7 +50,6 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *11 January; to Winifred Gull and nine others.* Soup and a fifth. *From them*: four boilers out of the quarry, home to Marn by about the 17th, and no more lamps.
 - *10 January; to Bess Tarrow.* Soup and a fifth. (She has not been told what it means.)
 - *10 January; to Norman and four others.* Soup and a fifth, to mind the yard at Coldwater and mend the gate. Norman makes the cake.
-- *8 January; to Quillon.* To take her home by Sunday the 12th.
 - *6 January; to Quillon.* A proper trial. Until then, a cell, with guards.
 - *3 January; to Hallam Voss.* Master of the *Punctual*, signed. Supper, not soup.
 - *2 January; to Madam.* She comes to Lantern Hill on the 6th.

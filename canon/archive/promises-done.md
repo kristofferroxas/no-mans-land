@@ -31,3 +31,4 @@ Kept, 23 December; she chose to come home again, and Linnet with her:
 
 - *19 December; to Madam.* She goes back at Cray Landing on the 23rd, with a copy of the drum; and Linnet is to be told that she said to stay.
 - *19 December, one in the morning; to Maud.* He is in her corner at the Pig Market on 10 January, and will tell her if her hand is not fit. Kept, 10 January: she won in the fourth.
+- *8 January; to Quillon.* To take her home by Sunday the 12th. Kept, at nine on the day.
