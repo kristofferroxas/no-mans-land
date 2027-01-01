@@ -49,6 +49,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Maud's warm glove**: done 19 December, with Maud (24 against 12). Rabbit fur, a clock spring, hot water; twenty minutes gives her the right hand for the day. Extra: warm for four hours. Not for the ring.
 - **A copy of the Corporal's wax drum**, 19 December (17), for Madam.
 - **A heal for wear**, with Varga: an idea of Toby's, for Maud's hands. Not begun.
+- **The mast at Lantern Hill, rigged**, 1 January, with Maud (29 against 17): four filed bolts and a pin; Toby chooses which way it falls.
 - **Wings** (planned, 31 December): the frame, then the lift; tinker's DC 17 each, an evening apiece. Spring steel and drawn copper from the eggs; the bird to copy.
 - **The field telephone**, 30 December, with Maud (25 against 14): a bully tin, a magnet, a hatpin. Hooks to any wire. Extra: listens without being heard.
 - **Marn's platters**, 30 December: six feet long, hinged, from a walker's shin guards. They shut by themselves.

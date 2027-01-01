@@ -100,6 +100,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Captain Havel**: he/him, 30; its clerk; and **Sergeant Ruzek**: he/him; its firing party
 - **Mrs. Garrow**: she/her, 50, goggles, a mortgage; owns and drives a hired walker → `canon/subjects/lantern-hill.md`
 - **Ginger Bob**: he/him, little, bald, a ginger beard; a rigger; and **Percy**: he/him, 16, a knitted balaclava; drove the walker that sank (not Perce) → `canon/subjects/lantern-hill.md`
+- **Sergeant Pipe**: he/him; the Weir's freight; never on time; his wife thinks that he is in stationery → `canon/subjects/lantern-hill.md`
 - **Dot**: she/her; made hats, then a road thief for a day; lays a gun → `canon/subjects/lantern-hill.md`
 - **Corbin Tace**: he/him, 26, big, fair, broken nose; Enamel Guard; went and sat down when he had heard the drum → `canon/subjects/low-halt.md`
 - **Moffat**: he/him; Enamel Guard; badly knocked about on 24 December → `canon/subjects/low-halt.md`

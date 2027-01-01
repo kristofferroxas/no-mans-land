@@ -4,10 +4,11 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 
 ## As it stands
 
-- Quillon of Tessaly Weir meant the first of four "weather stations" for it: half a mast by dark on 6 January, a box for the top, coming by river, four posts with rings in front, and somebody important to look on. The iron never got up the hill. Toby has it, at the willow.
+- Quillon of Tessaly Weir meant the first of four "weather stations" for it: half a mast by dark on 6 January, a box for the top, coming by river, four posts with rings in front, and somebody important to look on. Toby took the iron, and is letting it go up, rigged: four filed bolts (left-handed, like all of them), and a brass pin forty feet up that lets it all down. Osk and Dot are there.
 - There is a hole in the road by the willow big enough for a cow, and a hired walker at the bottom of the river.
 
 ## History
 
 - **1 January, year ten**: road thieves had Captain Brandreth hung in the willow, and Tace in a net. Toby, Maud, Osk and Lisle took them off in the *Obedience*.
 - That afternoon they waited for the freight with three field guns and a charge under the road. Mrs. Garrow opened her walker's hands. The sergeant ordered the other to step on Toby; he blew the road, and pulled the driver, Percy, out through the hatch, and Maud caught him. The walker went through the ice, and its chain began to take the sledge and twelve riggers in after it; a web and a drawn pin stopped it, and Maud lifted half a ton off Ginger Bob.
+- That night he and Maud rigged the bolts by lantern. Sergeant Pipe agreed to have been blasting.

@@ -4,17 +4,15 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-1 January, **year ten**, a Wednesday, **half past five in the evening**, dark. **The dead willow, nineteen miles south of Low Halt**, at the foot of **Lantern Hill** (`canon/subjects/lantern-hill.md`): Toby, Maud, Osk, Lisle, the *Obedience*, and about thirty others, round a field kitchen.
+1 January, **year ten**, a Wednesday, **about eleven at night**. **Low Halt**: Toby and Maud, going to bed.
 
-- **Taken this afternoon**: the iron for Quillon's first tower, four legs, eleven tons, on a sledge, whole. One of its two walkers is at the bottom of the river. The other belongs to **Mrs. Garrow**, who is owed eighty gold by the Weir, will not work for soup, and is not hostile.
-- **What the riggers were told** (Ginger Bob): half the mast up by dark on the **6th**; a box to go on top, coming by river with its own people; four posts with rings, sunk in concrete, in front; somebody important is coming to look.
-- **Also here**: twelve riggers; six day-rate guards, who put their rifles down; Percy, sixteen, driver of the lost walker, who will not let go of Maud's coat; the sergeant, in a ditch; the top hat, awake and tied up; three road thieves; **Dot**, who used to make hats, and lays a gun well. Brauer's three field guns and kitchen, and mules.
-- **Captain Brandreth and Tace** are healed and warm in the *Punctual* at Cray Landing, with Teague and Perce. Brandreth still has Quillon's answer for Madam, and has given it to nobody.
-- **The question open**: what becomes of the iron (hauled home, sunk, or put up), Mrs. Garrow's eighty gold, the prisoners, and whether he means to be on the hill on the 6th.
+- **The mast at Lantern Hill is going up, on purpose** (`canon/subjects/lantern-hill.md`). Toby and Maud filed four bolts out of two hundred and twelve, and one brass pin, forty feet up, holds it all: pull it, and it falls whichever way Toby has chosen (not chosen yet). Mrs. Garrow, Ginger Bob and the riggers build it, and are paid by the Weir. **Sergeant Pipe** will write in his book that the hole was blasting for the footings. **Osk is there, with Dot and Little Percy**, keeping them to it; the three field guns are to be hidden. It is wanted by dark on **the 6th**, when somebody important comes to look, with a box.
+- **Captain Brandreth gave Madam the answer**: "Yes. I examined it. I passed it because it did what it was for. I did not ask what that was, and I ought to be asked why not." He told Quillon something else as well, and Toby asked him what.
+- **Brought home**: Brandreth, Tace and Lisle; the top hat, and her three, in a net.
 - Somebody on skates came up the river to the bend below Low Halt during the party on the 31st, looked, and went back south.
 
 - **Pim** read out Article Six from a barrow: Low Halt belongs to the sixty-one who sleep there regularly, by name, in alphabetical order.
-- **Madam** is afraid for Captain Brandreth: "I should have gone up and asked it myself." She used to spend New Year's with Quillon, on top of the dam.
+- **Madam** used to spend New Year's with Quillon, on top of the dam.
 - **From the bridge**: Colonel Zeman, who has given up, Major Irena Sedlak, who has the case with the sentence in it, Captain Havel, Sergeant Ruzek and twenty men, disarmed; the court's train is at the bridge. Kolar is with Vlk.
 - **General Maranth**, General Ostrey and his twelve, Captain Hallam and his forty, Lieutenant Krall and her twenty-four, Petra and the two hundred, and Purkiss are all at Low Halt.
 
@@ -22,7 +20,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 - **Ostrey, Sturm, Canal, North, Hill and the Depot** have all stopped, and so has Marshal Sele. Article Three: prisoners home in thirty days. **Article Six: the ground between the lines belongs to whoever is found living on it.** So Low Halt is Pim's.
 - **Article Eleven**: within ninety days both armies bring their siege guns to Tessaly Weir, a walled town of forty thousand under a dam, break the dam and divide the works. **General Sturm** (`canon/subjects/the-lakes.md`) will not fire on it until Toby tells him that it is dry. Toby and Maud's idea: **drain the lake through its gates first**, about two months. It wants somebody inside.
-- **Ingrith Quillon, Sovereign of the Weir**, set the crossing to kill the envoy. She has offered Toby a shop with a hundred men. She means four "weather stations" down the strip, the first on Lantern Hill; Toby has its iron. **Captain Brandreth** has asked her Madam's question, and has the answer. Lisle and Tace are with Toby; Moffat is at Low Halt.
+- **Ingrith Quillon, Sovereign of the Weir**, set the crossing to kill the envoy. She has offered Toby a shop with a hundred men. She means four "weather stations" down the strip, the first on Lantern Hill; Toby has its iron. Captain Brandreth, Lisle, Tace and Moffat are all at Low Halt.
 - **Marshal Sele** has cleared Toby's name, and will send for him about Constance Avery. Threll and Stroud are at Overmere for trial.
 - **The breech plate** is Toby's, to find who at the Weir plugged the bad casting.
 - The mortar, thirty-one shells, and the real cylinder are at the crossing.
@@ -43,7 +41,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, three sleep smokes, three grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
-**Mabel** 60/60, at Low Halt. **Maud** 76/76, both Haymakers, the ward watch full. Brandreth has her warm glove. **Halvard** 126/126, Governor not used. **Osk** 38/38. **Vlk** 39/39.
+**Mabel** 60/60, at Low Halt. **Maud** 76/76, both Haymakers, the ward watch full. Brandreth has her warm glove. **Osk** is at Lantern Hill. **Halvard** 126/126, Governor not used. **Osk** 38/38. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
