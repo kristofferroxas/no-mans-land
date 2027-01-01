@@ -4,9 +4,10 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-20 January, **year ten**, a Monday, **half past six in the evening**, a blizzard, black dark. **The top of Long Meg**, a hill of a mile at one in six, on the road from the gasworks to the Weir, about half way: Toby and Maud, with two mugs of tea, and Major Thackray with her list.
+21 January, **year ten**, a Tuesday, **first light**. **The old road under Long Meg**: Toby and Maud have slept there by a little boiler, with Mr. Dunnage, Edie, Peg, and nine Aldmark engineers. Everybody is rested. Major Thackray, Halvard and the train are at the top, and know that they are alive.
 
-- **Open, and urgent: eleven are missing.** The snow plough went over the top before the rope went, with no coal: nine Aldmark engineers, and **Peg** and **Edie Dunnage**, who had cadged a ride. Toby has seen a red lamp swinging, a long way down the far side, and getting slower.
+- **The eleven are safe.** The plough had gone over the Stairs, and through the roof of a buried stone road. Peg's shin is mended; she wants a stick for a month, or a crowbar. The plough is lost: it fills the hole.
+- **The old road** (`canon/subjects/boiler-road.md`) goes down to the lake, four miles. They have said that they will come back to it in March. Kris: "We'll figure out the road in the morning."
 - **The boiler train**: sixty boilers on forty sledges, about twelve hundred people. Seventy-five of ours, Pargeter and his thirty-one, 210 from Low Halt with the *Duchess* (Marn, Pim), 200 of Marshal Sele's engineers with sixty heavy horse and the plough, and the first of a thousand from the Weir, who came to meet them. Forty teams are promised by Sturm. Eight miles on the 18th, eleven on the 19th. Wanted by about the 31st; they had hoped for the 25th.
 - **The Weir is ready**: Captain Quist has had nine hundred people in the pump house since the 13th, and has laid sixty beds of brick, with the pipes.
 - **The Long Meg Houses**: thirty rooms of boilers, rails and tarpaulin, forty people in each, all warm. Nobody else is in danger tonight.
@@ -56,19 +57,19 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## In hand
 
-**Level 12. HP 79/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 2/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (DC 16; **cold**: no spark or flame), eight grenades, one charge of putty with a clock (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
-**Mabel** 60/60, on Long Meg. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
+**Mabel** 60/60, at the top of Long Meg. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 102/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
+**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 158/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The plough. Then the boilers, to the Weir. **When he next wakes: Haste goes into the Spell-Storing Item, kept on him, and Cure Wounds comes out of Halvard's belt** (Kris, 20 January; confirm in the morning). Somebody to tell the Old One, in March, when it is dry. Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
+- The boilers, to the Weir, without a plough. **This morning: Haste goes into the Spell-Storing Item, kept on him, and Cure Wounds comes out of Halvard's belt** (Kris, 20 January). Somebody to tell the Old One, in March, when it is dry. Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)
