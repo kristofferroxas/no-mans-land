@@ -4,12 +4,11 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-12 January, **year ten**, a Sunday, **about half past nine in the morning**, bright and bitter. **The Weir, the street inside the front gate**: Toby and Maud have brought **Gervase Holroyd** to Quillon, of his own will and with his keys given up, before the whole city.
+12 January, **year ten**, a Sunday, **ten in the morning**, bright and bitter. **The hill above the Weir**: General Sturm has come over the top with four guns (unloaded), on a grey horse. Toby and Quillon are walking **Gervase Holroyd** up to him, in borrowed boots, with the casting book. He has confessed before the whole city, and means to say the names of the eleven. Halvard told the crowd that they should hear the names, and then see.
 
 - **The gallery is settled.** Mr. Mossop found lead in his own machine, and stopped. The plug in gate fourteen blew; Toby froze the jet, and Maud, Holroyd, Mossop and the four of the night shift let the stop-boards down in one go. **Fourteen is shut and boarded, its frame cracked across.** Nobody was hurt but Maud and Toby. Holroyd then sat down and told it: a winter with no coal, a cold pour, two hundred men's work. He knows all the names of Sturm's eleven.
 - **Gate fourteen must be left out of the draining**, whatever Toby's paper says: nineteen gates, and about three days longer.
-- **General Sturm comes over the hill at ten**, with four unloaded guns. He will want somebody.
-- **Here**: Quillon (free, and cheered), Captain Quist and her twenty, Halvard, Brandreth, Madam, Bess. Osk and Nan are on the hill with a glass. **Sergeant Ravell and seven more Guards are still barred into their barrack.** Arthur and Dora are free.
+- **In the street**: Captain Quist and her twenty, Halvard, Brandreth, Maud, Madam, Bess, about four thousand people, and **Sergeant Ravell with his eight Guards**, who broke out, charged Toby, and put down their pikes when Quillon told them to. Osk and Nan are on the hill with a glass. Arthur and Dora are free.
 - **In hand**: the casting book, with the three crosses; Holroyd's keys; Sturm's nine letters, which Quillon has. Quillon's undated resignation is in Toby's chest plate. She has said that she will come back to her cell.
 - **Maud won** on Friday night, in the fourth. **Bess Tarrow**, whom she beat, has been hired: soup and a fifth. She drives, and has the Hook.
 
@@ -67,9 +66,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 62/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 3/4, 2nd 3/3, 3rd 0/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 62/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 2/4, 2nd 3/3, 3rd 0/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
-Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, six sleep smokes (three of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
+Wrist guns: six shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (three of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
