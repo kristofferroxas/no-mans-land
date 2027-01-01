@@ -49,10 +49,10 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Maud's warm glove**: done 19 December, with Maud (24 against 12). Rabbit fur, a clock spring, hot water; twenty minutes gives her the right hand for the day. Extra: warm for four hours. Not for the ring.
 - **A copy of the Corporal's wax drum**, 19 December (17), for Madam.
 - **A heal for wear**, with Varga: an idea of Toby's, for Maud's hands. Not begun.
-- **The mast at Lantern Hill, rigged**, 1 January, with Maud (29 against 17): four filed bolts and a pin; Toby chooses which way it falls.
+- **The mast at Lantern Hill, rigged**, 1 January, with Maud (29 against 17): four filed bolts and a pin; it is to fall on the posts.
 - **Maud's boots**, 2 January, both of them (24 against 17): claws, so that she cannot be shoved or knocked down with her feet on the ground; studs, so that whoever she hits cannot walk away until her next turn. Extra: once a turn she can kick off ten feet straight at somebody before she hits, and it does not count as moving (so Plant Her Feet still works).
 - **The high guard**, 2 January, with Maud (17 against 17): the forearm plates come up by themselves. When he is hit, a reaction takes 1d10+5 off it, three times a short rest. No extra; another evening and a 22 would give one ("cover her", "bounce" or "once more"). The slip coil and the pivot were drawn and not built; one of the three fitted at a time.
-- **For the 6th, by others, begun 2 January**: eight door hooks (two people pull a walker's firebox door off; done), twenty satchels, a field gun on a flat truck (done, Petra's). Drawn, not begun: plate shields, squad telephones, skirts for the *Obedience*, a grapple for the *Duchess*.
+- **For the 6th, by others, begun 2 January**: eight door hooks (two people pull a walker's firebox door off; done), twenty satchels (done, 4 January), a field gun on a flat truck (done, Petra's). Drawn, not begun: plate shields, squad telephones, skirts for the *Obedience*, a grapple for the *Duchess*.
 - **The Anvil** (an idea, for Maud): a belt coil that stores half of what hits her, for her next punch, once a fight.
 - **Wings**: the frame done 3 January, with Maud (21 against 17, with a Flash); folds to the length of an arm; one rib is a hatpin. The lift is still to do, DC 17.
 - **The field telephone**, 30 December, with Maud (25 against 14): a bully tin, a magnet, a hatpin. Hooks to any wire. Extra: listens without being heard.

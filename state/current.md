@@ -4,7 +4,15 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-4 January, **year ten**, a Saturday, **half past eight in the morning**, bright, bitter, still. **Low Halt**: Toby, rested, going to make the satchels, and then to plan Monday with everybody.
+4 January, **year ten**, a Saturday, **noon**, bright, bitter, still. **Low Halt**, in the engine shed, with everybody round a drawing of a hill.
+
+- **The plan for Monday the 6th**, Toby's:
+  - *Sunday morning*, before the river rises: the *Duchess* walks to the trees on the north side of Lantern Hill, by the high road. *Sunday night*: Toby, Maud, Halvard, Osk, Nan and Madam go in as riggers, in flat caps.
+  - *Noon*: the box comes, with its maker and few others. That is the best time to nick it, break it, or ask.
+  - *Two o'clock*: **Toby meets Quillon, with his face showing.** Madam is to be there.
+  - *Dark*: whatever the four posts are for. Eight hooks, sixteen people, behind the beacon. **The tower is set to fall on the posts**, when Maud pulls the pin. Two field guns are at the willow. If it goes wrong, run for the *Obedience*.
+- **What Madam says of her**: she comes by water, in white, by two; the box first; six of the Guard; she will look at every bolt, and likes to work after supper. She has a suit of her own, a good deal bigger than his, made when she was twenty-six, fed from under the city, so she must bring something with her to feed it: look for a cart.
+- **Captain Brandreth is locked up at his own asking** until it is over: if he heard the plan he would be bound to tell her. Tace took it hard.
 
 - **Quillon's card** came at nine, by Penner's boy, on skates (twelve, a blue nose; his tracks were the ones from the 31st); it is nailed to every post on the river. She has read Article Eleven, and gives the times and heights if her dam is broken full: Tanner's Row four minutes, the last lock five hours, Cray Landing seventeen, Low Halt twenty-one, eleven feet over the rails, sixty-one thousand people in all. Whoever gives the order is to sign it by name. **To prove it, she opens one gate of twenty, by one foot, at noon on the 4th. The river rises three feet two inches at Low Halt at ten past two on the 5th.** Toby makes that just after nine in the morning at Cray Landing, with the ice coming in front of it.
 - **Kit**, Penner's boy, has gone back to the lock with an answer: Toby and Maud's sum, on paper, for letting the lake down through the gates, slowly, so that nobody is drowned. So Quillon will know that they have thought of it.
@@ -12,7 +20,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 - **The hill**: a man in a bowler hat looked through a glass at noon on the 3rd, wrote something, waved, and went home (Osk's note, by Dot). Two legs are up. So far as anybody there knows, all is in order.
 - **The tunnel is empty.** A stick marked in feet is in the river bank.
 - **The two hundred have gone home**, with General Ostrey. General Maranth, Petra and her eleven stopped. Forty-one families are being placed by Pim. **Madam comes to the hill on the 6th.**
-- **Done for Monday**: eight door hooks; Petra's field gun on the engine's flat truck. Nobody has made a satchel: Addy lost her eyebrows.
+- **Done for Monday**: eight door hooks; Petra's field gun on the engine's flat truck. Twenty satchels (a smoke, a flash-bang, nose plugs, a flare).
 - **The wings**: the frame is done (one rib is Madam's hatpin); the lift is for tonight. Maud means to have a go in them. Sunday: the Anvil, the high guard again, or bed.
 - **Seen on the 2nd**: the river had dropped an inch.
 - **The mast at Lantern Hill is going up, on purpose** (`canon/subjects/lantern-hill.md`). Toby and Maud filed four bolts out of two hundred and twelve, and one brass pin, forty feet up, holds it all: pull it, and it falls whichever way Toby has chosen (not chosen yet). Mrs. Garrow, Ginger Bob and the riggers build it, and are paid by the Weir. **Sergeant Pipe** will write in his book that the hole was blasting for the footings. **Osk is there, with Dot and Little Percy**, keeping them to it; the three field guns are to be hidden. It is wanted by dark on **the 6th**, when somebody important comes to look, with a box.
