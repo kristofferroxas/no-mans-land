@@ -134,3 +134,4 @@ Five days ago thirty-five discharged, unpaid Aldmark men under **Captain Lockyer
 - About two weeks, brisk. The boiler run wants one big physical thing in the way, already in motion: **not all the walkers in the snow are dead**. The machines that nobody knows how to stop are canon; the big one in the wood is only asleep, and taking a boiler from its neighbour wakes it. Everybody whom Toby has fed helps in the last fight.
 - Then the trial, one scene; the wedding, slow.
 - **Under the lake**: show a little more of it each time the Weir is seen (a boot, a wall, a road, a door). Do not explain it before season two.
+- **The buyer of boilers** (fifty gold each): somebody at the Weir or Overmere who gains if the pumps stop, and can sell the heat back. Decide before he is met; he may be the last villain of the season.
