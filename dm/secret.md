@@ -128,3 +128,9 @@ Five days ago thirty-five discharged, unpaid Aldmark men under **Captain Lockyer
 **15 January**: at the old lime kilns, nine miles over the top from Carrow, about fifty-five more of the unpaid, under **Major Thackray** (she/her; first name Agnes; level-headed, tired, angry at the pay office and not at villages), with sixteen army horses. One of her outriders brought Lockyer in. He has told her that a Weir machine and a mob murdered his men. She means to march on Carrow in the night. She does not know that he lied, nor that he hit Nell. She is a soldier and will fight if it comes to it; sixteen horses could move the gun.
 
 **The tin box**: 412 gp in paper rolls, and the docket. Lockyer, once a paymaster, drew his own thirty-five men's last five months' pay in October, and kept it, and told them that it had never come. It is the men's. (The Major's four hundred were truly never paid.)
+
+## Steering to the end of season one (from 15 January, year ten)
+
+- About two weeks, brisk. The boiler run wants one big physical thing in the way, already in motion: **not all the walkers in the snow are dead**. The machines that nobody knows how to stop are canon; the big one in the wood is only asleep, and taking a boiler from its neighbour wakes it. Everybody whom Toby has fed helps in the last fight.
+- Then the trial, one scene; the wedding, slow.
+- **Under the lake**: show a little more of it each time the Weir is seen (a boot, a wall, a road, a door). Do not explain it before season two.

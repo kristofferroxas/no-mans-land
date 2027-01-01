@@ -90,4 +90,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **12 January, year ten**: in by the wings, at midnight. Out again by half past one, with Arthur, and the letters. At nine the Sovereign walks home, and there is a fight in the gallery. Gate fourteen is shut, and Holroyd gives up his keys. At ten Sturm comes over the hill. The lake begins to go down. The ice goes out, and six men are got off it.
 - **13 January, year ten**: breakfast at the top of the dam. Sabeth Crole is back, and will not sit down.
 - **14 January, year ten**: on the road to Carrow, all night. Carrow is freed, and he sees his mam. He tells her about the wedding, over a tart.
-- **15 January, year ten**: breakfast at Carrow, and Dan Hebden asks about food. The lime kilns: Major Thackray does not march.
+- **15 January, year ten**: breakfast at Carrow, and Dan Hebden asks about food. The lime kilns: Major Thackray does not march. Pay parade, and then again at midnight, in the hall.

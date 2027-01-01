@@ -4,11 +4,13 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-15 January, **year ten**, a Wednesday, **seven in the evening**, a clear, cold night. **The old lime kilns, nine miles over the tops from Carrow**: Toby and Maud, among fifty-five more of the unpaid, under **Major Agnes Thackray**. Mabel is in a hollow close by. Halvard, Osk, Bess, Sabeth Crole and Nell are in Carrow, and do not know.
+15 January, **year ten**, a Wednesday, **just after midnight** (the 16th begins), clear and cold. **The hall at Carrow**: everybody is there, with Major Thackray and her fifty-five asleep on the floor.
 
-- **They were going to march on Carrow tonight**, because Lockyer, whom one of their riders fetched, had said that a Weir machine and a mob with ropes had murdered his men. Toby and Maud walked down and told her that Billy Marsh and the rest are alive. Lockyer gave himself away (the chair), took the Major by the throat with a pair of dividers, and was tased and tied to a barrel. She and all her men are with Toby now.
-- **Open: Lockyer's tin box**, black, with a brass lock. He called it letters. It goes *thud*. The key is round his neck.
-- She does not want a village. She wants eleven months' pay for her men, and has it all written down. They have **sixteen army horses**, rifles and a sledge, and were let go at Christmas with a letter.
+- **Where the story is going (agreed with Kris): season one ends at the wedding, 1 February.** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
+- **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **Boilers: three in the yard at Low Halt; four due with Winifred Gull on the 17th; eleven dead Weir walkers that the Major knows of. Eighteen of sixty; forty-two to find.**
+- **Major Thackray and fifty-five** will find and haul boilers, for soup and a fifth. They have sixteen army horses and a sledge, and can move guns through snow. Their own eleven months' pay was never sent; she has it written down.
+- **Lockyer** had drawn his men's five months' pay on 3 October, 412 gp, and kept it, so that they would not go home and leave him on his own. He has put it into the hands of all twenty-four in Carrow, saying so each time. Eleven rolls are for the dead; Nell is to write down where their people are. **Not yet decided: whether he stays in Carrow.** The joiner has said that he can carry the nails.
+- **The Major's old map** is Toby's: linen, from before the dam. Where the lake is there is a valley, two roads, and a small black square at the bottom, below Quillon's balcony. Its name has been scraped out with a knife.
 - **Carrow's food is settled, as far as April**: Sabeth and Osk have taught seven villagers to hunt (two deer; three of them will be good; Robbie shot the chapel bell). Toby gave Dan all his **27 gold** for flour and oats, a fortnight's. Forty-six ewes are left, all in lamb. Margaret, an old ewe, is under Halvard's protection. Toby and Maud made fifty cartridges, and a hand press that the village can use.
 - **The field gun** is to be traded for a flock: about sixty ewes' worth, to the Weir or to Sturm. It weighs a ton and a half, and will not go up the hill behind the *Obedience*; six horses, a thaw, or an idea. Three shells left.
 - **The wedding: Saturday 1 February, year ten, in the shed at Coldwater.** Nell is told, and comes for it; she wants a week's notice, and makes the tarts. She will not leave Carrow before. Norman makes the cake. Walt is to walk Maud up, and **has not been told**. Maud has no dress, and the shed has no roof at the far end.
@@ -23,7 +25,6 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 - **Holroyd** has confessed, and owes eleven letters to eleven mothers, by hand, in person, then bells. **General Sturm** is satisfied.
 - **Madam, Nan and Brandreth** bring the white boat to Low Halt with four tons of coal.
 - **Held at Low Halt**: the lieutenant, seven Guards, the white boat's six, and seven from the last lock, among the soldiers; Colonel Zeman, Major Sedlak and twenty from the court; Brauer, Crewe, two guards. The box marked WAGES is unopened.
-- **The boilers**: three of sixty by the coal heap; Winifred Gull's nine are to bring four from the quarry by about the 17th. **The lake's pumps want steam from the nineteenth day.** Marn has charge.
 - **The *Punctual*** is at Cray Landing, in the walled basin: Hallam Voss master, Teague and Perce aboard. At the last lock: Mr. Penner, Kit, and forty tons of iron.
 - **Coldwater**: five river thieves mind the yard. The gate is up, upside down. Number One, Duke, is made, less a peg that is now in Nell's chair.
 
@@ -52,7 +53,7 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 **The missile**: one. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, five sleep smokes (two of them strong: DC 18), eight grenades, three charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
-**Mabel** 60/60, near the kilns. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
+**Mabel** 60/60, at Carrow. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
 **With the others**: four of the flash-bangs, four of the grenades, and the three ordinary sleep smokes. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 158/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
 
@@ -60,7 +61,7 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The box. Major Thackray's people, and what they are owed. The gun for a flock (six horses would do it). Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
+- The boilers: forty-two to find. Lockyer. The gun for a flock (six horses would do it). Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)

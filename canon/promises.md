@@ -57,3 +57,4 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 ## Done or released (this month)
 - *14 January; to his mam, and Maud.* They will be married on **Saturday 1 February, year ten**, at Coldwater. Nell wants a week's notice, and is doing the tarts.
 - *15 January; to Dan Hebden and Carrow.* The field gun is to be traded for a flock.
+- *15 January; to Major Thackray and fifty-five.* Soup and a fifth. *From them*: boilers, out of eleven dead walkers that they know of.

@@ -32,6 +32,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **The tinker on the Brock road**: he/him; about fifty, red nose; sold news to the man on the doors; since 7 December tells him what Toby says; used to do voices at fairs → `canon/subjects/brocks-barn.md`
 - **Toby Wrenn**: he/him; human, 31; the player's character → `canon/character.md`
 - **The envoy**: name and pronouns not stated (Kris will say when ready); Aldmark's own peace envoy; dead, killed by Toby → `canon/heat.md`
+- **Corporal Tasker** (he/him, old, 4116) and **the joiner, Rudge** (he/him, red beard; his cousin is a girl of Thackray's with a bandaged head): → `canon/subjects/carrow.md`
 - **Major Agnes Thackray**: she/her; big, tired, grey-haired, specs on a string; discharged Aldmark officer, fifty-five people left of four hundred → `canon/subjects/carrow.md`
 - **Captain Julian Lockyer**: he/him; discharged Aldmark officer; held Carrow with thirty-five unpaid men; put out on the road, 14 January; tied up at the lime kilns, 15 January → `canon/subjects/carrow.md`
 - **Dan Hebden** (he/him), **Robbie** his son (he/him, fifteen), **Mrs. Peel** (she/her, old): of Carrow → `canon/subjects/carrow.md`

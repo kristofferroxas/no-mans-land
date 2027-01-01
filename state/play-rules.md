@@ -58,3 +58,5 @@ No sexual violence, harm to children, detailed torture or animal cruelty. Intima
 The warning came far too often. Give it only when a real batch has built up (a whole fight, a day, a money change, or a large correction), once, and not again until after the next save.
 
 **Update warnings (Kris, 5 January in the story; asked twice)**: not on every message. Only when about ten facts or more are unsaved, or at the end of a story day. At most one a story day otherwise.
+
+**The shape of it** (agreed 15 January, year ten): season one ends at the wedding on 1 February, with the boilers as its finale. A second season may open months later, about what is under the lake.
