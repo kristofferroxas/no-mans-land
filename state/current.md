@@ -4,8 +4,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-14 January, **year ten**, a Tuesday, **half past midnight**, snow. **On the road north to Carrow**, in the *Obedience*: Toby, Maud, Halvard (driving), Osk, Bess and **Sabeth Crole**, with Mabel on a flat sledge behind. They ought to be there by ten in the morning.
-- **Carrow is held.** Sabeth told him on Monday evening. On Wednesday the 8th **Captain Lockyer** and **thirty-five** discharged, unpaid Aldmark men crossed the bridge and took the village for the winter: forty houses, in a bowl in the hills. They are eating the sheep, and there is a gun on the bridge. **Nell Wrenn is made to cook for them**, with a rifleman in her kitchen. She had a black eye, two days old ("the oven door"). Sabeth, as a pedlar, put his letter in her hand; she sent word that he should stop where he is, and that she is fine.
+14 January, **year ten**, a Tuesday, **about half past ten in the morning**, grey, a little snow. **Carrow**, outside the hall: Toby, Maud, Halvard, Osk, Bess, Sabeth Crole, Mabel, and **his mam, Nell Wrenn**, free and well. The fight is over (`canon/subjects/carrow.md`).
+- **Not decided: what to do with the rest of them.** **Captain Lockyer**, one eye shut, held by Osk; it was he who gave Nell the black eye, by what she says ("that's the oven door"). He wanted eleven months' pay. Ten who threw down their rifles are by the pump, with Halvard. Three came out of the hall, where they had held eight children: a red-bearded one with the grenade, a grey-faced one, and one who cried. One big gunner has a broken head. **Eleven got away**, up the sheep track, without rifles or most of them.
+- **The field gun** on the bridge is loaded and whole, and is nobody's. The missile was not used.
 - **Left behind**: Madam, Nan and Brandreth bring the white boat to Low Halt with four tons of Weir coal. Quillon has sent a list of who should sit on her trial; Quist has that in hand. Pim has lent her shotgun, and wants it back.
 - **Carrow, and his mam.** He has asked Maud to come with him to see her. Nell Wrenn is stubborn and kind, suffers no fools, and makes a brilliant treacle tart. Carrow is **120 miles north of Low Halt**, past Coldwater: about two days by the *Obedience* or Mabel, three by river, one by train if it runs. His father died before the war: a wood crafter, not a big man, very good with his hands, who felled trees so that they came down like a lever, and made houses, cribs, and birds that flapped when a handle was turned. Toby is the only child. **Number Twenty-four of the roundabout is to be for him**: in wood, with wings and a handle. The other twenty-three are tin.
 - **Quillon is locked up at the Weir**, in the front gatehouse, and is to be tried there, in her own street, by the people it happened to. Captain Quist has the key. The Guards and the city would not let her be taken back to Low Halt, and Toby gave way. *Not settled: who sits on it, and which day.*
@@ -71,13 +72,13 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 3/4, 2nd 2/3, 3rd 1/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 0/2. High guard 3/3. The wings are in the fourth slot.
 
 **The missile**: one. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (three of them strong: DC 18), eight grenades, three charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 158/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
+**With the others**: four of the flash-bangs, four of the grenades, and the three ordinary sleep smokes. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 158/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
