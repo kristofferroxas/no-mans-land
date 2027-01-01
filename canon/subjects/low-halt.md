@@ -235,3 +235,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - **New Year's Eve**: three hundred people, and a plumber's barrel. Pim shared out the station among the sixty-one who live there. Nobody fired anything at midnight.
 - **1 January, year ten, night**: Captain Brandreth gave Madam Quillon's answer, in Madam's room. She said that Quillon always did own up.
 - **2 January**: a queue from the ticket office to the water tower, of people who have heard about Article Six.
+- **3 January**: Ostrey took the two hundred home at eight, singing. At nine a boy on skates brought Quillon's card (wording in short in `state/current.md`).

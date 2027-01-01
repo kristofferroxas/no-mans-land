@@ -4,12 +4,16 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-2 January, **year ten**, a Thursday, **half past eight in the evening**. **Low Halt**: Toby and Maud, at the bench, over her boots.
+3 January, **year ten**, a Friday, **noon**, clear, a hard frost. **Low Halt**: Toby is setting out with Maud, in the *Obedience*, for Cray Landing, to break the ice round the *Punctual*.
 
-- **Settled at supper**: **Petra and eleven more stay** (three gunners, a baker). General Ostrey takes the rest of the two hundred home in the morning. Pim has found places for forty-one families. **Madam comes to the hill on the 6th**: she wants Quillon to have to look at her, and says that she may cry, or do something very silly.
-- **Under way, by others, from tonight**: eight door hooks for stopping walkers (Marn); twenty satchels, each a smoke, a flash-bang, plugs and a flare (Addy and ten); a field gun on a flat truck behind the engine (Petra); the glasshouse; the *Punctual*.
-- **Toby's evenings**: tonight, Maud's boots; Friday and Saturday, the wings; Sunday, "the Anvil" for Maud, or the high guard again, or bed.
-- **The river has dropped an inch** at the edges overnight. Toby noticed; nobody has said why.
+- **Quillon's card** came at nine, by Penner's boy, on skates (twelve, a blue nose; his tracks were the ones from the 31st); it is nailed to every post on the river. She has read Article Eleven, and gives the times and heights if her dam is broken full: Tanner's Row four minutes, the last lock five hours, Cray Landing seventeen, Low Halt twenty-one, eleven feet over the rails, sixty-one thousand people in all. Whoever gives the order is to sign it by name. **To prove it, she opens one gate of twenty, by one foot, at noon on the 4th. The river rises three feet two inches at Low Halt at ten past two on the 5th.** Toby makes that just after nine in the morning at Cray Landing, with the ice coming in front of it.
+- **The boy wants an answer**, and is to be back at the lock by dark. None given yet.
+- **The *Punctual*** is frozen in. There is a walled basin behind the net sheds, sixty yards off, through a foot of ice. Her patch is done. Hallam Voss is sitting on the rudder, and seems to be her captain.
+- **The tunnel**: six families had moved in; Pim is getting them out. Somebody is to stand at the door. It must be empty by two on the 5th.
+- **The two hundred have gone home**, with General Ostrey. General Maranth, Petra and her eleven stopped. Forty-one families are being placed by Pim. **Madam comes to the hill on the 6th.**
+- **Under way**: door hooks (Marn; the first one bent), satchels (Addy), a gun on the engine (Petra; it faces backwards). The glasshouse has its east side up.
+- **Toby's evenings**: tonight and Saturday, the wings; Sunday, "the Anvil", or the high guard again, or bed.
+- **Seen on the 2nd**: the river had dropped an inch.
 - **The mast at Lantern Hill is going up, on purpose** (`canon/subjects/lantern-hill.md`). Toby and Maud filed four bolts out of two hundred and twelve, and one brass pin, forty feet up, holds it all: pull it, and it falls whichever way Toby has chosen (not chosen yet). Mrs. Garrow, Ginger Bob and the riggers build it, and are paid by the Weir. **Sergeant Pipe** will write in his book that the hole was blasting for the footings. **Osk is there, with Dot and Little Percy**, keeping them to it; the three field guns are to be hidden. It is wanted by dark on **the 6th**, when somebody important comes to look, with a box.
 - **Captain Brandreth gave Madam the answer**: "Yes. I examined it. I passed it because it did what it was for. I did not ask what that was, and I ought to be asked why not." He also told her of a fault in some work, which he may not name: it can be started, and nobody has found out whether it can be stopped; "in the spring, all of it, all at once". She has taken his command, and "she'll want to see it stop". **So Toby and Pim think that the somebody important on the 6th is Quillon herself.**
 - **Brought home**: Brandreth, Tace and Lisle; the top hat, and her three, in a net.
@@ -47,7 +51,7 @@ Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, thr
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**Maud** 84/84, both Haymakers, the ward watch full. Brandreth has her warm glove. **Osk** is at Lantern Hill. **Halvard** 136/136, Governor not used. **Osk** 46/46. **Vlk** 39/39.
+**Maud** (claw and stud boots) 84/84, both Haymakers, the ward watch full. Brandreth has her warm glove. **Osk** is at Lantern Hill. **Halvard** 136/136, Governor not used. **Osk** 46/46. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
