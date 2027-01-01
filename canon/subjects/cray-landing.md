@@ -5,6 +5,7 @@ Files that go with this one: `canon/people.md`, `canon/heat.md`, `canon/subjects
 ## As it stands
 
 - A landing stage on the river, with a ferry loft and net sheds. The pay-boat *Punctual* ties up here in the first and third weeks of the month: a long low barge, a striped awning, yellow curtains. (History: 9-12-04)
+- **Now**: she is mended, painted green, and in the walled basin behind the net sheds since 3 January, year ten; Hallam Voss is her master.
 - Since the evening of 4 December the *Punctual* is in Toby's hands, tied up at the stage, and her patch needs doing properly. (History: 9-12-04)
 - The *Obedience*, a dove-grey walker with white rivets, half the Duchess's size, belongs to Low Halt, with a new firebox, and walks quietly. (History: 9-12-04)
 
@@ -26,3 +27,4 @@ Files that go with this one: `canon/people.md`, `canon/heat.md`, `canon/subjects
 
 - Noon, on the ice: Captain Brandreth, three Guards, a sledge, the money, and Linnet. He asked whether the colonel was alive, and Toby said so. Madam played them the drum, told them about the shell hole, and gave him her question for Quillon. Then she would not go back. Linnet stood out on the ice by herself until Toby nodded to Madam.
 - **1 January, year ten**: Tace passed at a run about noon, going south. Toby, Maud, Osk and Lisle followed in the *Obedience*, and got him and Captain Brandreth away from road thieves a few miles on.
+- **3 January, year ten**: Toby shattered the ice between her and the basin, and stamped on a crack before it reached her patch; Maud trod up the rest in the *Obedience*; Voss brought her in.

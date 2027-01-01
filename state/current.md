@@ -4,11 +4,12 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-3 January, **year ten**, a Friday, **noon**, clear, a hard frost. **Low Halt**: Toby is setting out with Maud, in the *Obedience*, for Cray Landing, to break the ice round the *Punctual*.
+3 January, **year ten**, a Friday, **two in the afternoon**, clear, a hard frost. **Cray Landing**: Toby and Maud, with the *Obedience*, about to go home for an evening on the wings.
 
 - **Quillon's card** came at nine, by Penner's boy, on skates (twelve, a blue nose; his tracks were the ones from the 31st); it is nailed to every post on the river. She has read Article Eleven, and gives the times and heights if her dam is broken full: Tanner's Row four minutes, the last lock five hours, Cray Landing seventeen, Low Halt twenty-one, eleven feet over the rails, sixty-one thousand people in all. Whoever gives the order is to sign it by name. **To prove it, she opens one gate of twenty, by one foot, at noon on the 4th. The river rises three feet two inches at Low Halt at ten past two on the 5th.** Toby makes that just after nine in the morning at Cray Landing, with the ice coming in front of it.
-- **The boy wants an answer**, and is to be back at the lock by dark. None given yet.
-- **The *Punctual*** is frozen in. There is a walled basin behind the net sheds, sixty yards off, through a foot of ice. Her patch is done. Hallam Voss is sitting on the rudder, and seems to be her captain.
+- **Kit**, Penner's boy, has gone back to the lock with an answer: Toby and Maud's sum, on paper, for letting the lake down through the gates, slowly, so that nobody is drowned. So Quillon will know that they have thought of it.
+- **The *Punctual* is safe**, in the walled basin behind the net sheds. **Hallam Voss is her master**, in writing, signed by Toby; he takes supper, not soup. Teague and Perce are there.
+- **A man in a bowler hat, on skates, with a notebook**, passed Cray in the morning, going down to Lantern Hill to look. Word of it is due from Osk.
 - **The tunnel**: six families had moved in; Pim is getting them out. Somebody is to stand at the door. It must be empty by two on the 5th.
 - **The two hundred have gone home**, with General Ostrey. General Maranth, Petra and her eleven stopped. Forty-one families are being placed by Pim. **Madam comes to the hill on the 6th.**
 - **Under way**: door hooks (Marn; the first one bent), satchels (Addy), a gun on the engine (Petra; it faces backwards). The glasshouse has its east side up.
@@ -38,14 +39,14 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 - **Fed**: about three hundred, on eleven hundred tins of beef, for most of a week. Ninety at the farms, sixty in the tunnel (**its traps are off**), fifty by the glasshouse. Colonel Brauer is in the end cell; Crewe and two guards are held; Hask and one more are mending; Lyle has a shoulder wound.
 - **Madam** came home by choice. **Linnet** too: Nan watches her, she is not to go out at night, and the Corporal challenges her. Mr. Ambler and Fitch are home. Brack and ten hold the blockhouse.
 - Soup for everybody and a fifth of any job; no wages. Sandy is kept, with Jem to watch him. The eleven crates marked EGGS are known only to Toby, Maud and Pim. The wall is done; the glasshouse has eleven panes up.
-- Three hounds, King, Paco and Ellie, on Toby's word only. Bubba, the boar, and three sows. The *Punctual* wants a master: Hallam Voss.
+- Three hounds, King, Paco and Ellie, on Toby's word only. Bubba, the boar, and three sows. The *Punctual*'s master is Hallam Voss.
 - **Maud**: they love each other, and have said so. Pim put her on the list as Wrenn, on purpose; Toby said that it suits her. Nobody has asked anybody anything. She boxes on 10 January, with Toby in her corner. The Haymaker 4d8+5. He has the key to her father's yard.
 - **His mam, Nell Wrenn, of Carrow**, is well; Sabeth Crole carries his letters, for a coil rifle (two stages of four done).
 - Purse and box: `state/books.md`.
 
 ## In hand
 
-**Level 10. HP 73/73, everything back.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 10/10. Slots 1st 4/4, 2nd 3/3, 3rd 2/2. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. A fourth item can be running (the Goggles of Night are in a drawer).
+**Level 10. HP 73/73.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 10/10. Slots 1st 4/4, 2nd 0/3, 3rd 2/2. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. A fourth item can be running (the Goggles of Night are in a drawer).
 
 Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, three sleep smokes, three grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 

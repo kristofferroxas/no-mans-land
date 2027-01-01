@@ -45,6 +45,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *18 December; to the Sovereign's letter, by Dobbs.* To be at Cray Landing at noon on Monday the 23rd. Nothing was said of whom he brings. Her side: nobody lifts a hand to him or his until sunrise on the 24th.
 - *15 December; to Ned.* What happens to Dell is his to say: locked up till the wall is done, then gone, alone.
 - *14 December; to Mr. Ambler.* A door at Low Halt with his name on it, as inspector (hung, 15 December); soup, and a fifth of any job his news brings in, for him, Fitch, and his twelve when they come with something.
+- *3 January; to Hallam Voss.* Master of the *Punctual*, signed. Supper, not soup.
 - *2 January; to Madam.* She comes to Lantern Hill on the 6th.
 - *31 December; to General Sturm.* He took the breech plate, to find out who at the Weir plugged the bad casting. (Offered by Sturm; Toby has not said yes or no aloud.)
 - *31 December; from General Sturm.* He will not fire on the Weir's dam until Toby tells him that it is dry. He wants to be there.

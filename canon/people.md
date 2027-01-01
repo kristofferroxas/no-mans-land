@@ -102,6 +102,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Ginger Bob**: he/him, little, bald, a ginger beard; a rigger; and **Percy**: he/him, 16, a knitted balaclava; drove the walker that sank (not Perce) → `canon/subjects/lantern-hill.md`
 - **Sergeant Pipe**: he/him; the Weir's freight; never on time; his wife thinks that he is in stationery → `canon/subjects/lantern-hill.md`
 - **Dot**: she/her; made hats, then a road thief for a day; lays a gun → `canon/subjects/lantern-hill.md`
+- **Kit**: he/him, about twelve; the lock-keeper's boy, on skates → `canon/subjects/cray-landing.md`
 - **Corbin Tace**: he/him, 26, big, fair, broken nose; Enamel Guard; went and sat down when he had heard the drum → `canon/subjects/low-halt.md`
 - **Moffat**: he/him; Enamel Guard; badly knocked about on 24 December → `canon/subjects/low-halt.md`
 - **Mr. Tuck**: he/him; the old verger at Overmere; took Toby for an angel → `canon/subjects/overmere.md`
