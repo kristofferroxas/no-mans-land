@@ -4,14 +4,20 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-8 January, **year ten**, a Wednesday, **about ten in the morning**, snowing. **Low Halt, the cells**: Toby, rested, in front of Quillon's bars, with Madam, Brandreth and Tace.
+8 January, **year ten**, a Wednesday, **nearly ten at night**, snow. **Low Halt**: Toby and Maud, in the packing room, with General Sturm on the telephone.
 
-- **The card**: sewn in the flap of the postman's bag, typed: "BY ORDER. All letters for the Sovereign from either army's GUNNERS to be given to me, and not to her. G. Holroyd." It has been there for four years. Arthur said that one General sent nine. **Quillon has just read it.** She knows his typewriter; she has never had a letter from a gunner in her life, and thought that it was because nothing was wrong. She has asked, "Which gunner? What did he want?" Brandreth: it would be Sturm, who wrote to the Guard as well last spring, a heavy letter, which went up to the deputy's office. **Toby has fetched Madam and the breech plate, and put the plate in Quillon's lap. She could not read the plug herself; she went to pieces over her own mark on it.** Madam could: she had paid for casting 212 to be melted, as condemned, on a docket signed by Gervase Holroyd, then master of the gun foundry. Quillon says that her only way into the Weir is the front gate, and that the men on it would open for her, and for nobody else.
+- **The plan: take Quillon home by Sunday the 12th.**
+  - *Thursday, first light*: the white boat (mended) goes south with Quillon, Madam, Halvard, Brandreth, Osk and Nan; Cecil and Stanley know the river. The lieutenant and the seven Guards stay with Pim.
+  - *Friday night*: Maud boxes at the Pig Market, Toby in her corner. *Midnight*: the two of them go south in the *Obedience*, ten hours by road. *Saturday, dinner time*: everybody meets at Mr. Penner's lock. Arthur will be back with news.
+  - *Sunday, ten in the morning*: the front gate. Quillon gets off first; Toby is a step behind, in the suit.
+- **Her guarantees**, to be written and sealed before they go: a letter to the wall, that they are her guests; the order to open the twenty gates as Toby's paper says; her resignation, undated, which Toby may date if she does one thing that is not on the list. She will come back to her cell afterwards.
+- **Holroyd** did it. The card in the postman's bag kept nine letters of Sturm's from Quillon for four years. Casting 212 was condemned; Madam paid for it to be melted, on a docket that he signed; he plugged it and sold it. Quillon broke down over her own mark. Her only way in is the front gate; its men would open for her and nobody else.
+- **General Sturm has been told**, badly, and means to bring all sixty guns on Sunday, and not one. He promised before not to fire until Toby says that the dam is dry. **General Maranth is being fetched to the telephone to calm him.**
 - **What the Weir has been told**: by bird, "Home Sunday"; by Mr. Penner's letter, which Arthur carries, due at nine tonight, that the mast came down in a wind, and that she is quite well, had tea, and will be longer than she said. Arthur told nobody else that she was dead.
 - **Gervase Holroyd changed all the locks on the gallery** the day that Quillon left. He said that it was for the damp.
 - **Prisoners**: Quillon (second cell on the left), Captain Brandreth next to her, by his own wish; the lieutenant, in a chain; seven Guards and the white boat's six, split up among the soldiers; and seven taken last night at the last lock, six riflemen and a sergeant, a big woman with a red scarf, just arrived. Pim has no beds. Cecil and Stanley, the lantern men, are with Toby by choice.
 - **At the last lock** (about fifty-six miles south of Lantern Hill): Mr. Penner, now convinced; Kit; and two barges, with about forty tons of iron for her masts.
-- The white boat is tied up by the bridge; the *Duchess* is home.
+- The white boat is mended, and tied up by the bridge; the *Duchess* is home.
 - **The boilers**: Marn has charge, with as many people as she can get. **Three of sixty**, by the coal heap.
 
 - **Toby and Maud are to be married.** He asked her last night on the boat, and she said yes. She wears a ring of spring steel with a small ruby, a bearing out of the Proof's hock. No day, place or parson fixed. The sign over the shop is to be **Wrenn & Wrenn**, hers first. "Like a sod, with good intentions" is to go on the cake.
@@ -40,7 +46,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 - **Article Eleven**: within ninety days both armies bring their siege guns to Tessaly Weir, a walled town of forty thousand under a dam, break the dam and divide the works. **General Sturm** (`canon/subjects/the-lakes.md`) will not fire on it until Toby tells him that it is dry. Toby and Maud's idea: **drain the lake through its gates first**, about two months. It wants somebody inside.
 - **Ingrith Quillon, Sovereign of the Weir**, set the crossing to kill the envoy, so as to have no treaty; she is Toby's prisoner. Who holds the city while she is out is not known to him.
 - **Marshal Sele** has cleared Toby's name, and will send for him about Constance Avery. Threll and Stroud are at Overmere for trial.
-- **The breech plate**: Gervase Holroyd plugged the bad casting. General Sturm is owed the name.
+- **The breech plate**: Gervase Holroyd plugged the bad casting. General Sturm has the name.
 - The mortar, thirty-one shells, and the real cylinder are at the crossing.
 
 ## Low Halt
@@ -57,7 +63,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 **Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
-Wrist guns: six shots. Shoulder guns: 134. Five smokes, three flash-bangs, three sleep smokes, two grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
+Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, eight sleep smokes (five of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 

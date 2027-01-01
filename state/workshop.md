@@ -83,3 +83,5 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The *Obedience***: new firebox, done 8 December (23 against 14, fitted 26). AC 16, HP 75, gun 2d10, 80 ft, every other round; stamp 2d8+4. **Extra: she is quiet** (felt in the joints, a baffle in the chimney).
 - **The answer to the second card**, 5 January, with Maud: sixty boilers from dead Weir walkers, to turn the city's pumps while the lake is down. On paper only.
 - **The limpet**, 6 January, with Maud and Marn (22 against 15): a field gun shell and a grenade on a magnet; 6d6, and the leg goes; three kinds of damage at once. Used on the Proof. He could build another with a shell.
+- **Supplies**, 8 January, with a roomful: five sleep smokes (27; DC 18), five flash-bangs (16), six grenades (13), four charges of putty (21; each has a clock).
+- **The white boat's engine**, 8 January: mended (19).
