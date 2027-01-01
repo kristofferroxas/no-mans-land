@@ -79,4 +79,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **1 January, year ten.** Tace runs off to find Brandreth, and Toby finds them both at a dead willow, with road thieves. Two walkers are coming up the river road. The iron for Lantern Hill is taken. That night Madam has her answer.
 - **2 January, year ten**: families begin to come to Low Halt.
 - **3 January, year ten**: Quillon's card. The two hundred go home.
-- **4 January, year ten**: she opens a gate, at noon.
+- **4 January, year ten**: she opens a gate, at noon. That night Toby flies.

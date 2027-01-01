@@ -4,7 +4,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-4 January, **year ten**, a Saturday, **a quarter past ten at night**, a moon, still, bitter. **Low Halt**, the roof of the signal box: Toby and Maud, trying the wings. **There is a sound a long way south**, very low and regular, about every four seconds, felt in the feet; nobody knows what it is. At noon she opened her gate; thirty-four people climbed the water tower a day early.
+5 January, **year ten**, a Sunday, **about half past one in the morning**, a moon, bitter. **Low Halt**: Toby is going down to the end cell, to ask Captain Brandreth about what the bird saw. He and Maud have jumped off the signal box in the wings, and flown.
+
+- **What makes the sound**: a white four-legged walking machine as big as a coal wagon, with nobody inside, on the river road about twenty miles beyond Lantern Hill, behind two people on foot with lanterns. It goes through what is in its way (a barn). It does not stop. **Toby reckons that it will be at the hill by about dark on Monday.**
 
 - **The plan for Monday the 6th**, Toby's:
   - *Sunday morning*, before the river rises: the *Duchess* walks to the trees on the north side of Lantern Hill, by the high road. *Sunday night*: Toby, Maud, Halvard, Osk, Nan and Madam go in as riggers, in flat caps.

@@ -54,14 +54,14 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The high guard**, 2 January, with Maud (17 against 17): the forearm plates come up by themselves. When he is hit, a reaction takes 1d10+5 off it, three times a short rest. No extra; another evening and a 22 would give one ("cover her", "bounce" or "once more"). The slip coil and the pivot were drawn and not built; one of the three fitted at a time.
 - **For the 6th, by others, begun 2 January**: eight door hooks (two people pull a walker's firebox door off; done), twenty satchels (done, 4 January), a field gun on a flat truck (done, Petra's). Drawn, not begun: plate shields, squad telephones, skirts for the *Obedience*, a grapple for the *Duchess*.
 - **The Anvil** (an idea, for Maud): a belt coil that stores half of what hits her, for her next punch, once a fight.
-- **The wings**, 3 and 4 January, with Maud (21 with a Flash, then 20, against 17 each): fly 30 feet a turn, ten minutes at a go, four goes a day; fold up on his back, over the suit or not; if they cut out he drops slowly. One rib is a hatpin. Maud is to have a go.
+- **The wings**, 3 and 4 January, with Maud (21 with a Flash, then 20, against 17 each): fly 30 feet a turn, ten minutes at a go, four goes a day; fold up on his back, over the suit or not; if they cut out he drops slowly. One rib is a hatpin. They carry Maud as well, at half speed (the first jump, 4 January).
 - **The field telephone**, 30 December, with Maud (25 against 14): a bully tin, a magnet, a hatpin. Hooks to any wire. Extra: listens without being heard.
 - **Marn's platters**, 30 December: six feet long, hinged, from a walker's shin guards. They shut by themselves.
 - **The Thunderhead**, on the *Duchess*'s left shoulder, 29 December, with Maud, Marn and Krall's farrier (28 against 16): a 90-foot cone, 6d6 lightning, Con DC 16 for half; a minute to wind up. Lever down: no harm, but flat on the back for a round. Extra: a third notch, only the noise.
 - **The loudhailer**, 29 December: roof lead. The General has it.
 - **The ward watch**, Stroud's, mended 26 December (23 against 12): the first 20 damage. Extra: silent, and winds itself again in an hour's rest. Maud has it.
 - **The smoke lance**, 26 December (25 against 10): sleep smoke through a hole, a room at a time, Con DC 17. Extra: two goes. Used up on the 28th; can be filled again.
-- **The glasshouse**: the south side up, half the roof on, a stove in; onions, and a lettuce (26 December).
+- **The glasshouse**: south and east sides glazed, the roof half on, a stove in; onions and a lettuce. About five days' work left, with the new families (5 January).
 - **The coal cart, rigged**, 26 December, with Maud (27 against 14): two sets of wheels, a false floor that opens downwards. Extra: the tool roll (bolt cutter, wrench, two wedges; no roll to use, given a minute).
 - **Twelve fireworks** (29) and **a brass roundabout for Maud** (17, by Flash), 25 December.
 - **Plate for Halvard** (21 against 15) and **for Maud** (26 against 14), 23 December, from the moles, with Marn. Halvard: AC 18, and cannot be knocked over. Maud: AC 17, and the first hit in a fight does half.
