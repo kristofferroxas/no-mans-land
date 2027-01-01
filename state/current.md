@@ -4,7 +4,8 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-10 January, **year ten**, a Friday, **nine in the evening**, thick fog. **The Pig Market**, on the step of the *Obedience*: Toby and Maud. **Maud beat Bess Tarrow, the Long 'Un, in the fourth round** (three knockdowns, and the towel), with Toby in her corner. Maud has 14 of 92 after one Cure Wounds, and a shut eye; she wants a sleep before Sunday. Her ring is back on. Two gold and a ham. *Next: ten hours by road to Mr. Penner's lock, for Saturday dinner.*
+11 January, **year ten**, a Saturday, **three in the morning**, fog like a wall. **On the road south, at the lip of a quarry**: the *Obedience* is stopped with her front wheels over the edge, and tipping. Wreckers lit her there with false lamps; eight or ten of them, with poles, are forty feet behind and coming to shove. Aboard: Toby (in shirt sleeves, AC 12; the suit is on its hook, one action), Maud (58 of 92) and Bess (45 of 90, at the wheel, both hands on the brake). Half the road is done. *Next: Mr. Penner's lock, for Saturday dinner.*
+- **Maud won** on Friday night, in the fourth. **Bess Tarrow**, whom she beat, has been hired: soup and a fifth. She drives, and has the Hook.
 
 - **Coldwater**: five river thieves are at work on the yard, for soup and a fifth, by their own choice. The gate is up, upside down. Nose, whose name is **Norman**, was a baker, and has proved it with a hazelnut marzipan: he is to make the wedding cake. Toby likes cheesecake, and Maud treacle tart.
 - **The wedding**, as Maud thinks out loud; nothing is fixed: in the shed at Coldwater, when the boilers are done, with his mam there, and Walt to give her away.

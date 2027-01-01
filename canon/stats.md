@@ -14,6 +14,7 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Purkiss | Provost sergeant | 45 | 15 | Lance +6, 1d10+4 | His troopers: AC 14, +5, 1d10+3 |
 | Mabel | Cavalry engine | 60 | 16 | Two kicks +7, 2d6+4 | His word is a bonus action |
 | Maud | Boilermaker, boxer | 92 | 17 | Three punches (level 11, 7 January) +8, 1d8+5 thunder, frost or fire (her gauntlets) | **Haymaker**, twice a fight (level 9, 23 December): 4d8+5, and they are on their back, ten feet off. Strength +7. Mole-plate armour: the first hit on her in any fight does half. **Plant Her Feet** (level 10, 2 January): if she has not moved on her turn, her first punch has advantage. She levels when Toby does, if she was in it. Does not do favours |
+| Bess Tarrow | The Long 'Un, boxer | 90 | 13 | Two punches +7, 1d8+4, reach 10 ft | **The Hook** (11 January), in place of a punch: 30 ft, +7, 1d8+4, and Strength DC 15 or dragged to her feet and prone. On a thing that does not move, it is she who goes. Left-handed; her right hand drops |
 | Jem | Lifter | 11 | 12 | Club +3, 1d6+2 | Will not go home with nothing |
 | Sandy | Gunner | 11 | 12 | Carbine +3, 1d8+2 | Good behind anything big |
 | Trench hound | War dog, gone wild | 11 | 13 | Bite +4, 1d6+2 | Speed 40; pulls a man down (Strength, DC 11); never barks |

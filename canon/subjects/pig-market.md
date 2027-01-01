@@ -49,3 +49,4 @@ Bare: AC 13, two punches +5, 1d6+2, jab +5, 1d4. A feint gives up one punch for 
 
 - The return of the Anvil, against Bess Tarrow, the Long 'Un, with Toby in Maud's corner and four hundred in, from both armies.
 - Toby told her to cut the ring off, slip inside and go to the body. After three rounds Maud had 4 left and Bess 17, with her hands down. In the fourth he told her to make her miss, and to "snuff the flame out", and yelled "Left!" at the right moment. Bess went down three times, got up twice, and her corner threw in the towel. Maud signed the old poster: "To Bess. Keep your RIGHT up. M. Wrenn." It was the first time she had signed it so. The purse was two gold and a ham.
+- Bess asked for lessons, and called Maud "Mrs. Wrenn". Toby hired her, and measured her for gadgets.

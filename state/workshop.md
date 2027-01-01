@@ -89,3 +89,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The floor at Coldwater**, 9 January (18 against 12).
 - **Number One, "Duke"**, 9 January, with Maud (29 against 15): the first pony of the roundabout, a model as big as a cat. It gallops. Her father carved the near fore leg.
 - **Ideas for Wrenn & Wrenn**: a light that cuts (DC 18, a day).
+- **The Hook**, 11 January, for Bess (24 against 17, built on the road at night): a claw on thirty feet of lift wire, on a spring, with a drum at the elbow. It fetches them in, or takes her to a wall.
