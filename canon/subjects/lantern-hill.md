@@ -18,3 +18,4 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 - At a quarter past four the Proof came up the hill, blinded, and they broke it at the left hock, where somebody had bodged a pin with a bolt.
 - At five the white boat slipped away; by eight Toby had towed her back, with her crew.
 - **That night**, on the white boat, Toby and Maud were engaged.
+- **7 January**: the lieutenant got loose and was knocked down with a door. Everybody went home down the river.

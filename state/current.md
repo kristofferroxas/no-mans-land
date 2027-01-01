@@ -4,23 +4,26 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-7 January, **year ten**, a Tuesday, **about six in the morning**, black, freezing. **Quillon's white boat, at the landing under Lantern Hill**: Toby and Maud, in the cabin, rested. The lieutenant of the Guard has got out of her ropes and come aboard, barefoot, for the drawing of the dam, and then the boat; Toby is going through the door at her.
+7 January, **year ten**, a Tuesday, **half past one in the afternoon**, bright, freezing. **A boathouse on the river, sixteen miles south of Lantern Hill**: Toby and Maud, with the *Obedience* behind a hedge, a woman, her small boy, and the two lantern men, Cecil and Stanley, by the stove.
+
+- **Cecil** (big, bald) was webbed on the ice and gave up; **Stanley**, who had gone in the river, had stopped breathing, and Toby brought him back. Both are glad to be his; they only do the lanterns.
+- **Cecil told the postman at ten this morning that the mast had come down on the Sovereign, and that she is dead.** The postman is **Arthur**, on skates, bound for the Weir and Mr. Holroyd. He stops for his tea at Mr. Penner's, at the last lock; the *Obedience* could be there about dark. So two stories are going to the Weir: the bird's "Home Sunday", and this. **Toby has not said what he will do about it.**
+- **Gervase Holroyd changed all the locks on the gallery** the day that Quillon left. He said that it was for the damp.
+- **Gone home, this morning, down the river**: the white boat, with the *Duchess* holding her by a rope; Quillon and the lieutenant (for cells), seven Guards and the boat's six (to be split up among the soldiers), Halvard, Osk, Nan, Madam, Dray and Ivy. The lieutenant had sawn her ropes with the lid of a soup tin, and came for the drawing in bare feet; Toby knocked her out. She is in a chain.
+- **The boilers**: Marn has charge, with as many people as she can get. **One of sixty** (the dead walker under the tower).
 
 - **Toby and Maud are to be married.** He asked her last night on the boat, and she said yes. She wears a ring of spring steel with a small ruby, a bearing out of the Proof's hock. No day, place or parson fixed. The sign over the shop is to be **Wrenn & Wrenn**, hers first. "Like a sod, with good intentions" is to go on the cake.
 
 - **Halvard let her go.** Toby gave him the three taps, and told him to talk at her instead. He did. She had Miss Avery down as a figure and not a name, and called that bad work; she has written down "Sister. Blue hat", and will find out the sister's name.
-- **The white boat is taken**, at six, from the river road: Toby, Maud, Osk and Halvard, in the *Obedience*. Three holes in her engine, an evening to mend. She is tied up at the landing. Six taken: the master, his mate, two stokers, Morris (who shot at them), and **Ivy**, sixteen, who writes Quillon's letters and will not tell a lie. In the cabin: a narrow bed, a kettle, and **a drawing of the inside of the dam**, with the gallery and its twenty wheels.
+- **From the white boat's cabin**: **a drawing of the inside of the dam**, with the gallery and its twenty wheels. Her engine has three holes in it, an evening to mend. Morris, who shot at them, and **Ivy**, sixteen, who writes Quillon's letters and will not tell a lie, are among her six.
 - **The Weir does not know.** Its brass bird went home with a false note, in Ivy's hand by Maud: "All well at Lantern Hill. Test put back, for snow. Home Sunday. Tell Mr. Holroyd." So until Sunday the 12th.
 - **Toby has told Quillon** that she is going home with them, to a cell, with guards on it, until she has had a proper trial, and that he wants the gates opened. She said that it is twenty hand wheels under her office; that the boilers must go in first, or her people freeze on the nineteenth day; and that she will write and sign the order. **Her deputy, Gervase Holroyd, has the key.** She is sure that he will obey. Madam knew him at the gun foundry, and looked up sharply.
 
 - **Ingrith Quillon is beaten, and alive**: short, stout, about sixty, in a cardigan, with a broken wrist, a cut head, and cracked spectacles that Madam put on her. The white armour, the cart that fed it, the brass lily and the dead walker are scrap under four tons of iron. **With no lily there is no March**, unless somebody makes another; Dray says that they do not know how to stop the machines.
-- **How**: she checked Toby's paper in front of everybody, and said that it is right, and that the sixty boilers are the same ones she meant to walk with. She offered terms. He wrote "NO". While she held the tower up, off Dray, he pulled Dray out. She has his paper inside the broken armour, on the left.
-- **Her lieutenant**, about twenty-seven, fair and stubborn, fought on alone in front of the wreck; she is tied up, and furious. Seven Guards have put down their pikes and are helping to dig. Four men are on the first barge. The box marked WAGES is unopened.
-- **The Proof is destroyed** (a quarter past four): field guns, a lantern shot out, four tons of scrap down the track, the *Duchess* round its neck, Maud's frost on the bad hock, and Toby's limpet up the hole. The two lantern men ran off.
+- **Her lieutenant**, about twenty-seven, is very good and very stubborn. The box marked WAGES is unopened.
 - **Level 11.** Toby: Spell-Storing Item, Cure Wounds (2d8+5), ten a day, not yet put into anything; Enlarge/Reduce prepared. Maud: a third punch. Halvard: Nobody Passes. Osk: three Called Shots a fight.
 - **The answer to the second card**: pumps turned by steam for forty-two days, on sixty boilers out of dead Weir walkers, and the Weir's own fourteen hundred tons of coal. She would say forty-four days.
 - **The second card**, read down the telephone by Teague; Kit brought it, and she wrote it out herself: "A correction. It has been put to me that the lake might be let down first. It might. Through twenty gates it is sixty-one days, and nobody is drowned. I ought to have said so. The pumps stop on the nineteenth day, and with them the heat, the light, the ovens, and the water in every house: forty thousand people, in February. If anybody has an answer to that, I should be glad to see his working. I. Quillon."
-- The night is quiet: nothing is walking now.
 - **Captain Brandreth is locked up at his own asking** until it is over: if he heard the plan he would be bound to tell her. Tace took it hard.
 - **Kit**, Penner's boy, has gone back to the lock with an answer: Toby and Maud's sum, on paper, for letting the lake down through the gates, slowly, so that nobody is drowned. So Quillon will know that they have thought of it.
 - **The *Punctual* is safe**, in the walled basin behind the net sheds. **Hallam Voss is her master**, in writing, signed by Toby; he takes supper, not soup. Teague and Perce are there.
@@ -50,13 +53,13 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 3/4, 2nd 2/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 Wrist guns: six shots. Shoulder guns: 134. Five smokes, three flash-bangs, three sleep smokes, two grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 92/92, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 146/146, Governor not used. **Osk** 54/54. **Vlk** 39/39.
+**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 92/92, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: two goes left of four. **Halvard** 146/146, Governor not used. **Osk** 54/54. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
