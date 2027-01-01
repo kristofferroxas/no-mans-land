@@ -4,13 +4,14 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-22 January, **year ten**, a Wednesday, **five in the afternoon**, nearly dark, snow. **Number Three Post, a stone bridge ten miles short of the Weir**, with its lights in sight. The whole boiler train is going on through the night, and should be there for breakfast on the 23rd.
+24 January, **year ten**, a Friday, **morning**, sun. **Quillon's room at the top of the dam, the Weir**: Toby and Maud, in bed with an egg each, after sleeping round the clock. Everybody is rested.
 
-- **The boiler train**: sixty boilers on forty sledges, about twelve hundred people. Ours, Pargeter's, Low Halt's, Marshal Sele's engineers and sixty horses, and most of a thousand from the Weir. Thirty ploughs: the *Duchess* (steam, and a wedge), Edie's walker (the big blade), the *Obedience*, twenty-one horse drags, a dozen boilers melting, and Halvard with a door. Sturm's forty teams are a day behind. Toby and Maud lead on Mabel.
-- **The Weir is ready**: Captain Quist has laid sixty beds of brick in the pump house, with the pipes. The pumps stop on about the 31st.
-- **Private Albert Rowe**, of Kettle Street, is coming home in Mr. Pargeter's sleigh. His mam, Jinny, was told that he had run off; nobody has spoken to her for two years. Maud has his mug, with the jam in it.
-- **Mr. Pargeter** is to tell every street in the Weir what he was going to charge it.
-- **The old road under Long Meg** (`canon/subjects/boiler-road.md`) is for March.
+- **All sixty boilers are in the pump house**, bedded, piped and coaled, a week early (the pumps stop on about the 31st). Captain Quist has asked Toby to be the one to light them. The whole hill has been waiting outside since five, with chairs and grandmothers, and Sturm's gunners have put a ribbon on a gun. **Open: whether he goes now, and who else has a hand on the match.**
+- **Private Albert Rowe is home**, in Kettle Street, with his mam, Jinny (`canon/subjects/boiler-road.md`).
+- **Mr. Pargeter** has begun to scrub every doorstep in the city: two hundred and six streets. Nobody told him to. Peg has the list.
+- **Here**: Halvard, Osk, Bess, Sabeth Crole, Mabel, Major Thackray's people, the Dunnages, Pim, Marn and the *Duchess*, Low Halt's two hundred, and Marshal Sele's engineers.
+- **Still to do before the wedding** (1 February, Coldwater): Quillon's trial; Walt, who has not been told; a roof on the far end of the shed; a dress.
+- **The old road under Long Meg** is for March.
 
 - **Where the story is going (agreed with Kris): season one ends at the wedding, 1 February.** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
 - **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **All sixty are found.**
@@ -56,7 +57,7 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## In hand
 
-**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (DC 16; **cold**: no spark or flame), eight grenades, one charge of putty with a clock (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. **His watch holds Haste, ten goes a day**: whoever presses it keeps the concentration. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
@@ -68,7 +69,7 @@ The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes,
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The boilers, lit, by the 31st. Private Rowe, and Kettle Street. Mr. Pargeter's round.
+- Lighting the boilers. Then the trial, Walt, and the shed roof.
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)

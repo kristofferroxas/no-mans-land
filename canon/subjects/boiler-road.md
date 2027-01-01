@@ -24,3 +24,8 @@
 - In the morning somebody had banked the fire, and straightened the claw on Maud's boot. Small, wet, bare footprints came up out of the dark of the old road, and went back down.
 - **Thirty ploughs**, built by noon out of whatever moved. Mabel led them all through a duck pond. Nine miles; then ten.
 - **Number Three Post.** A walker ordered Toby to halt, and counted down from ten. Its driver, Private Albert Rowe, had frozen at the handles two winters before, waiting to be relieved "at 6". It would not take "the war's over" for an order. Toby took his helmet off, walked up, saluted, and relieved him in form (10, with a Flash). "All's well. It has been cold." All twelve hundred saluted. An old woman of the Weir knew him. Mr. Pargeter took the bells off his sleigh.
+
+### 23 January, year ten
+
+- They went through the night, walking with the sleigh in turns, and came in at the Weir's gate at dawn. The city had been up on the wall all night. Captain Quist forgot her speech and took hold of a rope.
+- **Number nineteen, Kettle Street.** The neighbours had been told that Albert Rowe had run off, and had put a brick through his mam's window and a word on her door. Jinny would not open. Toby put Albert's letter under the door, and told her, badly, that he had never run. She came out in her slippers, and Maud gave her the mug; he had been saving her jam, a spoon a day. Nobody in the street could speak. Mr. Pargeter took his hat off and scrubbed her step, and the word off her door: it was his lamp oil, half water, on that bridge. Mr. Hobbs did the gutter.

@@ -25,3 +25,4 @@
 - **Limits**: being pitied; anyone touching the yard.
 - **She does not flatter him**, and tells him when he is wrong. He is often rude by accident, and it still lands.
 - **In a fight**: see `canon/stats.md`.
+- **23 January, year ten, in bed at the Weir**: Toby spoke of children for the first time ("What if it was our lad that was late?"). She had thought that she had missed it; her first husband said that it was her; it might not happen, and she wanted him to know. They both would like to, after, when there is a roof. Nobody else knows. She has worked out some numbers on the back of a pie note, and will not show him.
