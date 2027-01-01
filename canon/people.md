@@ -78,6 +78,8 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Wilf and Tull**: he/him, both; two of the garrison at Garrick's Cut, unpaid → `canon/subjects/garricks-cut.md`
 - **Ingrith Quillon**: she/her; about sixty, small and stout, cropped grey hair, spectacles; the Sovereign of Tessaly Weir; "the client"; Toby's prisoner since 6 January → `canon/subjects/lantern-hill.md`
 - **Gervase Holroyd**: he/him; Quillon's deputy, once of the gun foundry; has the key of the gates; Madam knew him → `canon/subjects/lantern-hill.md`
+- **Ivy**: she/her, sixteen, a burn on the chin; writes Quillon's letters → `canon/subjects/lantern-hill.md`
+- **Morris**: he/him; a hand on the white boat, with a rifle → `canon/subjects/lantern-hill.md`
 - **The lieutenant of the Guard**: she/her, about twenty-seven; name not given yet; prisoner → `canon/subjects/lantern-hill.md`
 - **Sergeant Orla Brack**: she/her; about fifty; holds the blockhouse at Garrick's Cut for Toby → `canon/subjects/garricks-cut.md`
 - **Crewe**: he/him; about thirty-five, clipped beard, good gloves, dove-grey cape; a rider who carries the office's letters; taken 16 December → `canon/subjects/low-halt.md`
