@@ -118,4 +118,4 @@ The crew of the *Sallet* saw which way the train went. Anybody at the bridge can
 **Gervase Holroyd (8 January)** is found out, at Low Halt: the plug in the breech plate, and the card that kept the gunners' letters from Quillon. He does not know it.
 - **12 January**: everybody at the Weir now knows Toby and Maud by sight, and for good. Holroyd is finished as an enemy.
 - **Captain Lockyer** is a prisoner, 15 January, at Carrow. **Major Thackray** and fifty-five know Toby's name and face, and are friendly.
-- **Dunnage and Daughters**, 16 January: beaten at the pool, all fourteen in hand. **Mr. Pargeter**, at the gasworks, does not know yet.
+- **Mr. Pargeter** and all his men are held at the gasworks, 17 January. Nobody got away. The Dunnages are with Toby.

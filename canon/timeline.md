@@ -92,3 +92,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **14 January, year ten**: on the road to Carrow, all night. Carrow is freed, and he sees his mam. He tells her about the wedding, over a tart.
 - **15 January, year ten**: breakfast at Carrow, and Dan Hebden asks about food. The lime kilns: Major Thackray does not march. Pay parade, and then again at midnight, in the hall.
 - **16 January, year ten**: Hanger Wood. "Is it dry yet?" The pool, and Mr. Pargeter's card.
+- **17 January, year ten**: the gasworks. Sixty.

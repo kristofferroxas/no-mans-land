@@ -4,13 +4,16 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-16 January, **year ten**, a Thursday, **two in the afternoon**, grey, still. **The quarry pool**, west of Carrow: Toby, Maud and Mabel, with **Peg** and her twenty. An hour behind, with three big boilers: Halvard, Osk, Bess, Sabeth Crole, the *Obedience*, Major Thackray, a dozen of her people and four horses.
+17 January, **year ten**, a Friday, **half past ten at night**, black dark, a bit of wind. **The gasworks, four miles below Coldwater** (`canon/subjects/gasworks.md`), taken without a shot landing: Toby, Maud, Halvard, Osk, Bess, Sabeth Crole, Mabel, Major Thackray and about fifty-five, and the Dunnages with Edie's one-armed walker and the *Obedience*.
 
-- **Open: the Dunnages.** Mr. Dunnage, his daughters **Flo** (the shotgun, which she has handed over) and **Edie** (who drives), and eleven more, beaten and standing about. Their red walker has lost its crane arm. Flo did not know about the babies, and is on our side by the look of it.
-- **Open: Mr. J. Pargeter**, "The Tessaly Heat & Light Company, to open for business on the 31st of January". He had the lamp oil all through the war. He is cornering boilers so that the Weir will freeze when its pumps stop, and then he will sell it heat: **a hundred gold a week for each street**. He has **thirty-one boilers in a shed at the old gasworks, four miles below Coldwater**, about thirty riflemen, a fence with glass on it, a gate on the road, and a small one on the water, for coal. He is expecting a delivery from the Dunnages, and does not know that Toby knows.
+- **SIXTY BOILERS.** All of them are found: thirty-one here, polished and whole; twenty-two in the yard (the Dunnages' six, five from the shell road, five from the ford and the pool, and the Hanger Wood three, which count as six); three at Low Halt; and four with Winifred Gull, due there today. **They are fifty-six miles from the Weir, or near it, and are wanted by about the 31st.**
+- **Open: Mr. Pargeter**, seventy or so, sorry for nothing, in a blanket, with a bag of humbugs. He shut the gas off himself, sooner than see young Wilfred hurt. Put to Kris: take him to the Weir, to be heard by the streets.
+- **Open: his men**, about thirty-one, unhurt, half of them asleep. Put to Kris: soup.
+- **Open: how to haul sixty boilers.** The river is ice. There is the railway, the *Punctual*, sledges, and a hill. The bird went to Low Halt on the evening of the 16th to ask for two hundred to pull; no answer yet.
+- **The Dunnages are in**, for soup.
 
 - **Where the story is going (agreed with Kris): season one ends at the wedding, 1 February.** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
-- **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **Boilers: three at Low Halt; four due with Winifred Gull on the 17th; three from Hanger Wood, each as good as two; six taken from the Dunnages, on two wagons; and ten being fetched (five on the shell road, by Tasker; the ford and the pool, by Peg, two of them out). Twenty-nine of sixty when they are all in. Pargeter's thirty-one make exactly sixty.**
+- **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **All sixty are found.**
 - **Major Thackray and fifty-five** will find and haul boilers, for soup and a fifth. They have sixteen army horses and a sledge, and can move guns through snow. Their own eleven months' pay was never sent; she has it written down.
 - **Lockyer** stays in Carrow, by Toby's word, carrying the nails for the joiner, and answers to Nell. He paid the twenty-four their five months by hand (412 gp, drawn on 3 October and kept).
 - **The Major's old map** is Toby's: linen, from before the dam. Where the lake is there is a valley, two roads, and a small black square at the bottom, below Quillon's balcony. Its name has been scraped out with a knife.
@@ -53,19 +56,19 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## In hand
 
-**Level 12. HP 82/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 3/4, 2nd 3/3, 3rd 2/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 0 (back with a long rest). Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
-The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, five sleep smokes (two of them strong: DC 18), eight grenades, one charge of putty with a clock (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
+The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (DC 16; **cold**: no spark or flame), eight grenades, one charge of putty with a clock (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
-**Mabel** 60/60, at Carrow. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
+**Mabel** 60/60, at the gasworks. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**With the others**: four of the flash-bangs, four of the grenades, and the three ordinary sleep smokes. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 158/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
+**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 158/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- Mr. Pargeter, and his thirty-one boilers. Somebody to tell the Old One, in March, when it is dry. Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
+- Sixty boilers, to the Weir. Somebody to tell the Old One, in March, when it is dry. Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)
