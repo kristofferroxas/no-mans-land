@@ -234,3 +234,4 @@ Pim Adair's station and tunnel, at the bottom of the shell line.
 - That afternoon Toby tapped the Veshkan wire at the bridge, and Ostrey rang four of the five. Three said yes.
 - **New Year's Eve**: three hundred people, and a plumber's barrel. Pim shared out the station among the sixty-one who live there. Nobody fired anything at midnight.
 - **1 January, year ten, night**: Captain Brandreth gave Madam Quillon's answer, in Madam's room. She said that Quillon always did own up.
+- **2 January**: a queue from the ticket office to the water tower, of people who have heard about Article Six.

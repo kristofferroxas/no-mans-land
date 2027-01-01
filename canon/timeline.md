@@ -77,3 +77,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **30 December**: Ostrey sees the truce. **31 December, noon**: it comes in.
 - **31 December, one in the morning**: Toby at the lakes; General Sturm unloads his guns. **At noon: the truce is in force. The war is over.**
 - **1 January, year ten.** Tace runs off to find Brandreth, and Toby finds them both at a dead willow, with road thieves. Two walkers are coming up the river road. The iron for Lantern Hill is taken. That night Madam has her answer.
+- **2 January, year ten**: families begin to come to Low Halt.

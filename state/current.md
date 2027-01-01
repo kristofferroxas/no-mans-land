@@ -4,10 +4,12 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-1 January, **year ten**, a Wednesday, **about eleven at night**. **Low Halt**: Toby and Maud, going to bed.
+2 January, **year ten**, a Thursday, **nine in the morning**, grey, a thaw. **Low Halt**, the yard: Toby, rested, not yet suited; Maud about.
 
+- **The question open: where he starts.** A queue of families wants to know where to stand, now that the strip belongs to whoever lives on it. Ostrey and Maranth can send the two hundred home today; **Petra** and about a dozen have asked to stay. Marn is not speaking to him, over a walker that got sunk. The wings want a day, with Maud. Madam wants a word, and has her outdoor boots on.
+- **The river has dropped an inch** at the edges overnight. Toby noticed; nobody has said why.
 - **The mast at Lantern Hill is going up, on purpose** (`canon/subjects/lantern-hill.md`). Toby and Maud filed four bolts out of two hundred and twelve, and one brass pin, forty feet up, holds it all: pull it, and it falls whichever way Toby has chosen (not chosen yet). Mrs. Garrow, Ginger Bob and the riggers build it, and are paid by the Weir. **Sergeant Pipe** will write in his book that the hole was blasting for the footings. **Osk is there, with Dot and Little Percy**, keeping them to it; the three field guns are to be hidden. It is wanted by dark on **the 6th**, when somebody important comes to look, with a box.
-- **Captain Brandreth gave Madam the answer**: "Yes. I examined it. I passed it because it did what it was for. I did not ask what that was, and I ought to be asked why not." He told Quillon something else as well, and Toby asked him what.
+- **Captain Brandreth gave Madam the answer**: "Yes. I examined it. I passed it because it did what it was for. I did not ask what that was, and I ought to be asked why not." He also told her of a fault in some work, which he may not name: it can be started, and nobody has found out whether it can be stopped; "in the spring, all of it, all at once". She has taken his command, and "she'll want to see it stop". **So Toby and Pim think that the somebody important on the 6th is Quillon herself.**
 - **Brought home**: Brandreth, Tace and Lisle; the top hat, and her three, in a net.
 - Somebody on skates came up the river to the bend below Low Halt during the party on the 31st, looked, and went back south.
 
@@ -37,7 +39,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 10. HP 73/73.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 9/10. Slots 1st 2/4, 2nd 2/3, 3rd 1/2. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. A fourth item can be running (the Goggles of Night are in a drawer).
+**Level 10. HP 73/73, everything back.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 10/10. Slots 1st 4/4, 2nd 3/3, 3rd 2/2. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. A fourth item can be running (the Goggles of Night are in a drawer).
 
 Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, three sleep smokes, three grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
