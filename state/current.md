@@ -4,7 +4,10 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-5 January, **year ten**, a Sunday, **ten in the morning**, grey, no wind. **Low Halt**: Toby, rested, and Maud, at the bench, looking for an answer to Quillon's second card. The party leaves for the hill at four.
+5 January, **year ten**, a Sunday, **a quarter past two in the afternoon**, grey, no wind. **Low Halt**: Toby and Maud, at the door of the shed. The party leaves for the hill at four.
+
+- **The working**, in chalk on the shed wall: turn the pumps by steam while the lake is down. Maud's figures (26): sixty big boilers, walker size, fourteen hundred tons of coal, which the Weir has; forty-two days, and four to spare. **The hole in it: where sixty boilers come from.** Toby has it on the tip of his tongue (16 against 20; a Flash would make it 21). An old walker from the second year has just floated past on its back.
+- **The river rose at Low Halt at ten past two, to the inch.** The end of the tunnel is flooded.
 
 - **The second card**, read down the telephone by Teague; Kit brought it, and she wrote it out herself: "A correction. It has been put to me that the lake might be let down first. It might. Through twenty gates it is sixty-one days, and nobody is drowned. I ought to have said so. The pumps stop on the nineteenth day, and with them the heat, the light, the ovens, and the water in every house: forty thousand people, in February. If anybody has an answer to that, I should be glad to see his working. I. Quillon."
 - **The water came to Cray Landing at ten past nine, to the minute**, three feet five on the wall, with a shed on it. The *Punctual* was safe in her basin. It reaches Low Halt at ten past two.
