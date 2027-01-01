@@ -4,13 +4,15 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-12 January, **year ten**, a Sunday, **about noon**, bright and bitter. **The gallery of the dam, the Weir**: General Sturm and Gervase Holroyd have turned the first wheel together, and **the lake is going down**, by nineteen gates (fourteen stays shut and boarded). About two months to dry, and some days over.
+12 January, **year ten**, a Sunday, **one in the afternoon**, bright and bitter. **The river bank at the last bend, below the Weir**: Toby, Maud and Bess, in blankets, with the General's grey horse and six rescued foundrymen. Nothing is pressing. Maud has asked whether they stop the night at the Weir, or go home (they would be in by ten).
+- **Quillon is locked up at the Weir**, in the front gatehouse, and is to be tried there, in her own street, by the people it happened to. Captain Quist has the key. The Guards and the city would not let her be taken back to Low Halt, and Toby gave way. *Not settled: who sits on it, and which day.*
+- **The lake**: nineteen gates were opened at noon. The water broke the river ice and nearly drowned Bert Cobley and five others, whom Toby and Maud had left tied up at the last bend. Bess got three, and Maud the rest. Holroyd shut the gates again. They open again tomorrow, two of them, then four the next day, to let the ice off first.
 - **General Sturm is satisfied.** On the hill he put a pistol to Holroyd, who could not get past the second name. Quillon read ten from the letters; the eleventh had worn through at the fold. Toby took the pistol up with his thumb under the hammer, and sang the Ave, badly, and Sturm finished it, and said the name: **Anton Lipa**, nineteen. Holroyd is to write to all eleven mothers, take every letter himself, and say on the step what he did. After that he is to make bells. Sturm wants no more guns.
 
 - **The gallery is settled.** Mr. Mossop found lead in his own machine, and stopped. The plug in gate fourteen blew; Toby froze the jet, and Maud, Holroyd, Mossop and the four of the night shift let the stop-boards down in one go. **Fourteen is shut and boarded, its frame cracked across.** Nobody was hurt but Maud and Toby. Holroyd then sat down and told it: a winter with no coal, a cold pour, two hundred men's work. He knows all the names of Sturm's eleven.
 - **Gate fourteen must be left out of the draining**, whatever Toby's paper says: nineteen gates, and about three days longer.
 - **In the street**: Captain Quist and her twenty, Halvard, Brandreth, Maud, Madam, Bess, about four thousand people, and **Sergeant Ravell with his eight Guards**, who broke out, charged Toby, and put down their pikes when Quillon told them to. Osk and Nan are on the hill with a glass. Arthur and Dora are free.
-- **In hand**: the casting book, with the three crosses; Holroyd's keys; Sturm's nine letters, which Quillon has. Quillon's undated resignation is in Toby's chest plate. She has said that she will come back to her cell.
+- **In hand**: the casting book, with the three crosses; Holroyd's keys; Sturm's nine letters, which Quillon has. Quillon's undated resignation is in Toby's chest plate.
 - **Maud won** on Friday night, in the fourth. **Bess Tarrow**, whom she beat, has been hired: soup and a fifth. She drives, and has the Hook.
 
 - **Coldwater**: five river thieves are at work on the yard, for soup and a fifth, by their own choice. The gate is up, upside down. Nose, whose name is **Norman**, was a baker, and has proved it with a hazelnut marzipan: he is to make the wedding cake. Toby likes cheesecake, and Maud treacle tart.
@@ -31,7 +33,6 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 - **Halvard let her go.** Toby gave him the three taps, and told him to talk at her instead. He did. She had Miss Avery down as a figure and not a name, and called that bad work; she has written down "Sister. Blue hat", and will find out the sister's name.
 - **From the white boat's cabin**: **a drawing of the inside of the dam**, with the gallery and its twenty wheels. Her engine has three holes in it, an evening to mend. Morris, who shot at them, and **Ivy**, sixteen, who writes Quillon's letters and will not tell a lie, are among her six.
 - **The Weir does not know.** Its brass bird went home with a false note, in Ivy's hand by Maud: "All well at Lantern Hill. Test put back, for snow. Home Sunday. Tell Mr. Holroyd." So until Sunday the 12th.
-- **Toby has told Quillon** that she is going home with them, to a cell, with guards on it, until she has had a proper trial, and that he wants the gates opened. She said that it is twenty hand wheels under her office; that the boilers must go in first, or her people freeze on the nineteenth day; and that she will write and sign the order. **Her deputy, Gervase Holroyd, has the key.** She is sure that he will obey. Madam knew him at the gun foundry, and looked up sharply.
 
 - **Ingrith Quillon is beaten, and alive**: short, stout, about sixty, in a cardigan, with a broken wrist, a cut head, and cracked spectacles that Madam put on her. The white armour, the cart that fed it, the brass lily and the dead walker are scrap under four tons of iron. **With no lily there is no March**, unless somebody makes another; Dray says that they do not know how to stop the machines.
 - **Her lieutenant**, about twenty-seven, is very good and very stubborn. The box marked WAGES is unopened.
@@ -67,7 +68,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 62/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 2/4, 2nd 3/3, 3rd 0/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 0. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 62/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 2/4, 2nd 2/3, 3rd 0/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 0. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 Wrist guns: six shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (three of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 

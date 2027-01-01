@@ -50,7 +50,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *11 January; to Winifred Gull and nine others.* Soup and a fifth. *From them*: four boilers out of the quarry, home to Marn by about the 17th, and no more lamps.
 - *10 January; to Bess Tarrow.* Soup and a fifth. (She has not been told what it means.)
 - *10 January; to Norman and four others.* Soup and a fifth, to mind the yard at Coldwater and mend the gate. Norman makes the cake.
-- *6 January; to Quillon.* A proper trial. Until then, a cell, with guards.
+- *6 January; to Quillon.* A proper trial. **Since 12 January**: at the Weir, in her own street, before the people it happened to, from the city, Low Halt and both armies. Captain Quist keeps the key till then.
 - *3 January; to Hallam Voss.* Master of the *Punctual*, signed. Supper, not soup.
 - *2 January; to Madam.* She comes to Lantern Hill on the 6th.
 - *9 November; from Pim.* The engine shed, the hoist, Marn's keep and time to rebuild the Duchess, who will guard Low Halt and is Pim's on Sundays.
