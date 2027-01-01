@@ -26,3 +26,4 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 - That evening a true but sparing note went back by his own bird. At eleven at night they met his picket at the last bend, with a chain, a rocket, and Dora tied up.
 - **Midnight**: Toby and Maud flew in over the wall, Invisible. Twelve guns, two with covers tied down. They jammed the winch of the grating, put its two men to sleep, cut the bell rope, and gave Captain Quist the letter.
 - Holroyd's card to the picket: "Green lamp on the hour, so I know you're snug. If it's the lady, bring her up by the side stair. Nobody's to be hurt. G.H."
+- She bit Toby, read the letter, and came over. They barred eight Guards into their barrack, let Arthur out, and took Sturm's nine letters and the casting book from the desk in the pattern shop. **The bad pour**: casting 212, guns 3 and 8 on the wall, and the frame of gate 14.

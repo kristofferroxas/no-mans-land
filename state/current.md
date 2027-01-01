@@ -4,8 +4,10 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-12 January, **year ten**, a Sunday, **half past midnight**, hard frost, a little snow. **The Weir, inside the front gatehouse**: Toby (in the suit) and Maud, both Invisible till about one o'clock, with Captain Ada Quist of the gate, whom they have just frightened half to death. Toby has shown her Quillon's sealed letter to the wall.
-- **Done**: the picket at the last bend (six, tied up; Nan shows a green lamp there every hour, which tells Holroyd that all is well; the rocket is drowned). **The winch is jammed**, with a spanner through its third tooth, so the grating over the inner arch will not fall; its two men are asleep (sleep smoke) till about half past one. **The bell rope is cut.** Dora is free. *Still to do*: **Arthur**, in the sorting office.
+12 January, **year ten**, a Sunday, **twenty past one in the morning**, hard frost, a little snow. **The Weir, outside the pattern shop**: Toby (in the suit), Maud and **Arthur**, no longer Invisible, on their way out. A watchman with a lantern has just seen Maud. *Next: out by the front gate, and back to the last bend to sleep; then nine o'clock.*
+- **Done**: the picket at the last bend (six, tied up; Nan shows a green lamp there every hour, which tells Holroyd that all is well). **The winch is jammed**, with a spanner through its third tooth, so the grating over the inner arch will not fall. **The bell rope is cut.** **Captain Quist** of the front gate is with them, and her twenty men; she will open at nine. **The eight Guards under Sergeant Ravell are shut in their barrack**, with an iron bar bent through the door handles (barred windows); they would die for Quillon, and believe that she has been stolen. One more Guard is asleep on the sorting office step. Dora and Arthur are free.
+- **From Holroyd's desk in the pattern shop**: Sturm's nine letters, in green string, and **the casting book**, with the leaf for 212 cut out. The next leaf took the mark of his pen, and a rub with a pencil brings it up: one pour, four years ago in January: **212; guns 3 and 8 on the wall; and the frame of gate 14, in the dam**, each with a small cross.
+- **The gallery**, as Arthur heard it through a pipe: Holroyd sleeps there, with the keys; four big men of the night shift, and the rest asleep at the far end; **Mr. Mossop and the Charger**, a foundry machine with arms, as big as a tram, on a rail in the roof. They tell each other not to bang about by fourteen.
 - **Everybody else** waits at the last bend with the boat and the *Obedience*: Quillon, Halvard, Brandreth, Madam, Bess, Osk, Nan.
 - **The plan.** *Midnight*: Toby and Maud go in by the wings, Invisible, for the winch of the grating, then the bell, then Arthur. *Nine on Sunday*: Quillon at the front gate, an hour early and no band, with Halvard, Brandreth (free), Madam and Bess; she tells the gunners on the wall about the two covered guns. Osk and Nan are on the hill with a glass. *Ten*: Sturm, with four guns, who still thinks that it is ten.
 - **What Holroyd has been told**: his bird went back on Saturday with a true note in Quillon's hand: wreckers on the south road, the engine over a quarry, nobody hurt, do not expect her at ten on Sunday. She said nothing of her chest. Nobody knows whether he believes it.
@@ -72,9 +74,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 1/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 79/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 1/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
-Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, seven sleep smokes (four of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
+Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, six sleep smokes (three of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 

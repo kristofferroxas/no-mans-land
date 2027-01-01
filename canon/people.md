@@ -118,6 +118,8 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Bess Tarrow, "the Long 'Un"**: she/her, twenty-four, six foot three; a left-handed boxer, unbeaten in eleven until Maud; works for Toby since 10 January; a mam and five little brothers, to whom the money goes; once drove a milk float → `canon/subjects/pig-market.md`
 - **Winifred Gull**: she/her, about fifty, a fur coat, jewels that do not match, calls people ducks; led nine wreckers at the quarry, **Albert** (he/him) among them; works for Toby since 11 January → `canon/promises.md`
 - **Dora Tabor**: she/her, seventeen; carries the Weir's post in Arthur's place, on his skates → `canon/subjects/lantern-hill.md`
+- **Mr. Mossop**: he/him; drives the Charger, in the gallery at the Weir; Holroyd's → `canon/subjects/lantern-hill.md`
+- **Sergeant Ravell**: he/him; commands the eight Enamel Guards at home → `canon/subjects/lantern-hill.md`
 - **Ada Quist**: she/her, about fifty, a good blue coat, one glass eye; captain of the front gate at the Weir; Quillon's → `canon/subjects/lantern-hill.md`
 - **Mr. Penner**: he/him; Josiah; sixty-odd, a pipe, slippers, geraniums; the lock-keeper at the last lock; will not tell a lie; on good terms with Toby since 7 January → `canon/heat.md`
 - **Rufe**: he/him; a river thief of Coldwater, let go on 7 December; dead, 15 December → `canon/subjects/low-halt.md`
