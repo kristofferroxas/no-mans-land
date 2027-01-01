@@ -4,8 +4,11 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-5 January, **year ten**, a Sunday, **two in the morning**. **Low Halt**: Toby and Maud, going to bed. The *Duchess* leaves for the trees north of Lantern Hill at six, with Marn, Hob and a crew. The bench tomorrow is for a second way for Maud to hit.
+5 January, **year ten**, a Sunday, **ten in the morning**, grey, no wind. **Low Halt**: Toby, rested, and Maud, at the bench, looking for an answer to Quillon's second card. The party leaves for the hill at four.
 
+- **The second card**, read down the telephone by Teague; Kit brought it, and she wrote it out herself: "A correction. It has been put to me that the lake might be let down first. It might. Through twenty gates it is sixty-one days, and nobody is drowned. I ought to have said so. The pumps stop on the nineteenth day, and with them the heat, the light, the ovens, and the water in every house: forty thousand people, in February. If anybody has an answer to that, I should be glad to see his working. I. Quillon."
+- **The water came to Cray Landing at ten past nine, to the minute**, three feet five on the wall, with a shed on it. The *Punctual* was safe in her basin. It reaches Low Halt at ten past two.
+- **The *Duchess* left at six**, with Marn, Hob and a crew, for the trees north of the hill. She took a corner off the new fence.
 - **What makes the sound**: a white four-legged walking machine as big as a coal wagon, with nobody inside, on the river road about twenty miles beyond Lantern Hill, behind two people on foot with lanterns. It goes through what is in its way (a barn). It does not stop. **Toby reckons that it will be at the hill by about dark on Monday.** Brandreth would not say a word; his face, and Tace, did: it is called **the Proof**; it is blind without its two lanterns; whatever it has been hit with, it is ready for that the next time, so the blows have to be of different kinds. He has seen it used, and is ashamed of it.
 
 - **The plan for Monday the 6th**, Toby's:
@@ -62,7 +65,7 @@ Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, thr
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**Maud** (claw and stud boots) 84/84, both Haymakers, the ward watch full. Brandreth has her warm glove. **Osk** is at Lantern Hill. **Halvard** 136/136, Governor not used. **Osk** 46/46. **Vlk** 39/39.
+**Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 84/84, both Haymakers, the ward watch full. Brandreth has her warm glove. **Osk** is at Lantern Hill. **Halvard** 136/136, Governor not used. **Osk** 46/46. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 

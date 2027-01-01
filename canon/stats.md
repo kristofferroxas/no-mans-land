@@ -13,7 +13,7 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Teague | Captain | 22 | 14 | Rifle +5, 1d8+3 | Undecided about him |
 | Purkiss | Provost sergeant | 45 | 15 | Lance +6, 1d10+4 | His troopers: AC 14, +5, 1d10+3 |
 | Mabel | Cavalry engine | 60 | 16 | Two kicks +7, 2d6+4 | His word is a bonus action |
-| Maud | Boilermaker, boxer | 84 | 17 | Two punches +8, 1d8+5 thunder (her gauntlets) | **Haymaker**, twice a fight (level 9, 23 December): 4d8+5, and they are on their back, ten feet off. Strength +7. Mole-plate armour: the first hit on her in any fight does half. **Plant Her Feet** (level 10, 2 January): if she has not moved on her turn, her first punch has advantage. She levels when Toby does, if she was in it. Does not do favours |
+| Maud | Boilermaker, boxer | 84 | 17 | Two punches +8, 1d8+5 thunder, frost or fire (her gauntlets) | **Haymaker**, twice a fight (level 9, 23 December): 4d8+5, and they are on their back, ten feet off. Strength +7. Mole-plate armour: the first hit on her in any fight does half. **Plant Her Feet** (level 10, 2 January): if she has not moved on her turn, her first punch has advantage. She levels when Toby does, if she was in it. Does not do favours |
 | Jem | Lifter | 11 | 12 | Club +3, 1d6+2 | Will not go home with nothing |
 | Sandy | Gunner | 11 | 12 | Carbine +3, 1d8+2 | Good behind anything big |
 | Trench hound | War dog, gone wild | 11 | 13 | Bite +4, 1d6+2 | Speed 40; pulls a man down (Strength, DC 11); never barks |

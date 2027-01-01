@@ -28,3 +28,4 @@ Files that go with this one: `canon/people.md`, `canon/heat.md`, `canon/subjects
 - Noon, on the ice: Captain Brandreth, three Guards, a sledge, the money, and Linnet. He asked whether the colonel was alive, and Toby said so. Madam played them the drum, told them about the shell hole, and gave him her question for Quillon. Then she would not go back. Linnet stood out on the ice by herself until Toby nodded to Madam.
 - **1 January, year ten**: Tace passed at a run about noon, going south. Toby, Maud, Osk and Lisle followed in the *Obedience*, and got him and Captain Brandreth away from road thieves a few miles on.
 - **3 January, year ten**: Toby shattered the ice between her and the basin, and stamped on a crack before it reached her patch; Maud trod up the rest in the *Obedience*; Voss brought her in.
+- **5 January**: the river rose three feet five at ten past nine in the morning, as Quillon had printed. Nothing of theirs was lost.
