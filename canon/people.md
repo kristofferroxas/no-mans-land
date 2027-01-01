@@ -35,6 +35,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Peg**: she/her; of Thackray's, bandaged head, cousin to the joiner → `canon/subjects/carrow.md`
 - **Mr. Dunnage** (he/him, fat, bald, fur coat, speaking trumpet), **Flo** (she/her, the shotgun) and **Edie** (she/her, big, plaits, drives): Dunnage and Daughters, scrap → `canon/subjects/gasworks.md`
 - **Mr. J. Pargeter**: he/him; about seventy, silk hat, humbugs; held since 17 January; and **Wilfred**, his lad with the lantern (he/him) → `canon/subjects/gasworks.md`
+- **Private Albert Rowe** (he/him, dead two winters) and **Jinny Rowe**, his mam (she/her), of Kettle Street, the Weir: → `canon/subjects/boiler-road.md`
 - **Corporal Tasker** (he/him, old, 4116) and **the joiner, Rudge** (he/him, red beard; his cousin is a girl of Thackray's with a bandaged head): → `canon/subjects/carrow.md`
 - **Major Agnes Thackray**: she/her; big, tired, grey-haired, specs on a string; discharged Aldmark officer, fifty-five people left of four hundred → `canon/subjects/carrow.md`
 - **Captain Julian Lockyer**: he/him; discharged Aldmark officer; held Carrow with thirty-five unpaid men; put out on the road, 14 January; tied up at the lime kilns, 15 January → `canon/subjects/carrow.md`

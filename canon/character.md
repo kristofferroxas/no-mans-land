@@ -52,7 +52,7 @@ His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood craft
 - **Armour model**: changed at a short or long rest with smith's tools. Now: Guardian.
 - **Defensive Field** (Guardian): bonus action while at half HP or less, 5 temporary HP.
 - **Infiltrator**: +5 ft speed, advantage on Stealth (cancels the half plate's disadvantage).
-- **Spell-Storing Item** (level 11, 7 January): after a long rest, one spell of levels 1 to 3, at its lowest level, goes into a weapon or a tool; whoever holds it can use it, ten times a day. First choice, Cure Wounds; **from 21 January, Haste** (the holder who uses it keeps the concentration).
+- **Spell-Storing Item** (level 11, 7 January): after a long rest, one spell of levels 1 to 3, at its lowest level, goes into a weapon or a tool; whoever holds it can use it, ten times a day. First choice, Cure Wounds; **from 21 January, Haste** in his pocket watch, which hums (whoever presses it keeps the concentration).
 - **Spell slots**: four 1st-level, three 2nd-level and three 3rd-level, back on a long rest. Save DC 17, attack +9.
 - **Cantrips**: Mending, Mage Hand, Ray of Frost, **Message** (120 ft; its first use, on New Year's Eve, was to tell Maud that he loves her).
 - **Prepared**: **Enlarge/Reduce** (level 11), Cure Wounds, False Life, Grease, **Invisibility** (for Jump, 11 January), Feather Fall, Blur, **Web** (chosen at level 7) (Feather Fall and Blur pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter, **Lightning Bolt, Hypnotic Pattern**. One more, of 3rd level, still to be chosen; he may swap it after any long rest.

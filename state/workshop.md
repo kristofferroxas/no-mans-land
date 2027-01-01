@@ -100,3 +100,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Cold tins**, 16 January, Maud's idea (20 against 16): snow round the tin, wet felt for a fuse, and a twist. No spark and no flame, so they are safe beside gas. With them a batch of seven sleep smokes (17 against 15, with a Flash), eighty pairs of nose plugs (26), and the lance filled again (16).
 - **Tram sledges**, 18 January (24 against 14): forty, on tram runners, with a spiked brake.
 - **The Long Meg Houses**, 20 January, with Maud (29 against 15, a natural 20): two boilers for walls, tarpaulin over, hot pipe round the bottom for a bench. Forty people each; an hour to put up; folds on to its own sledge. Nobody inside can be harmed by cold.
+- **The steam plough** on the *Duchess* (20 against 17), the blade on Edie's walker (Marn and Edie, 15 against 14), and about thirty more, 21 January.
