@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 10. Last milestone: noon on 31 December, the end of the war. Before that: 9, the truce in Marshal Sele's hands, 22 December; 8, Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 11. Last milestone: 6 January, year ten, Quillon and the Proof, on Lantern Hill (took effect after the night's sleep). Before that: 10, noon on 31 December, the end of the war; 9, the truce in Marshal Sele's hands, 22 December; 8, Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 
