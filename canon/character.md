@@ -51,7 +51,7 @@ Saves: Con +6, Int +9, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +9,
 - **Spell slots**: four 1st-level, three 2nd-level and two 3rd-level, back on a long rest. Save DC 17, attack +9.
 - **Cantrips**: Mending, Mage Hand, Ray of Frost, **Message** (120 ft; its first use, on New Year's Eve, was to tell Maud that he loves her).
 - **Prepared**: Cure Wounds, False Life, Grease, Jump, Feather Fall, Blur, **Web** (chosen at level 7) (Feather Fall and Blur pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter, **Lightning Bolt, Hypnotic Pattern**. One more, of 3rd level, still to be chosen; he may swap it after any long rest.
-- **Magic Item Adept** (level 10): may be attuned to four items at once; four replicated items at once. The new plan is **wings** (winged boots, or as he builds them; not built yet).
+- **Magic Item Adept** (level 10): may be attuned to four items at once; four replicated items at once. The new plan is **wings** (built 4 January, `state/workshop.md`; the fourth item).
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
 - **Replicated items** (3 at once since 19 November): **Helm of Awareness** (made 19 November: a hair of copper inside the brow; it hums when somebody means him harm; advantage on initiative, and while awake he is not surprised), Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
 - **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 17).

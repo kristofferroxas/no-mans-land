@@ -4,7 +4,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-4 January, **year ten**, a Saturday, **noon**, bright, bitter, still. **Low Halt**, in the engine shed, with everybody round a drawing of a hill.
+4 January, **year ten**, a Saturday, **a quarter past ten at night**, a moon, still, bitter. **Low Halt**, the roof of the signal box: Toby and Maud, trying the wings. **There is a sound a long way south**, very low and regular, about every four seconds, felt in the feet; nobody knows what it is. At noon she opened her gate; thirty-four people climbed the water tower a day early.
 
 - **The plan for Monday the 6th**, Toby's:
   - *Sunday morning*, before the river rises: the *Duchess* walks to the trees on the north side of Lantern Hill, by the high road. *Sunday night*: Toby, Maud, Halvard, Osk, Nan and Madam go in as riggers, in flat caps.
@@ -21,7 +21,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 - **The tunnel is empty.** A stick marked in feet is in the river bank.
 - **The two hundred have gone home**, with General Ostrey. General Maranth, Petra and her eleven stopped. Forty-one families are being placed by Pim. **Madam comes to the hill on the 6th.**
 - **Done for Monday**: eight door hooks; Petra's field gun on the engine's flat truck. Twenty satchels (a smoke, a flash-bang, nose plugs, a flare).
-- **The wings**: the frame is done (one rib is Madam's hatpin); the lift is for tonight. Maud means to have a go in them. Sunday: the Anvil, the high guard again, or bed.
+- **The wings are done.** Sunday evening is free, or for the road.
 - **Seen on the 2nd**: the river had dropped an inch.
 - **The mast at Lantern Hill is going up, on purpose** (`canon/subjects/lantern-hill.md`). Toby and Maud filed four bolts out of two hundred and twelve, and one brass pin, forty feet up, holds it all: pull it, and it falls whichever way Toby has chosen (not chosen yet). Mrs. Garrow, Ginger Bob and the riggers build it, and are paid by the Weir. **Sergeant Pipe** will write in his book that the hole was blasting for the footings. **Osk is there, with Dot and Little Percy**, keeping them to it; the three field guns are to be hidden. It is wanted by dark on **the 6th**, when somebody important comes to look, with a box.
 - **Captain Brandreth gave Madam the answer**: "Yes. I examined it. I passed it because it did what it was for. I did not ask what that was, and I ought to be asked why not." He also told her of a fault in some work, which he may not name: it can be started, and nobody has found out whether it can be stopped; "in the spring, all of it, all at once". She has taken his command, and "she'll want to see it stop". **So Toby and Pim think that the somebody important on the 6th is Quillon herself.**
@@ -54,7 +54,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 10. HP 73/73.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 10/10. Slots 1st 4/4, 2nd 3/3, 3rd 2/2. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. A fourth item can be running (the Goggles of Night are in a drawer).
+**Level 10. HP 73/73.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 10/10. Slots 1st 4/4, 2nd 3/3, 3rd 2/2. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. **Chosen for level 10**: Message, and the plan for wings. The wings are in the fourth slot.
 
 Wrist guns: eight shots. Shoulder guns: 135. Five smokes, three flash-bangs, three sleep smokes, three grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
