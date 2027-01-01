@@ -97,4 +97,5 @@ One line per day played, in order: the story date, then the main beats, with the
 - **21 and 22 January, year ten**: thirty ploughs, a duck pond, and Number Three Post.
 - **23 January, year ten**: the boilers come in at the Weir, and Albert Rowe goes home.
 - **24 January, year ten**: the boilers are lit. Quillon is tried, and gets life. Quillon says what the dam is for.
-- **25 and 26 January, year ten**: six hundred and fifty people walk to a wedding. The shed has lost its roof.
+- **25 and 26 January, year ten**: six hundred and fifty people walk to a wedding. The shed has lost its roof. The shell that was a clock.
+- **27 January, year ten**: a barge goes on the roof.

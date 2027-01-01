@@ -8,3 +8,4 @@ Mistakes the DM has made and been corrected on, one row each, newest first. Each
 | 31 Dec 2026; 26 December | Pim, on the day that Toby came | Had a dog, and Marn wanted his boots | Only Osk was with her; Toby came in with Hob; Marn came on 9 November | never written down as canon |
 | 11 January | Bess Tarrow has 58 hit points | **90**, which is what the bout was played with. In the ring Maud had two punches a turn, by the old ring rules, and not her three |
 | 20 January, year ten | Maud's boots slipped on the ice under the plough | Her boots have claws: she cannot be shoved or knocked down with her feet on the ground. The roll was made again (26), and she took no damage |
+| 26 January, year ten | Maud said "thirty-odd" of herself, 23 January | She is forty |

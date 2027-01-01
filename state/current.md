@@ -4,13 +4,15 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-26 January, **year ten**, a Sunday, **about five in the afternoon**. **Tolley's yard, Coldwater**, behind the shed: Toby and Maud, Halvard, Osk, Bess, Sabeth Crole, Norman, and **about six hundred and fifty wedding guests**, with a brass band, who have come from the Weir, Low Halt and the boiler road.
+27 January, **year ten**, a Monday, **about two in the afternoon**, bright and hard frost. **Maud's yard, Coldwater**: Toby and Maud, Halvard, Osk, Bess, Sabeth Crole, Norman, the *Obedience*, Mabel, and about four hundred and eighty guests.
 
-- **The wedding is on Saturday, 1 February, six days off, in this shed.** The snow came down off the hill on it, on Tuesday: there is now no roof on the far end or the middle, four great beams are down, and one wall leans. The oak floor is under snow. Duke is unhurt. Two hundred would have fitted in. **Open: what sort of roof Toby gives her, and how much bigger.** There are about four hundred pairs of hands, an old timber barge on the slip that nobody wants, and Fabricate once a day.
-- **Norman's cake** has been tried: cheese, treacle and a bit of ginger, in layers (a natural 20). It is both of theirs.
-- **Walt** knows, and will walk her up, cough and all. He is coming from Low Halt with the cat. **Nell** has been sent the bird: Saturday, and bring butter. Maud still has no dress.
-- **Quillon's warning**, 24 January (`canon/subjects/under-the-lake.md`), and a warm iron key. For March.
-- **At the Weir**: the boilers run, with hot water for every house; Quillon has begun her nine thousand houses; Mr. Pargeter is doing the steps.
+- **The wedding is on Saturday, 1 February, five days off, here.** The plan for the roof, agreed: the old barge upside down over the middle (**up, on eight posts, today**); a pegged frame out over the yard, 50 ft by 40, cut with his father's chisels and by four hundred hands; Corrie's glass in the river end. About 6,400 square feet, for 700 on benches. Mr. Tull, an old shipwright, is in charge of the timber.
+- **Food**: four tons, rung for on the 26th, are coming down by barge from the Weir, due on **Tuesday the 28th by dark**. Soup till then.
+- **Beds**: the town, the church with no top (canvas and a stove), the barge, the shed. Low Halt's two hundred have gone home till Friday, all but thirty for building and the watch. Thirty privies.
+- **Mrs. Hester Bunce**, baker, runs the town. Fifty gold for everybody till Sunday, and her oven does the bread; she wants a regular boat put in writing. Toby has sent to Low Halt for that, and for thirty for his purse; it should come on the 28th.
+- **The bell**: the bronze case of a shell that Toby stopped with four minutes on its clock. For the church, or the wedding. A hundredweight of old powder is drying.
+- **Norman's cake** is perfect. **Walt** will walk her up, and is coming with the cat. **Nell** has been sent the bird. Maud has no dress.
+- **For March**: `canon/subjects/under-the-lake.md`.
 
 - **Where the story is going (agreed with Kris): season one ends at the wedding, 1 February.** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
 - **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **All sixty are found.**
@@ -54,7 +56,7 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## In hand
 
-**Level 13. HP 94/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 13. HP 94/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 0/1 (the posts, 27 January). **Maud's Lift is spent today.** Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (DC 16; **cold**: no spark or flame), eight grenades, one charge of putty with a clock (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. **His watch holds Haste, ten goes a day**: whoever presses it keeps the concentration. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
@@ -66,7 +68,7 @@ The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes,
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The roof. A frock. The wedding.
+- The frame, and the glass. The barge with the food. A frock. The wedding.
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)

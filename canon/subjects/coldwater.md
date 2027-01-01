@@ -12,6 +12,9 @@
 - **The mark**: three short strokes and a bar under them, inside Mabel's firebox door. Maud has seen it on scrap from both armies. It was on Strake's cartridges, and on the stove in Osk's trench. Marn: it is the mark of Tessaly Weir, a city that makes the best iron and sells to both sides, and does not hide it. That says who made them, and not who is paying. (History: 9-11-14)
 - **The biscuit tin** holds the roundabout drawings, twenty-four named horses, her father's rivet gauge, three of her teeth, and the penny she did not spend when she was six. Nobody else knows about the penny. (History: 9-11-14)
 
+- **Whose it is**: the yard is Maud's and Walt's, free and clear, about an acre, down to the river. The shed was about 80 ft by 40. (Settled 26 January, year ten.)
+- **The town** is about nine hundred people, poor, with no trade for nine years. **Mrs. Hester Bunce** (she/her), stout, a baker, has the keys.
+
 ## History
 
 ### 9-11-13 (13 November, year nine)
@@ -41,3 +44,5 @@
 
 - By telephone, and without a slip, Toby asked Walt for his sister, and to walk her up. Walt fell into a bucket, and said yes.
 - On the 21st snow off the hill brought down the middle of the shed roof. Toby and Maud came home on the 26th with six hundred and fifty guests, and found it. Norman's trial cake was perfect.
+- **26 January, night**: Mrs. Bunce came to ask who was going to feed them all. Toby's offer of trade came out as if he were selling her a bath; Maud put it right. Fifty gold till Sunday, a boat in writing, and her oven does the bread. Halvard, digging privies, trod on an eighteen-inch shell with a clock fuse, nine years old, and woke it. Toby cleared four hundred people without a fuss (a natural 20), went in with Maud, and stopped it (30, a natural 20) with four minutes left. Its empty case rings. The church's bell was taken for a gun.
+- **27 January**: Toby made eight oak posts by Fabricate (29). Halvard and the crane brought the thirty-ton barge up the bank (20), and Maud picked it up and turned it over, and set it down (18).
