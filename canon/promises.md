@@ -55,3 +55,4 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *5 November; from Pim.* If Halvard comes, nobody at Low Halt touches him unless Toby is on the floor. Then they will. (Kept, 1 December.)
 
 ## Done or released (this month)
+- *14 January; to his mam, and Maud.* They will be married on **Saturday 1 February, year ten**, at Coldwater. Nell wants a week's notice, and is doing the tarts.

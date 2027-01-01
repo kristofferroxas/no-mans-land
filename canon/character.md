@@ -43,7 +43,7 @@ Saves: Con +6, Int +9, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +9,
 
 ## His family
 
-His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood crafter, not a large man, very good with his hands. He cut a notch so that a tree came down like a lever, and made houses, cribs, and birds with mechanical bits that looked as if they were flapping. Toby liked that bit, and had built his own brass bird before he saw where it came from. Only child. (Told to Maud, 13 January, year ten.)
+His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood crafter, not a large man, very good with his hands. He cut a notch so that a tree came down like a lever, and made houses, cribs, and birds with mechanical bits that looked as if they were flapping. Toby liked that bit, and had built his own brass bird before he saw where it came from. Only child. Toby has his nine chisels, which his mam kept oiled. (Told to Maud, 13 January, year ten.)
 
 ## Features and resources
 

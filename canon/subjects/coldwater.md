@@ -35,3 +35,4 @@
 
 - Maud told Toby about her family. Her mam sang the sums. Her dad never said a word; he moved your hammer to where it was easier to reach. Walt is younger than she is, and will walk her up. Two of her father's old men could still be written to.
 - The ponies are to be tin, because the two of them are metal, all but **Number Twenty-four**, which is wood, with wings and a handle, for Toby's father.
+- **14 January**: the wedding is fixed for Saturday 1 February, in the shed.
