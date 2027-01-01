@@ -86,4 +86,6 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Supplies**, 8 January, with a roomful: five sleep smokes (27; DC 18), five flash-bangs (16), six grenades (13), four charges of putty (21; each has a clock).
 - **The white boat's engine**, 8 January: mended (19).
 - **The belt**, 9 January: Halvard's; Cure Wounds (2d8+5), ten a day, from the Spell-Storing Item.
-- **Ideas for Wrenn & Wrenn**: a light that cuts; the first pony of the roundabout.
+- **The floor at Coldwater**, 9 January (18 against 12).
+- **Number One, "Duke"**, 9 January, with Maud (29 against 15): the first pony of the roundabout, a model as big as a cat. It gallops. Her father carved the near fore leg.
+- **Ideas for Wrenn & Wrenn**: a light that cuts (DC 18, a day).

@@ -4,7 +4,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-9 January, **year ten**, a Thursday, **about half past eleven in the morning**, blue, still, very cold. **Coldwater, Maud's yard**: Toby and Maud by themselves, with the *Obedience*. The floor of the loft has just given way under them, and Feather Fall let them down. He wants to begin Wrenn & Wrenn: a light that cuts, or the roundabout.
+9 January, **year ten**, a Thursday, **nearly midnight**, a moon, very cold. **Coldwater, Maud's yard**: Toby and Maud in the yard, in their shirts, with five river thieves knocked out round the *Obedience* (two of them the pair they left tied to the anvil in November). Nothing was taken. **The new floor is in, and Number One is finished.** What to do with the five is not decided.
 
 - **The plan: take Quillon home by Sunday the 12th.**
   - *Gone this morning, an hour late*: the white boat, south, with Quillon, Madam, Halvard, Brandreth, Osk and Nan; Cecil and Stanley know the river. The lieutenant and the seven Guards stay with Pim.
@@ -61,7 +61,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 3/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 77/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 3/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, eight sleep smokes (five of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 

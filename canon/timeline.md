@@ -84,4 +84,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **6 January, year ten**: the tower on Lantern Hill is finished. Dray comes with the box. Quillon is beaten, under the tower, and dug out alive. The Proof is broken. That night, on the white boat, Toby asks Maud to marry him.
 - **7 January, year ten**: level 11. The lantern men and the post are caught.
 - **8 January, year ten**: Quillon, in a cell at Low Halt, reads Holroyd's card. The plug in Sturm's gun is Holroyd's. Sturm is told.
-- **9 January, year ten**: the white boat goes south. Toby and Maud go to look at a floor.
+- **9 January, year ten**: the white boat goes south. Toby and Maud go to look at a floor. The first pony is made.

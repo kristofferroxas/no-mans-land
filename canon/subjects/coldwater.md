@@ -27,3 +27,5 @@
 ### 9 January, year ten
 
 - Toby and Maud came by themselves, in the *Obedience*, to look at the floor. The gate fell off. Her room is at the top of the stair, with a round window on the river and a hat-sized fireplace. The floor fell in, with both of them on it.
+- They put in a new one, of oak, by dark, and danced on it. Under the old boards was a carved leg, marked "No. 1, near fore" in her father's hand: he had begun her roundabout when she was nine. That night they made the rest. **Number One is called Duke**: oak and brass, as big as a cat, and it gallops when the pole turns.
+- Near midnight five river thieves came for the *Obedience*, and got the two of them instead.
