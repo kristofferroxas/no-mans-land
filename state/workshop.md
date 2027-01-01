@@ -93,3 +93,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Boilers**: three in hand, of sixty; four more, from traction engines, lie in the quarry on the south road, and Winifred Gull is getting them out.
 - **Enlarge** works: Maud, twelve feet tall, caught the *Obedience*.
 - **Quiet boots for Maud**, 11 January (17, with a Flash): billiard felt over the studs and claws.
+- **The hot tank**, planned for Coldwater, 12 January (27): a separate boiler, heated off the forge, lagged, up in the loft, with a float and a coil. A day's work.

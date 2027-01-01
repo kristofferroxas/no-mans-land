@@ -121,6 +121,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Mr. Albert Mossop**: he/him; mild; a sister in Tanner's Row; drives the Charger, in the gallery at the Weir; Holroyd's → `canon/subjects/lantern-hill.md`
 - **Sergeant Ravell**: he/him; commands the eight Enamel Guards at home → `canon/subjects/lantern-hill.md`
 - **Bert Cobley**: he/him; a foundryman at the Weir; two small daughters; led Holroyd's picket; **young Fred** (he/him) was with him → `canon/subjects/lantern-hill.md`
+- **Nell Wrenn**: she/her; Toby's mam, of Carrow, 120 miles north of Low Halt; stubborn, kind, suffers no fools; a brilliant treacle tart. His father died before the war; Toby is her only child → `canon/subjects/sabeth-crole.md`
 - **Mr. Tuttle**: he/him; an old night watchman at the Weir; let them go by for the promise of soup → `canon/subjects/lantern-hill.md`
 - **Ada Quist**: she/her, about fifty, a good blue coat, one glass eye; captain of the front gate at the Weir; Quillon's → `canon/subjects/lantern-hill.md`
 - **Mr. Penner**: he/him; Josiah; sixty-odd, a pipe, slippers, geraniums; the lock-keeper at the last lock; will not tell a lie; on good terms with Toby since 7 January → `canon/heat.md`

@@ -38,3 +38,4 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 - **The draining began** before noon: Sturm and Holroyd turned the first wheel together.
 - Quillon was ready to go back to her cell at Low Halt, and the Guards and the street stood in the road. Toby said that she should be tried here. She went into the gatehouse by herself, and asked for a pencil.
 - The opened gates lifted the river ice. Six foundrymen were still tied up at the last bend. Bess rode the General's grey and cut three loose; Toby and Maud took an ice boat, broke the picket's chain with Shatter, and Maud went out over the floes with a rope. All six lived. The ice ought to have been let off first, and nobody had thought of it.
+- That night they danced in the street. Quillon lent Toby and Maud her own room at the top of the dam, with a bath that runs hot off the turbine.

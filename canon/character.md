@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 11. Last milestone: 6 January, year ten, Quillon and the Proof, on Lantern Hill (took effect after the night's sleep). Before that: 10, noon on 31 December, the end of the war; 9, the truce in Marshal Sele's hands, 22 December; 8, Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 12. Last milestone: 12 January, year ten, the Weir and the end of the quarrel over it (took effect after the night's sleep). Before that: 11, Quillon and the Proof, on Lantern Hill, 6 January; 10, noon on 31 December, the end of the war; 9, the truce in Marshal Sele's hands, 22 December; 8, Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 
@@ -26,7 +26,7 @@ Tobias "Toby" Wrenn, he/him, 31, human. Goes by Toby. Artificer (Armorer), 2024 
 |---|---|---|---|---|---|
 | 10 (+0) | 14 (+2) | 14 (+2) | 20 (+5) | 12 (+1) | 8 (-1) |
 
-HP: 80. Hit Dice: 11d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +6 (Alert). Proficiency: +4.
+HP: 87. Hit Dice: 12d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +6 (Alert). Proficiency: +4.
 
 Saves: Con +6, Int +9, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +9, Acrobatics +6, Perception +5, Survival +5, Athletics +4. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
 
@@ -55,7 +55,7 @@ Saves: Con +6, Int +9, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +9,
 - **Magic Item Adept** (level 10): may be attuned to four items at once; four replicated items at once. The new plan is **wings** (built 4 January, `state/workshop.md`; the fourth item).
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
 - **Replicated items** (3 at once since 19 November): **Helm of Awareness** (made 19 November: a hair of copper inside the brow; it hums when somebody means him harm; advantage on initiative, and while awake he is not surprised), Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
-- **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 17).
+- **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 17); **War Caster** (level 12, 13 January: advantage to keep concentration; may cast a cantrip or a one-target spell at somebody who leaves his reach, in place of a punch).
 - **Heroic Inspiration**: one held at most; one back each long rest (human). Not on talk.
 
 Spells, plans, skills and feats were filled in by the DM at session zero; Kris may swap any of them freely until it is first used.
