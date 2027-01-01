@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 12. Last milestone: 12 January, year ten, the Weir and the end of the quarrel over it (took effect after the night's sleep). Before that: 11, Quillon and the Proof, on Lantern Hill, 6 January; 10, noon on 31 December, the end of the war; 9, the truce in Marshal Sele's hands, 22 December; 8, Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 13. Last milestone: 24 January, year ten, sixty boilers lit at the Weir (took effect after the night's sleep). Before that: 12, 12 January, year ten, the Weir and the end of the quarrel over it (took effect after the night's sleep). Before that: 11, Quillon and the Proof, on Lantern Hill, 6 January; 10, noon on 31 December, the end of the war; 9, the truce in Marshal Sele's hands, 22 December; 8, Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 
@@ -26,20 +26,20 @@ Tobias "Toby" Wrenn, he/him, 31, human. Goes by Toby. Artificer (Armorer), 2024 
 |---|---|---|---|---|---|
 | 10 (+0) | 14 (+2) | 14 (+2) | 20 (+5) | 12 (+1) | 8 (-1) |
 
-HP: 87. Hit Dice: 12d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +6 (Alert). Proficiency: +4.
+HP: 94. Hit Dice: 13d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +6 (Alert). Proficiency: +5.
 
-Saves: Con +6, Int +9, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +9, Acrobatics +6, Perception +5, Survival +5, Athletics +4. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
+Saves: Con +7, Int +10, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +10, Acrobatics +7, Perception +6, Survival +6, Athletics +5. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
 
 ## Attacks
 
 | Weapon | To hit | Damage | Range | Notes |
 |---|---|---|---|---|
-| Thunder gauntlet (Guardian) | +10 | 1d8+6 thunder | 5 ft | A target hit has disadvantage on attacks against anyone but him until his next turn |
-| Jab (bonus action, Guardian) | +10 | 1d8 thunder | 5 ft | House rule: the second gauntlet |
-| Stop-kick (bonus action) | +9 | 1d2 bludgeoning | 5 ft | House rule. Knee: speed halved until his next turn. Chest: pushed 5 ft. Up to Large |
-| Lightning launcher (Infiltrator) | +10 | 1d6+6 lightning, and 1d6 more once a turn | 90/300 ft | Replaces the gauntlets in that model |
-| Wrist guns (22 December) | +10 | 1d8+5 piercing | 60 ft | One on each forearm, six shots in each. In place of a punch, or one as a bonus action. No disadvantage with an enemy close. A red line of light: +1 to hit (counted), and it ignores half cover |
-| Shoulder guns | +9 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or in the action: one shot in place of each of his two attacks, or four shots with the whole action. Belt-fed, no reloading; 144 cartridges |
+| Thunder gauntlet (Guardian) | +11 | 1d8+6 thunder | 5 ft | A target hit has disadvantage on attacks against anyone but him until his next turn |
+| Jab (bonus action, Guardian) | +11 | 1d8 thunder | 5 ft | House rule: the second gauntlet |
+| Stop-kick (bonus action) | +10 | 1d2 bludgeoning | 5 ft | House rule. Knee: speed halved until his next turn. Chest: pushed 5 ft. Up to Large |
+| Lightning launcher (Infiltrator) | +11 | 1d6+6 lightning, and 1d6 more once a turn | 90/300 ft | Replaces the gauntlets in that model |
+| Wrist guns (22 December) | +11 | 1d8+5 piercing | 60 ft | One on each forearm, six shots in each. In place of a punch, or one as a bonus action. No disadvantage with an enemy close. A red line of light: +1 to hit (counted), and it ignores half cover |
+| Shoulder guns | +10 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or in the action: one shot in place of each of his two attacks, or four shots with the whole action. Belt-fed, no reloading; 144 cartridges |
 
 ## His family
 
@@ -53,13 +53,13 @@ His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood craft
 - **Defensive Field** (Guardian): bonus action while at half HP or less, 5 temporary HP.
 - **Infiltrator**: +5 ft speed, advantage on Stealth (cancels the half plate's disadvantage).
 - **Spell-Storing Item** (level 11, 7 January): after a long rest, one spell of levels 1 to 3, at its lowest level, goes into a weapon or a tool; whoever holds it can use it, ten times a day. First choice, Cure Wounds; **from 21 January, Haste** in his pocket watch, which hums (whoever presses it keeps the concentration).
-- **Spell slots**: four 1st-level, three 2nd-level and three 3rd-level, back on a long rest. Save DC 17, attack +9.
+- **Spell slots**: four 1st-level, three 2nd-level, three 3rd-level and **one 4th-level** (level 13), back on a long rest. Save DC 18, attack +10.
 - **Cantrips**: Mending, Mage Hand, Ray of Frost, **Message** (120 ft; its first use, on New Year's Eve, was to tell Maud that he loves her).
-- **Prepared**: **Enlarge/Reduce** (level 11), Cure Wounds, False Life, Grease, **Invisibility** (for Jump, 11 January), Feather Fall, Blur, **Web** (chosen at level 7) (Feather Fall and Blur pencilled in; Kris may swap them). Always: Magic Missile, Thunderwave, Mirror Image, Shatter, **Lightning Bolt, Hypnotic Pattern**. One more, of 3rd level, still to be chosen; he may swap it after any long rest.
+- **Prepared**: **Enlarge/Reduce** (level 11), Cure Wounds, False Life, Grease, **Invisibility** (for Jump, 11 January), Feather Fall, Blur, **Web** (chosen at level 7) (Feather Fall and Blur pencilled in; Kris may swap them). **Fabricate** (level 13: ten minutes, raw stuff into a made thing; up to 40 ft of joined timber, or about 5 ft of metal or stone). Always: **Fire Shield, Greater Invisibility** (level 13), Magic Missile, Thunderwave, Mirror Image, Shatter, **Lightning Bolt, Hypnotic Pattern**. One more, of 3rd level, still to be chosen; he may swap it after any long rest.
 - **Magic Item Adept** (level 10): may be attuned to four items at once; four replicated items at once. The new plan is **wings** (built 4 January, `state/workshop.md`; the fourth item).
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
 - **Replicated items** (3 at once since 19 November): **Helm of Awareness** (made 19 November: a hair of copper inside the brow; it hums when somebody means him harm; advantage on initiative, and while awake he is not surprised), Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
-- **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 17); **War Caster** (level 12, 13 January: advantage to keep concentration; may cast a cantrip or a one-target spell at somebody who leaves his reach, in place of a punch).
+- **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 18); **War Caster** (level 12, 13 January: advantage to keep concentration; may cast a cantrip or a one-target spell at somebody who leaves his reach, in place of a punch).
 - **Heroic Inspiration**: one held at most; one back each long rest (human). Not on talk.
 
 Spells, plans, skills and feats were filled in by the DM at session zero; Kris may swap any of them freely until it is first used.

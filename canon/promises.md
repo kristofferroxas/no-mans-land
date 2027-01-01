@@ -61,3 +61,4 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *16 January; to the Old One, and themselves.* To come back, when the lake is dry, and tell it.
 - *16 January; to the Dunnages, fourteen.* Soup. *From them*: lifting, and Edie's walker.
 - *17 January; to everybody who hauls.* One gold a day for seven days, and soup. Paid in advance, out of Pargeter's safe.
+- *24 January; to everybody at the Weir.* They are all invited.

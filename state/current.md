@@ -4,15 +4,13 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-24 January, **year ten**, a Friday, **seven in the evening**. **The steps of the pump house, the Weir**: everybody is there, every window is lit, and people are having baths. Toby has just called Ingrith Quillon back, as she was being led in, to ask about a door.
+26 January, **year ten**, a Sunday, **about five in the afternoon**. **Tolley's yard, Coldwater**, behind the shed: Toby and Maud, Halvard, Osk, Bess, Sabeth Crole, Norman, and **about six hundred and fifty wedding guests**, with a brass band, who have come from the Weir, Low Halt and the boiler road.
 
-- **The boilers are lit**, by Toby, Maud and Jinny Rowe with their hands on the one rod (29 against 15, a natural 20). The pumps took it, and there is heat to spare: hot water in every house in the Weir, which it has never had. The lake can go.
-- **Quillon has been tried**, and found guilty of all of it. **Life**: no office, vote or key; her name off everything; a room locked from the outside; and every morning, with a bag of tools, to mend whatever is broken in nine thousand houses, one after another, knocking first. She is to stand in front of Miss Avery's sister. The first house is Jinny Rowe's (`canon/subjects/lantern-hill.md`).
-- **She said to Toby**: when it is dry, there is a door. She was told to leave it shut, by somebody who was frightened, and never went to look.
-- **Level 13**, for Toby, Maud, Halvard and Osk: **the picks are not made yet.** Sheets still show level 12.
-- **Here**: Halvard, Osk, Bess, Sabeth Crole, Mabel, the *Obedience*, Major Thackray's people, the Dunnages, Pim, Marn and the *Duchess*, Low Halt's two hundred, and Marshal Sele's engineers. Mr. Pargeter is scrubbing steps.
-- **Before the wedding** (1 February, Coldwater, two days off by the *Obedience*): Walt, who has not been told; a roof on the far end of the shed; a dress; word to Nell, a week ahead.
-- **For March**: the old road under Long Meg, the Old One, and the door.
+- **The wedding is on Saturday, 1 February, six days off, in this shed.** The snow came down off the hill on it, on Tuesday: there is now no roof on the far end or the middle, four great beams are down, and one wall leans. The oak floor is under snow. Duke is unhurt. Two hundred would have fitted in. **Open: what sort of roof Toby gives her, and how much bigger.** There are about four hundred pairs of hands, an old timber barge on the slip that nobody wants, and Fabricate once a day.
+- **Norman's cake** has been tried: cheese, treacle and a bit of ginger, in layers (a natural 20). It is both of theirs.
+- **Walt** knows, and will walk her up, cough and all. He is coming from Low Halt with the cat. **Nell** has been sent the bird: Saturday, and bring butter. Maud still has no dress.
+- **Quillon's warning**, 24 January (`canon/subjects/under-the-lake.md`), and a warm iron key. For March.
+- **At the Weir**: the boilers run, with hot water for every house; Quillon has begun her nine thousand houses; Mr. Pargeter is doing the steps.
 
 - **Where the story is going (agreed with Kris): season one ends at the wedding, 1 February.** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
 - **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **All sixty are found.**
@@ -22,7 +20,6 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 - **The Old One, in Hanger Wood** (`canon/subjects/hanger-wood.md`): sits waiting to be told that the lake is dry. Toby has left it its smallest boiler, and has its voice drum.
 - **Carrow's food is settled, as far as April**: Sabeth and Osk have taught seven villagers to hunt (two deer; three of them will be good; Robbie shot the chapel bell). Toby gave Dan all his **27 gold** for flour and oats, a fortnight's. Forty-six ewes are left, all in lamb. Margaret, an old ewe, is under Halvard's protection. Toby and Maud made fifty cartridges, and a hand press that the village can use.
 - **The field gun** went off this morning to the Weir, behind six horses, with a letter: one flock, or the money, for Carrow.
-- **The wedding: Saturday 1 February, year ten, in the shed at Coldwater.** Nell is told, and comes for it; she wants a week's notice, and makes the tarts. She will not leave Carrow before. Norman makes the cake. Walt is to walk Maud up, and **has not been told**. Maud has no dress, and the shed has no roof at the far end.
 - **Carrow**: twenty-four of Lockyer's men work it off till the spring; the villagers have the rifles; the field gun on the bridge is whole and nobody's; Lockyer was put out on the road (`canon/subjects/carrow.md`).
 - **His father's nine chisels**, oiled every winter, are Toby's, for Number Twenty-four.
 - **The Warmers** are drawn, not built (`state/workshop.md`).
@@ -57,19 +54,19 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## In hand
 
-**Level 12. HP 87/87.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 12/12. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 13. HP 94/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, six sleep smokes (DC 16; **cold**: no spark or flame), eight grenades, one charge of putty with a clock (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. **His watch holds Haste, ten goes a day**: whoever presses it keeps the concentration. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, with them. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 100/100, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 158/158, Governor not used. **Osk** 59/59, **Bess** 90/90. **Vlk** 39/39.
+**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 108/108, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 171/171, Governor not used. **Osk** 65/65, **Bess** 98/98. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The door. Level 13. Walt, and the shed roof.
+- The roof. A frock. The wedding.
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)
