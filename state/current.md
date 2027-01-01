@@ -4,9 +4,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-5 January, **year ten**, a Sunday, **about half past one in the morning**, a moon, bitter. **Low Halt**: Toby is going down to the end cell, to ask Captain Brandreth about what the bird saw. He and Maud have jumped off the signal box in the wings, and flown.
+5 January, **year ten**, a Sunday, **two in the morning**. **Low Halt**: Toby and Maud, going to bed. The *Duchess* leaves for the trees north of Lantern Hill at six, with Marn, Hob and a crew. The bench tomorrow is for a second way for Maud to hit.
 
-- **What makes the sound**: a white four-legged walking machine as big as a coal wagon, with nobody inside, on the river road about twenty miles beyond Lantern Hill, behind two people on foot with lanterns. It goes through what is in its way (a barn). It does not stop. **Toby reckons that it will be at the hill by about dark on Monday.**
+- **What makes the sound**: a white four-legged walking machine as big as a coal wagon, with nobody inside, on the river road about twenty miles beyond Lantern Hill, behind two people on foot with lanterns. It goes through what is in its way (a barn). It does not stop. **Toby reckons that it will be at the hill by about dark on Monday.** Brandreth would not say a word; his face, and Tace, did: it is called **the Proof**; it is blind without its two lanterns; whatever it has been hit with, it is ready for that the next time, so the blows have to be of different kinds. He has seen it used, and is ashamed of it.
 
 - **The plan for Monday the 6th**, Toby's:
   - *Sunday morning*, before the river rises: the *Duchess* walks to the trees on the north side of Lantern Hill, by the high road. *Sunday night*: Toby, Maud, Halvard, Osk, Nan and Madam go in as riggers, in flat caps.

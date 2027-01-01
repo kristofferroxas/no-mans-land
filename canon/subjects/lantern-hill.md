@@ -6,6 +6,7 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 
 - Quillon of Tessaly Weir meant the first of four "weather stations" for it: half a mast by dark on 6 January, a box for the top, coming by river, four posts with rings in front, and somebody important to look on. Toby took the iron, and is letting it go up, rigged: four filed bolts (left-handed, like all of them), and a brass pin forty feet up that lets it all down, on to the four posts. Osk and Dot are there.
 - There is a hole in the road by the willow big enough for a cow, and a hired walker at the bottom of the river.
+- **The Proof** is walking there, from the Weir, due about dark on the 6th: white, four legs, as big as a coal wagon, nobody in it (`state/current.md`).
 
 ## History
 
