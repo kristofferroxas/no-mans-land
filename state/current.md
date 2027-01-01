@@ -4,9 +4,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-8 January, **year ten**, a Wednesday, **about ten in the morning**, snowing. **Low Halt, the cells**: Toby, rested, in front of Quillon's bars. Maud and Pim are in the yard.
+8 January, **year ten**, a Wednesday, **about ten in the morning**, snowing. **Low Halt, the cells**: Toby, rested, in front of Quillon's bars, with Madam, Brandreth and Tace.
 
-- **The card**: sewn in the flap of the postman's bag, typed: "BY ORDER. All letters for the Sovereign from either army's GUNNERS to be given to me, and not to her. G. Holroyd." It has been there for four years. Arthur said that one General sent nine. **Quillon has just read it.** She knows his typewriter; she has never had a letter from a gunner in her life, and thought that it was because nothing was wrong. She has asked, "Which gunner? What did he want?" **Toby has not answered.** He knows that it must be General Sturm; the breech plate is under his bench, in a sack.
+- **The card**: sewn in the flap of the postman's bag, typed: "BY ORDER. All letters for the Sovereign from either army's GUNNERS to be given to me, and not to her. G. Holroyd." It has been there for four years. Arthur said that one General sent nine. **Quillon has just read it.** She knows his typewriter; she has never had a letter from a gunner in her life, and thought that it was because nothing was wrong. She has asked, "Which gunner? What did he want?" Brandreth: it would be Sturm, who wrote to the Guard as well last spring, a heavy letter, which went up to the deputy's office. **Toby has fetched Madam and the breech plate, and put the plate in Quillon's lap. She knows the plug for Holroyd's own work** (he was master of the gun foundry). Madam paid for that casting to be melted, as condemned.
 - **What the Weir has been told**: by bird, "Home Sunday"; by Mr. Penner's letter, which Arthur carries, due at nine tonight, that the mast came down in a wind, and that she is quite well, had tea, and will be longer than she said. Arthur told nobody else that she was dead.
 - **Gervase Holroyd changed all the locks on the gallery** the day that Quillon left. He said that it was for the damp.
 - **Prisoners**: Quillon (second cell on the left), Captain Brandreth next to her, by his own wish; the lieutenant, in a chain; seven Guards and the white boat's six, split up among the soldiers; and seven taken last night at the last lock, six riflemen and a sergeant, a big woman with a red scarf, just arrived. Pim has no beds. Cecil and Stanley, the lantern men, are with Toby by choice.
@@ -40,7 +40,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 - **Article Eleven**: within ninety days both armies bring their siege guns to Tessaly Weir, a walled town of forty thousand under a dam, break the dam and divide the works. **General Sturm** (`canon/subjects/the-lakes.md`) will not fire on it until Toby tells him that it is dry. Toby and Maud's idea: **drain the lake through its gates first**, about two months. It wants somebody inside.
 - **Ingrith Quillon, Sovereign of the Weir**, set the crossing to kill the envoy, so as to have no treaty; she is Toby's prisoner. Who holds the city while she is out is not known to him.
 - **Marshal Sele** has cleared Toby's name, and will send for him about Constance Avery. Threll and Stroud are at Overmere for trial.
-- **The breech plate** is Toby's, to find who at the Weir plugged the bad casting.
+- **The breech plate**: Gervase Holroyd plugged the bad casting. General Sturm is owed the name.
 - The mortar, thirty-one shells, and the real cylinder are at the crossing.
 
 ## Low Halt

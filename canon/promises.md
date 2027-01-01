@@ -50,7 +50,7 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *6 January; to Quillon.* A proper trial. Until then, a cell, with guards.
 - *3 January; to Hallam Voss.* Master of the *Punctual*, signed. Supper, not soup.
 - *2 January; to Madam.* She comes to Lantern Hill on the 6th.
-- *31 December; to General Sturm.* He took the breech plate, to find out who at the Weir plugged the bad casting. (Offered by Sturm; Toby has not said yes or no aloud.)
+- *31 December; to General Sturm.* He took the breech plate, to find out who at the Weir plugged the bad casting. **Found, 8 January: Gervase Holroyd.** Sturm has not been told. (Offered by Sturm; Toby has not said yes or no aloud.)
 - *31 December; from General Sturm.* He will not fire on the Weir's dam until Toby tells him that it is dry. He wants to be there.
 - *9 November; from Pim.* The engine shed, the hoist, Marn's keep and time to rebuild the Duchess, who will guard Low Halt and is Pim's on Sundays.
 - *5 November; from Pim.* If Halvard comes, nobody at Low Halt touches him unless Toby is on the floor. Then they will. (Kept, 1 December.)

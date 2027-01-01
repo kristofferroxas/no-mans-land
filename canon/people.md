@@ -77,7 +77,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Ned**: he/him; about eighteen; Dell's brother → `canon/subjects/low-halt.md`
 - **Wilf and Tull**: he/him, both; two of the garrison at Garrick's Cut, unpaid → `canon/subjects/garricks-cut.md`
 - **Ingrith Quillon**: she/her; about sixty, small and stout, cropped grey hair, spectacles; the Sovereign of Tessaly Weir; "the client"; Toby's prisoner since 6 January → `canon/subjects/lantern-hill.md`
-- **Gervase Holroyd**: he/him; Quillon's deputy, once of the gun foundry; has the key of the gates; Madam knew him → `canon/subjects/lantern-hill.md`
+- **Gervase Holroyd**: he/him; sixty-three; Quillon's deputy, once master of the gun foundry; plugged the breech of Sturm's gun and hid the letters about it; holds the Weir, and the key of the gates → `canon/heat.md`
 - **Arthur**: he/him; the Weir's postman, on skates; takes his tea with Mr. Penner → `canon/heat.md`
 - **Cecil** and **Stanley**: he/him, both; the Proof's lantern men; with Toby since 7 January → `state/current.md`
 - **Ivy**: she/her, sixteen, a burn on the chin; writes Quillon's letters → `canon/subjects/lantern-hill.md`
