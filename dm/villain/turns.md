@@ -1993,3 +1993,77 @@ A week after turn 24. Quillon hears about the boat on the **12th**, as written. 
 **Next turn**: the evening of the 3rd, when it is known what Tolland saw; or at once if Toby goes up the river before then.
 
 **Surface, usable now**: 3rd, morning, the first card; noon, a man on skates on the far bank, with a glass (Perception 10). 4th, night, a groaning in the ice up the river. 5th, the crest, by place and hour as above. 6th, morning, the boy, with the second card, and, unless she still thinks that the mast is going up, three lines to Toby about bolts. 6th, by day, a white barge, if she comes to the hill. 6th, eleven at night: one low note, felt in the teeth, if he is within ten miles of the hill or two of the lock. 7th, dawn, whatever comes of it.
+
+## Turn 32: 8 January, evening, to Sunday 12 January. Gervase Holroyd's turn
+
+**Who knows what.** *Holroyd*, tonight: the bird's note, and Penner's letter. Not the fall of the tower as it was, not Dray, not the boilers, not the plan. *The city*: that she is away, and whatever Arthur's red face has told it. *Toby's side* knows the plug, the letters and the changed locks. Where turn 31 says that Sturm's letters were in Holroyd's desk, they still are.
+
+**Rolls** (11 or more is yes, unless stated)
+
+- He sees that the two messages disagree (10 or more): 1d20+6 = 5+6 = **11**, yes: "snow" in one and "a wind" in the other, and only one says Sunday. He notices the post bag (12 or more): 1d20+6 = 8+6 = **14**, yes. On which day, 1d2 from the 9th: **2**, the 10th.
+- He presses Arthur: 1d20+6 = 7+6 = **13**, against Arthur's 1d20+2 = 4+2 = **6**. Arthur tells. He lets Arthur go back (8 or more): 1d20 = **6**, no. Arthur has seen something of use (8 or more): 1d20+3 = 11+3 = **14**, yes.
+- The bird finds the white boat (8 or more): 1d20 = **15**, yes. He sends men to the lock: 1d20 = **7**, no. He hears of Sturm's guns (9 or more): 1d20 = **1**, not a word.
+- The captain of the gate is Quillon's (6 or more): 1d20 = **16**, yes. The wall gunners would fire on her for him (14 or more): 1d20 = **7**, no. The Guards at home hang back from his orders (8 or more): 1d20 = **7**, no. The gallery foreman is uneasy (8 or more): 1d20 = **7**, no, he is Holroyd's.
+- The city believes that she is dead: 1d20 = **17**, yes. He burns the docket for 212: 1d20 = **20**, yes, to ash. Plugged guns on the Weir's own wall, 1d4: **2**. One of the twenty gates is bad too: 1d20 = **13**, yes; which, 1d20: **14**.
+- He has the nerve for the worst (15 or more): 1d20+2 = 1+2 = **3**, **no**.
+
+### 1. Gervase Holroyd
+
+- *Look*: 63, big, stooped, clean-shaven, very pink. Forearms like a smith's, pale burns to the elbow. A good brown suit, a foundryman's leather apron over it, and a ring of new keys. Wipes things that are clean. *Voice*: low, warm, tired. Calls everybody "my dear" and Quillon "the lady". He never says no: "Leave it with me."
+- *Aims*: that nobody ever finds out. Then that the foundry stays open. Then, a long way after, the city. He does not want her chair, and will take it sooner than be read out.
+- *What he did*: in a bad winter, four years ago and more, a pour went wrong. He plugged what could be plugged rather than lay off two hundred men. It was not one casting. **It was the whole pour**: Sturm's 212, **two guns on the Weir's own wall (numbers 3 and 8)**, and **the frame of gate 14**. "For the damp" is the truth: gate 14 weeps, and since the trial opening on the 4th it weeps more. He changed the locks so that nobody would go and look.
+- *Stats*: AC 16 (apron, plates inside), HP 97, speed 30. Two attacks, +8, 2d8+4, with a six-foot pinch bar; Strength DC 16 or prone. Once a fight, when he is hurt, he throws the big lever beside him (section 4). Wisdom save +2, and he is frightened all the time.
+
+### 2. What he does
+
+- **Thursday the 9th**: lays the two messages side by side. Burns the docket, and cuts leaf 212 out of the casting book. Sends the brass bird back to the white boat with a question, in his own hand: "My dear lady, glad of it. Shall I have No. 1 gate greased for Sunday, or leave it? And how is the chest? G.H." **She has no bad chest.** It finds the boat on the evening of the 9th. "What chest?" tells him that she is there and free to speak. An answer about her health, or none, tells him that she is not.
+- **Friday the 10th**: in the morning he looks for his card in Arthur's bag, and finds new thread. By noon Arthur has told him: seven soldiers tied up at the lock, a brass man, a woman who ran over the ice like a train, and that the lady is alive and with them. Arthur does not know about Sunday's plan, the plate or Sturm. **Holroyd now knows that she is held, and that somebody has read his card.** He keeps Arthur in the sorting office, with a stove and a bun. He tells the Guards what is nearly true: "They have the lady, and they will bring her here to open our door for them."
+- **Saturday the 11th**: a notice goes up: "The Sovereign comes home on Sunday at ten. She has been unwell. A quiet street, please. G. Holroyd, for her." He has her old rooms aired, a doctor sent for, and the lift greased. He puts his own twelve foundrymen on the gallery. He sleeps there, badly.
+- **His plan for Sunday**: let them in, all smiles. Drop the inner grating between her and whoever is behind her. Carry her up, "rescued", to a doctor and a locked room. Shoot nobody if they go quietly. If they do not, they are the people who stole her, and everybody saw.
+
+### 3. How it stands on Sunday at ten
+
+- **The front gate**: two leaves, a yard thirty yards by fifteen, then the inner arch with an iron grating on a chain. **Captain Ada Quist** (she/her, 48, one glass eye; AC 16, HP 52) and twenty men (AC 14, HP 16, +4, 1d10+2). She is Quillon's. *She opens for Quillon's face and voice and nothing else, and will obey her against Holroyd at once, if the order is plain.* She has been told to drop the grating on one stroke of a bell, and does not like it.
+- **The wall**: twelve guns, sixty gunners. They will not fire on Quillon. They have **not been told of Sturm**. Sixty siege guns coming over the hill, or ten, is a surprise, and somebody will run to a gun. **If number 3 or number 8 is fired, it bursts** (20 ft, DC 15 Dex, 6d6). Quillon's voice stops them, or a white flag from Sturm, or Quist.
+- **The Enamel Guards at home**: eight, under **Sergeant Ravell** (he/him, 50; AC 18, HP 60, two attacks, +7, 1d10+4). Guards: AC 17, HP 45, +6, 2d6+4, DC 13 Con or no reactions for a round. They believe that they are freeing her. *They stop for her, if she is let speak for six seconds without anybody's hand on her.* If Toby has hold of her, they do not listen. Brandreth or Orme beside her, unbound, is worth as much.
+- **The city**: some four thousand in the street, very quiet, because half of them have heard that she is dead. She is seen alive, in a cardigan, with a broken wrist. **Hardly any of them have ever seen her out of the white.** It takes them a moment. What she says next is what they believe. Madam is known by sight to all of Tanner's Row, and Tace's mother is at the front.
+- **The dam**: from the inner arch, a street, then the lift (six at a time, two minutes, worked from the top) or 312 steps. Her office is on top. **The gallery is below it**: 200 yards long, 20 feet wide, wet underfoot, twenty hand wheels along the lake side, and an overhead rail with the foundry's charging machine on it. Three new locks on one iron door; the keys are on Holroyd.
+
+### 4. Fights, weak points, and ways that are not talk
+
+**The yard** (may be avoided altogether): the bell, the grating, Ravell and eight. It lasts until she is heard. Holding the grating up: Athletics 18. The chain is AC 15, HP 20. The winch is behind a door on the left. The bell rope hangs by a window, in plain sight of Mage Hand.
+
+**The gallery (the real one)**. Whatever she says at the gate, Holroyd is not there. At the first wrong word he goes up, and locks the door behind him.
+
+- **The Charger**: a foundry machine hung from the rail, two iron arms and a ladle, with a driver in a cage, **Mr. Mossop** (he/him, 55). AC 18, HP 165, speed 40 along the rail only. Two attacks, +10, 2d10+6, reach 15 ft; on a hit, grabbed (escape DC 17). Recharge 5 to 6: **it tips the ladle**, a line 30 ft by 5, DC 16 Dex, 8d6 fire, half on a save; the stones stay hot for a round (2d6).
+- **Four of the night shift**: AC 15, HP 52, two attacks, +7, 2d6+4, hooks and bars. The other eight are at the far end, AC 12, HP 11, and run when the Charger stops.
+- **Holroyd**, by wheel 14.
+- *Weak points*: it cannot leave the rail. One pin holds the trolley (AC 17, HP 25; from below it drops into the gallery, 4d10 to whatever is under it). Cold on the full ladle sets the iron solid, and then it has no ladle. The cage door is a hook. A web on the rail stops it for a round. It has a Weir boiler, and lead in one arm, if anyone looks (Investigation 14): that arm comes off at 40 damage.
+- **Do not fight at wheel 14.** Any blow of 20 or more that lands there, or the big lever, starts it (section 6). Everybody in the gallery can see that it is wet (Perception 12), and Toby can see why (Investigation 15, or he knows the polish on the metal at once from the plate).
+
+**Ways that are not talk**
+
+- The keys, by Mage Hand, before the door is shut. The door itself is ordinary iron: one charge of putty. There is a second way: the drain under the spillway, on the drawing from the white boat, a grating, sixty feet of crawling, and out at wheel 20.
+- Gun number 8 on the wall, with the lead picked out of it, before the whole street. That ends him with the city, and with Ravell. So does the cut leaf in the casting book, beside Madam's line in the accounts.
+- The bird, answered rightly: then he takes nobody up to the gallery, and only the night four are there.
+- Let him have his welcome, and have somebody at the winch already.
+
+### 5. What Toby's side could notice beforehand
+
+- **Thursday, dusk, the white boat**: the brass bird comes down on the rail with the note. Quillon says, "I haven't a chest." Ivy will not write a lie; Quillon will not either, but she may leave things out. Insight 12: it is a test.
+- **Saturday, dinner time, the lock**: **Arthur does not come.** A girl of seventeen comes with the bag instead, **Dora Tabor** (she/her): "He's stopping in. Mr. Holroyd's giving him buns." She knows only the notice, and has one for Penner. The bag is Arthur's, and the flap has been sewn a third time, **badly, in red** (Perception 11, or no roll for anyone who knows how Arthur sews). Inside: "He knows she's took. Grating, on the bell. Not the lift. 3 and 8 has their hats on. A."
+- **Sunday, from the hill** (glass, Perception 13): two guns of the twelve have plugs in their mouths and wet canvas lashed over the breeches. Water stains, fresh, below the fourteenth gate (12), with ice on them. Smoke from the top of the dam, where there ought not to be a fire (14).
+- **Sunday, at the gate**: Quist says "ma'am", and looks up at the grating, twice (Insight or Perception 12). No Holroyd. A doctor with a bag, and two men with a chair that has straps (11).
+
+### 6. If Holroyd is cornered
+
+- **He will not drown the city.** He thinks of it, and says it, with both hands on the big lever: "I'll open the lot. I will, my dear." **It is not true** (Insight 14, or Pim's sort of ear; Quillon knows it without a roll). His hands shake, and if nobody rushes him for a minute he sits down on the floor. Then he tells all of it, in order, with dates.
+- **What is true is gate 14.** If he is rushed, if he pulls the lever in a fright, or if somebody hits the frame, the plug goes. First a noise like a cork. Then a bar of water as thick as a man, across the gallery: DC 16 Strength or swept 30 ft and 4d6, each round, in a strip ten feet wide.
+- *The clock*: **ten rounds** before the frame follows. If it does, one gate is open for good. That is not the dam, and the dam stands. Tanner's Row has water to the sill in twenty minutes and to the bedroom in two hours. About nine hundred people must go up the hill, and they can, if somebody rings the bell. The pumps lose a third of their heat.
+- *Stopping it*: the stop-boards hang over every gate on chains, eight of them, half a ton each. Let down in front of 14, on the lake side (three good turns of work: Athletics 16, tinker's tools 16, or the Charger's own arms, if it is taken whole), they hold. Ice does for a round or two. Quillon goes to it with one hand. So does Mossop, if he is asked: his sister lives in the Row.
+- **For the draining**: gate 14 must stay shut, and boarded. Nineteen gates want about three days more than twenty. If Toby's paper is followed without anybody looking first, 14 goes on the first evening.
+- *Afterwards*: the wall gunners, two hundred foundrymen who owe him their winter, and General Sturm all want him. Nobody at the Weir hangs people. What is done with him is for Toby, Quillon and Sturm to quarrel over.
+
+**Unchanged**: Sabeth Crole; Threll and Stroud; the two barges at the lock; the three masts' iron.
+
+**Next turn**: Saturday night, if the bird was answered oddly, or if anybody goes to the Weir early. Otherwise after Sunday.
