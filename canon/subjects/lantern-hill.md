@@ -27,3 +27,8 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 - **Midnight**: Toby and Maud flew in over the wall, Invisible. Twelve guns, two with covers tied down. They jammed the winch of the grating, put its two men to sleep, cut the bell rope, and gave Captain Quist the letter.
 - Holroyd's card to the picket: "Green lamp on the hour, so I know you're snug. If it's the lady, bring her up by the side stair. Nobody's to be hurt. G.H."
 - She bit Toby, read the letter, and came over. They barred eight Guards into their barrack, let Arthur out, and took Sturm's nine letters and the casting book from the desk in the pattern shop. **The bad pour**: casting 212, guns 3 and 8 on the wall, and the frame of gate 14.
+
+### 12 January, year ten
+
+- Mr. Tuttle, the watchman, met them on the way out, and let them by. Quillon read the book, and said that the stop-boards over fourteen are worked from the gallery.
+- At nine she walked up to the front gate without a band, after Toby had talked to her like a corner man, and the city knew her. Toby and Maud went in by the drain under the spillway.
