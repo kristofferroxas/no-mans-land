@@ -58,3 +58,4 @@ One row per fight, oldest first, added at each update. The DM checks the last ro
 | 7 January, one o'clock | The ice behind a boathouse, sixteen miles south of the hill | Cecil, a lantern man, with a pistol | Wings, Web, Mage Hand | none | none | Nobody; Stanley nearly died, of the river |
 | 7 January, five in the evening | The last lock | A sergeant and six riflemen; Arthur, the post | Haste on Maud, claws on the ice; talk of socks; Hypnotic Pattern over all seven | none | none | Nobody; a hat |
 | 9 January, near midnight | Maud's yard, Coldwater | Five river thieves, one with a bent nose | Out of the round window on the wings; fists, no suit; a gate | none | none | Toby, 3 |
+| 10 January, nine in the evening | The Pig Market | Maud against Bess Tarrow, the Long 'Un; Toby in her corner | In under the long left, and the body, for three rounds; then make her miss, and the head | none | none | Maud, down to 4; Bess, down three times |

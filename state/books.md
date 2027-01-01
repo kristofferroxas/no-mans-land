@@ -32,6 +32,7 @@ Coin: 10 cp = 1 sp, 10 sp = 1 gp.
 | 30 November | Mrs. Cobb, for clearing the race | 15 gp | | 19 gp 7 sp |
 | 2 December | Mr. Harker, for Halvard's sitting, and one over | 9 gp | | 28 gp 7 sp |
 | 5 December | Jem and Sandy, wages to the 5th, the last | | 3 gp 6 sp | 25 gp 1 sp |
+| 10 January, year ten | Maud's purse, against the Long 'Un (and a ham) | 2 gp | | 27 gp 1 sp |
 
 ## Debts in coin
 

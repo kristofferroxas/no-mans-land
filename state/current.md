@@ -4,7 +4,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-10 January, **year ten**, a Friday, **seven in the evening**, fog and a thaw. **The Pig Market**, in the pit: Toby is in Maud's corner, and the first bell is about to go. Four hundred are in, from both armies. She boxes **Bess Tarrow, "the Long 'Un"**: twenty-four, six foot three, eleven fights, eleven won, left-handed, and very frightened; she keeps an old poster of Maud in her boot. Toby has seen that when she throws her long left, her right hand drops three inches and comes back late. Maud has asked him what he has seen. Her ring is on a bootlace round his neck. *At midnight the two of them go south.*
+10 January, **year ten**, a Friday, **nine in the evening**, thick fog. **The Pig Market**, on the step of the *Obedience*: Toby and Maud. **Maud beat Bess Tarrow, the Long 'Un, in the fourth round** (three knockdowns, and the towel), with Toby in her corner. Maud has 14 of 92 after one Cure Wounds, and a shut eye; she wants a sleep before Sunday. Her ring is back on. Two gold and a ham. *Next: ten hours by road to Mr. Penner's lock, for Saturday dinner.*
 
 - **Coldwater**: five river thieves are at work on the yard, for soup and a fifth, by their own choice. The gate is up, upside down. Nose, whose name is **Norman**, was a baker, and has proved it with a hazelnut marzipan: he is to make the wedding cake. Toby likes cheesecake, and Maud treacle tart.
 - **The wedding**, as Maud thinks out loud; nothing is fixed: in the shed at Coldwater, when the boilers are done, with his mam there, and Walt to give her away.
@@ -64,7 +64,7 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 3/4, 2nd 3/3, 3rd 3/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, eight sleep smokes (five of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
