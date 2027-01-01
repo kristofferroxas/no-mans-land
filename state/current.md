@@ -4,7 +4,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## Now
 
-11 January, **year ten**, a Saturday, **eleven at night**, hard frost, no moon. **The last bend of the river before the Weir**, everybody. Holroyd has put a chain across, with an ice boat and six foundrymen in leather aprons, and they are holding **Dora** there, her hands tied; she never got home. They have a **rocket** to warn the wall. Hypnotic Pattern has just caught four of the six, and Dora; two are still up; and the man with the string round his finger fell over and pulled it. **The fuse is lit.** Toby is on the ice, 120 feet off.
+12 January, **year ten**, a Sunday, **half past midnight**, hard frost, a little snow. **The Weir, inside the front gatehouse**: Toby (in the suit) and Maud, both Invisible till about one o'clock, with Captain Ada Quist of the gate, whom they have just frightened half to death. Toby has shown her Quillon's sealed letter to the wall.
+- **Done**: the picket at the last bend (six, tied up; Nan shows a green lamp there every hour, which tells Holroyd that all is well; the rocket is drowned). **The winch is jammed**, with a spanner through its third tooth, so the grating over the inner arch will not fall; its two men are asleep (sleep smoke) till about half past one. **The bell rope is cut.** Dora is free. *Still to do*: **Arthur**, in the sorting office.
+- **Everybody else** waits at the last bend with the boat and the *Obedience*: Quillon, Halvard, Brandreth, Madam, Bess, Osk, Nan.
 - **The plan.** *Midnight*: Toby and Maud go in by the wings, Invisible, for the winch of the grating, then the bell, then Arthur. *Nine on Sunday*: Quillon at the front gate, an hour early and no band, with Halvard, Brandreth (free), Madam and Bess; she tells the gunners on the wall about the two covered guns. Osk and Nan are on the hill with a glass. *Ten*: Sturm, with four guns, who still thinks that it is ten.
 - **What Holroyd has been told**: his bird went back on Saturday with a true note in Quillon's hand: wreckers on the south road, the engine over a quarry, nobody hurt, do not expect her at ten on Sunday. She said nothing of her chest. Nobody knows whether he believes it.
 - **What Dora told them**: he keeps Arthur in the sorting office; he has told the Guards that folk have taken the lady and will make them open the door; he has sent for a doctor and had the lift greased; Mr. Mossop's men have carried their beds up to the gallery.
@@ -70,9 +72,9 @@ The session is still running (begun 28 December 2026). Older detail: `canon/arch
 
 ## In hand
 
-**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 2/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 11. HP 80/80.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 11/11. Slots 1st 4/4, 2nd 3/3, 3rd 1/3. Haste is the 3rd-level pick. Flash 4/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
-Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, eight sleep smokes (five of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
+Wrist guns: six shots. Shoulder guns: 134. Five smokes, eight flash-bangs, seven sleep smokes (four of them strong: DC 18), eight grenades, four charges of putty with clocks (ten seconds or ten minutes), seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is empty. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, at Low Halt. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 

@@ -24,3 +24,5 @@ A long bare hill nine miles below Cray Landing, nineteen south of Low Halt, with
 
 - Holroyd sent a bird to the white boat, with a question meant to show whether Quillon was free. It was kept and not answered. On the 11th Dora came with the post instead of Arthur, and a notice that the Sovereign would come home on Sunday at ten. Arthur had sewn a warning into the flap of his bag.
 - That evening a true but sparing note went back by his own bird. At eleven at night they met his picket at the last bend, with a chain, a rocket, and Dora tied up.
+- **Midnight**: Toby and Maud flew in over the wall, Invisible. Twelve guns, two with covers tied down. They jammed the winch of the grating, put its two men to sleep, cut the bell rope, and gave Captain Quist the letter.
+- Holroyd's card to the picket: "Green lamp on the hour, so I know you're snug. If it's the lady, bring her up by the side stair. Nobody's to be hurt. G.H."
