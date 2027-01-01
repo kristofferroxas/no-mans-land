@@ -124,3 +124,5 @@ It is a maker's mark, not a secret one: a firm that sells openly to both armies.
 ## Carrow (from 8 January, year ten)
 
 Five days ago thirty-five discharged, unpaid Aldmark men under **Captain Lockyer** (he/him, once a paymaster) took the village of Carrow for the winter: they eat the sheep, hold the road at a bridge, and have a field gun. Nell Wrenn cooks for them, and is not afraid of them. Sabeth put the letter in her hand on 10 January. Nell's words: "Tell him to stop where he is." Roll for whether Lockyer knows whose mam she is when it matters. A real fight, and not one that talk settles.
+
+**15 January**: at the old lime kilns, nine miles over the top from Carrow, about fifty-five more of the unpaid, under **Major Thackray** (she/her; first name Agnes; level-headed, tired, angry at the pay office and not at villages), with sixteen army horses. One of her outriders brought Lockyer in. He has told her that a Weir machine and a mob murdered his men. She means to march on Carrow in the night. She does not know that he lied, nor that he hit Nell. She is a soldier and will fight if it comes to it; sixteen horses could move the gun.

@@ -4,9 +4,11 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-15 January, **year ten**, a Wednesday, **breakfast time**, clear and very bright, deep snow. **Carrow, his mam's kitchen**: Toby, Maud, Nell, Halvard, Osk, Bess and Sabeth Crole; Mabel outside. Everybody is rested. The road is open; leaving by ten would have them at Low Halt about midnight.
+15 January, **year ten**, a Wednesday, **half past three in the afternoon**, clear, deep snow, an hour of light. **The top road above Carrow**, at the bend: Toby has sent up the bird, and he and Maud are following a set of hoofprints. Halvard, Osk, Bess, Sabeth Crole, Mabel and Nell are in Carrow.
 
-- **Open question.** Dan Hebden has asked whether Toby knows anybody: there is food for the forty houses until about the **end of February**, without counting the prisoners, and some of the old ones are going without dinner. Nothing promised yet. Put to him: beef from Low Halt; selling the field gun; the market at Coldwater; a morning's hunting.
+- **Somebody fetched Lockyer.** His footprints stop two hundred yards past where Halvard left him. One horse, with an **army** number on its shoe, came down off the top, stood, and went back carrying two. About a day old. None of his own men was missing.
+- **Carrow's food is settled, as far as April**: Sabeth and Osk have taught seven villagers to hunt (two deer; three of them will be good; Robbie shot the chapel bell). Toby gave Dan all his **27 gold** for flour and oats, a fortnight's. Forty-six ewes are left, all in lamb. Margaret, an old ewe, is under Halvard's protection. Toby and Maud made fifty cartridges, and a hand press that the village can use.
+- **The field gun** is to be traded for a flock: about sixty ewes' worth, to the Weir or to Sturm. It weighs a ton and a half, and will not go up the hill behind the *Obedience*; six horses, a thaw, or an idea. Three shells left.
 - **The wedding: Saturday 1 February, year ten, in the shed at Coldwater.** Nell is told, and comes for it; she wants a week's notice, and makes the tarts. She will not leave Carrow before. Norman makes the cake. Walt is to walk Maud up, and **has not been told**. Maud has no dress, and the shed has no roof at the far end.
 - **Carrow**: twenty-four of Lockyer's men work it off till the spring; the villagers have the rifles; the field gun on the bridge is whole and nobody's; Lockyer was put out on the road (`canon/subjects/carrow.md`).
 - **His father's nine chisels**, oiled every winter, are Toby's, for Number Twenty-four.
@@ -56,7 +58,7 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- Carrow's food. Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
+- The hoofprints. The gun for a flock. Walt, and the first of February. Who sits on Quillon's trial, and when. The boilers (three of sixty, and four in the quarry).
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)

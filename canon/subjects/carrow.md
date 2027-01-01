@@ -7,7 +7,7 @@ Toby's own village, a hundred and twenty miles north of Low Halt, past Coldwater
 - Forty houses, in a bowl in the hills, all sheep and peat. One road, over a stone bridge, with a river that he used to fish; a square with a pump; a chapel; a hall where he had his school dinners, with his name still on a coat peg ("Wrenn, T."). A wall on the top road that he fell off when he was seven.
 - **Nell Wrenn's house** has a blue door. Her kitchen chairs are ash, and his father made them.
 - Free since 14 January, year ten. Twenty-four of Lockyer's men are there till the spring, working it off: a red-bearded joiner; Billy, with a hole through his arm; a long thin lad with ears. The villagers hold the rifles.
-- Short of food: a hundred and forty ewes gone.
+- A hundred and forty ewes gone; forty-six left, in lamb, and a hundred wanted. They hunt now, with thirty rifles, and press their own cartridges. There is a hole in the chapel bell.
 - **Mrs. Peel**, old, had the sweetshop; needs a front door, and now a front wall. **Dan Hebden** used to put Toby in the trough; they ate his dog. **Robbie**, his lad, fifteen, a big red scarf.
 
 ## History
@@ -20,4 +20,4 @@ Toby's own village, a hundred and twenty miles north of Low Halt, past Coldwater
 - **Lockyer.** Nell said that he was the oven door. Toby mended her eye and her chair (the one missing peg is Maud's father's, off Duke), then stood him up and boxed him: two jabs, a right hook, and a left that put him through the ice in the trough. Asked for a reason to live, he offered a strongroom at Overmere; Nell had heard it as twelve thousand on Thursday and a bank on Friday. Halvard put him out on the road.
 - **The sheepfold.** Robbie went up after the eleven who had run, to pay them for the dog, and shot Billy through the arm. Toby came through the roof, covered him, and put them to sleep with a strong tin; one shot grazed Toby's knee. They would have frozen, so he brought all eleven down on a barn door, through Mrs. Peel's new front door. The village gave them blankets.
 - **That evening**: told of the wedding, Nell cried into her apron and gave Toby his father's nine chisels. She will stay for the lambing. Toby broke his old bed (his grandad's), and mended it straight.
-- **15 January**: food until about the end of February.
+- **15 January**: food until about the end of February. Toby asked why they did not hunt; they had only ever had the one crow gun. Sabeth and Osk taught seven of them that morning, by the tarn. He gave Dan 27 gold for bread. At half past three he found that somebody on an army horse had fetched Lockyer.
