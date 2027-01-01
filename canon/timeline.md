@@ -85,3 +85,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **7 January, year ten**: level 11. The lantern men and the post are caught.
 - **8 January, year ten**: Quillon, in a cell at Low Halt, reads Holroyd's card. The plug in Sturm's gun is Holroyd's. Sturm is told.
 - **9 January, year ten**: the white boat goes south. Toby and Maud go to look at a floor. The first pony is made.
+- **10 January, year ten**: the return of the Anvil.

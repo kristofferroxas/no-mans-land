@@ -44,3 +44,7 @@ Bare: AC 13, two punches +5, 1d6+2, jab +5, 1d4. A feint gives up one punch for 
 ### 9-12-14 (14 December, year nine)
 
 - Aboard the *Punctual*, Madam introduced Toby to Mr. Ambler from behind a curtain. Toby gave him the cap (it was Gerald Prowse's, who had the district before him) and the punch, offered him a place as inspector at Low Halt with his name on a door, and showed him the page of the ledger with his six gold on it. Ambler asked for twelve a week; Toby offered soup and a fifth, the same as everyone, and he took it.
+
+### 10 January, year ten
+
+- The return of the Anvil, against Bess Tarrow, the Long 'Un, with Toby in Maud's corner and four hundred in, from both armies.
