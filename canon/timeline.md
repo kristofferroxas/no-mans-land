@@ -81,4 +81,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **3 January, year ten**: Quillon's card. The two hundred go home.
 - **4 January, year ten**: she opens a gate, at noon. That night Toby flies.
 - **5 January, year ten**: the river rises. Quillon's second card asks for an answer. Toby's answer: the boilers of the dead walkers.
-- **6 January, year ten**: the tower on Lantern Hill is finished. Dray comes with the box. Quillon is beaten, under the tower, and dug out alive.
+- **6 January, year ten**: the tower on Lantern Hill is finished. Dray comes with the box. Quillon is beaten, under the tower, and dug out alive. The Proof is broken.
