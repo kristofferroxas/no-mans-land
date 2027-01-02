@@ -2,7 +2,9 @@
 
 ## Level and progress
 
-Level: 14. Last milestone: 1 February, year ten, the end of season one. Before that: 13, 24 January, year ten, sixty boilers lit at the Weir (took effect after the night's sleep). Before that: 12, 12 January, year ten, the Weir and the end of the quarrel over it (took effect after the night's sleep). Before that: 11, Quillon and the Proof, on Lantern Hill, 6 January; 10, noon on 31 December, the end of the war; 9, the truce in Marshal Sele's hands, 22 December; 8, Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 14. Last milestone: 1 February, year ten, the end of season one. Earlier levels are at the foot of this page. What would count next: another hard job done, or a rebuild that changes what the suit can do.
+
+**Skip to the tables**: "What he can do on his turn", below.
 
 ## Who he is
 
@@ -30,16 +32,70 @@ HP: 101. Hit Dice: 14d8. AC: 19 (half plate, +2 at level 14). Speed: 30 (35 as I
 
 Saves: Con +7, Int +10, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +10, Acrobatics +7, Perception +6, Survival +6, Athletics +5. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
 
-## Attacks
+## What he can do on his turn
 
-| Weapon | To hit | Damage | Range | Notes |
+**Every turn: move, one action, one bonus action, and one reaction (on anybody's turn).** With **Haste** on: also a second, smaller action (one attack, or dash, disengage, hide, or use a thing), double speed, and +2 AC.
+
+### Action (one)
+
+| Action | To hit, or save | Does | Range | How often |
 |---|---|---|---|---|
-| Thunder gauntlet (Guardian) | +11 | 1d8+6 thunder | 5 ft | A target hit has disadvantage on attacks against anyone but him until his next turn |
-| Jab (bonus action, Guardian) | +11 | 1d8 thunder | 5 ft | House rule: the second gauntlet |
-| Stop-kick (bonus action) | +10 | 1d2 bludgeoning | 5 ft | House rule. Knee: speed halved until his next turn. Chest: pushed 5 ft. Up to Large |
-| Lightning launcher (Infiltrator) | +11 | 1d6+6 lightning, and 1d6 more once a turn | 90/300 ft | Replaces the gauntlets in that model |
-| Wrist guns (22 December) | +11 | 1d8+5 piercing | 60 ft | One on each forearm, six shots in each. In place of a punch, or one as a bonus action. No disadvantage with an enemy close. A red line of light: +1 to hit (counted), and it ignores half cover |
-| Shoulder guns | +10 | 1d8+2 piercing | 60 ft | Bonus action: one shot. Or in the action: one shot in place of each of his two attacks, or four shots with the whole action. Belt-fed, no reloading; 144 cartridges |
+| **Two punches** | +11 | 1d8+6 thunder each; whoever is hit has disadvantage against anybody but him | 5 ft | Always |
+| **Wrist guns**, in place of either punch | +11 | 1d8+5 | 60 ft | 12 shots |
+| **Shoulder guns**, all out | +10, four shots | 1d8+2 each | 60 ft | 134 cartridges |
+| **Mage Hand**, unseen | +10, if it is hard | Takes, pulls, turns, carries (10 lb) | 60 ft | Always |
+| **Ray of Frost** | +10 | 3d8 cold, and 10 ft slower | 60 ft | Always |
+| **A spell** | DC 18 | See the spells, below | | Slots |
+| **The Light** | Dexterity, DC 18 | 6d8, half on a save; double to anything built | 30 ft | 1 a short rest |
+| **A missile** | Dexterity, DC 18 | 8d6, half on a save; double to anything built | 120 ft | 2 in hand |
+| **Throw** a grenade, flash-bang or smoke | DC by the thing | See `state/workshop.md` | 60 ft | As in hand |
+| **Press the watch** | | Haste, on himself or whoever holds it | | 10 a day |
+| **Tinker's Magic** | | Makes a small ordinary thing | Touch | 4 a long rest |
+
+### Bonus action (one)
+
+| Bonus action | To hit, or save | Does | Range | How often |
+|---|---|---|---|---|
+| **Jab** | +11 | 1d8 thunder | 5 ft | Always |
+| **Stop-kick** | +10 | 1d8. Knee: half speed. Chest: 5 ft back | 5 ft | Always |
+| **The Overrun** | both | The jab *and* the kick | 5 ft | 2 a short rest |
+| **Telekinetic shove** | Strength, DC 18 | One creature, 5 ft, any way | 30 ft | Always |
+| **One gun**: wrist, or shoulder | +11, or +10 | 1d8+5, or 1d8+2 | 60 ft | Shots |
+| **Word to Mabel** | | Come, stand, follow, charge | Her hearing | Always |
+| **Defensive Field** | | 5 temporary HP | Himself | At half HP or less |
+
+### Reaction (one a round)
+
+| Reaction | When | Does | How often |
+|---|---|---|---|
+| **Flash of Genius** | He, or a friend within 30 ft, fails a check or a save | +5 to it | 5 a long rest; one back each short rest |
+| **The high guard** | He is hit | 1d10+5 off it | 3 a short rest |
+| **Feather Fall** | Somebody falls | Up to five float down | A 1st-level slot |
+| **War Caster** | Somebody leaves his reach | A cantrip or a one-target spell, or a punch | Always |
+
+### Free, on top of something else
+
+| | When | Does | How often |
+|---|---|---|---|
+| **The taser** | A gauntlet hits | Constitution, DC 18, or stunned till the end of his next turn | 2 a day |
+| **Savage Attacker** | A hit | Roll the damage twice, keep the better | Once a turn |
+| **The leap** | Moving | 30 ft along, or 15 up | Once a turn |
+| **The wings** | Moving | Fly 30 ft (60 with a dash); half that with Maud | 4 goes a day, ten minutes each |
+| **Heroic Inspiration** | Any roll but talk | Roll it again | 1 |
+
+### Spells (DC 18, +10; **C** is concentration, one at a time; each takes the action unless it says so)
+
+| Level | Slots | Spells |
+|---|---|---|
+| Cantrips | Always | **Mage Hand**, **Ray of Frost**, **Mending** (one minute), **Message** (120 ft) |
+| 1st | 4 | **Magic Missile** (three darts, 1d4+1 each, never miss, 120 ft). **Thunderwave** (2d8, and 10 ft back, 15 ft round him, Constitution). **Cure Wounds** (2d8+5, touch). **False Life** (2d4+4 temporary HP). **Grease** (10 ft, Dexterity or prone, 60 ft). **Feather Fall** (reaction) |
+| 2nd | 3 | **Mirror Image** (three false ones of him). **Shatter** (3d8, 10 ft round, 60 ft, Constitution). **Web** C (20 ft, Dexterity or stuck, 60 ft). **Invisibility** C (touch; ends if they attack). **Blur** C (attacks on him have disadvantage). **Enlarge/Reduce** C (30 ft) |
+| 3rd | 3 | **Lightning Bolt** (8d6, a 100 ft line, Dexterity). **Hypnotic Pattern** C (30 ft, 120 ft off, Wisdom). **Haste** C (30 ft) |
+| 4th | 1 | **Greater Invisibility** C (touch; he can fight and stay unseen). **Fire Shield** (2d8 back at whoever hits him up close). **Fabricate** (ten minutes) |
+
+### The other model: Infiltrator
+
+Changed at a rest. The gauntlets become a **lightning launcher** (+11, 1d6+6 lightning, and 1d6 more once a turn, 90/300 ft); 5 ft more speed; advantage on Stealth.
 
 ## His family
 
@@ -51,23 +107,13 @@ His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood craft
 
 **The sparrow**: a pear-wood bird as big as a thumb, left for "our lad. He'll see what's wrong with it". The wings had been set against each other on purpose. Inside, where only the right answer would find it: GOOD LAD. Toby mended it on 30 January (25), with Maud. It flies.
 
-## Features and resources
+## Features, where the tables do not say it all
 
-- **Extra Attack**: two attacks with the action. Jab, kick or Overrun on top, as the bonus action.
-- **Flash of Genius** (level 7): when he or anybody he can see within 30 ft fails an ability check or a saving throw, his reaction adds +5 to it. Five times a long rest.
-- **Armour model**: changed at a short or long rest with smith's tools. Now: Guardian.
-- **Defensive Field** (Guardian): bonus action while at half HP or less, 5 temporary HP.
-- **Infiltrator**: +5 ft speed, advantage on Stealth (cancels the half plate's disadvantage).
-- **Spell-Storing Item** (level 11, 7 January): after a long rest, one spell of levels 1 to 3, at its lowest level, goes into a weapon or a tool; whoever holds it can use it, ten times a day. First choice, Cure Wounds; **from 21 January, Haste** in his pocket watch, which hums (whoever presses it keeps the concentration).
-- **Spell slots**: four 1st-level, three 2nd-level, three 3rd-level and **one 4th-level** (level 13), back on a long rest. Save DC 18, attack +10.
-- **Cantrips**: Mending, Mage Hand, Ray of Frost, **Message** (120 ft; its first use, on New Year's Eve, was to tell Maud that he loves her).
-- **Prepared**: **Enlarge/Reduce** (level 11), Cure Wounds, False Life, Grease, **Invisibility** (for Jump, 11 January), Feather Fall, Blur, **Web** (chosen at level 7) (Feather Fall and Blur pencilled in; Kris may swap them). **Fabricate** (level 13: ten minutes, raw stuff into a made thing; up to 40 ft of joined timber, or about 5 ft of metal or stone). Always: **Fire Shield, Greater Invisibility** (level 13), Magic Missile, Thunderwave, Mirror Image, Shatter, **Lightning Bolt, Hypnotic Pattern**. One more, of 3rd level, still to be chosen; he may swap it after any long rest.
-- **Level 14**: five items, made and worn; the fifth is **Armour +2**. One Flash of Genius comes back on a short rest.
-- **Magic Item Adept** (level 10): may be attuned to four items at once; four replicated items at once. The new plan is **wings** (built 4 January, `state/workshop.md`; the fourth item).
-- **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
-- **Replicated items** (3 at once since 19 November): **Helm of Awareness** (made 19 November: a hair of copper inside the brow; it hums when somebody means him harm; advantage on initiative, and while awake he is not surprised), Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
-- **Feats**: Alert (initiative); Savage Attacker (once a turn, roll weapon damage twice and take the better); **Telekinetic** (level 4: Mage Hand is invisible; bonus action, shove or drag one creature within 30 ft by 5 ft, Strength save DC 18); **War Caster** (level 12, 13 January: advantage to keep concentration; may cast a cantrip or a one-target spell at somebody who leaves his reach, in place of a punch).
-- **Heroic Inspiration**: one held at most; one back each long rest (human). Not on talk.
+- **Five magic items, made and worn** (level 14): the Helm of Awareness (advantage on initiative; never surprised while awake), the Manifold Tool, the Bag of Holding, the **wings**, and **Armour +2**.
+- **The watch** (Spell-Storing Item): after a long rest, one spell of levels 1 to 3 goes into it. Since 21 January, **Haste**. Whoever presses it keeps the concentration.
+- **War Caster**: advantage on keeping concentration. **Telekinetic**: his Mage Hand cannot be seen. **Alert**: initiative +6.
+- **The 3rd-level and 4th-level picks**, Haste and Fabricate, may be swapped after any long rest.
+- Everything spent comes back on a long rest, unless it says a short one. Inspiration too: one held at most.
 
 Spells, plans, skills and feats were filled in by the DM at session zero; Kris may swap any of them freely until it is first used.
 
@@ -80,7 +126,7 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 ## Inventions
 
 - **The suit**: close-fitted half plate on a powered frame, coil in each gauntlet. Runs on a spirit core in the back plate. The left knee sticks in the cold (colour only, until something is agreed in play).
-- **The taser punch** (12 December, with Maud): coils in both palms. On a hit with a gauntlet: Constitution, DC 16, or stunned until the end of his next turn. Two uses, back overnight. It can be done in silence, by taking hold. No flaw found.
+- **The taser punch** (12 December, with Maud): coils in both palms. On a hit with a gauntlet: Constitution, DC 18, or stunned until the end of his next turn. Two uses, back overnight. It can be done in silence, by taking hold. No flaw found.
 - **The ram boots** (17 December, with Maud and Marn): kicks 1d8; a leap of 30 feet, or 15 up, once a turn; quiet, so that the suit no longer gives disadvantage on Stealth. No flaw found.
 - **The drill gauntlet** (13 December, with Maud; ready the 15th): see `state/workshop.md`.
 - **The coil rifle** (12 December, with Maud; for Sabeth Crole): see `state/workshop.md`.
@@ -111,3 +157,7 @@ The suit; tools; bedroll, oilcloth, mess tin, rope (50 ft), five days' food, a g
 - 12 November: a carbine ball through the hip, and through the nightshirt.
 - 13 November: the roundabout, drawn on the back of the suit's drawings, which he carries in the back plate with his orders.
 - 18 November: a hatchet nick at the hip, and teeth marks from hip to armpit, from the river cat. That is the third thing to have had him in its mouth.
+
+## Levels, as they came
+
+4, the Duchess and the mole, 3 November. 5, the mudlongs, 8 November. 6, Harrow Pit, 16 to 18 November. 7, the Duchess walking, 24 November. 8, Halvard Oke, 1 December. 9, the truce in the Marshal's hands, 22 December. 10, the end of the war, 31 December. 11, Quillon and the Proof, 6 January. 12, the Weir, 12 January. 13, sixty boilers lit, 24 January. 14, the end of season one, 1 February.
