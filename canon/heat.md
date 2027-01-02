@@ -120,3 +120,4 @@ The crew of the *Sallet* saw which way the train went. Anybody at the bridge can
 - **Captain Lockyer** is a prisoner, 15 January, at Carrow. **Major Thackray** and fifty-five know Toby's name and face, and are friendly.
 - **Mr. Pargeter** and all his men are at the Weir, 23 January, and no danger to anybody. Nobody got away. The Dunnages are with Toby.
 - **Ingrith Quillon** is no longer a danger to anybody: tried and sentenced, 24 January.
+- **The last eleven of Quillon's Guard**, under Sgt. C., since her trial: good rifles, picked. They know of the wedding, the yard, and that he takes the suit off. They mean to be on the hill road above Coldwater by Friday, 31 January. They do not know yet that Posy is taken.

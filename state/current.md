@@ -4,10 +4,12 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-28 January, **year ten**, a Tuesday, **about half past four in the afternoon**. **Maud's yard, Coldwater**, by the gate: Toby and Maud, and Walt, who has just come, with a cat and a flat cardboard box. Also here: Halvard, Osk, Bess, Sabeth Crole, Norman, Mr. Tull, the *Obedience*, Mabel, Jem, Captain Greatorex and her crew, and about four hundred and eighty guests.
+29 January, **year ten**, a Wednesday, **about half past three in the afternoon**. **Maud's yard, Coldwater**: Toby and Maud, Walt and the cat, Halvard, Osk, Bess, Sabeth Crole, Norman, Mr. Tull, the *Obedience*, Mabel, Jem, Captain Greatorex and her crew, and about four hundred and eighty guests.
 
-- **Open: the box holds Maud's mam's wedding dress**, which Walt carried in his pack through the whole war. Maud has not opened it. Her mam was little, and she says that she will not fit in it. They are both looking at Toby.
-- **The wedding is on Saturday, 1 February, four days off, here.** The boat is up, on its eight posts. The pegged frame is up too, 50 feet of it, out over the yard, with his father's notch and a carved bird. Left: its boards (tomorrow), Corrie's glass for the river end, benches, and the bell.
+- **Open: the eleven.** Eleven of Quillon's old Guard, under a **Sgt. C.**, mean to be on the hill road by Friday, to kill Toby and Maud before the wedding. Nell is coming by the same road on Friday. Osk would hold the cutting, four miles up. The choices: be there first; find them tonight; or let them come to the yard.
+- **Posy**, twenty, one of the Guard, is in irons in the iron store behind the forge, with an anvil against the door. She had a loaded rifle on Maud for ten minutes on Tuesday night, and put a knife in Toby. She did not tell them about the eleven; the letter was in her cap. Not decided: what becomes of her after.
+- **The wedding is on Saturday, 1 February, three days off, here.** The roof is on and boarded, all of it (29 January). Left: Corrie's glass for the river end, benches, and the bell.
+- **The dress** was Maud's mam's. Walt carried it in his pack through the war. Nell is to let it out, on Friday; her mam had kept yards of the cloth, because Maud was going to be a big lass. Halvard is having a coat made for Toby, who has one good shirt.
 - **Nell** has sent word: she has twelve pounds of butter, and wants to know what Maud is wearing.
 - **The box from the lake**: old, wooden, no nails, warm, tied with new string; the label says SATURDAY. In the Bag, unopened, to be kept till then (`canon/subjects/under-the-lake.md`).
 - **The river**: the lake ice is jammed at the broken bridge two miles up, good for a week or two if nobody kicks it. Captain Quist will open no more gates until after the wedding.
@@ -58,7 +60,7 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## In hand
 
-**Level 13. HP 94/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 0/1 (the beams, 28 January). Five pairs of night goggles (60 ft), for Toby, Maud, Halvard, Osk and Bess; the *Obedience*'s tyres are quiet. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 13. HP 94/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Five pairs of night goggles (60 ft), for Toby, Maud, Halvard, Osk and Bess; the *Obedience*'s tyres are quiet. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
 
 The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, four sleep smokes (DC 16; **cold**: no spark or flame), four grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. **His watch holds Haste, ten goes a day**: whoever presses it keeps the concentration. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
@@ -70,7 +72,7 @@ The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes,
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The dress. The boards, the glass and the benches. Nell. The wedding.
+- The eleven. Nell, and the dress. The glass and the benches. The wedding.
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)
