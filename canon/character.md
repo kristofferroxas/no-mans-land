@@ -45,6 +45,10 @@ Saves: Con +7, Int +10, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +1
 
 His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood crafter, not a large man, very good with his hands. He cut a notch so that a tree came down like a lever, and made houses, cribs, and birds with mechanical bits that looked as if they were flapping. Toby liked that bit, and had built his own brass bird before he saw where it came from. Only child. Toby has his nine chisels, which his mam kept oiled. (Told to Maud, 13 January, year ten.)
 
+**How his father died** (told by Nell, 30 January, year ten): a Wednesday, before the war, while Toby was away with the regiment. There was a big ash, rotten, leaning over the school. He cut his notch, and set a bucket in the lane with a turnip on it, to show where the tree would go. It took the turnip, and left the bucket. He sat down on the stump, very pleased, and his heart stopped while she fetched his tea. His ring for her was yew.
+
+**The sparrow**: a pear-wood bird as big as a thumb, left for "our lad. He'll see what's wrong with it". The wings had been set against each other on purpose. Inside, where only the right answer would find it: GOOD LAD. Toby mended it on 30 January (25), with Maud. It flies.
+
 ## Features and resources
 
 - **Extra Attack**: two attacks with the action. Jab, kick or Overrun on top, as the bonus action.

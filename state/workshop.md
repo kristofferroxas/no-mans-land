@@ -103,3 +103,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The steam plough** on the *Duchess* (20 against 17), the blade on Edie's walker (Marn and Edie, 15 against 14), and about thirty more, 21 January.
 - **Five pairs of night goggles** (27 against 17) and **quiet tyres** for the *Obedience* (21 against 14), 27 January, with Maud and Corrie's glass. Darkvision 60 feet. The tyres are plaited rope and felt: no noise on a road.
 - **The roof at Coldwater**: eight posts (29) and the boat, 27 January; the pegged frame, 28 January (30, a natural 20), with four long beams by Fabricate. Boarded over, 29 January.
+- **A hat** (29), and black trousers (19), 31 January. The sparrow, 30 January (25 against 20).
