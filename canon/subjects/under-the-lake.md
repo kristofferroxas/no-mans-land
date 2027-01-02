@@ -10,3 +10,5 @@ What is known, and who said it. **For a second season; nothing here is pressing 
 - **From the shore** (25 January): the lake is down by about a man's height, and a weathercock is showing, a long way out.
 - Maud's thought: whoever mended her claw acted like somebody who has visitors.
 - **From Captain Greatorex** (27 January): Quillon had hired her to go in front, on the bottom, in the dark, and asked whether she could hear a thing breathing through a door. She asked for double.
+- **Gate six** (27 January), the lowest in the dam, never opened since it was built, was found wide open. Its wheel still had the rust on: nobody had turned it from the Weir's side. Captain Quist has shut it.
+- **The box** came down in the ice: about as big as a loaf, old, made with no nails by somebody who knew how, green from the lake, warm, tied in a bow with new string. The label, in careful pencil, says **SATURDAY**. Nobody had told them. Toby's helmet does not hum at it. He is keeping it until Saturday.

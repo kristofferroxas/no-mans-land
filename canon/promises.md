@@ -62,5 +62,6 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *16 January; to the Dunnages, fourteen.* Soup. *From them*: lifting, and Edie's walker.
 - *17 January; to everybody who hauls.* One gold a day for seven days, and soup. Paid in advance, out of Pargeter's safe.
 - *24 January; to everybody at the Weir.* They are all invited.
-- *26 January; to Mrs. Bunce, for Coldwater.* Fifty gold for the lot of them till Sunday, not paid yet (sent for). Whatever they eat from the town, they buy. A regular boat, in writing.
+- *26 January; to Mrs. Bunce, for Coldwater.* Fifty gold for the lot of them till Sunday (**paid**, 28 January). Whatever they eat from the town, they buy. A regular boat, in writing.
 - *27 January; to Captain Greatorex and her river pioneers.* Work, on the boat: soup and a fifth.
+- *27 January; to the lake, in a way.* Not to open the box until Saturday.
