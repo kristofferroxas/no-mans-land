@@ -4,14 +4,17 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## Now
 
-15 March, **year ten**, a Saturday, **a little after nine in the evening**, dark, the rain gone off. **On the road to Coldwater**, due about breakfast, not followed. Aboard the *Obedience*: Toby (suited), Maud, **Perry**, Bess at the wheel in goggles, Osk, and **the officer, Imogen (1,300)**, tied and blindfolded, awake. Three boilers on a string behind.
+15 March, **year ten**, a Saturday, **nearly midnight**, clear, stars. **On the road to Coldwater**, due about breakfast, not followed. Aboard the *Obedience*: Toby and Maud in the bottom bunk (Maud has just dropped off), **Perry**, Bess at the wheel, Osk on watch with the rifle, and **Imogen (1,300)**, tied and blindfolded, asleep sitting up. Three boilers on a string behind.
 
-- **Open: what Toby tells Imogen**, of Number One, the stone, or the Doctor; and who sleeps, and who has the first watch. Two bunks.
+- **Open: whether Toby sleeps till Coldwater**, or gets a pencil out.
 - **The plan**: all to Coldwater, for the hearthstone, Mabel, and Nell, who comes that day.
+- **The Registrar's list**: Perry, for her heart; if that fails, **Number Two (Benny)**, into the straps by the end of the month, lid off, and the Weir with him; and **any Wrenn**, to mind them. There is a house ready for him, No. 12, with a workbench.
+- **Every morning at four, the Street comes right down for water, for ten minutes.**
+- **Maud's idea**: Number One does not want a new heart. He wants banking down, and a sleep; so there has to be something under them first. Nobody else has heard it.
+- **Number One** has about a month. Imogen now knows that he can talk, and has noticed that Toby did not answer when she asked whether the bell hurt him. (Toby saw him jump.)
+- **Not told to Imogen**: that Perry's true heart is the hearthstone; that the Doctor is alive.
+- **Perry knows** about "for parts". She will sit at the other end at breakfast.
 - **The Street** has lost its searchlight, and has gone towards Aldmark, on Number One's word.
-- **Number One** has about a **month** left in him, Imogen says, and sixty people fall if he stops. They had been told that Perry's heart would mend him. She does not know that he can talk or think: "It's a boiler." He said good night, and is out of hearing.
-- **They came for the wrong heart**: the one in Perry is this morning's. Her true one is the hearthstone. Imogen has not been told.
-- **Perry knows** about "for parts": she read it upside down.
 - **The eleven** left on the old road may walk on to the lake, by about midnight at the soonest. Halvard had heard the hammer in the wall; the dresser is against the door, and he is sitting on it. Pim and her fifty are by the holes. The line to her is dead.
 - **The Doctor** is waiting in the Doorkeeper, in Hanger Wood, for her three boilers. The Doorkeeper cannot stand on one.
 - **Left with Benny**: Halvard, Gran and the kettle, the town, and the stair machine, home by dinner. Half of Pim's hundred and ten and the Duchess are up top, by the four holes.
@@ -48,7 +51,7 @@ Wrist guns: ten shots. Shoulder guns: 134. Five smokes, six flash-bangs, one sle
 
 ## Next, in Toby's mind
 
-- The Street, and Number One's month. Imogen. The boilers, to the wood, and back by Friday. The hearthstone, for Perry. What is done with thirty men. The river.
+- The Street at four in the morning, and something to put under it. Number One's month. Imogen. The boilers, to the wood, and back by Friday. The hearthstone, for Perry. What is done with thirty men. The river.
 - The back room. The tenth pony. The sign.
 
 ## Read first

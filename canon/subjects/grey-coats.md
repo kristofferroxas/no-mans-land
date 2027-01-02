@@ -6,6 +6,8 @@
 - They are looking for **Benny**, and "the Doctor's girl". The Doctor once worked for them: they had asked her for twelve, and counted one. (15-3-10)
 - **The Street**: a real one, in the air: cobbles, two terraces with bay windows, a lamp post, all painted grey, three hundred feet long. About sixty people live on it, and some cats. A gun at each end, four ropes, a big searchlight. It is about as fast as the *Obedience* towing. (15-3-10)
 - **Number One** (he/him): Benny's brother, about a third of his size, strapped in over the houses, and kept at thirty-three. It is his heat that holds the Street up. A lad rings a brass bell whenever he starts to drop off; he has not slept in something like a hundred years. He hears everything, cannot help it, and they read his dial. He is honest, gentle and very tired, and has now told three lies, or offered to. He has about a month left. If he sleeps, they all come down, and he does not think that they have been told. He would like to hear the end of the turnip joke. (15-3-10)
+- **Every morning at four** the Street comes right down to take on water. It takes ten minutes. (15-3-10)
+- **What the Registrar wants**: Perry's heart; or else Benny, by the end of March; and a Wrenn, because a Wrenn used to talk to them, and they minded him. (15-3-10)
 - **Their gauge says thirty-three**, steady, when all the others say twenty-one. That is Number One's heat. It has a second hand, that points at him, and he can talk through it. (15-3-10)
 - They know of one Wrenn. Number One knew of two, and did not say. "We'd always thought that it was just the one family." (15-3-10)
 
@@ -22,4 +24,6 @@
 - His flash-bang went into the pillar box by mistake (1), and blew up a hundred years of letters. Number One sent the searchers north. **1,317** (she/her, about twenty) had noticed the rain going round him.
 - Hypnotic Pattern on the net party; Maud broke the chain with one blow; they were through. 1,300 had worked out from the ticking that Perry was there.
 - On the way down Long Meg, Maud emptied the Anvil into the long gun's spring, and wound it in a second (23); Osk put the searchlight out (26). Number One told them Aldmark, slowly, "as if I do not want to", and the Street went.
-- Perry asked Imogen what they had wanted her for. "The heart. He's wearing out." "What would you have done?" Toby: "I'd have asked your names. Let's start with that," with the gauntlet by her ear (22). She had not said her own since she was nine, thirty-one years ago. She thinks that Number One is only a boiler.
+- Perry asked Imogen what they had wanted her for. "The heart. He's wearing out." "What would you have done?" Toby: "I'd have asked your names. Let's start with that," with the gauntlet by her ear (22). She had not said her own since she was nine, thirty-one years ago. She thought that Number One was only a boiler.
+- Toby and Maud did her bad cop and good cop (21; 18), with a good deal of noise. She told Maud the list, No. 12 and four o'clock.
+- Imogen's one question (20): she had been four years on the bell, from nine, and used to talk to him, about her dog, **Biscuit**; the dial went slower after. "When I pulled that rope. Did it hurt him?" Toby: "He can talk." She saw that he had not said about the rope. She said too that she would still have taken the girl, at six o'clock.
