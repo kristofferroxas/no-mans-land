@@ -4,16 +4,18 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## Now
 
-14 March, **year ten**, a Friday, a wet, blowy, bright morning. **The water doors of the shed, Maud's yard, Coldwater.** Toby and Maud, in their shirts, at the open door.
+14 March, **year ten**, a Friday, a wet, blowy, bright morning. **The dry bed of the river, off Maud's yard, Coldwater.** The fight is over, and is won. Toby (on Mabel, in the suit) and Maud are by a lorry in the willows on the far bank; everybody else is on the near side.
 
-- **The river has just run dry**, all the way up. The ground has shaken twice. Every gauge in the shop has gone round and stopped at **twenty-two**.
-- **A girl** is on the step (no name yet; comes up to Toby's belt; wet, pale eyes, hair like river weed, an old-fashioned coat, a lit lamp; she wiped her feet). She came down the bed of the river from under the lake. They had the kettle on. Somebody came before Toby did, with a drill, and did not knock: **"He's awake."**
-- **The thing that minds the stairs** is after her lamp: as big as a chapel, six legs, black, weedy, a great rattling lid for a face, steam at the edges. It is not cross with them; it thinks that she is out. About half a mile off when last seen, a minute away, with the town behind them starting to scream.
-- **Open: what Toby does.** His suit is on its hook, ten feet off. Halvard is in the kitchen, Mabel in the yard. Where Osk, Bess, Jem, Sabeth and Pim are has not been said.
+- **Open: what first.** The man in the sou'wester, jaw cracked, hurt for about 38 and both Maud's big ones, has slipped off up the far bank. His prints are about **two minutes** old.
+- **Taken**: a lorry with a winch and a harpoon; **a drill**, twenty feet, as thick as a waist, its ratchet jammed by Toby, its point a thumb deep in the river bed (forty feet of clay, he said, and then "roof"); and one lad under the back axle, with his hands up. Seven more are down and have not been looked at. Nothing has been searched.
+- **Tansy** (about ten or eleven, human, never in the sun, a stoker's burns on her fingers; "only on the kettle") borrowed the lamp, and walked up from under the lake. She would like some soup. The men wanted her because she knows the way down. They, or others with them, had the drill below.
+- **The thing that minds the stairs** sits with its chin on the bank, satisfied. It counts the household by their lamps: **a hundred and forty-one**. Its safety pin is shot out, and its steam has blown off. It is not an enemy.
+- **Every gauge still says twenty-two. "He's awake."**
+- **The sign** was blown off the shed by the steam, and is up the hill somewhere, near a cow. Coldwater went up the hill in good order, by Mrs. Bunce's bell. Osk is hanging off the gutter, unhurt. The jetty is smashed.
 
 ## The six weeks between (Kris's wish, 14 March)
 
-- **Wrenn & Wrenn, Boilers, Roundabouts, and Repairs. No Guns. Wipe Your Feet.** The sign is up at one end. Hot water, two taps and a copper bath; a kitchen with Norman's oven behind it; rooms for Nell and Walt; a mat; the hearthstone on the shelf. A sunny back room, not cleared yet: Maud was about to say what for.
+- **Wrenn & Wrenn, Boilers, Roundabouts, and Repairs. No Guns. Wipe Your Feet.** Hot water, two taps and a copper bath; a kitchen with Norman's oven behind it; rooms for Nell and Walt; a mat; the hearthstone on the shelf. A sunny back room, not cleared yet: Maud was about to say what for.
 - **Maud's number** by the door, in pencil, goes down by one each morning. Today: 14,934.
 - **The roundabout**: nine ponies, a tenth in the vice, and the bench for two.
 - Nobody tried to kill them in forty-one days. Nell visits on Sundays. Greatorex's boat runs. Maud has Friday nights at the ring.
@@ -28,15 +30,15 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## In hand
 
-**Toby: level 14. HP 101/101.** AC 19 in the suit, Guardian; 12 out of it, as now. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 5/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. Wings 4/4. **Two missiles. The Light**, 1/1 a short rest.
+**Toby: level 14. HP 101/101.** AC 19 in the suit, Guardian; 12 out of it, as now. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 2/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 4/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. Wings 4/4. **Two missiles. The Light**, 1/1 a short rest.
 
-Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, three sleep smokes (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). **His watch holds Haste, ten goes a day.** The bird, which talks, and has no name. The sparrow, in his pocket.
+Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, three sleep smokes (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). **His watch holds Haste, ten goes a day.** **Beef**, the bird, who talks. The sparrow, in his pocket.
 
-**Maud** 116/116, both Haymakers, the Lift, **the Anvil** empty. **Halvard** 184/184, with **the Front Door**. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45. **Mabel** 90/90. The *Obedience*: the long gun, wound.
+**Maud** 108/116, the Lift, **the Anvil** at 4. **Halvard** 184/184, with **the Front Door**. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45. **Mabel** 90/90. The *Obedience*: the long gun, wound.
 
 ## Next, in Toby's mind
 
-- The girl, and what is behind her. Then: who had the drill?
+- The man with the drill, two minutes ahead. Tansy, and soup. The way down.
 - The back room. The tenth pony. The sign.
 
 ## Read first

@@ -122,3 +122,4 @@ The crew of the *Sallet* saw which way the train went. Anybody at the bridge can
 - **Ingrith Quillon** is no longer a danger to anybody: tried and sentenced, 24 January.
 - **The last eleven of Quillon's Guard**: nine dead and two taken, 30 January. Sgt. C. and Posy broke out on 31 January, and killed the other prisoner. Sgt. C. is dead, and Posy is in the quarry at Overmere for life. **Finished.**
 - **Captain Lockyer** is dead, 30 January. Of his five men, the lamp man and one at the inn are taken, one is probably dead on the road, and two were left in the snow there, one of them unhurt. They know what happened.
+- **The drill men** (14 March): a bored man of about fifty, good moustache, late of a yellow sou'wester, got away on foot from Coldwater with a cracked jaw. He can tell whoever pays him about the suit, the lightning, Maud, Mabel and the girl. Who pays him is not known.

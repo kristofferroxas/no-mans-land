@@ -65,3 +65,7 @@
 - At five, Osk found that **Sgt. C. and Posy** had dug out of the iron store, and had killed the third prisoner, who was wounded and had wanted to stop. The mill's gun was gone.
 - **The sergeant** had the gun in a cart, under canvas, on the hill among General Maranth's thousand. **Posy** was under the oak floor with a barrel of the powder, a fuse, and a plan: Saturday, two o'clock, when everybody would be standing. Captain Greatorex heard them both. The sergeant saw Toby in the suit, and fired; Halvard had two thousand people lie down. Sabeth and Osk killed her. Toby put Posy to sleep through the hatch (with a Flash), and drew the lit fuse out of the barrel with the unseen hand, into the river. Nobody else was hurt.
 - **Posy's sentence**, the same night, at Toby's word, by Marshal Sele: hard labour for life at the quarry at Overmere, in irons, no remission and no letters. She owned to killing the prisoner. "I'd got the time right." The Marshal has signed that nobody will hang until the treaty is settled.
+
+### 14 March, year ten
+
+- The river ran dry. Nine men with a drill were beaten in the bed of it (`canon/fights.md`). Mrs. Bunce had the whole town up the hill in twos. The jetty is smashed, and the sign of Wrenn & Wrenn went over the hill on a jet of steam. The bird is called **Beef**.

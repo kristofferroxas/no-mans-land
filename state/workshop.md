@@ -71,7 +71,7 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Eight new flares**, 20 December (26 against 12): blue three, yellow three, violet two. Extra: they whistle, each colour with its own note.
 - **Three grenades**, 20 December (17 against 13): 60 feet, 15 across, 5d6, Dex DC 16 for half.
 - **Three putty charges** (two used, 28 December), 20 December, with Varga (20 against 15, on Inspiration): press on, set a cap, a turn; opens any ordinary door, lock or bars without a roll; 6d10 to a wall or walker, half to anybody within ten feet, Dex DC 16. Extra: minds nothing but the cap.
-- **The bird** (a wing mended 30 December, with a tin label on it that says BEEF), 18 December, with Maud (24): a mole's clockwork, goose feathers, brass wings, and a spyglass lens. Toby sees through it in his helm. Half a mile, ten minutes to a winding, loud as a sewing machine, calm days only.
+- **Beef, the bird** (named 14 March; a wing mended 30 December, with a tin label on it that says BEEF), 18 December, with Maud (24): a mole's clockwork, goose feathers, brass wings, and a spyglass lens. Toby sees through it in his helm. Half a mile, ten minutes to a winding, loud as a sewing machine, calm days only.
 - **The *Obedience*, faster**: done 20 December, with Maud and Marn (27 against 16). Wheels in the feet, by a lever; the big mole's engine on springs behind the cab; two bunks and a kettle. Twelve miles an hour on a road; walks on rough ground as before. **Extra: she can roll and fire in the same turn.**
 - **Pim's boots**, with rabbit fur: done 16 December.
 - **The cuffs**, for Halvard, 1 December, with Maud (26 against 13): half-inch plate, a bar between, sheepskin inside, opened by a stud that answers only to Toby's gauntlet or Maud's. DC 25 to break. Extra: they pull back, and ring all over the station.
@@ -114,3 +114,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Mabel's second firebox** (30, a natural 20). **The bird's voice** (29): he can hear and speak through it, out to two miles. **The long gun**, on the *Obedience* (18): two miles, no noise, 4d10, ten minutes to wind.
 - **The Anvil**, Maud's belt (30, a natural 20). **Halvard's Front Door** (22 against 17).
 - **Stock**: plenty of pipe, plate and oak, the big mole's engine and both its drills, a good spare boiler; some glass, brass and copper wire; hardly any powder, putty or good lenses.
+- **Taken, 14 March**: a lorry with a winch, a harpoon and its cable, and a twenty-foot drill with a steel screw. Not searched.
