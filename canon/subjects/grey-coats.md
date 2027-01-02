@@ -29,3 +29,4 @@
 - Imogen's one question (20): she had been four years on the bell, from nine, and used to talk to him, about her dog, **Biscuit**; the dial went slower after. "When I pulled that rope. Did it hurt him?" Toby: "He can talk." She saw that he had not said about the rope. She said too that she would still have taken the girl, at six o'clock.
 - 16 March: an old grey boot of theirs was in the belly of a very old fish at Coldwater. Perry, with her own heart, heard that they had found no army at Aldmark, and turned round.
 - At midnight on the 15th the eleven came into the under-town by a drain. Halvard had seven of them; the others took Mr. Quarrie. They had not touched Benny.
+- On the afternoon of the 16th the Street came to Carrow, by the road.
