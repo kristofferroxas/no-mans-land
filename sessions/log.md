@@ -8,3 +8,7 @@ A short entry per session: the real date, the story dates covered, the main beat
 - **22 and 23 December, in the story**: Overmere. The truce is with Marshal Sele, Toby's name is cleared, Stroud is in irons, and General Maranth has been found, on paper. Level 9.
 - **24 to 31 December, in the story**: Brandreth beaten in the culvert; fireworks; General Maranth taken off her siding, by stolen train; Krall at the wall; two hundred at the bridge with their boots off; the ridge comes to dinner; Ostrey, and the ink; a telephone up a pole; Sturm's sixty guns; Kolar at the post. At noon the war ended. Level 10.
 - **1 to 15 January, in the story**: Quillon beaten and brought home; her own gallery found to be rotten, and she walked back into her city; Sturm satisfied; Bess Tarrow hired; the ring; Carrow freed, and his mam. The wedding is set for 1 February. Level 12.
+
+### 16 January to 2 February, year ten: the end of season one
+
+Hanger Wood and the Old One; Dunnage and Daughters; Pargeter's gasworks, with nobody hurt. Sixty boilers hauled to the Weir by everybody, by way of Long Meg and Number Three Post. Albert Rowe went home. The boilers were lit on the 24th, and Quillon was tried, and got life, and nine thousand houses to mend. Level 13. A new roof at Coldwater, out of a boat and his father's notch. Captain Greatorex at the mill. The ice, and a box that said SATURDAY. Posy, the eleven at the cutting, and the end of Captain Lockyer. Two thousand, four hundred and six people saw Toby and Maud married on 1 February. Level 14.

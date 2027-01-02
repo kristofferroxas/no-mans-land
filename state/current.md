@@ -4,15 +4,15 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-1 February, **year ten**, a Saturday, **just after nine in the evening**, clear. **The shed, in Maud's yard, Coldwater.** Toby and Maud are married, and are sitting against a wall, with her boots off, watching the dancing. Everybody is here (`canon/subjects/wedding.md`).
+2 February, **year ten**, a Sunday, **gone eleven in the morning**, sun. **The loft over the shed, Maud's yard, Coldwater**: Toby and Maud, the first morning married, with two eggs on a tray. "That's one," said Maud. Everybody is rested.
 
-- **Open: stop for the fireworks at ten, or go up now.** There is a made bed in the loft, over the shed, with a bolt on the inside. The hearthstone wants carrying up.
-- **Harriet Avery**, Constance's sister, came unannounced, at the Marshal's word. She has read all of it. She is having a sandwich with Halvard. She has not said that she forgives Toby. Quillon is still to be stood in front of her.
-- **Season one ends here**, tonight or tomorrow (agreed with Kris). Season two, if he wants it, is in March: `canon/subjects/under-the-lake.md`.
+- **The end of season one.** Kris is choosing where to pick up: close the book here; a few quiet days first (the sign over the door, the first pony, a honeymoon); or March, and the door (`canon/subjects/under-the-lake.md`). **Ask.** Toby has not answered Maud yet.
+- **Level 14** is given, to Toby, Maud, Halvard, Osk, Bess and Jem. **The picks are not made.** Sheets still show level 13.
+- **Harriet Avery**, Constance's sister, came to the wedding, at the Marshal's word. She has read all of it. She has not said that she forgives Toby. Quillon is still to be stood in front of her.
 - **The sparrow**: his father's last bird, finished by Toby on the 30th. In his pocket.
 - **The river**: the lake ice is jammed at the broken bridge, two miles up, good for a week or so. The Weir opens no more gates until after the wedding.
 
-- **Where the story is going (agreed with Kris): season one ends at the wedding, 1 February.** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
+- **Season one ended at the wedding, 1 February (agreed with Kris).** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
 - **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **All sixty are found.**
 - **Major Thackray and fifty-five** will find and haul boilers, for soup and a fifth. They have sixteen army horses and a sledge, and can move guns through snow. Their own eleven months' pay was never sent; she has it written down.
 - **Lockyer** stays in Carrow, by Toby's word, carrying the nails for the joiner, and answers to Nell. He paid the twenty-four their five months by hand (412 gp, drawn on 3 October and kept).
@@ -66,7 +66,7 @@ The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes,
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The wedding night. The end of season one.
+- Level 14. Where the story picks up.
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)
