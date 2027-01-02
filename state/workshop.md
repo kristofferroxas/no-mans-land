@@ -115,3 +115,4 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **The Anvil**, Maud's belt (30, a natural 20). **Halvard's Front Door** (22 against 17).
 - **Stock**: plenty of pipe, plate and oak, the big mole's engine and both its drills, a good spare boiler; some glass, brass and copper wire; hardly any powder, putty or good lenses.
 - **Taken, 14 March**: a lorry with a winch, a harpoon and its cable, and a twenty-foot drill with a steel screw. Not searched.
+- **The Bubble**, 14 March, on the road, with Maud (30 against 17, a natural 20): the coil of the Defensive Field, rewound. Figures in `canon/character.md`. Extra: whoever is inside can breathe.

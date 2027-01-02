@@ -62,6 +62,7 @@ Saves: Con +7, Int +10, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +1
 | **Telekinetic shove** | Strength, DC 18 | One creature, 5 ft, any way | 30 ft | Always |
 | **One gun**: wrist, or shoulder | +11, or +10 | 1d8+5, or 1d8+2 | 60 ft | Shots |
 | **Word to Mabel** | | Come, stand, follow, charge | Her hearing | Always |
+| **The Bubble** (or as a reaction, when somebody near him is about to be hit) | | A dome, 10 ft every way, that moves with him. It takes the first 40 damage that comes at anybody inside. No smoke, steam or heat gets in. A minute, or till it is used up | Round him | 1 a short rest |
 | **Defensive Field** | | 5 temporary HP | Himself | At half HP or less |
 
 ### Reaction (one a round)
@@ -104,6 +105,8 @@ Changed at a rest. The gauntlets become a **lightning launcher** (+11, 1d6+6 lig
 His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood crafter, not a large man, very good with his hands. He cut a notch so that a tree came down like a lever, and made houses, cribs, and birds with mechanical bits that looked as if they were flapping. Toby liked that bit, and had built his own brass bird before he saw where it came from. Only child. Toby has his nine chisels, which his mam kept oiled. (Told to Maud, 13 January, year ten.)
 
 **How his father died** (told by Nell, 30 January, year ten): a Wednesday, before the war, while Toby was away with the regiment. There was a big ash, rotten, leaning over the school. He cut his notch, and set a bucket in the lane with a turnip on it, to show where the tree would go. It took the turnip, and left the bucket. He sat down on the stump, very pleased, and his heart stopped while she fetched his tea. His ring for her was yew.
+
+**His great-grandfather, T. Wrenn** (agreed with Kris, 14 March, year ten): went from Carrow to see about a boiler, and never came home. He lived under the lake to ninety-four, looked like leather, had no teeth, told a joke about a turnip at every dinner, and called everybody "our lad". He sat by the big pipe every day, and could settle the one below to sleep. He had left a baby up top, and his tools. His stone: "T. WRENN. BACK IN A MINUTE." The hitch in his carving is Toby's father's, and Toby's.
 
 **The sparrow**: a pear-wood bird as big as a thumb, left for "our lad. He'll see what's wrong with it". The wings had been set against each other on purpose. Inside, where only the right answer would find it: GOOD LAD. Toby mended it on 30 January (25), with Maud. It flies.
 

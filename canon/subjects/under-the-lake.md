@@ -18,3 +18,10 @@ What is known, and who said it. **For a second season; nothing here is pressing 
 - **Tansy**, and the machine that minds the stairs. Forty feet to the lid, six legs, smooth plates with no rivets and nobody in it, as old as the Old One. It had come for her lamp: each of them has one, and it counts them by it. Toby put the lamp back on its hook with the unseen hand, and it stopped with its foot over his hat, and set it down where he was not. It was only content when Tansy stood under it, and held on. It ticked a hundred and forty-one.
 - **The men with the drill** called the machine salvage, and wanted Tansy for the way down. Their leader said that under the river bed at Coldwater there is forty feet of clay, and then a roof.
 - Tansy, on the road: he sits up at thirty-five. It is all right so long as he is only cross; it is when he gets **frightened**. Her gran is at the top of the stairs, and there is salt in their soup.
+
+### The town (14 March, year ten, evening)
+
+- **The plum way in**: a round iron door, as big as a dustbin lid, behind the ribbons in the cellar of **Miss Tring's** hat shop (she/her, about seventy; fifty years of plums for hats). Two feet across, a corner with a root, and it comes up under the plum tree. Halvard got through at half size.
+- A roof of brass and stone, with cloud under it; hundreds of hanging lamps, half of them lit; a green, a pump, cottages with lace up; as warm as June. At the end of the street a wall of rivets as big as heads goes up into the cloud, and breathes.
+- **Why the Wrenns**: Toby was kind to the Old One, and there is a wire from her to here; he stopped the guns; he kept the stone. And there is a carved pear-wood bird over Tansy's door, made by **T. Wrenn**, Toby's great-grandfather (`canon/character.md`), the only one that *he* ever liked. T. Wrenn would tap the pipe and say, "Settle down, our lad." Since he died nobody has done it right. Tansy's gran, who sat on his knee, thought that it might be in the family.
+- There is "only the one tap", says Tansy, "and it's stuck".
