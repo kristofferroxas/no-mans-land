@@ -103,3 +103,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **29 January, year ten**: the roof is on.
 - **30 January, year ten**: the cutting, and the end of the eleven. Lockyer dies at the Cold Inn. The sparrow.
 - **31 January, year ten**: two thousand guests. The gun is gone. Found, and finished.
+- **1 February, year ten**: the wedding (`canon/subjects/wedding.md`).
