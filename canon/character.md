@@ -112,7 +112,7 @@ His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood craft
 ## Features, where the tables do not say it all
 
 - **Five magic items, made and worn** (level 14): the Helm of Awareness (advantage on initiative; never surprised while awake), the Manifold Tool, the Bag of Holding, the **wings**, and **Armour +2**.
-- **The watch** (Spell-Storing Item): after a long rest, one artificer spell of levels 1 to 3, prepared or not, goes into it, ten uses. Haste from 21 January to 14 March. **Since 15 March it holds Heat Metal, and is Perry's heart**, so he has no free Haste.
+- **The watch** (Spell-Storing Item): after a long rest, one artificer spell of levels 1 to 3, prepared or not, goes into it, ten uses. Haste from 21 January to 14 March. On 15 and 16 March it held Heat Metal, as Perry's heart; it came back to him on the 16th.
 - **War Caster**: advantage on keeping concentration. **Telekinetic**: his Mage Hand cannot be seen. **Alert**: initiative +6.
 - **The 3rd-level and 4th-level picks**, Haste and Fabricate, may be swapped after any long rest.
 - Everything spent comes back on a long rest, unless it says a short one. Inspiration too: one held at most.

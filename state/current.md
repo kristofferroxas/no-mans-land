@@ -4,25 +4,23 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## Now
 
-15 March, **year ten**, a Saturday, **nearly midnight**, clear, stars. **On the road to Coldwater**, due about breakfast, not followed. Aboard the *Obedience*: Toby and Maud in the bottom bunk (Maud has just dropped off), **Perry**, Bess at the wheel, Osk on watch with the rifle, and **Imogen (1,300)**, tied and blindfolded, asleep sitting up. Three boilers on a string behind.
+16 March, **year ten**, a Sunday, **nine in the morning**. **Coldwater, at breakfast, in the yard and kitchen of Wrenn & Wrenn.** Toby, Maud, **Perry**, Nell (come early), Jem, Bess, Osk, Mrs. Bunce, Mr. Tuckey the chandler and much of the town in towels; Ashdown, in a pair of Toby's trousers; and **Imogen (1,300)**, blindfolded, at the far end.
 
-- **Open: whether Toby sleeps till Coldwater**, or gets a pencil out.
-- **The plan**: all to Coldwater, for the hearthstone, Mabel, and Nell, who comes that day.
-- **The Registrar's list**: Perry, for her heart; if that fails, **Number Two (Benny)**, into the straps by the end of the month, lid off, and the Weir with him; and **any Wrenn**, to mind them. There is a house ready for him, No. 12, with a workbench.
+- **Open: Toby has asked Imogen how long they have**, and what he does about it.
+- **The Street has turned round.** Perry, with her true heart in, can hear Number One from a long way off. He was crying: they had looked for the army, and there was none, and he is "not any good at four". They read his dial.
+- **The Registrar's list**: Perry, for her heart; if that fails, **Number Two (Benny)**, into the straps by the end of the month, lid off, and the Weir with him; and **any Wrenn**, to mind them. No. 12 is ready for him, with a workbench.
 - **Every morning at four, the Street comes right down for water, for ten minutes.**
-- **Maud's idea**: Number One does not want a new heart. He wants banking down, and a sleep; so there has to be something under them first. Nobody else has heard it.
-- **Number One** has about a month. Imogen now knows that he can talk, and has noticed that Toby did not answer when she asked whether the bell hurt him. (Toby saw him jump.)
-- **Not told to Imogen**: that Perry's true heart is the hearthstone; that the Doctor is alive.
-- **Perry knows** about "for parts". She will sit at the other end at breakfast.
-- **The Street** has lost its searchlight, and has gone towards Aldmark, on Number One's word.
-- **The eleven** left on the old road may walk on to the lake, by about midnight at the soonest. Halvard had heard the hammer in the wall; the dresser is against the door, and he is sitting on it. Pim and her fifty are by the holes. The line to her is dead.
-- **The Doctor** is waiting in the Doorkeeper, in Hanger Wood, for her three boilers. The Doorkeeper cannot stand on one.
+- **Maud's idea**: Number One wants banking down, and a sleep, not a new heart; so there has to be something under them first.
+- **Not told to Imogen**: that the Doctor is alive.
+- **A boot**, very old, grey, with the same scuff, was in the fish's belly. It is under the bench. They have been here before.
+- **The eleven** left on the old road: not heard of. Halvard was sitting on the dresser. The line to Pim is dead.
+- **The Doctor** is waiting in the Doorkeeper, in Hanger Wood, for her three boilers, which are here, on their carts.
 - **Left with Benny**: Halvard, Gran and the kettle, the town, and the stair machine, home by dinner. Half of Pim's hundred and ten and the Duchess are up top, by the four holes.
 - **The boilers** are signed for, till Friday the 21st.
 - **The locked bottom drawer** in the maker's room: Perry promised not to say. Left shut.
 - **Prisoners**: in the chapel, Quarrie and Crew 4's fourteen; with Pim, Crew 1's ten; at Coldwater, four. Miss Lorimer is with the grey coats.
 - **Perry's watch**: pressed four times today. Toby fills it after a night's sleep.
-- **The river** has not been fetched back. Nell comes to Coldwater tomorrow. The hearthstone is there.
+- **The river** has not been fetched back.
 
 ## The six weeks between (Kris's wish, 14 March)
 
@@ -41,17 +39,17 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## In hand
 
-**Toby: level 14. HP 90/101.** AC 19 in the suit, Guardian; 12 out of it. Hit Dice 14/14. Slots 1st 4/4, 2nd 2/3, 3rd 1/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 5/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 1/2. High guard 1/3. Wings 3/4. **One missile. The Light** 1/1, **the Bubble** 1/1.
+**Toby: level 14. HP 101/101**, after a night's sleep. AC 19 in the suit, Guardian; 12 out of it. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 4/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. Wings 4/4. **One missile. The Light** 1/1, **the Bubble** 1/1.
 
-**The watch is inside Perry**, holding **Heat Metal**, and is hers: there is no free Haste. It wants filling by Toby after a night's sleep, every day, or within two days at the outside. Four presses used today.
+**The watch is back with Toby.** It holds **Heat Metal** till his next long rest, nine goes; after that he can put Haste back.
 
 Wrist guns: ten shots. Shoulder guns: 134. Five smokes, six flash-bangs, one sleep smoke (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). Beef. The sparrow is with Perry.
 
-**Maud** 83/116, the Lift, **the Anvil** empty. **Halvard** 184/184, with the Front Door. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45, at Coldwater. **Mabel** 90/90, at Coldwater. The *Obedience*: the long gun, fired twice; ten minutes to wind.
+**Maud** 116/116, both Haymakers, the Lift, **the Anvil** empty. **Halvard** 184/184, with the Front Door. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45, at Coldwater. **Mabel** 90/90. The *Obedience*, in the yard: the long gun, wound.
 
 ## Next, in Toby's mind
 
-- The Street at four in the morning, and something to put under it. Number One's month. Imogen. The boilers, to the wood, and back by Friday. The hearthstone, for Perry. What is done with thirty men. The river.
+- The Street at four in the morning, and something to put under it. Number One's month. Imogen. The boilers, to the wood, and back by Friday. What is done with thirty men. The river.
 - The back room. The tenth pony. The sign.
 
 ## Read first

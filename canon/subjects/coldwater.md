@@ -69,3 +69,9 @@
 ### 14 March, year ten
 
 - The river ran dry. Nine men with a drill were beaten in the bed of it (`canon/fights.md`). Mrs. Bunce had the whole town up the hill in twos. The jetty is smashed, and the sign of Wrenn & Wrenn went over the hill on a jet of steam. The bird is called **Beef**.
+
+### 16 March, year ten: the fish
+
+- Ashdown, one of the four prisoners, had taken the hearthstone off the shelf because he was cold, and run. Jem caught him by the trousers, and he threw it in the **weir pool**: the only water left in the river, as big as the yard, forty feet deep. It came up like a bath, and eleven people got in. So did a catfish, longer than the *Obedience*.
+- Toby asked them to get out in his nice voice (9), and they fled. He had the stone out with the Hand (19; 21), and the fish came after it, and landed on the mat. He finished it with his fists. The top is off the crane, and the door off the coal hole. Breakfast, with Nell's butter.
+- The stone would not take (12), until he turned it over, and knocked (a Flash). "It's been to a wedding."

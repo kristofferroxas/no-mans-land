@@ -4,7 +4,7 @@
 
 - **Benny**: the first boiler, or near it, as big as a hill; alive; about six; frightened of the dark; asleep at twenty-one. Number 142 on the lamp board. He thinks that Toby is T. Wrenn.
 - **The gauges** everywhere show how awake he is, in degrees. Hurt, called or frightened, he goes up. The kettle, the joke and company bring him down.
-- **Perry** (she/her): pear wood and brass, in the maker's rooms. "It's what you get, out of pears": T. Wrenn's joke; Mother had a list of proper ones. Polite, brave, not very heavy. She runs on warmth, dead level at 21. She is the only one of her kind here: Tansy, Gran and the rest are people.
+- **Perry** (she/her): pear wood and brass, in the maker's rooms. "It's what you get, out of pears": T. Wrenn's joke; Mother had a list of proper ones. Polite, brave, not very heavy. She runs on warmth, dead level at 21. **Her true heart, the hearthstone, has been in her since 16 March**: it wants no winding, and with it she can hear Number One from far off. She is the only one of her kind here: Tansy, Gran and the rest are people.
 - **The Doctor**: the maker; she/her; about a hundred and fifty; alive, in the Doorkeeper, in Hanger Wood. Dry, exact, and fond of Perry. The **old road** runs from her rooms to the wood, about thirty miles, with a mile mark cut at every one.
 
 What is known, and who said it. **For a second season; nothing here is pressing before the middle of March.**
