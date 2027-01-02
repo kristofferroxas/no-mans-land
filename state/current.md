@@ -1,76 +1,44 @@
 # Where the story stands
 
-The session is still running (begun 28 December 2026). Older detail, in full: `canon/archive/current-to-14-january.md`, then `canon/archive/current-to-31-december.md`.
+The session is still running (begun 28 December 2026). **Season two: Knock First**, from 14 March, year ten. Season one, in full: `canon/archive/current-to-2-february.md` and the two before it.
 
 ## Now
 
-2 February, **year ten**, a Sunday, **gone eleven in the morning**, sun. **The loft over the shed, Maud's yard, Coldwater**: Toby and Maud, the first morning married, with two eggs on a tray. "That's one," said Maud. Everybody is rested.
+14 March, **year ten**, a Friday, a wet, blowy, bright morning. **The water doors of the shed, Maud's yard, Coldwater.** Toby and Maud, in their shirts, at the open door.
 
-- **The end of season one.** Kris is choosing where to pick up: close the book here; a few quiet days first (the sign over the door, the first pony, a honeymoon); or March, and the door (`canon/subjects/under-the-lake.md`). **Ask.** Toby has not answered Maud yet.
-- **Level 14** is given, to Toby, Maud, Halvard, Osk, Bess and Jem. **The picks are not made.** Sheets still show level 13.
-- **Harriet Avery**, Constance's sister, came to the wedding, at the Marshal's word. She has read all of it. She has not said that she forgives Toby. Quillon is still to be stood in front of her.
-- **The sparrow**: his father's last bird, finished by Toby on the 30th. In his pocket.
-- **The river**: the lake ice is jammed at the broken bridge, two miles up, good for a week or so. The Weir opens no more gates until after the wedding.
+- **The river has just run dry**, all the way up. The ground has shaken twice. Every gauge in the shop has gone round and stopped at **twenty-two**.
+- **A girl** is on the step (no name yet; comes up to Toby's belt; wet, pale eyes, hair like river weed, an old-fashioned coat, a lit lamp; she wiped her feet). She came down the bed of the river from under the lake. They had the kettle on. Somebody came before Toby did, with a drill, and did not knock: **"He's awake."**
+- **The thing that minds the stairs** is after her lamp: as big as a chapel, six legs, black, weedy, a great rattling lid for a face, steam at the edges. It is not cross with them; it thinks that she is out. About half a mile off when last seen, a minute away, with the town behind them starting to scream.
+- **Open: what Toby does.** His suit is on its hook, ten feet off. Halvard is in the kitchen, Mabel in the yard. Where Osk, Bess, Jem, Sabeth and Pim are has not been said.
 
-- **Season one ended at the wedding, 1 February (agreed with Kris).** Before it: the boiler run, as the finale; Quillon's trial, in one scene. Planted for a second season: **what is under the lake**.
-- **The clock**: the lake's gates were opened on the 13th, and the pumps stop on the nineteenth day, **about 31 January**. Forty thousand people lose heat, light, water and ovens. **All sixty are found.**
-- **Major Thackray and fifty-five** will find and haul boilers, for soup and a fifth. They have sixteen army horses and a sledge, and can move guns through snow. Their own eleven months' pay was never sent; she has it written down.
-- **Lockyer** stays in Carrow, by Toby's word, carrying the nails for the joiner, and answers to Nell. He paid the twenty-four their five months by hand (412 gp, drawn on 3 October and kept).
-- **The Major's old map** is Toby's: linen, from before the dam. Where the lake is there is a valley, two roads, and a small black square at the bottom, below Quillon's balcony. Its name has been scraped out with a knife.
-- **The Old One, in Hanger Wood** (`canon/subjects/hanger-wood.md`): sits waiting to be told that the lake is dry. Toby has left it its smallest boiler, and has its voice drum.
-- **Carrow's food is settled, as far as April**: Sabeth and Osk have taught seven villagers to hunt (two deer; three of them will be good; Robbie shot the chapel bell). Toby gave Dan all his **27 gold** for flour and oats, a fortnight's. Forty-six ewes are left, all in lamb. Margaret, an old ewe, is under Halvard's protection. Toby and Maud made fifty cartridges, and a hand press that the village can use.
-- **The field gun** went off this morning to the Weir, behind six horses, with a letter: one flock, or the money, for Carrow.
-- **Carrow**: twenty-four of Lockyer's men work it off till the spring; the villagers have the rifles; the field gun on the bridge is whole and nobody's; Lockyer was put out on the road (`canon/subjects/carrow.md`).
-- **His father's nine chisels**, oiled every winter, are Toby's, for Number Twenty-four.
-- **The Warmers** are drawn, not built (`state/workshop.md`).
+## The six weeks between (Kris's wish, 14 March)
 
-## The Weir and the rest
+- **Wrenn & Wrenn, Boilers, Roundabouts, and Repairs. No Guns. Wipe Your Feet.** The sign is up at one end. Hot water, two taps and a copper bath; a kitchen with Norman's oven behind it; rooms for Nell and Walt; a mat; the hearthstone on the shelf. A sunny back room, not cleared yet: Maud was about to say what for.
+- **Maud's number** by the door, in pencil, goes down by one each morning. Today: 14,934.
+- **The roundabout**: nine ponies, a tenth in the vice, and the bench for two.
+- Nobody tried to kill them in forty-one days. Nell visits on Sundays. Greatorex's boat runs. Maud has Friday nights at the ring.
+- **Food**: Mrs. Bunce's bread, fish, goats, Nell's tarts, Corrie's glasshouse, soup. **Money**: 804 gp 6 sp (`state/books.md`).
 
-- **The gates**: two opened on the 13th, four on the 14th; fourteen stays shut, its frame cracked. About three days longer than sixty-one.
-- **Holroyd** has confessed, and owes eleven letters to eleven mothers, by hand, in person, then bells. **General Sturm** is satisfied.
-- **Madam, Nan and Brandreth** bring the white boat to Low Halt with four tons of coal.
-- **Held at Low Halt**: the lieutenant, seven Guards, the white boat's six, and seven from the last lock, among the soldiers; Colonel Zeman, Major Sedlak and twenty from the court; Brauer, Crewe, two guards. The box marked WAGES is unopened.
-- **The *Punctual*** is at Cray Landing, in the walled basin: Hallam Voss master, Teague and Perce aboard. At the last lock: Mr. Penner, Kit, and forty tons of iron.
-- **Coldwater**: five river thieves mind the yard. The gate is up, upside down. Number One, Duke, is made, less a peg that is now in Nell's chair.
+## Still true from season one
 
-## The peace
-
-- **Ostrey, Sturm, Canal, North, Hill and the Depot** have all stopped, and so has Marshal Sele. Article Three: prisoners home in thirty days. **Article Six: the ground between the lines belongs to whoever is found living on it.** So Low Halt is Pim's.
-- **Article Eleven**: within ninety days both armies bring their siege guns to Tessaly Weir, a walled town of forty thousand under a dam, break the dam and divide the works. **General Sturm** (`canon/subjects/the-lakes.md`) will not fire on it until Toby tells him that it is dry. Toby and Maud's idea: **drain the lake through its gates first**, about two months. It wants somebody inside.
-- **Ingrith Quillon, Sovereign of the Weir**, set the crossing to kill the envoy, so as to have no treaty.
-- **Marshal Sele** has cleared Toby's name, and will send for him about Constance Avery. Threll and Stroud are at Overmere for trial.
-- **The breech plate**: Gervase Holroyd plugged the bad casting. General Sturm has the name.
-- The mortar, thirty-one shells, and the real cylinder are at the crossing.
-
-## Low Halt
-
-- **Fed**: about three hundred, on eleven hundred tins of beef, for most of a week. Ninety at the farms, sixty in the tunnel (**its traps are off**), fifty by the glasshouse. Colonel Brauer is in the end cell; Crewe and two guards are held; Hask and one more are mending; Lyle has a shoulder wound.
-- **Madam** came home by choice. **Linnet** too: Nan watches her, she is not to go out at night, and the Corporal challenges her. Mr. Ambler and Fitch are home. Brack and ten hold the blockhouse.
-- Soup for everybody and a fifth of any job; no wages. Sandy is kept, with Jem to watch him. The eleven crates marked EGGS are known only to Toby, Maud and Pim. The wall is done; the glasshouse has eleven panes up.
-- Three hounds, King, Paco and Ellie, on Toby's word only. Bubba, the boar, and three sows. The *Punctual*'s master is Hallam Voss.
-- **Maud**: they love each other, and have said so. Pim put her on the list as Wrenn, on purpose; Toby said that it suits her. They are engaged. The Haymaker 4d8+5. He has the key to her father's yard, and has asked her for a home and a shop, just for them; she said that it is there already, at Coldwater, and wants a new floor.
-- **Sabeth Crole** has her coil rifle, sighted (26), and has come along to see what it does. They are square.
-- Purse and box: `state/books.md`.
+- **Quillon** is mending houses at the Weir, for life. **Mr. Pargeter** is doing the steps. **Captain Quist** has the gates. Both armies are to go home by the end of March; **General Sturm** holds his guns off the dam while the lake goes down.
+- **The Old One**, in Hanger Wood, is waiting to be told that the lake is dry (`canon/subjects/hanger-wood.md`).
+- **Low Halt** is Pim's. Madam, Linnet, Brandreth, Threll and the rest: `canon/people.md`.
+- **Everything known about the lake**: `canon/subjects/under-the-lake.md`. Toby has the key, the card, Posy's drawing, and Major Thackray's map.
 
 ## In hand
 
-**Level 13. HP 94/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Five pairs of night goggles (60 ft), for Toby, Maud, Halvard, Osk and Bess; the *Obedience*'s tyres are quiet. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Toby: level 14. HP 101/101.** AC 19 in the suit, Guardian; 12 out of it, as now. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 5/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. Wings 4/4. **Two missiles. The Light**, 1/1 a short rest.
 
-The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, three sleep smokes (DC 16; **cold**: no spark or flame), four grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. **His watch holds Haste, ten goes a day**: whoever presses it keeps the concentration. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
+Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, three sleep smokes (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). **His watch holds Haste, ten goes a day.** The bird, which talks, and has no name. The sparrow, in his pocket.
 
-**Mabel** 60/60, with them. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
-
-**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 108/108, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 171/171, Governor not used. **Osk** 65/65, **Bess** 98/98. **Vlk** 39/39.
+**Maud** 116/116, both Haymakers, the Lift, **the Anvil** empty. **Halvard** 184/184, with **the Front Door**. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45. **Mabel** 90/90. The *Obedience*: the long gun, wound.
 
 ## Next, in Toby's mind
 
-(Dates and builds are on the calendar, `state/calendar.html`.)
-
-- Level 14. Where the story picks up.
-- The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
-- The mortar and the cylinder at the crossing.
-- (Kris adds to this.)
+- The girl, and what is behind her. Then: who had the drill?
+- The back room. The tenth pony. The sign.
 
 ## Read first
 
-`canon/subjects/low-halt.md`, `canon/subjects/broken-bridge.md`, `canon/subjects/the-lakes.md`, `canon/subjects/cray-landing.md`, `canon/promises.md`, `canon/heat.md`, `state/workshop.md`, `dm/agents/maud.md`, `dm/agents/pim-adair.md`, and "Due in play" at the end of `dm/secret.md`.
+`canon/subjects/under-the-lake.md`, `canon/subjects/coldwater.md`, `canon/subjects/hanger-wood.md`, `canon/subjects/the-lakes.md`, `canon/stats.md`, `canon/promises.md`, `state/workshop.md`, `dm/agents/maud.md`, and `dm/season-two.md` (sealed; the DM only).

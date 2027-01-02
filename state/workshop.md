@@ -104,3 +104,13 @@ Parts in hand and work under way. Rules in `modules/workshop.md`. Finished thing
 - **Five pairs of night goggles** (27 against 17) and **quiet tyres** for the *Obedience* (21 against 14), 27 January, with Maud and Corrie's glass. Darkvision 60 feet. The tyres are plaited rope and felt: no noise on a road.
 - **The roof at Coldwater**: eight posts (29) and the boat, 27 January; the pegged frame, 28 January (30, a natural 20), with four long beams by Fabricate. Boarded over, 29 January.
 - **A hat** (29), and black trousers (19), 31 January. The sparrow, 30 January (25 against 20).
+
+### February and March, year ten, at Wrenn & Wrenn
+
+- **The hot tank** (23), two taps, and a copper bath. **The loft** (27): a kitchen, two rooms, a mat.
+- **The Warmers**, built (29): Toby, Maud, Halvard. The cold cannot touch them; half damage from cold; they work under water.
+- **The Light** (26 against 18), on his right arm: cuts steel. In a fight, 30 feet, 6d8, Dexterity DC 18 for half, double to anything built; once a short rest.
+- **Two missiles** (30, a natural 20): 120 feet, 8d6, double to anything built.
+- **Mabel's second firebox** (30, a natural 20). **The bird's voice** (29): he can hear and speak through it, out to two miles. **The long gun**, on the *Obedience* (18): two miles, no noise, 4d10, ten minutes to wind.
+- **The Anvil**, Maud's belt (30, a natural 20). **Halvard's Front Door** (22 against 17).
+- **Stock**: plenty of pipe, plate and oak, the big mole's engine and both its drills, a good spare boiler; some glass, brass and copper wire; hardly any powder, putty or good lenses.

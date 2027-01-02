@@ -1,0 +1,10 @@
+# Season two: Knock First (sealed; tell Kris nothing of this)
+
+**Shape**: a hero's journey downwards. The call (the girl at the door); the road under Long Meg; the town; the one who wakes up cross; home again. Warm, strange and dangerous; fights that are physical; the same jokes about soup. Enemies, and mercy, as in `state/play-rules.md`.
+
+- **The clock is the gauge.** Twenty-one was asleep. Each degree is a stage, and every gauge in the world shows it. 22: he has turned over; the river ran back into the hole. 24: old machines wake, and come. 28: the ground opens, and the wells steam. 35: he sits up. 40: he walks, and there is no Weir, no lakes and no Coldwater. It goes up about one a day, and by one whenever somebody drills or shells.
+- **He** is the first boiler: a made thing, as big as a hill, that was built to keep one valley warm and could not be made to stop. It is not wicked. It was woken by being hurt. It can be talked to, badly. It is frightened of the dark.
+- **The household**: about a hundred and forty people, the children's children of those who would not leave him. Small, pale, polite; no sun for generations. They keep the lid, and the kettle on. "Her", whom the Old One keeps the door for, was the maker. The man on the drum, from round Carrow, was the maker's husband. Whether he was a Wrenn is for Kris to say.
+- **The girl**: her name is for play. She took the lamp without leave.
+- **The thing that minds the stairs**: HP 180, AC 18 (the lid 20), speed 50; two legs, +11, 3d10+6, reach 15, Strength DC 18 or prone; lid up, once in three turns: steam, a 40-foot cone, 8d6, Dexterity DC 17 for half. It wants the lamp back on its hook. It will stop if the girl tells it that she is in, or if her lamp goes home. Hurting it does not raise the gauge; killing it leaves the stairs unminded.
+- **Who had the drill**: not anybody from season one. Somebody who heard at the Weir that there is heat down there that never runs out, and has the money to fetch it. They are in the town already, and they are not sorry. Settle who when they are first seen, and check for a clash of names.

@@ -105,3 +105,5 @@ One line per day played, in order: the story date, then the main beats, with the
 - **31 January, year ten**: two thousand guests. The gun is gone. Found, and finished.
 - **1 February, year ten**: the wedding (`canon/subjects/wedding.md`).
 - **2 February, year ten**: the first breakfast. The end of season one.
+- **February and early March, year ten**: a quiet six weeks. Wrenn & Wrenn opens.
+- **14 March, year ten**: the river runs dry, and somebody knocks. Season two.

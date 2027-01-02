@@ -72,3 +72,4 @@ Set aside and not yet handed over; none of it is bought.
 - **15 January, year ten**: all of the purse (27 gp, and the odd silver) given to Dan Hebden for Carrow's flour and oats. **Purse: 0.** The box at Low Halt is unchanged (702 gp 6 sp).
 - **17 January, year ten**: Mr. Pargeter's safe, 2,500 gp. All of it paid out: Major Thackray's fifty-five first, then one gold a day each for about three hundred people for seven days. Nothing kept.
 - **28 January, year ten**: from the box at Low Halt, 80 gp: 50 gp to Mrs. Bunce, and 30 gp to his purse. **Box: 622 gp 6 sp. Purse: 30 gp.**
+- **2 February to 14 March, year ten**: from 622 gp 6 sp in the box and 30 gp in the purse (652 gp 6 sp): the shop, +150; the boat, his share, +60; Maud's Friday nights, +32; steel, coal and food, -90. **All of it, kept at Coldwater: 804 gp 6 sp.**

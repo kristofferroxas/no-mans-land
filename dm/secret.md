@@ -135,3 +135,5 @@ Five days ago thirty-five discharged, unpaid Aldmark men under **Captain Lockyer
 - Then the trial, one scene; the wedding, slow.
 - **Under the lake**: show a little more of it each time the Weir is seen (a boot, a wall, a road, a door). Do not explain it before season two.
 - **The buyer of boilers** is Mr. Jasper Pargeter, and the gasworks is the finale of the season. He is cheerful, generous with sweets, and has never once thought that he was wicked. Twenty-eight rifles. Give him one nasty machine or trick of his own: the old gasholder still has gas in it. He will threaten to burst the boilers sooner than lose them. Everybody whom Toby has fed can come.
+
+**Season two** is planned in `dm/season-two.md`.

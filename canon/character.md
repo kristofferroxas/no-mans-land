@@ -2,7 +2,7 @@
 
 ## Level and progress
 
-Level: 13. Last milestone: 24 January, year ten, sixty boilers lit at the Weir (took effect after the night's sleep). Before that: 12, 12 January, year ten, the Weir and the end of the quarrel over it (took effect after the night's sleep). Before that: 11, Quillon and the Proof, on Lantern Hill, 6 January; 10, noon on 31 December, the end of the war; 9, the truce in Marshal Sele's hands, 22 December; 8, Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
+Level: 14. Last milestone: 1 February, year ten, the end of season one. Before that: 13, 24 January, year ten, sixty boilers lit at the Weir (took effect after the night's sleep). Before that: 12, 12 January, year ten, the Weir and the end of the quarrel over it (took effect after the night's sleep). Before that: 11, Quillon and the Proof, on Lantern Hill, 6 January; 10, noon on 31 December, the end of the war; 9, the truce in Marshal Sele's hands, 22 December; 8, Halvard Oke, beaten alone in the road, 1 December (took effect after the night's sleep; Intelligence raised to 20). Before that: 7, the Duchess walking, 24 November; 6, Harrow Pit, the trap at the bend and the river cat, 16 to 18 November; 5, the mudlongs at the broken bridge, 8 November; 4, the Duchess and the mole, 3 November. What would count next: another hard job done, or a rebuild that changes what the suit can do. (Kris wants each level earned in play. On the horizon: flight, well past this.)
 
 ## Who he is
 
@@ -26,7 +26,7 @@ Tobias "Toby" Wrenn, he/him, 31, human. Goes by Toby. Artificer (Armorer), 2024 
 |---|---|---|---|---|---|
 | 10 (+0) | 14 (+2) | 14 (+2) | 20 (+5) | 12 (+1) | 8 (-1) |
 
-HP: 94. Hit Dice: 13d8. AC: 17 (half plate). Speed: 30 (35 as Infiltrator). Initiative: +6 (Alert). Proficiency: +5.
+HP: 101. Hit Dice: 14d8. AC: 19 (half plate, +2 at level 14). Speed: 30 (35 as Infiltrator). Initiative: +6 (Alert). Proficiency: +5.
 
 Saves: Con +7, Int +10, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +10, Acrobatics +7, Perception +6, Survival +6, Athletics +5. Tools: tinker's, thieves', smith's, leatherworker's; vehicles (engines and walkers). **Persuasion: never proficient.**
 
@@ -62,6 +62,7 @@ His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood craft
 - **Spell slots**: four 1st-level, three 2nd-level, three 3rd-level and **one 4th-level** (level 13), back on a long rest. Save DC 18, attack +10.
 - **Cantrips**: Mending, Mage Hand, Ray of Frost, **Message** (120 ft; its first use, on New Year's Eve, was to tell Maud that he loves her).
 - **Prepared**: **Enlarge/Reduce** (level 11), Cure Wounds, False Life, Grease, **Invisibility** (for Jump, 11 January), Feather Fall, Blur, **Web** (chosen at level 7) (Feather Fall and Blur pencilled in; Kris may swap them). **Fabricate** (level 13: ten minutes, raw stuff into a made thing; up to 40 ft of joined timber, or about 5 ft of metal or stone). Always: **Fire Shield, Greater Invisibility** (level 13), Magic Missile, Thunderwave, Mirror Image, Shatter, **Lightning Bolt, Hypnotic Pattern**. One more, of 3rd level, still to be chosen; he may swap it after any long rest.
+- **Level 14**: five items, made and worn; the fifth is **Armour +2**. One Flash of Genius comes back on a short rest.
 - **Magic Item Adept** (level 10): may be attuned to four items at once; four replicated items at once. The new plan is **wings** (built 4 January, `state/workshop.md`; the fourth item).
 - **Tinker's Magic**: a small mundane item (rope, caltrops, oil, a crowbar and so on), 4 a long rest.
 - **Replicated items** (3 at once since 19 November): **Helm of Awareness** (made 19 November: a hair of copper inside the brow; it hums when somebody means him harm; advantage on initiative, and while awake he is not surprised), Manifold Tool, Bag of Holding (since 9 November). Plans also known: Goggles of Night (dark for now), Weapon +1.
