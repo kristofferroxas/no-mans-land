@@ -64,3 +64,4 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *24 January; to everybody at the Weir.* They are all invited.
 - *26 January; to Mrs. Bunce, for Coldwater.* Fifty gold for the lot of them till Sunday (**paid**, 28 January). Whatever they eat from the town, they buy. A regular boat, in writing.
 - *27 January; to Captain Greatorex and her river pioneers.* Work, on the boat: soup and a fifth.
+- *14 March; to Mr. Quarrie.* Lorimer for Tansy's gran, at the top of the stairs, at dawn on the 15th. Not one scratch on her.

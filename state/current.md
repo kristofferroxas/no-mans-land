@@ -4,14 +4,15 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## Now
 
-14 March, **year ten**, a Friday, a wet, blowy, bright morning. **The dry bed of the river, off Maud's yard, Coldwater.** The fight is over, and is won. Toby (on Mabel, in the suit) and Maud are by a lorry in the willows on the far bank; everybody else is on the near side.
+14 March, **year ten**, a Friday, **noon**, bright and blowy. **Aboard the *Obedience*, in the dry bed of the river, a third of the way to the Weir**; about six hours more. Bess drives. With Toby: Maud (her feet in his lap), Halvard, Bess, Tansy, Osk, Beef, and **Miss Lorimer**, tied, between Halvard and Bess.
 
-- **Open: what first.** The man in the sou'wester, jaw cracked, hurt for about 38 and both Maud's big ones, has slipped off up the far bank. His prints are about **two minutes** old.
-- **Taken**: a lorry with a winch and a harpoon; **a drill**, twenty feet, as thick as a waist, its ratchet jammed by Toby, its point a thumb deep in the river bed (forty feet of clay, he said, and then "roof"); and one lad under the back axle, with his hands up. Seven more are down and have not been looked at. Nothing has been searched.
-- **Tansy** (about ten or eleven, human, never in the sun, a stoker's burns on her fingers; "only on the kettle") borrowed the lamp, and walked up from under the lake. She would like some soup. The men wanted her because she knows the way down. They, or others with them, had the drill below.
-- **The thing that minds the stairs** sits with its chin on the bank, satisfied. It counts the household by their lamps: **a hundred and forty-one**. Its safety pin is shot out, and its steam has blown off. It is not an enemy.
-- **Every gauge still says twenty-two. "He's awake."**
-- **The sign** was blown off the shed by the steam, and is up the hill somewhere, near a cow. Coldwater went up the hill in good order, by Mrs. Bunce's bell. Osk is hanging off the gutter, unhurt. The jetty is smashed.
+- **Open: who he talks to, Lorimer or Tansy, and what he asks. What he builds, or whom he rings, before dawn.**
+- **The trade, at dawn on the 15th, at the top of the stairs under the lake**: Lorimer for Tansy's gran, whom **Mr. Quarrie** and Crew 4 are holding. Toby has said yes, by wire, in Maud's hand. Gran has hit Mr. Quarrie twice with a ladle.
+- **The gauges say twenty-two and a half.** It went up when Crew 4 went down.
+- **The thing that minds the stairs** is following at a plod, a couple of hours behind, and is coming home. It should be at the stairs by dawn.
+- **The Perpetual Heat Company** (`canon/subjects/perpetual-heat.md`): Crew 1 is holding, and knows that Maud is not Hobday; Crew 3 has gone home; Crew 4 is below, eight of them left and Mr. Quarrie.
+- **Tied up at Coldwater**: Mr. Sefton (badly broken), Hobday, Pritchard the driver, and the lad Ashdown. Two lorries, a drill, a gun on a swivel, and a green motor car on three wheels. The seven by the first lorry and the three by the second have not been looked at. One rifleman ran off over the fields.
+- **The sign** of Wrenn & Wrenn is on a cow. Mrs. Bunce expects the river to be fetched back.
 
 ## The six weeks between (Kris's wish, 14 March)
 
@@ -30,17 +31,17 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## In hand
 
-**Toby: level 14. HP 101/101.** AC 19 in the suit, Guardian; 12 out of it, as now. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 2/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 4/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. Wings 4/4. **Two missiles. The Light**, 1/1 a short rest.
+**Toby: level 14. HP 85/101.** AC 19 in the suit, Guardian; 12 out of it, as now. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 2/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 5/5 (one back each short rest; the morning's ride was one). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 1/2. High guard 3/3. Wings 3/4. **One missile. The Light**, 1/1 a short rest.
 
-Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, three sleep smokes (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). **His watch holds Haste, ten goes a day.** **Beef**, the bird, who talks. The sparrow, in his pocket.
+Wrist guns: ten shots. Shoulder guns: 134. Five smokes, seven flash-bangs, three sleep smokes (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). **His watch holds Haste, 9/10 today.** **Beef**, the bird, who talks. The sparrow, in his pocket.
 
 **Maud** 108/116, the Lift, **the Anvil** at 4. **Halvard** 184/184, with **the Front Door**. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45. **Mabel** 90/90. The *Obedience*: the long gun, wound.
 
 ## Next, in Toby's mind
 
-- The man with the drill, two minutes ahead. Tansy, and soup. The way down.
+- Dawn, at the top of the stairs. Tansy's gran.
 - The back room. The tenth pony. The sign.
 
 ## Read first
 
-`canon/subjects/under-the-lake.md`, `canon/subjects/coldwater.md`, `canon/subjects/hanger-wood.md`, `canon/subjects/the-lakes.md`, `canon/stats.md`, `canon/promises.md`, `state/workshop.md`, `dm/agents/maud.md`, and `dm/season-two.md` (sealed; the DM only).
+`canon/subjects/under-the-lake.md`, `canon/subjects/perpetual-heat.md`, `canon/subjects/coldwater.md`, `canon/subjects/hanger-wood.md`, `canon/subjects/the-lakes.md`, `canon/stats.md`, `canon/promises.md`, `state/workshop.md`, `dm/agents/maud.md`, and `dm/season-two.md` (sealed; the DM only).
