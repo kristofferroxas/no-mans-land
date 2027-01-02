@@ -4,16 +4,16 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## Now
 
-15 March, **year ten**, a Saturday, **nine in the morning**. **Under the lake, in the maker's rooms.** Toby (suited), Maud, Perry, Gran and Tansy. Perry is making tea.
+15 March, **year ten**, a Saturday, **about half past six in the evening**. **The old road, underground, at the sixteenth or seventeenth mile from the lake, going to Hanger Wood** (about thirty in all). Aboard the *Obedience*, lights off, stopped, not seen: Toby (suited), Maud, **Perry** (yellow coat), Bess at the wheel, Osk on the roof. Three boilers behind, on a string of carts.
 
-- **Open: Toby has asked Perry who "THEY" are**, and what he does next.
-- **The card** in the HEART drawer. Front: "Keep at 21. At 20 she sleeps. At 22 she frets. Do NOT use as a doorstop." Back, in a hurry: "He must NEVER get to 25. It is not the heat. It is that at 25 THEY CAN HEAR HIM." Benny was at twenty-five last night, at about a quarter to nine.
-- **Four in the morning**: something as big as a street came over the river bed, in the air, with no lights and no sound. It let down a rope, and took **Miss Lorimer**, very quickly. They all had the same boots. They left a card: **25**. She knows the way down. Nobody was hurt, as far as Pim said. Toby told Pim to let them have her; Pim has somebody watching the sky.
-- **Perry** is awake, with a heart that Toby made her this morning. Her true one is the **hearthstone**, at Coldwater; the town gave it away by mistake.
-- **The Doorkeeper** is the Old One, in Hanger Wood, at the far end of the maker's other door. She asks every night whether it is dry. When it is, she is to bring the maker home: Maud thinks that the maker is inside her. Nobody has answered her.
-- **Prisoners**, in the chapel: Quarrie, and Crew 4's fourteen (Stanyon, the foreman, with a groove in his left calf). Pim has Crew 1's ten. At Coldwater: Sefton, Hobday, Pritchard, Ashdown.
-- **Benny** is asleep at twenty-one. The machine that minds the stairs is due home.
-- **The river** has not been fetched back to Coldwater. Nell comes tomorrow.
+- **Open: how they go in.** Two hundred feet ahead, in a tunnel twenty feet wide, in a low blue light, are **twelve people in grey**: long coats, round helmets, all one height, all the same boots. Ten soldiers in two straight rows (AC 16, HP 45, two shots each, +7, 2d8+4); a listener on one knee, with an ear trumpet as long as he is, against the wall; an officer (she) with a pot of white paint. **Toby's side has the whole of the first go.** After that, initiative: Bess 22, Toby 22, Maud 21, Osk 19; the grey coats 11.
+- **What they said**: "Twenty-one. Steady. He's asleep, ma'am." "Then we shan't wake him. Nine hours. In, and out. The Doctor's girl, if she's there. Anybody else is surplus." The officer had crossed out the mile mark, 17, and painted **1,304**.
+- **The Doctor** (the maker) is alive, awake, and sharp, in the Doorkeeper, in Hanger Wood. The Doorkeeper tried to come, and cannot get up on one boiler. Toby owned up to having the other three, and is bringing them.
+- **Left with Benny**: Halvard, Gran and the kettle, the town, and the stair machine, home by dinner. Half of Pim's hundred and ten and the Duchess are up top, by the four holes.
+- **The locked bottom drawer** in the maker's room: Perry promised not to say. Left shut.
+- **Prisoners**: in the chapel, Quarrie and Crew 4's fourteen; with Pim, Crew 1's ten; at Coldwater, four. Miss Lorimer is with the grey coats.
+- **Perry's watch**: pressed four times today. Toby fills it after a night's sleep.
+- **The river** has not been fetched back. Nell comes to Coldwater tomorrow. The hearthstone is there.
 
 ## The six weeks between (Kris's wish, 14 March)
 
@@ -34,15 +34,15 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 **Toby: level 14. HP 101/101**, after a night's sleep. AC 19 in the suit, Guardian; 12 out of it. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 5/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. Wings 4/4. **One missile. The Light** 1/1, **the Bubble** 1/1.
 
-**The watch is inside Perry**, holding **Heat Metal**, and is hers: there is no free Haste. It wants filling by Toby after a night's sleep, every day, or within two days at the outside. One press used today.
+**The watch is inside Perry**, holding **Heat Metal**, and is hers: there is no free Haste. It wants filling by Toby after a night's sleep, every day, or within two days at the outside. Four presses used today.
 
 Wrist guns: ten shots. Shoulder guns: 134. Five smokes, seven flash-bangs, one sleep smoke (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). Beef. The sparrow is with Perry.
 
-**Maud** 116/116, both Haymakers, the Lift, **the Anvil** at 4. **Halvard** 184/184, with the Front Door. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45, at Coldwater. **Mabel** 90/90, at Coldwater. The *Obedience*, above, by the stairs: the long gun, wound.
+**Maud** 116/116, both Haymakers, the Lift, **the Anvil** at 4. **Halvard** 184/184, with the Front Door. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45, at Coldwater. **Mabel** 90/90, at Coldwater. The *Obedience*: the long gun, wound.
 
 ## Next, in Toby's mind
 
-- Who can hear him. The Doorkeeper. The hearthstone, for Perry. What is done with thirty men. The river.
+- The grey coats. The boilers, to the wood, and back by Friday. The hearthstone, for Perry. What is done with thirty men. The river.
 - The back room. The tenth pony. The sign.
 
 ## Read first

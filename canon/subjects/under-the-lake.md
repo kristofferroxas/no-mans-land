@@ -5,7 +5,7 @@
 - **Benny**: the first boiler, or near it, as big as a hill; alive; about six; frightened of the dark; asleep at twenty-one. Number 142 on the lamp board. He thinks that Toby is T. Wrenn.
 - **The gauges** everywhere show how awake he is, in degrees. Hurt, called or frightened, he goes up. The kettle, the joke and company bring him down.
 - **Perry** (she/her): pear wood and brass, in the maker's rooms. "It's what you get, out of pears": T. Wrenn's joke; Mother had a list of proper ones. Polite, brave, not very heavy. She runs on warmth, dead level at 21. She is the only one of her kind here: Tansy, Gran and the rest are people.
-- **Her**: the maker. She went in with her sandwiches about a hundred years ago, and said that she would only be a minute, to Benny and to the girl both.
+- **The Doctor**: the maker; she/her; about a hundred and fifty; alive, in the Doorkeeper, in Hanger Wood. Dry, exact, and fond of Perry. The **old road** runs from her rooms to the wood, about thirty miles, with a mile mark cut at every one.
 
 What is known, and who said it. **For a second season; nothing here is pressing before the middle of March.**
 
@@ -46,3 +46,9 @@ What is known, and who said it. **For a second season; nothing here is pressing 
 - Perry kept the sparrow overnight. T. Wrenn had hung a small lamp in her "to tide her over", a hundred years ago, and in the night it went to dust. Gran: after about a day it all runs out of her.
 - The HEART drawer was empty, but for moss: the door had blown open once, and the town had taken the stone for a doorstop, and then for a house. Gran is mortified, and has given Perry the ladle.
 - T. Wrenn's cottage has stars carved in the ceiling. "He never saw any," said Maud. "You come home."
+
+### 15 March, later
+
+- **Perry on THEY**: before the lake, in a house with a window, she was put under the table. Eight boots, all alike, to the same scuff; very polite. They asked after the baby. "You were asked for twelve, Doctor. We have counted one." They moved that night, and left the piano. She looked at the locked bottom drawer when she said "one". There is something that her mother wants to tell people herself.
+- Toby called down the road that it was dry (19). The Doorkeeper could not rise (2). The Doctor: "Who has had my boilers?" "You'll be a Wrenn. You all stand in a doorway and shout." "Perry. Put your coat on."
+- Captain Quist would not lend the boilers, and then Pim took the telephone.

@@ -64,3 +64,5 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *24 January; to everybody at the Weir.* They are all invited.
 - *26 January; to Mrs. Bunce, for Coldwater.* Fifty gold for the lot of them till Sunday (**paid**, 28 January). Whatever they eat from the town, they buy. A regular boat, in writing.
 - *27 January; to Captain Greatorex and her river pioneers.* Work, on the boat: soup and a fifth.
+- *15 March; to the Doctor, in the Doorkeeper.* Her three boilers, brought to the wood.
+- *15 March; to Captain Quist.* The same three, back at the Weir by **Friday, 21 March**, signed for, or he has the Duchess.

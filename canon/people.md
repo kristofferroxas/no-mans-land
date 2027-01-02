@@ -84,6 +84,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Miss Tring**: she/her, about seventy; hats, at the Weir → `canon/subjects/under-the-lake.md`
 - **T. Wrenn**: he/him; Toby's great-grandfather; dead → `canon/character.md`
 - **Gran** (Tansy's) and **Jabez**: she/her, he/him; under the lake → `canon/subjects/under-the-lake.md`
+- **The Doctor**: she/her; the maker of Benny and Perry → `canon/subjects/under-the-lake.md`
 - **Perry**: she/her; made of pear wood → `canon/subjects/under-the-lake.md`
 - **Stanyon**: he/him; foreman of Crew 4's lost six; a groove in his left calf → `canon/subjects/perpetual-heat.md`
 - **Benny**: he/him; the boiler under the lake → `canon/subjects/under-the-lake.md`
