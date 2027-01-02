@@ -49,7 +49,6 @@ Saves: Con +7, Int +10, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +1
 | **The Light** | Dexterity, DC 18 | 6d8, half on a save; double to anything built | 30 ft | 1 a short rest |
 | **A missile** | Dexterity, DC 18 | 8d6, half on a save; double to anything built | 120 ft | 2 in hand |
 | **Throw** a grenade, flash-bang or smoke | DC by the thing | See `state/workshop.md` | 60 ft | As in hand |
-| **Press the watch** | | Haste, on himself or whoever holds it | | 10 a day |
 | **Tinker's Magic** | | Makes a small ordinary thing | Touch | 4 a long rest |
 
 ### Bonus action (one)
@@ -113,7 +112,7 @@ His mam, **Nell Wrenn**, of Carrow. His father died before the war: a wood craft
 ## Features, where the tables do not say it all
 
 - **Five magic items, made and worn** (level 14): the Helm of Awareness (advantage on initiative; never surprised while awake), the Manifold Tool, the Bag of Holding, the **wings**, and **Armour +2**.
-- **The watch** (Spell-Storing Item): after a long rest, one spell of levels 1 to 3 goes into it. Since 21 January, **Haste**. Whoever presses it keeps the concentration.
+- **The watch** (Spell-Storing Item): after a long rest, one artificer spell of levels 1 to 3, prepared or not, goes into it, ten uses. Haste from 21 January to 14 March. **Since 15 March it holds Heat Metal, and is Perry's heart**, so he has no free Haste.
 - **War Caster**: advantage on keeping concentration. **Telekinetic**: his Mage Hand cannot be seen. **Alert**: initiative +6.
 - **The 3rd-level and 4th-level picks**, Haste and Fabricate, may be swapped after any long rest.
 - Everything spent comes back on a long rest, unless it says a short one. Inspiration too: one held at most.

@@ -1,10 +1,10 @@
 # Under the lake
 
-## As it stands (14 March, year ten, night)
+## As it stands (15 March, year ten, morning)
 
 - **Benny**: the first boiler, or near it, as big as a hill; alive; about six; frightened of the dark; asleep at twenty-one. Number 142 on the lamp board. He thinks that Toby is T. Wrenn.
 - **The gauges** everywhere show how awake he is, in degrees. Hurt, called or frightened, he goes up. The kettle, the joke and company bring him down.
-- **The girl** of pear wood, in the maker's rooms, behind the door that only Toby's key opens. The rooms have a second door, standing open, with beech leaves blown in.
+- **Perry** (she/her): pear wood and brass, in the maker's rooms. "It's what you get, out of pears": T. Wrenn's joke; Mother had a list of proper ones. Polite, brave, not very heavy. She runs on warmth, dead level at 21. She is the only one of her kind here: Tansy, Gran and the rest are people.
 - **Her**: the maker. She went in with her sandwiches about a hundred years ago, and said that she would only be a minute, to Benny and to the girl both.
 
 What is known, and who said it. **For a second season; nothing here is pressing before the middle of March.**
@@ -41,3 +41,8 @@ What is known, and who said it. **For a second season; nothing here is pressing 
 - **From Gran**: T. Wrenn had the key to the maker's door, and never used it, and at last threw it up the stairs. There has always been a light under the door.
 - **The girl** tapped back. She had laughed at the turnip, too. She had shut six men in her pantry for being rude about her curtains. Toby and Maud went in.
 
+### 14 March, midnight, to the morning of the 15th
+
+- Perry kept the sparrow overnight. T. Wrenn had hung a small lamp in her "to tide her over", a hundred years ago, and in the night it went to dust. Gran: after about a day it all runs out of her.
+- The HEART drawer was empty, but for moss: the door had blown open once, and the town had taken the stone for a doorstop, and then for a house. Gran is mortified, and has given Perry the ladle.
+- T. Wrenn's cottage has stars carved in the ceiling. "He never saw any," said Maud. "You come home."
