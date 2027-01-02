@@ -25,3 +25,4 @@ Simple stat lines for everyone who can fight or be assigned to a task. Shown to 
 | Sergeant Orla Brack | Holds Garrick's Cut | 52 | 16 | Rifle or fists, two, +6, 1d8+3 | Three old soldiers (32, AC 15, +5, 1d10+3) and seven more (16, AC 13, +4, 1d8+2); the big gun: DC 14 Dex, 4d6 |
 | Captain Brandreth | Enamel Guard | 75 | 18 | Sword, two, +7, 1d10+4 | On his word to Toby |
 | Lisle, Tace, Moffat | Enamel Guard | 45 | 17 | Pike +6, 2d6+4 | At Low Halt, for soup. Constitution DC 13 or no reactions |
+| Grey coats | Soldiers of the Street | 45 | 16 | Rifle, two shots, +7, 2d8+4 | In step; never cry out. Their officer: HP 70, AC 17, pistol +9, 2d10+5 |
