@@ -4,13 +4,14 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-29 January, **year ten**, a Wednesday, **about half past three in the afternoon**. **Maud's yard, Coldwater**: Toby and Maud, Walt and the cat, Halvard, Osk, Bess, Sabeth Crole, Norman, Mr. Tull, the *Obedience*, Mabel, Jem, Captain Greatorex and her crew, and about four hundred and eighty guests.
+30 January, **year ten**, a Thursday, **about ten at night**, clear and hard frost. **The Cold Inn, on the hill road, nine miles above Coldwater**: Toby and Maud, Nell, Jem and Mabel, staying the night. One of Lockyer's men is tied up in the taproom.
 
-- **Open: the eleven.** Eleven of Quillon's old Guard, under a **Sgt. C.**, mean to be on the hill road by Friday, to kill Toby and Maud before the wedding. Nell is coming by the same road on Friday. Osk would hold the cutting, four miles up. The choices: be there first; find them tonight; or let them come to the yard.
-- **Posy**, twenty, one of the Guard, is in irons in the iron store behind the forge, with an anvil against the door. She had a loaded rifle on Maud for ten minutes on Tuesday night, and put a knife in Toby. She did not tell them about the eleven; the letter was in her cap. Not decided: what becomes of her after.
-- **The wedding is on Saturday, 1 February, three days off, here.** The roof is on and boarded, all of it (29 January). Left: Corrie's glass for the river end, benches, and the bell.
+- **The eleven are finished** (the cutting, 30 January): nine dead, and two taken, Sgt. C. and one other, who is wounded. **Captain Lockyer is dead**, at the inn. Nobody else is known to be on that road.
+- **At the cutting, or on their way home**: Halvard, Osk, Bess, Sabeth Crole, Captain Greatorex and her crew, with the *Obedience*, the mill's machine gun, the two prisoners, and Lockyer's lamp man. The left side of the cutting is down across the road.
+- **At the yard**: Posy, in irons in the iron store; Walt, Norman, Mr. Tull, and the guests. The mounds on the hill side of the town fell into the drain, and were half built again.
+- **The wedding is on Saturday, 1 February, the day after tomorrow, in Maud's yard at Coldwater.** The roof is on and boarded, all of it (29 January). Left: Corrie's glass for the river end, benches, and the bell.
 - **The dress** was Maud's mam's. Walt carried it in his pack through the war. Nell is to let it out, on Friday; her mam had kept yards of the cloth, because Maud was going to be a big lass. Halvard is having a coat made for Toby, who has one good shirt.
-- **Nell** has sent word: she has twelve pounds of butter, and wants to know what Maud is wearing.
+- **Nell** is safe, with twelve pounds of butter and a flat iron, and will let the dress out tomorrow.
 - **The box from the lake**: old, wooden, no nails, warm, tied with new string; the label says SATURDAY. In the Bag, unopened, to be kept till then (`canon/subjects/under-the-lake.md`).
 - **The river**: the lake ice is jammed at the broken bridge two miles up, good for a week or two if nobody kicks it. Captain Quist will open no more gates until after the wedding.
 - **Mrs. Hester Bunce** has been paid her fifty gold, and has met her boat's crew. **The food** is in.
@@ -60,19 +61,19 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## In hand
 
-**Level 13. HP 94/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Five pairs of night goggles (60 ft), for Toby, Maud, Halvard, Osk and Bess; the *Obedience*'s tyres are quiet. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. The wings are in the fourth slot.
+**Level 13. HP 94/94.** AC 17 in the suit, Guardian; 12 out of it. Hit Dice 13/13. Slots 1st 3/4, 2nd 3/3, 3rd 2/3, 4th 0/1. Five pairs of night goggles (60 ft), for Toby, Maud, Halvard, Osk and Bess; the *Obedience*'s tyres are quiet. Haste is the 3rd-level pick. Flash 5/5. Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 1/2. High guard 3/3. The wings are in the fourth slot.
 
 The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes, seven flash-bangs, four sleep smokes (DC 16; **cold**: no spark or flame), four grenades, no putty, seven flares or so (blue, yellow, violet), nose plugs. The smoke lance is full, two goes. About eighty pairs of nose plugs, most of them in use. **His watch holds Haste, ten goes a day**: whoever presses it keeps the concentration. The bird is mended, and has no name. The field telephone. The clerk's blotter; the Marshal's white paper; Zeman's watch.
 
 **Mabel** 60/60, with them. **The high guard** is fitted: a reaction when hit, 1d10+5 off it, three times a short rest.
 
-**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 108/108, both Haymakers, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 171/171, Governor not used. **Osk** 65/65, **Bess** 98/98. **Vlk** 39/39.
+**With the others**: four of the flash-bangs, and four of the grenades. **Maud** (claw and stud boots; gauntlets that turn to thunder, frost or fire) 75/108, one Haymaker, at the inn, the ward watch full. Brandreth has her warm glove. Wings: four goes. **Halvard** 146/171, Governor not used. **Osk** 65/65, **Bess** 98/98. **Vlk** 39/39.
 
 ## Next, in Toby's mind
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The eleven. Nell, and the dress. The glass and the benches. The wedding.
+- Home, with Nell. What becomes of the prisoners. The dress. The glass and the benches. The wedding.
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)

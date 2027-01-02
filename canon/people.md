@@ -39,7 +39,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Mrs. Hester Bunce** (she/her, baker, runs Coldwater) and **Mr. Tull** (he/him, old shipwright, of the Weir's ropes): → `canon/subjects/coldwater.md`
 - **Captain Augusta Greatorex**: she/her, about fifty, thin, pleasant, a sword with a red thread; river pioneers; runs the boat → `canon/subjects/coldwater.md`
 - **Posy**: she/her, twenty, of Quillon's Guard; locked up at Coldwater → `canon/subjects/coldwater.md`
-- **Sgt. C.**: pronouns not known; leads the last eleven of the Guard → `canon/heat.md`
+- **Sgt. C.**: she/her, short, broad; led the last eleven of the Guard; taken, 30 January → `canon/subjects/coldwater.md`
 - **Mrs. Philippa Crane**: she/her, about eighty, black bonnet, stick; judge at the Weir → `canon/subjects/lantern-hill.md`
 - **Corporal Tasker** (he/him, old, 4116) and **the joiner, Rudge** (he/him, red beard; his cousin is a girl of Thackray's with a bandaged head): → `canon/subjects/carrow.md`
 - **Major Agnes Thackray**: she/her; big, tired, grey-haired, specs on a string; discharged Aldmark officer, fifty-five people left of four hundred → `canon/subjects/carrow.md`
