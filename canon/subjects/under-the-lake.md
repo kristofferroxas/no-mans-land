@@ -1,5 +1,12 @@
 # Under the lake
 
+## As it stands (14 March, year ten, night)
+
+- **Benny**: the first boiler, or near it, as big as a hill; alive; about six; frightened of the dark; asleep at twenty-one. Number 142 on the lamp board. He thinks that Toby is T. Wrenn.
+- **The gauges** everywhere show how awake he is, in degrees. Hurt, called or frightened, he goes up. The kettle, the joke and company bring him down.
+- **The girl** of pear wood, in the maker's rooms, behind the door that only Toby's key opens. The rooms have a second door, standing open, with beech leaves blown in.
+- **Her**: the maker. She went in with her sandwiches about a hundred years ago, and said that she would only be a minute, to Benny and to the girl both.
+
 What is known, and who said it. **For a second season; nothing here is pressing before the middle of March.**
 
 - **From Major Thackray's old map** (15 January): before the dam there was a valley, with two roads going down to a small black square. Its name has been cut out with a knife.
@@ -29,3 +36,8 @@ What is known, and who said it. **For a second season; nothing here is pressing 
 - **The lamp lift** goes from the vestry to the top landing, behind a red curtain. Two at a pinch. Somebody has to pull.
 - **Gran** (she/her, about ninety, tiny, a black eye, a ladle): no name given yet. She pulled Toby's ear, and said, "There they are." Of Maud: "You'll do. He wants feeding." The great copper **kettle** is hers; its whistle plays the note that T. Wrenn used to whistle, and on the big pipe it settles him.
 - **He** has no end that can be seen: black iron, ribs, and a pipe as thick as a horse. He breathes. He speaks slowly, like a furnace door, and sounds about six. He is frightened of the dark. Quarrie told him that up top he would be able to see, and wrote that he had been telling him about his **mother**.
+- **The joke** (15, and he laughed): a man has a turnip in each ear; "You'll have to speak up. I've a turnip in my ear." He went from twenty-five to twenty-one and a half. "There is always a valve." He asked for the key: "She said that she would only be a minute, as well. It is a very long minute."
+- **The patch** (24 against 18): the drill had left a hole as thick as a waist. Toby and Maud closed it with a washtub, a bedstead, a gate and Jabez's mangle, and put a **window** in it, with T. Wrenn's old lamp behind. "Oh. There it is." He wrote a B on the glass, backwards, in his sleep.
+- **From Gran**: T. Wrenn had the key to the maker's door, and never used it, and at last threw it up the stairs. There has always been a light under the door.
+- **The girl** tapped back. She had laughed at the turnip, too. She had shut six men in her pantry for being rude about her curtains. Toby and Maud went in.
+

@@ -13,3 +13,4 @@
 - It had stirred at four that morning, and shaken the plates in Nell's kitchen. Toby and Maud found its valves by touch, and had turned off two when it woke. In a young woman's voice, off a worn drum, it asked: "Is it dry? I am to come when it is dry." Toby told it "Not yet"; it said "Then I will wait", and knelt. Its last words, before the drum gave out: "Will you tell her that I have kept the..."
 - They took three boilers, and left it the fourth. Halvard put its tree back.
 - **The drum**, saved whole but for its end: "...kept the **door**. Tell her that I have kept the door." Then a man laughing, with a voice from round Carrow: "Turn it off, love. Come and have your dinner."
+- 14 March: under the lake, the maker's rooms have a second door, open, with **beech leaves** blown in. Hanger Wood is beech. Nobody has said so aloud yet.

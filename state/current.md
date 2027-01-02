@@ -4,16 +4,15 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## Now
 
-14 March, **year ten**, a Friday, **about a quarter to nine in the evening**. **The town under the lake: at the big pipe, in T. Wrenn's place.** Toby, Maud, Halvard, Tansy and her Gran are all there, and unhurt.
+14 March, **year ten**, a Friday, **about half past eleven at night**. **Under the lake, behind the locked door on the far side of Benny: the maker's rooms.** Toby and Maud, and a girl made of pear wood.
 
-- **Open: what Toby says to him.** He has just spoken, out of the pipe, like a child of six: "MISTER QUARRIE. WHERE HAVE YOU GONE. IT IS DARK." There is a worn carpet, with two dents for the feet, and a brass plate, with a shiny place to tap and a **keyhole** in it. The key is in Toby's back plate, hot.
-- **The gauges say twenty-five.** He sits up at thirty-five.
-- **The kettle** sings the note that settles him. Toby has the whistle back, and it is on. It is stone cold: Maud has it in her hands, with the gauntlets on fire, and wants **five minutes**.
-- **All eight of Crew 4, and Mr. Quarrie, are taken**, and alive: two on the green, three asleep and tied at the top of the stairs, one asleep on the forty-first step (not tied, no rifle), two at the pipe and Quarrie on the carpet, knocked out.
-- **The chapel** is unlocked. A hundred and thirty-nine people are breathing along with him, to hold him; they can last until about ten. They have not seen Toby.
-- **The thing that minds the stairs** has been stopped, four miles back down the river bed, by **Crew 1**, with two lorries and chains. **Pim, Marn, the Duchess and a hundred and ten from Low Halt** are going to it, or to wherever the others go after it: about three hours off.
-- **Up top, in sight of the stairs**: Bess and Osk, in the *Obedience*, with Lorimer tied. Osk speaks through Beef.
-- **Tied up at Coldwater**: Sefton, Hobday, Pritchard, Ashdown. The sign is on a cow.
+- **Open: what Toby says to her.** She stands about as high as his top pocket: jointed pear wood and brass pins, dotted freckles, brown glass eyes with a low light behind them, a mended blue frock. T. Wrenn "did her outsides"; Mother did her in, and went to fetch the rest of her, and said that she would only be a minute. **She has no name given yet.**
+- **The other door**, at the far end, stands open on the dark, with a cold wind. The leaves that have blown in are **beech**.
+- **Benny** (the boiler; named by Toby tonight) is asleep at **twenty-one**, patched, with a window in him and T. Wrenn's lamp inside it.
+- **The Perpetual Heat Company is finished**: Crew 4's last six are sitting down in the pantry doorway, one out cold, and one, their leader, burned through the calf. Quarrie and eight more are held in the town. Ten of Crew 1 ran into Pim's hundred and ten, and are taken. Lorimer is in the *Obedience*. Nobody has decided what is done with any of them.
+- **The thing that minds the stairs** is coming home, with a chain on. Pim, Marn, the Duchess and the hundred and ten are in the river bed below the Weir.
+- **A bed** is made up for Toby and Maud in T. Wrenn's cottage, with the big pear-wood bird over the door. The town is asleep.
+- **The river** has not been fetched back to Coldwater. The sign is on a cow. Nell comes on Sunday.
 
 ## The six weeks between (Kris's wish, 14 March)
 
@@ -32,15 +31,15 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## In hand
 
-**Toby: level 14. HP 85/101.** AC 19 in the suit, Guardian; 12 out of it, as now. Hit Dice 14/14. Slots 1st 4/4, 2nd 1/3, 3rd 1/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 3/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 0/2. High guard 2/3. Wings 3/4. **One missile. The Light**, 1/1 a short rest. **The Bubble**, 0/1 (a short rest).
+**Toby: level 14. HP 85/101.** AC 19 in the suit, Guardian; 12 out of it, as now. Hit Dice 14/14. Slots 1st 4/4, 2nd 1/3, 3rd 1/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 3/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 0/2. High guard 2/3. Wings 3/4. **One missile. The Light**, 0/1 (a short rest). **The Bubble**, 0/1 (a short rest).
 
 Wrist guns: ten shots. Shoulder guns: 134. Five smokes, seven flash-bangs, one sleep smoke (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). **His watch holds Haste, 9/10 today.** **Beef**, the bird, who talks. The sparrow, in his pocket.
 
-**Maud** 108/116, the Lift, **the Anvil** at 4. **Halvard** 184/184, with **the Front Door**. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45. **Mabel** 90/90. The *Obedience*: the long gun, wound.
+**Maud** 108/116, the Lift, **the Anvil** at 4. **Halvard** 184/184, with **the Front Door**. **Osk** 71/71. **Bess** 90/106. **Jem** 45/45. **Mabel** 90/90. The *Obedience*: the long gun, wound.
 
 ## Next, in Toby's mind
 
-- Five minutes, and the worst talker in the world. The keyhole. The machine in chains.
+- The girl. The open door, and the beech leaves. What is done with thirty men and Miss Lorimer. The river.
 - The back room. The tenth pony. The sign.
 
 ## Read first

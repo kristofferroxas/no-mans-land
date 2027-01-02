@@ -84,6 +84,7 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Miss Tring**: she/her, about seventy; hats, at the Weir → `canon/subjects/under-the-lake.md`
 - **T. Wrenn**: he/him; Toby's great-grandfather; dead → `canon/character.md`
 - **Gran** (Tansy's) and **Jabez**: she/her, he/him; under the lake → `canon/subjects/under-the-lake.md`
+- **Benny**: he/him; the boiler under the lake → `canon/subjects/under-the-lake.md`
 - **Tansy**: she/her, ten or eleven; from under the lake; on the kettle → `canon/subjects/under-the-lake.md`
 - **Harriet Avery**: she/her, about fifty; Constance's sister → `canon/subjects/wedding.md`
 - **Marshal Winifred Sele**: she/her; about sixty, white hair cut short, a stick, odd boots; commands the Aldmark line, from Overmere, sixty miles west; sent Constance Avery; has read the truce → `canon/subjects/overmere.md`
