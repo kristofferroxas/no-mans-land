@@ -4,11 +4,13 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## Now
 
-14 March, **year ten**, a Friday, **about half past seven in the evening**. **The town under the lake, below the Weir: under the plum tree, by T. Wrenn's stone.** Toby, Maud, Halvard (full size again) and Tansy have come in unseen by the plum way, from Miss Tring's hat shop.
+14 March, **year ten**, a Friday, **about a quarter to nine in the evening**. **The town under the lake: at the big pipe, in T. Wrenn's place.** Toby, Maud, Halvard, Tansy and her Gran are all there, and unhurt.
 
-- **Open: what Toby does about the man on the green**: thirty yards off, yellow oilskins, a rifle over his knees, eating a plum, in Toby's great-grandfather's leather chair. He has not noticed them. Behind him the chapel is lit, and a great many people are in it. A hundred and forty pairs of clogs stand outside the doors.
-- **It is a trap, for Toby** (from Lorimer, who was not lying): Quarrie let Tansy go so that she would fetch the Wrenns. He wants the **key** (in Toby's back plate, and gone hot). He hears the one below call him by name, and no longer keeps his bargains. Eight men, five rifles, a harpoon. He expects Toby at dawn, by the stairs.
-- **Every gauge says twenty-three.** The dark wall at the end of the street is breathing.
+- **Open: what Toby says to him.** He has just spoken, out of the pipe, like a child of six: "MISTER QUARRIE. WHERE HAVE YOU GONE. IT IS DARK." There is a worn carpet, with two dents for the feet, and a brass plate, with a shiny place to tap and a **keyhole** in it. The key is in Toby's back plate, hot.
+- **The gauges say twenty-five.** He sits up at thirty-five.
+- **The kettle** sings the note that settles him. Toby has the whistle back, and it is on. It is stone cold: Maud has it in her hands, with the gauntlets on fire, and wants **five minutes**.
+- **All eight of Crew 4, and Mr. Quarrie, are taken**, and alive: two on the green, three asleep and tied at the top of the stairs, one asleep on the forty-first step (not tied, no rifle), two at the pipe and Quarrie on the carpet, knocked out.
+- **The chapel** is unlocked. A hundred and thirty-nine people are breathing along with him, to hold him; they can last until about ten. They have not seen Toby.
 - **The thing that minds the stairs** has been stopped, four miles back down the river bed, by **Crew 1**, with two lorries and chains. **Pim, Marn, the Duchess and a hundred and ten from Low Halt** are going to it, or to wherever the others go after it: about three hours off.
 - **Up top, in sight of the stairs**: Bess and Osk, in the *Obedience*, with Lorimer tied. Osk speaks through Beef.
 - **Tied up at Coldwater**: Sefton, Hobday, Pritchard, Ashdown. The sign is on a cow.
@@ -30,15 +32,15 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## In hand
 
-**Toby: level 14. HP 85/101.** AC 19 in the suit, Guardian; 12 out of it, as now. Hit Dice 14/14. Slots 1st 4/4, 2nd 2/3, 3rd 2/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 4/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 1/2. High guard 3/3. Wings 3/4. **One missile. The Light**, 1/1 a short rest. **The Bubble**, 1/1 a short rest.
+**Toby: level 14. HP 85/101.** AC 19 in the suit, Guardian; 12 out of it, as now. Hit Dice 14/14. Slots 1st 4/4, 2nd 1/3, 3rd 1/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 3/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 0/2. High guard 2/3. Wings 3/4. **One missile. The Light**, 1/1 a short rest. **The Bubble**, 0/1 (a short rest).
 
-Wrist guns: ten shots. Shoulder guns: 134. Five smokes, seven flash-bangs, three sleep smokes (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). **His watch holds Haste, 9/10 today.** **Beef**, the bird, who talks. The sparrow, in his pocket.
+Wrist guns: ten shots. Shoulder guns: 134. Five smokes, seven flash-bangs, one sleep smoke (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). **His watch holds Haste, 9/10 today.** **Beef**, the bird, who talks. The sparrow, in his pocket.
 
 **Maud** 108/116, the Lift, **the Anvil** at 4. **Halvard** 184/184, with **the Front Door**. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45. **Mabel** 90/90. The *Obedience*: the long gun, wound.
 
 ## Next, in Toby's mind
 
-- The chapel. Tansy's gran, at the top of the stairs. Quarrie. The pipe, and the chair.
+- Five minutes, and the worst talker in the world. The keyhole. The machine in chains.
 - The back room. The tenth pony. The sign.
 
 ## Read first

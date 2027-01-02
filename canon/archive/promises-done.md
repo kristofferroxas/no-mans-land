@@ -36,3 +36,4 @@ Kept, 23 December; she chose to come home again, and Linnet with her:
 - *31 December; from General Sturm.* He will not fire on the Weir's dam until Toby tells him that it is dry. He wants to be there. Kept: he turned the first wheel on 12 January.
 - *1 December; from Sabeth Crole.* His letter, put into his mam's hand by the middle of January. Done, 13 January.
 - *21 November; with Sabeth Crole.* She finds out whether his mam is safe, alone, writing nothing down, and tells only him; if she is well she is left be; if somebody is watching the door Sabeth will know it. In return, the coil rifle, when it is built: that is all of its price, and settles the favour. Done, 13 January.
+- *14 March, year ten; to Mr. Quarrie.* Lorimer for Tansy's gran, at dawn. Never kept: it was a trap, and Toby fetched her himself the same night.
