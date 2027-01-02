@@ -86,6 +86,8 @@ Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, 
 - **Gran** (Tansy's) and **Jabez**: she/her, he/him; under the lake → `canon/subjects/under-the-lake.md`
 - **The Doctor**: she/her; the maker of Benny and Perry → `canon/subjects/under-the-lake.md`
 - **1,300**: she/her; an officer of the grey coats, a prisoner → `canon/subjects/grey-coats.md`
+- **Number One**: he/him; Benny's brother → `canon/subjects/grey-coats.md`
+- **1,317**: she/her; about twenty, a grey coat → `canon/subjects/grey-coats.md`
 - **Perry**: she/her; made of pear wood → `canon/subjects/under-the-lake.md`
 - **Stanyon**: he/him; foreman of Crew 4's lost six; a groove in his left calf → `canon/subjects/perpetual-heat.md`
 - **Benny**: he/him; the boiler under the lake → `canon/subjects/under-the-lake.md`

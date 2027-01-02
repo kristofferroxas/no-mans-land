@@ -4,11 +4,13 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## Now
 
-15 March, **year ten**, a Saturday, **about half past seven in the evening**, dark. **Just inside the arch of the old road, under Long Meg.** Aboard the *Obedience*, lights off: Toby (suited), Maud, **Perry**, Bess at the wheel, Osk on the roof, and **the officer, 1,300**, knocked out, tied, blindfolded before she could see anybody, and disarmed. Three boilers behind. **They are making for Coldwater** (Toby's word), and not the wood: the road is known.
+15 March, **year ten**, a Saturday, **about a quarter to eight in the evening**, dark, raining. **On the road down Long Meg, about a minute from the crossroads at the bottom.** Aboard the *Obedience*, at speed: Toby (suited), Maud, **Perry**, Bess at the wheel in goggles, Osk on the roof, and **the officer, 1,300**, tied and blindfolded, awake. Three boilers on a string behind.
 
-- **Open: how they leave the arch.** The officer's gauge has a second, thin hand, that points. It is pointing **straight up**.
-- **The grey coats** (`canon/subjects/grey-coats.md`): all twelve were beaten on the old road. Eleven were left lying there. Three words got away along the stone: **WRENN. OLD ROAD.** They still think that he is only one, and do not know about Perry.
-- **The officer's gauge says 33**, and does not waver. Every other in the world says 21.
+- **Open: what Toby tells Number One** (he has offered to give a wrong turning: "which way are you not going?"), **and what he does about the light.** At the crossroads: left, Hanger Wood and the Doctor; right, Coldwater; straight on, Low Halt. Toby's word before this was Coldwater.
+- **The Street** is a quarter of a mile behind, turning round, and about as fast as the *Obedience* with the boilers on. Its searchlight is on them. It has orders not to hit the bus, because of Perry. As long as the light holds, they lead it wherever they go.
+- **Number One** (he/him), Benny's brother, holds the Street up, and talks to Toby through the officer's gauge, in his top pocket. He is on nobody's side but likes Toby. If he sleeps, sixty people fall. Toby owes him the end of the turnip joke, if he likes: nothing was promised.
+- **Behind**: eight of the net party are in a Hypnotic Pattern, for about a minute; four are not. Twelve more ran north after the flash-bang. Eleven were left on the old road.
+- **1,300 knows** that Perry is aboard. Her orders, in Maud's boot, say "Recover the girl, for **parts**"; Perry has not been told.
 - **The Doctor** is waiting in the Doorkeeper, in Hanger Wood, for her three boilers. The Doorkeeper cannot stand on one.
 - **Left with Benny**: Halvard, Gran and the kettle, the town, and the stair machine, home by dinner. Half of Pim's hundred and ten and the Duchess are up top, by the four holes.
 - **The boilers** are signed for, till Friday the 21st.
@@ -34,17 +36,17 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## In hand
 
-**Toby: level 14. HP 90/101.** AC 19 in the suit, Guardian; 12 out of it. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 2/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 5/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 1/2. High guard 1/3. Wings 4/4. **One missile. The Light** 1/1, **the Bubble** 1/1.
+**Toby: level 14. HP 90/101.** AC 19 in the suit, Guardian; 12 out of it. Hit Dice 14/14. Slots 1st 4/4, 2nd 2/3, 3rd 1/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 5/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 1/2. High guard 1/3. Wings 3/4. **One missile. The Light** 1/1, **the Bubble** 1/1.
 
 **The watch is inside Perry**, holding **Heat Metal**, and is hers: there is no free Haste. It wants filling by Toby after a night's sleep, every day, or within two days at the outside. Four presses used today.
 
-Wrist guns: ten shots. Shoulder guns: 134. Five smokes, seven flash-bangs, one sleep smoke (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). Beef. The sparrow is with Perry.
+Wrist guns: ten shots. Shoulder guns: 134. Five smokes, six flash-bangs, one sleep smoke (DC 16, cold), four grenades, no putty, seven flares, nose plugs, the smoke lance (two goes). Beef. The sparrow is with Perry.
 
 **Maud** 83/116, the Lift, **the Anvil** at 20. **Halvard** 184/184, with the Front Door. **Osk** 71/71. **Bess** 106/106. **Jem** 45/45, at Coldwater. **Mabel** 90/90, at Coldwater. The *Obedience*: the long gun, fired; ten minutes to wind.
 
 ## Next, in Toby's mind
 
-- 1,300, and what thirty-three is. The boilers, to the wood, and back by Friday. The hearthstone, for Perry. What is done with thirty men. The river.
+- The Street, and Number One. 1,300. The boilers, to the wood, and back by Friday. The hearthstone, for Perry. What is done with thirty men. The river.
 - The back room. The tenth pony. The sign.
 
 ## Read first
