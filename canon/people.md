@@ -38,8 +38,8 @@ One line per named person (and named animal), so that the DM can check a name, p
 - **Private Albert Rowe** (he/him, dead two winters) and **Jinny Rowe**, his mam (she/her), of Kettle Street, the Weir: → `canon/subjects/boiler-road.md`
 - **Mrs. Hester Bunce** (she/her, baker, runs Coldwater) and **Mr. Tull** (he/him, old shipwright, of the Weir's ropes): → `canon/subjects/coldwater.md`
 - **Captain Augusta Greatorex**: she/her, about fifty, thin, pleasant, a sword with a red thread; river pioneers; runs the boat → `canon/subjects/coldwater.md`
-- **Posy**: she/her, twenty, of Quillon's Guard; locked up at Coldwater, 28 January; out, 31 January → `canon/subjects/coldwater.md`
-- **Sgt. C.**: she/her, short, broad; led the last eleven of the Guard; taken, 30 January; out, 31 January → `canon/subjects/coldwater.md`
+- **Posy**: she/her, twenty, of Quillon's Guard; hard labour for life at Overmere, 31 January → `canon/subjects/coldwater.md`
+- **Sgt. C.**: she/her, short, broad; led the last eleven of the Guard; dead, 31 January → `canon/subjects/coldwater.md`
 - **Mrs. Philippa Crane**: she/her, about eighty, black bonnet, stick; judge at the Weir → `canon/subjects/lantern-hill.md`
 - **Corporal Tasker** (he/him, old, 4116) and **the joiner, Rudge** (he/him, red beard; his cousin is a girl of Thackray's with a bandaged head): → `canon/subjects/carrow.md`
 - **Major Agnes Thackray**: she/her; big, tired, grey-haired, specs on a string; discharged Aldmark officer, fifty-five people left of four hundred → `canon/subjects/carrow.md`

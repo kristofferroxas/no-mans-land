@@ -102,4 +102,4 @@ One line per day played, in order: the story date, then the main beats, with the
 - **28 January, year ten**: his father's notch. Walt comes, with the dress. Posy, and a letter.
 - **29 January, year ten**: the roof is on.
 - **30 January, year ten**: the cutting, and the end of the eleven. Lockyer dies at the Cold Inn. The sparrow.
-- **31 January, year ten**: two thousand guests. The gun is gone.
+- **31 January, year ten**: two thousand guests. The gun is gone. Found, and finished.

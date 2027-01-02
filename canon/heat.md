@@ -120,5 +120,5 @@ The crew of the *Sallet* saw which way the train went. Anybody at the bridge can
 - **Captain Lockyer** is a prisoner, 15 January, at Carrow. **Major Thackray** and fifty-five know Toby's name and face, and are friendly.
 - **Mr. Pargeter** and all his men are at the Weir, 23 January, and no danger to anybody. Nobody got away. The Dunnages are with Toby.
 - **Ingrith Quillon** is no longer a danger to anybody: tried and sentenced, 24 January.
-- **The last eleven of Quillon's Guard**: nine dead and two taken, 30 January. **Sgt. C. and Posy broke out on 31 January**, with a machine gun; the other prisoner is dead, by their hands.
+- **The last eleven of Quillon's Guard**: nine dead and two taken, 30 January. Sgt. C. and Posy broke out on 31 January, and killed the other prisoner. Sgt. C. is dead, and Posy is in the quarry at Overmere for life. **Finished.**
 - **Captain Lockyer** is dead, 30 January. Of his five men, the lamp man and one at the inn are taken, one is probably dead on the road, and two were left in the snow there, one of them unhurt. They know what happened.
