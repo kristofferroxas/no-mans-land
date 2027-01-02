@@ -4,16 +4,19 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## Now
 
-16 March, **year ten**, a Sunday, **nine in the morning**. **Coldwater, at breakfast, in the yard and kitchen of Wrenn & Wrenn.** Toby, Maud, **Perry**, Nell (come early), Jem, Bess, Osk, Mrs. Bunce, Mr. Tuckey the chandler and much of the town in towels; Ashdown, in a pair of Toby's trousers; and **Imogen (1,300)**, blindfolded, at the far end.
+16 March, **year ten**, a Sunday, **a quarter past eleven in the morning**. **Leaving Coldwater for Hanger Wood**, about fifty miles, five hours, due for tea. Aboard the *Obedience*: Toby (suited), Maud, **Perry**, Bess, Osk, and **Imogen (1,300)**, blindfolded, with earplugs in. Mabel alongside. Three boilers behind.
 
-- **Open: Toby has asked Imogen how long they have**, and what he does about it.
-- **The Street has turned round.** Perry, with her true heart in, can hear Number One from a long way off. He was crying: they had looked for the army, and there was none, and he is "not any good at four". They read his dial.
+- **The plan**: be somewhere else. Take the Doctor her boilers, so that the Doorkeeper can stand; ask her about Number One, and Maud's idea; and only then let him know where they are, on ground of Toby's choosing. Coldwater puts its lamps out, and goes up to the church by midnight, in case the Street comes down to its pool at four. Nobody is to shoot.
+- **Nell** is going to Low Halt, in Mrs. Bunce's bread van, driven by **Jem**. Pim's people are to meet them halfway. Nobody is minding the yard.
+- **The Street has turned round**, and is looking for them. Perry, with her true heart, can hear Number One from a long way off. They read his dial.
+- **The lake, last night**: the eleven came at midnight, up a drain. Halvard beat seven in a passage, and has a hole in his side. The rest took **Mr. Quarrie** away. He has no whistle, but he is the only other one who has made Benny get up. Benny slept through.
+- **Toby's putty** is still in the Doorkeeper: a charge behind her left knee, and another lost inside the leg. It must come out before she stands.
+- **Imogen** went back to number and rank when asked how long they had.
 - **The Registrar's list**: Perry, for her heart; if that fails, **Number Two (Benny)**, into the straps by the end of the month, lid off, and the Weir with him; and **any Wrenn**, to mind them. No. 12 is ready for him, with a workbench.
 - **Every morning at four, the Street comes right down for water, for ten minutes.**
 - **Maud's idea**: Number One wants banking down, and a sleep, not a new heart; so there has to be something under them first.
 - **Not told to Imogen**: that the Doctor is alive.
 - **A boot**, very old, grey, with the same scuff, was in the fish's belly. It is under the bench. They have been here before.
-- **The eleven** left on the old road: not heard of. Halvard was sitting on the dresser. The line to Pim is dead.
 - **The Doctor** is waiting in the Doorkeeper, in Hanger Wood, for her three boilers, which are here, on their carts.
 - **Left with Benny**: Halvard, Gran and the kettle, the town, and the stair machine, home by dinner. Half of Pim's hundred and ten and the Duchess are up top, by the four holes.
 - **The boilers** are signed for, till Friday the 21st.
@@ -39,7 +42,7 @@ The session is still running (begun 28 December 2026). **Season two: Knock First
 
 ## In hand
 
-**Toby: level 14. HP 101/101**, after a night's sleep. AC 19 in the suit, Guardian; 12 out of it. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 4/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. Wings 4/4. **One missile. The Light** 1/1, **the Bubble** 1/1.
+**Toby: level 14. HP 101/101**, after a night's sleep. AC 19 in the suit, Guardian; 12 out of it. Hit Dice 14/14. Slots 1st 4/4, 2nd 3/3, 3rd 3/3, 4th 1/1. Haste is the 3rd-level pick, and Fabricate the 4th. Flash 4/5 (one back each short rest). Tinker's Magic 4/4. Heroic Inspiration 1. Overrun 2/2. Taser 2/2. High guard 3/3. Wings 4/4. **One missile. The Light** 1/1, **the Bubble** 1/1, **the Swarm** 1/1. Three javelins.
 
 **The watch is back with Toby.** It holds **Heat Metal** till his next long rest, nine goes; after that he can put Haste back.
 

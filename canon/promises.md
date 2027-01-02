@@ -66,3 +66,4 @@ His word, given and owed, sorted three ways. Each line: *date given; to whom.* t
 - *27 January; to Captain Greatorex and her river pioneers.* Work, on the boat: soup and a fifth.
 - *15 March; to the Doctor, in the Doorkeeper.* Her three boilers, brought to the wood.
 - *15 March; to Captain Quist.* The same three, back at the Weir by **Friday, 21 March**, signed for, or he has the Duchess.
+- *16 March; to Nell.* That she would be safe at Low Halt; Pim's people to meet her halfway.

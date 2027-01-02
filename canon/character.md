@@ -47,7 +47,9 @@ Saves: Con +7, Int +10, Str +0, Dex +2, Wis +1, Cha -1. Skills: Investigation +1
 | **Ray of Frost** | +10 | 3d8 cold, and 10 ft slower | 60 ft | Always |
 | **A spell** | DC 18 | See the spells, below | | Slots |
 | **The Light** | Dexterity, DC 18 | 6d8, half on a save; double to anything built | 30 ft | 1 a short rest |
-| **A missile** | Dexterity, DC 18 | 8d6, half on a save; double to anything built | 120 ft | 2 in hand |
+| **A missile** | Dexterity, DC 18 | 8d6, half on a save; double to anything built | 120 ft | 1 in hand |
+| **The Swarm** | Dexterity, DC 18 | 4d6, half on a save, to each of up to six he can see | 60 ft, round corners | 1 a short rest |
+| **A javelin** | +11 | 2d10+5. Barbed: it stays in (an action, Strength DC 18, to pull) | 120 ft | 3 in hand; an action to load |
 | **Throw** a grenade, flash-bang or smoke | DC by the thing | See `state/workshop.md` | 60 ft | As in hand |
 | **Tinker's Magic** | | Makes a small ordinary thing | Touch | 4 a long rest |
 
