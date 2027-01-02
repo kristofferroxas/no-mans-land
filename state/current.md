@@ -4,13 +4,11 @@ The session is still running (begun 28 December 2026). Older detail, in full: `c
 
 ## Now
 
-1 February, **year ten**, a Saturday, blue and bitterly clear. **The wedding day. Maud's yard, Coldwater.** The ceremony is at ten past two, in the ring of benches, under the boat. Two thousand, four hundred and six guests, numbered off by Jinny Rowe.
+1 February, **year ten**, a Saturday, **just after nine in the evening**, clear. **The shed, in Maud's yard, Coldwater.** Toby and Maud are married, and are sitting against a wall, with her boots off, watching the dancing. Everybody is here (`canon/subjects/wedding.md`).
 
-- **Who stands where**: Nell walks Toby up, and Walt walks Maud. Halvard is best man; Osk, Pim and Jem are down Toby's side. Bess, Marn, Corrie and Jinny Rowe are down Maud's. Mrs. Philippa Crane, the judge, marries them. Toby has not seen Maud in the dress.
-- **Toby's vows** are written, and in his pocket: word for word in `canon/subjects/wedding.md`. Jem's advice: stop after "like a sod", both times, and say it to her and not to his boots. He has not written the toast.
-- **Dinner is settled**: forty pigs from Mr. Brock ("for the draw"), three field kitchens, nine hundred loaves, tarts, and beer.
-- **The box is open**: a hearthstone, and a card asking them to come and see (`canon/subjects/under-the-lake.md`).
-- **Ready**: the roof; the window (its crack is now a painted branch); the dress, which fits (Maud will not look in the glass); a blue coat, the colour of Nell's front door, with fourteen odd buttons, one of them Miss Avery's; black trousers; a very good hat; the big cake, and little ginger ones coming, one each. The bell.
+- **Open: stop for the fireworks at ten, or go up now.** There is a made bed in the loft, over the shed, with a bolt on the inside. The hearthstone wants carrying up.
+- **Harriet Avery**, Constance's sister, came unannounced, at the Marshal's word. She has read all of it. She is having a sandwich with Halvard. She has not said that she forgives Toby. Quillon is still to be stood in front of her.
+- **Season one ends here**, tonight or tomorrow (agreed with Kris). Season two, if he wants it, is in March: `canon/subjects/under-the-lake.md`.
 - **The sparrow**: his father's last bird, finished by Toby on the 30th. In his pocket.
 - **The river**: the lake ice is jammed at the broken bridge, two miles up, good for a week or so. The Weir opens no more gates until after the wedding.
 
@@ -68,7 +66,7 @@ The missile is spent. Wrist guns: twelve shots. Shoulder guns: 134. Five smokes,
 
 (Dates and builds are on the calendar, `state/calendar.html`.)
 
-- The wedding. The toast. The dance.
+- The wedding night. The end of season one.
 - The Warmers. The yard at Coldwater: the hot tank, the light that cuts, the roundabout.
 - The mortar and the cylinder at the crossing.
 - (Kris adds to this.)

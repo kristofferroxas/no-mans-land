@@ -12,7 +12,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 
 ## Everyone else
 
-- **Maud, "the Anvil"**: she/her; forty; champion of the Pig Market, boilermaker at Coldwater; she and Toby are engaged, since 6 January → `canon/subjects/pig-market.md`, card `dm/agents/maud.md`
+- **Maud, "the Anvil"**: she/her; forty; champion of the Pig Market, boilermaker at Coldwater; she and Toby were married on 1 February, year ten → `canon/subjects/pig-market.md`, card `dm/agents/maud.md`
 - **Sabeth Crole**: she/her; tall, tusked, grey plaits, apples; finds people for money; his prisoner since 11 November → `canon/subjects/sabeth-crole.md`
 - **Mr. Brock** (he/him) and his wife (she/her): farmers; the barn → `canon/subjects/brocks-barn.md`
 - **Walt**: he/him; Maud's brother, back from the line with a bad chest → `canon/subjects/coldwater.md`
@@ -80,6 +80,7 @@ One line per named person (and named animal), so that the DM can check a name, p
 
 Offered at session zero and not used: Dorn Haskelgate, Ruk Varrow, Ilan Sorrow, Cass Hollin, Ines Corvane, Aldous Rook, Maren Rook, Vesna Tarr, Sabine Lisle, Ketch, Emeric Vane, Jory Finch, Old Margit.
 - **Constance Avery**: she/her; dead; the envoy, killed by Toby in early September; round, clear, schoolteacher's handwriting → `canon/heat.md`
+- **Harriet Avery**: she/her, about fifty; Constance's sister → `canon/subjects/wedding.md`
 - **Marshal Winifred Sele**: she/her; about sixty, white hair cut short, a stick, odd boots; commands the Aldmark line, from Overmere, sixty miles west; sent Constance Avery; has read the truce → `canon/subjects/overmere.md`
 - **Madam** ("D.P." on her slate): she/her; halfling, about sixty, cheerful; keeps the ledger of the *Punctual* and pays out the contracts → `canon/subjects/cray-landing.md`
 - **Mr. Tidy**: he/him; drove the *Obedience*; fond of his tea → `canon/subjects/cray-landing.md`
